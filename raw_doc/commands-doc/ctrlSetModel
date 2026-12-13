@@ -1,0 +1,5 @@
+<b>ctrlSetModel</b><br/>
+<code>control: Control ctrlSetModel model: String -&gt; Nothing</code><br/>
+Sets model for 3D-Dialogs (see Arma 3: createSimpleObject/objects for a p3d models' list).<br/>
+<p><i>Since: Arma 3 1.32 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetModel">Wiki page</a></p>

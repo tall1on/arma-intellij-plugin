@@ -1,0 +1,5 @@
+<b>direction</b><br/>
+<code>direction object: Object | Location -&gt; Number</code><br/>
+Returns the direction an object or a location is facing (differs from getDir in that this also works with locations).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Locations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/direction">Wiki page</a></p>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='ctrlMapSetPosition' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='map' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='x' optional='t' order='0'></param>
+          <param type='NUMBER' name='y' optional='t' order='1'></param>
+          <param type='NUMBER' name='w' optional='t' order='2'></param>
+          <param type='NUMBER' name='h' optional='t' order='3'></param>
+        </array>
+    </syntax>
+</command>

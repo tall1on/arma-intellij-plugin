@@ -1,0 +1,5 @@
+<b>enableAimPrecision</b><br/>
+<code>unit: Object enableAimPrecision enable: Boolean -&gt; Nothing</code><br/>
+Set whether animation's aim precision affects weapon sway.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAimPrecision">Wiki page</a></p>

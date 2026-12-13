@@ -1,0 +1,5 @@
+<b>BIS_fnc_playVideo</b><br/>
+<code>BIS_fnc_playVideo [content: String, [size: Array&lt;Number&gt;], [color: Array&lt;Number&gt;], [skipVarName: String], [bgColor: ArrayColorRgba], [keepAspect: Boolean]] -&gt; Boolean</code><br/>
+Plays in-game video with a range of options. The function can be called or spawned. If spawned, scriptDone command can be used to see if video is stopped or finished. If called in scheduled environment, the next line of code will not process until the video is stopped or finished.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_playVideo">Wiki page</a></p>

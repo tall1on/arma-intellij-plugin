@@ -1,0 +1,6 @@
+<b>lnbColorRight</b><br/>
+<code>lnbColorRight [idc: Number, [row: Number, column: Number]] -&gt; ArrayColorRgba</code><br/>
+<code>ctrl: Control lnbColorRight [row: Number, column: Number] -&gt; ArrayColorRgba</code><br/>
+Returns the right color of given row.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbColorRight">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>logEntities</b><br/>
+<code>logEntities -&gt; Nothing</code><br/>
+Creates a log file containing the list of all game entities in scene.<br/>
+The file is created in the same directory as .rpt file.<br/>
+BattlEye's RCON variant of this command is #logEntities (see also Multiplayer Server Commands).<br/>
+File name example: logEntities_4688_12-04-2014_12-19-39.log<br/>
+<p><i>Since: Arma 3 1.18 | Groups: Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/logEntities">Wiki page</a></p>

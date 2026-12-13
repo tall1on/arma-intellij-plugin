@@ -1,0 +1,5 @@
+<b>triggerType</b><br/>
+<code>triggerType trigger: Object -&gt; &quot;NONE&quot; | &quot;EAST G&quot; | &quot;WEST G&quot; | &quot;GUER G&quot; | &quot;SWITCH&quot; | &quot;END1&quot; | ...</code><br/>
+Returns the trigger type.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerType">Wiki page</a></p>

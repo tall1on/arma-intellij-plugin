@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='hashValue' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='STRING' order='0'></value></return>
+        <param type='ARRAY' name='value' optional='f' order='1'><alt-types><t type='BOOLEAN'/><t type='CODE'/><t type='CONFIG'/><t type='GROUP'/><t type='HASHMAP'/><t type='NAMESPACE'/><t type='NUMBER'/><t type='OBJECT'/><t type='SCRIPT_HANDLE'/><t type='SIDE'/><t type='STRING'/></alt-types></param>
+    </syntax>
+</command>

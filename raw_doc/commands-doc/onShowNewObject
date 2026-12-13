@@ -1,0 +1,6 @@
+<b>onShowNewObject</b><br/>
+<code>map: Control onShowNewObject command: String -&gt; Anything</code><br/>
+Defines an action performed when the user right clicks on the map and,selects New Object. Set to empty for default behavior. Command receives:,_pos array position,<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onShowNewObject">Wiki page</a></p>

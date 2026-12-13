@@ -1,0 +1,9 @@
+<b>weaponState</b><br/>
+<code>weaponState unit: Object -&gt; [String, String, String, String, Number, Number, Number]</code><br/>
+<code>weaponState [vehicle: Object, turretPath: TurretPath, [weapon: String], [muzzle: String], [firemode: String]] -&gt; [String, String, String, String, Number, Number, Number]</code><br/>
+<code>unit: Object weaponState weaponOrMuzzle: String -&gt; [String, String, String, String, Number, Number, Number]</code><br/>
+Returns the given or currently selected weapon state for unit or vehicle.<br/>
+With #Syntax 2, if no optional arguments are present, currently selected weapon is queried.<br/>
+Since<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponState">Wiki page</a></p>

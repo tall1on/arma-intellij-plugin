@@ -1,0 +1,5 @@
+<b>BIS_fnc_setUnitInsignia</b><br/>
+<code>BIS_fnc_setUnitInsignia [target: Object, class: String] -&gt; Boolean</code><br/>
+Sets unit insignia (e.g., shoulder insignia on soldiers). See Arma 3: Unit Insignia for more details and a list of official insignias.<br/>
+<p><i>Since: Arma 3 1.24 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setUnitInsignia">Wiki page</a></p>

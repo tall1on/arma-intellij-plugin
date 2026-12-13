@@ -1,0 +1,5 @@
+<b>min</b><br/>
+<code>a: Number min b: Number -&gt; Number</code><br/>
+The smaller of a and b.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/min">Wiki page</a></p>

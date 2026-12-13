@@ -1,0 +1,11 @@
+<b>weaponsItems</b><br/>
+<code>weaponsItems vehicle: Object -&gt; Array&lt;[String, String, String, String, [String, Number], [String, Number], String]&gt;</code><br/>
+<code>weaponsItems [vehicle: Object, extended: Boolean] -&gt; Array&lt;[String, String, String, String, [String, Number, String, Number], [String, Number, String, Number], String]&gt;</code><br/>
+150px|right|borderReturns an array with subarrays contains class names and also names of connected items of all the vehicle's weapons.<br/>
+This command can return weapon magazine(s) if any are present. Or an empty array if weapon is stored without a magazine in it.<br/>
+<ul>
+<li>(arma3 1.22) it is possible to query weapon holders and ammo crates with this command.</li>
+</ul>
+If the argument is a vehicle, the command will return vehicle's...<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponsItems">Wiki page</a></p>

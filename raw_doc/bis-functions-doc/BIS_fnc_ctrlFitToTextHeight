@@ -1,0 +1,5 @@
+<b>BIS_fnc_ctrlFitToTextHeight</b><br/>
+<code>BIS_fnc_ctrlFitToTextHeight [control: Control, [offset: Number], [time: Number]] -&gt; Number</code><br/>
+Resize structured text control to fit its text height.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ctrlFitToTextHeight">Wiki page</a></p>

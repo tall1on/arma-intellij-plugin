@@ -1,0 +1,6 @@
+<b>BIS_fnc_selectDiarySubject</b><br/>
+<code>BIS_fnc_selectDiarySubject [diaryName: String] -&gt; Boolean</code><br/>
+Selects a diary subject.<br/>
+This was a temporary replacement for selectDiarySubject scripting command which <b>had been broken</b> until v2.04.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_selectDiarySubject">Wiki page</a></p>

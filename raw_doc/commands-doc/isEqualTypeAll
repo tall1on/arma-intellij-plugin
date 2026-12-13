@@ -1,0 +1,6 @@
+<b>isEqualTypeAll</b><br/>
+<code>arr: Anything isEqualTypeAll val: Anything -&gt; Boolean</code><br/>
+Compares types of all elements of an array to the type of a single value. Since Arma 3 v2.09.149634 no additional check is needed to make sure the first argument is an Array.<br/>
+An empty array will return false (see #Example 2).<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Variables, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualTypeAll">Wiki page</a></p>

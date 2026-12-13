@@ -1,0 +1,5 @@
+<b>unitRecoilCoefficient</b><br/>
+<code>unitRecoilCoefficient soldier: Object -&gt; Number</code><br/>
+Returns recoil coefficient of a soldier.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitRecoilCoefficient">Wiki page</a></p>

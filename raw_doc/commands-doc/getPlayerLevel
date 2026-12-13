@@ -1,0 +1,5 @@
+<b>getPlayerLevel</b><br/>
+<code>getPlayerLevel unit: Object -&gt; Number</code><br/>
+Return the level of the provided player.<br/>
+<p><i>Groups: Argo | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerLevel">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>inputMouse</b><br/>
+<code>inputMouse button: Number -&gt; 0 | 1 | 2 | 3 | 4</code><br/>
+<code>inputMouse combocode: String -&gt; Boolean</code><br/>
+Returns the state of mouse button action, alone or in combination with key presses. For more information on codes and combos see Arma_3:_Modded_Keybinding and DIK_KeyCodes but here are some examples of how codes could be hand constructed:<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inputMouse">Wiki page</a></p>

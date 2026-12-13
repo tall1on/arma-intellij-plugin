@@ -1,0 +1,5 @@
+<b>triggerAttachObject</b><br/>
+<code>triggerName: Object triggerAttachObject objectId: Number -&gt; Nothing</code><br/>
+Assigns a static object to the trigger. The activation source is changed to &quot;STATIC&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerAttachObject">Wiki page</a></p>

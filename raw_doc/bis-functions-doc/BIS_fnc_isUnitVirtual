@@ -1,0 +1,5 @@
+<b>BIS_fnc_isUnitVirtual</b><br/>
+<code>BIS_fnc_isUnitVirtual [object: Object] -&gt; Boolean</code><br/>
+Return if unit is virtual (used for example for Zeus players).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isUnitVirtual">Wiki page</a></p>

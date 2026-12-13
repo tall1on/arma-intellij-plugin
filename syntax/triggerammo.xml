@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='triggerAmmo' version='1.92' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='munition' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='munition' optional='f' order='0'></param>
+          <param type='NUMBER' name='timeLeft' optional='t' order='1'></param>
+          <param type='NUMBER' name='distanceLeft' optional='t' order='2'></param>
+        </array>
+    </syntax>
+</command>

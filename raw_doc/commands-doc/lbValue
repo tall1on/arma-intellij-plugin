@@ -1,0 +1,6 @@
+<b>lbValue</b><br/>
+<code>lbValue [idc: Number, index: Number] -&gt; Number</code><br/>
+<code>control: Control lbValue index: Number -&gt; Number</code><br/>
+Returns the additional integer value of the item with the given index of the CT_LISTBOX or CT_COMBO.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbValue">Wiki page</a></p>

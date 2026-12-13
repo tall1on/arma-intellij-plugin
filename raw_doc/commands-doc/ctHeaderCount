@@ -1,0 +1,5 @@
+<b>ctHeaderCount</b><br/>
+<code>ctHeaderCount ctrl: Control -&gt; Number</code><br/>
+Returns number of headers (rows not included) in the RscControlsTable.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctHeaderCount">Wiki page</a></p>

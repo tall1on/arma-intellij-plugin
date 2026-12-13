@@ -1,0 +1,7 @@
+<b>setMarkerType</b><br/>
+<code>markerName: String setMarkerType type: String -&gt; Nothing</code><br/>
+Sets marker type. Marker type is a class name from CfgMarkers.<br/>
+<b>Multiplayer optimisation:</b> Global marker commands always broadcast the *entire* marker state over the network.<br/>
+As such, the number of network messages exchanged when creating or editing a marker can be reduced by performing all but the last operation using local marker commands, then using a global marker command for the last change (and subsequent...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerType">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>allDisplays</b><br/>
+<code>allDisplays -&gt; Array&lt;Display&gt;</code><br/>
+Returns a list of all opened GUI displays.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allDisplays">Wiki page</a></p>

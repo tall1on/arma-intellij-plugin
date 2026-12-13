@@ -1,0 +1,5 @@
+<b>enableRopeAttach</b><br/>
+<code>entity: Object enableRopeAttach enable: Boolean -&gt; Nothing</code><br/>
+Enables or disables the ability to be attached to a rope end for the given entity.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableRopeAttach">Wiki page</a></p>

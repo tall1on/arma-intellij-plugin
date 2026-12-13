@@ -1,0 +1,5 @@
+<b>if</b><br/>
+<code>if condition: Boolean -&gt; IfType</code><br/>
+This operator creates a If Type which is used in the if-construct as described here.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/if">Wiki page</a></p>

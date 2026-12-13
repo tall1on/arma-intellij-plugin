@@ -1,0 +1,5 @@
+<b>onPlayerDisconnected</b><br/>
+<code>onPlayerDisconnected code: String | Code -&gt; Nothing</code><br/>
+This command will execute attached code whenever a player is leaving an MP session. The code will receive a number of special variables:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onPlayerDisconnected">Wiki page</a></p>

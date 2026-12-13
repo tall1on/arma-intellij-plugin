@@ -1,0 +1,5 @@
+<b>isFormationLeader</b><br/>
+<code>isFormationLeader unit: Object -&gt; Boolean</code><br/>
+Returns true if the specified unit is subgroup leader.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isFormationLeader">Wiki page</a></p>

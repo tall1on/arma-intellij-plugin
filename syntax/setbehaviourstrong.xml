@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='setBehaviourStrong' version='1.92' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='GROUP' name='groupName' optional='f' order='0'><alt-types><t type='OBJECT'/></alt-types></param>
+        <param type='STRING' name='behaviour' optional='f' order='1'></param>
+    </syntax>
+</command>

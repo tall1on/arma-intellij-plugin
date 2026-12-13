@@ -1,0 +1,5 @@
+<b>onHCGroupSelectionChanged</b><br/>
+<code>onHCGroupSelectionChanged code: String | Code -&gt; Nothing</code><br/>
+Defines an action performed when high command group selection has been changed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onHCGroupSelectionChanged">Wiki page</a></p>

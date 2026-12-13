@@ -1,0 +1,5 @@
+<b>getPlayerCloudId</b><br/>
+<code>getPlayerCloudId unit: Object -&gt; String</code><br/>
+Return the provided player's unique Cloud service account id.<br/>
+<p><i>Groups: Argo | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerCloudId">Wiki page</a></p>

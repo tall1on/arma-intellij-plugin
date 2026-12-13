@@ -1,0 +1,5 @@
+<b>vectorFromTo</b><br/>
+<code>vector1: Vector3d | Vector2d vectorFromTo vector2: Vector3d | Vector2d -&gt; Vector3d</code><br/>
+Unit vector, equal to direction from vector1 to vector2. In other words this command produces normalised vector between given 2 points.<br/>
+<p><i>Since: Arma 3 1.26 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorFromTo">Wiki page</a></p>

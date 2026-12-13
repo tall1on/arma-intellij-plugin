@@ -1,0 +1,7 @@
+<b>BIS_fnc_guiMessage</b><br/>
+<code>BIS_fnc_guiMessage [[message: String | StructuredText], [header: String], okButton: Boolean | String, cancelButton: Boolean | String, [parent: Display], [useParentBox: Boolean], [pause: Boolean]] -&gt; Boolean</code><br/>
+thumb|[[BIS_fnc_guiMessage dialog in Arma 3]]<br/>
+Displays an interactive message dialog in the center of the screen.<br/>
+This function internally utilizes suspension (waitUntil to be specific) and therefore has to be executed in a scheduled environment.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_guiMessage">Wiki page</a></p>

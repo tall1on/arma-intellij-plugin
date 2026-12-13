@@ -1,0 +1,5 @@
+<b>objectFromNetId</b><br/>
+<code>objectFromNetId id: String -&gt; Object</code><br/>
+Get object with given unique ID. For groups, use groupFromNetId.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/objectFromNetId">Wiki page</a></p>

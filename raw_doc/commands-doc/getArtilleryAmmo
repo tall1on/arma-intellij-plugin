@@ -1,0 +1,5 @@
+<b>getArtilleryAmmo</b><br/>
+<code>getArtilleryAmmo artilleryList: Array&lt;Object&gt; -&gt; Array&lt;String&gt;</code><br/>
+Get list of all available magazines of artillery units on the list. Command returns only unique magazine types and doesn't contain any information about which unit has which magazine.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getArtilleryAmmo">Wiki page</a></p>

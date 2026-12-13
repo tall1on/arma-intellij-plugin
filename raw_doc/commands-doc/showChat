@@ -1,0 +1,5 @@
+<b>showChat</b><br/>
+<code>showChat bool: Boolean -&gt; Nothing</code><br/>
+Shows/hides the whole chat window.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showChat">Wiki page</a></p>

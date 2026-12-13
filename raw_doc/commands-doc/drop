@@ -1,0 +1,8 @@
+<b>drop</b><br/>
+<code>drop parameters: ParticleArray -&gt; Nothing</code><br/>
+Creates a particle effect.<br/>
+This command is used to create smoke, fire and similar effects.<br/>
+The particles are single polygons with single textures that always face the player.<br/>
+They can be set to dynamically change their position, size, direction, can be set to different weights and to be more or less dependent on the wind.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drop">Wiki page</a></p>

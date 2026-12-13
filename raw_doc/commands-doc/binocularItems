@@ -1,0 +1,5 @@
+<b>binocularItems</b><br/>
+<code>binocularItems unit: Object -&gt; [String, String, String, String]</code><br/>
+Returns array with all items assigned to the binocular weapon except magazines. Use binocularMagazine command for the latter. This command is used for infantry weapons only.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/binocularItems">Wiki page</a></p>

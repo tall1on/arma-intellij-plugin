@@ -1,0 +1,5 @@
+<b>removeUniform</b><br/>
+<code>removeUniform unit: Object -&gt; Nothing</code><br/>
+Removes uniform from unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers, Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeUniform">Wiki page</a></p>

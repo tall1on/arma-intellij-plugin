@@ -1,0 +1,5 @@
+<b>setSize</b><br/>
+<code>location: Location setSize [x: Number, y: Number] -&gt; Nothing</code><br/>
+Sets the size (radius)  of a location.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSize">Wiki page</a></p>

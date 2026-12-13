@@ -1,0 +1,5 @@
+<b>netId</b><br/>
+<code>netId objOrGroup: Object | Group -&gt; String</code><br/>
+Get the unique ID of an object or a group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/netId">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>isBurning</b><br/>
+<code>isBurning unit: Object -&gt; Boolean</code><br/>
+Returns whether the unit is burning.<br/>
+This returns true only if unit is damaged by nearby fire, it does <b>not</b> check whether a fireplace is burning, use inflamed command for that.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isBurning">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>maxLoad</b><br/>
+<code>maxLoad container: Object -&gt; Number</code><br/>
+Returns maximum load limit for a unit, uniform/vest/backpack containers, vehicle cargo, supply boxes and weapon holders.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/maxLoad">Wiki page</a></p>

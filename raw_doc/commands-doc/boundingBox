@@ -1,0 +1,7 @@
+<b>boundingBox</b><br/>
+<code>boundingBox object: Object -&gt; Position3dRelative</code><br/>
+<code>clippingType: 0 | 1 | 2 | 3 boundingBox object: Object -&gt; Position3dRelative</code><br/>
+right|200px Returns a bounding box of given object in model coordinate space, adjusted according to destruction/animation of an object. This command is rather generous on the size estimation, for more precise coordinates use boundingBoxReal.<br/>
+In (arma3 1.92 The output of both syntaxes got extended to include bounding sphere diameter. See also sizeOf.)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/boundingBox">Wiki page</a></p>

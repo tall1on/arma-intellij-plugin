@@ -1,0 +1,5 @@
+<b>BIS_fnc_encodeFlags</b><br/>
+<code>BIS_fnc_encodeFlags flags: Array&lt;Number&gt; -&gt; Number</code><br/>
+Encodes array of unique binary flags with indexes between 0-15 into a single scalar.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_encodeFlags">Wiki page</a></p>

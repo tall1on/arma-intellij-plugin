@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbValueSet</b><br/>
+<code>BIS_fnc_dbValueSet [database: Array&lt;Anything&gt;, path: Array&lt;Anything&gt;, newValue: Anything] -&gt; Boolean</code><br/>
+Add value to Scripted Database. If the provided path does not exist it is created, otherwise the value is overwritten. The passed array gets modified.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbValueSet">Wiki page</a></p>

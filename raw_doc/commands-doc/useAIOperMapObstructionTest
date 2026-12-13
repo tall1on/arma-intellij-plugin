@@ -1,0 +1,5 @@
+<b>useAIOperMapObstructionTest</b><br/>
+<code>useAIOperMapObstructionTest state: Boolean -&gt; Nothing</code><br/>
+Toggle secondary obstruction test on road paths.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/useAIOperMapObstructionTest">Wiki page</a></p>

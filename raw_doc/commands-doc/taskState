@@ -1,0 +1,5 @@
+<b>taskState</b><br/>
+<code>taskState task: Task -&gt; &quot;None&quot; | &quot;Created&quot; | &quot;Assigned&quot; | &quot;Succeeded&quot; | &quot;Failed&quot; | &quot;Canceled&quot;</code><br/>
+Returns the current state of a task.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskState">Wiki page</a></p>

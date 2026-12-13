@@ -1,0 +1,5 @@
+<b>BIS_fnc_respawnGroup</b><br/>
+<code>BIS_fnc_respawnGroup [oldUnit: Object, newUnit: Object] -&gt; Nothing</code><br/>
+Camera script used by the &quot;group respawn&quot; template - when the player dies and gets transferred to the new group member.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnGroup">Wiki page</a></p>

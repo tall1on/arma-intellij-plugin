@@ -1,0 +1,5 @@
+<b>BIS_fnc_animalSiteSpawn</b><br/>
+<code>BIS_fnc_animalSiteSpawn [animalSite: Object, classnamesToSpawn: Array&lt;String&gt;, radius: Number] -&gt; ScriptHandle</code><br/>
+Create an area that spawns animals. The animals will be created or deleted if a player is inside or outside the area's radius.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_animalSiteSpawn">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>get3DENEntity</b><br/>
+<code>get3DENEntity ID: Number -&gt; EdenEntity | Number</code><br/>
+Returns Eden Entity based on its Eden ID.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENEntity">Wiki page</a></p>

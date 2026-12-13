@@ -1,0 +1,8 @@
+<b>moveInCargo</b><br/>
+<code>unit: Object moveInCargo vehicle: Object -&gt; Nothing</code><br/>
+<code>unit: Object moveInCargo [vehicle: Object, cargoIndex: Number, [canReassign: Boolean]] -&gt; Nothing</code><br/>
+Moves a unit into a vehicle cargo position (immediately and without animation).<br/>
+See AI Group Vehicle Management for more information.<br/>
+If the unit is already in a vehicle, nothing will happen. You should use moveOut to move the unit out of his vehicle before trying to move him into a new (or same) vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveInCargo">Wiki page</a></p>

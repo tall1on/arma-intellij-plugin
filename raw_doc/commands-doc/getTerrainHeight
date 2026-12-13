@@ -1,0 +1,6 @@
+<b>getTerrainHeight</b><br/>
+<code>getTerrainHeight positionWorld: Position2d | Position3d -&gt; Number</code><br/>
+Returns terrain height at the specified location.<br/>
+Unlike getTerrainHeightASL which returns the exact position's height, this command returns the height at the closest terrain grid pixel to the provided position:<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTerrainHeight">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>loadCuratorSelectionPreset</b><br/>
+<code>loadCuratorSelectionPreset numkey: Number -&gt; Nothing</code><br/>
+Load the given selection preset to the current selection of the curator.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadCuratorSelectionPreset">Wiki page</a></p>

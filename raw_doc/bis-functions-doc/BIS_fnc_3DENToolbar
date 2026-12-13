@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENToolbar</b><br/>
+<code>BIS_fnc_3DENToolbar [mode: String] -&gt; Boolean</code><br/>
+Interacts with the Eden Editor toolbar<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENToolbar">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_getIntersectionsUnderCursor</b><br/>
+<code>BIS_fnc_getIntersectionsUnderCursor [[screenX: Number], [screenY: Number], [ignoreObj1: Object], [ignoreObj2: Object], [sortMode: Boolean], [maxResults: Number], [LOD1: &quot;FIRE&quot; | &quot;VIEW&quot; | &quot;GEOM&quot; | &quot;IFIRE&quot; | &quot;NONE&quot; | &quot;PHYSX&quot; | ...], [LOD2: String]] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns intersections under cursor. For more information see lineIntersectsSurfaces.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getIntersectionsUnderCursor">Wiki page</a></p>

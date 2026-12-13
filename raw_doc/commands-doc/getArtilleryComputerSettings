@@ -1,0 +1,5 @@
+<b>getArtilleryComputerSettings</b><br/>
+<code>getArtilleryComputerSettings -&gt; [String, String, Number]</code><br/>
+Returns settings from current vehicle weapon manned by player.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getArtilleryComputerSettings">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_carrier01EdenDelete</b><br/>
+<code>BIS_fnc_carrier01EdenDelete carrier: Object -&gt; Nothing</code><br/>
+Deletes all parts of a dynamic aircraft carrier in Eden Editor after its base object has been deleted.<br/>
+The function reads the part list stored in the base's &quot;bis_carrierParts&quot; variable (created by BIS_fnc_carrier01EdenInit or BIS_fnc_carrier01Init) and deletes every part with deleteVehicle. It does nothing where isServer is false.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_carrier01EdenDelete">Wiki page</a></p>

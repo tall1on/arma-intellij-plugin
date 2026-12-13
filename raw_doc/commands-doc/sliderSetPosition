@@ -1,0 +1,6 @@
+<b>sliderSetPosition</b><br/>
+<code>sliderSetPosition [idc: Number, pos: Number] -&gt; Nothing</code><br/>
+<code>control: Control sliderSetPosition pos: Number -&gt; Nothing</code><br/>
+Sets current thumb position of CT_SLIDER or CT_XSLIDER.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sliderSetPosition">Wiki page</a></p>

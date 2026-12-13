@@ -1,0 +1,5 @@
+<b>openCuratorInterface</b><br/>
+<code>openCuratorInterface -&gt; Nothing</code><br/>
+Force opens curator interface.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openCuratorInterface">Wiki page</a></p>

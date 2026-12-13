@@ -1,0 +1,5 @@
+<b>getShadowDistance</b><br/>
+<code>getShadowDistance -&gt; Number</code><br/>
+Gets the shadows rendering distance.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: System, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getShadowDistance">Wiki page</a></p>

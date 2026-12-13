@@ -1,0 +1,5 @@
+<b>weapons</b><br/>
+<code>weapons unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns array of names of all unit's weapons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weapons">Wiki page</a></p>

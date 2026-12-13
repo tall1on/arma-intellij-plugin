@@ -1,0 +1,6 @@
+<b>ctrlChecked</b><br/>
+<code>ctrlChecked control: Control -&gt; Boolean</code><br/>
+<code>control: Control ctrlChecked index: Number -&gt; Boolean</code><br/>
+Returns the current state of given CT_CHECKBOXES control. Since Arma 3 v1.72 it is possible to query multiple checkboxes by providing checkbox index. For more information see CT_CHECKBOXES.The &quot;CheckBoxesSelChanged&quot; control EH returns the control, index of changed checkbox and its current checked state. The checked state however is not a Boolean but Number 0 or 1. To convert ctrlChecked command output into number...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlChecked">Wiki page</a></p>

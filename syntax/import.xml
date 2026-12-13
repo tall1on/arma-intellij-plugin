@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='import' version='2.18' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='STRING' name='variableName' optional='f' order='1'><alt-types><t type='ARRAY'/></alt-types></param>
+    </syntax>
+</command>

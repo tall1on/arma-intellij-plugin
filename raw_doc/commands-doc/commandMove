@@ -1,0 +1,5 @@
+<b>commandMove</b><br/>
+<code>unitName: Object | Array&lt;Object&gt; commandMove position: Position -&gt; Nothing</code><br/>
+Order the given unit(s) to move to the given location (via the radio). Exactly the same as doMove, except this command displays a radio message. The command will not put a visible waypoint marker unlike when move command is given via commanding menu.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandMove">Wiki page</a></p>

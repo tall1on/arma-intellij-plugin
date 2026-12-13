@@ -1,0 +1,5 @@
+<b>curatorCameraAreaCeiling</b><br/>
+<code>curatorCameraAreaCeiling curatorObj: Object -&gt; Number</code><br/>
+Returns ceiling height for curator camera.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorCameraAreaCeiling">Wiki page</a></p>

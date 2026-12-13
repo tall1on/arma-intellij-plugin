@@ -1,0 +1,15 @@
+<b>ctrlTextHeight</b><br/>
+<code>ctrlTextHeight control: Control -&gt; Number</code><br/>
+Returns the text control's height. Supported control types:<br/>
+<ul>
+<li>CT_STATIC</li>
+<li>CT_STRUCTURED_TEXT</li>
+<li>CT_EDIT</li>
+<li>(arma3 2.06) CT_XKEYDESC</li>
+<li>(arma3 2.06) CT_XBUTTON</li>
+<li>(arma3 2.06) CT_SHORTCUTBUTTON</li>
+<li>(arma3 2.06) CT_BUTTON</li>
+<li>(arma3 2.06) CT_ACTIVETEXT</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlTextHeight">Wiki page</a></p>

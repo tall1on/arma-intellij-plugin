@@ -1,0 +1,5 @@
+<b>directionStabilizationEnabled</b><br/>
+<code>vehicle: Object directionStabilizationEnabled turretPath: TurretPath -&gt; Boolean</code><br/>
+Get state of direction stabilization. This command returns true if the current optic mode of the selected turret has direction stabilization configured in config (directionStabilized) and if it is also not disabled by enableDirectionStabilization.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Camera Control, Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/directionStabilizationEnabled">Wiki page</a></p>

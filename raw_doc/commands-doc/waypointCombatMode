@@ -1,0 +1,5 @@
+<b>waypointCombatMode</b><br/>
+<code>waypointCombatMode waypoint: Waypoint -&gt; &quot;BLUE&quot; | &quot;GREEN&quot; | &quot;WHITE&quot; | &quot;YELLOW&quot; | &quot;RED&quot; | &quot;ERROR&quot;</code><br/>
+Gets the waypoint's combat mode setting.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointCombatMode">Wiki page</a></p>

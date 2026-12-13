@@ -1,0 +1,6 @@
+<b>lbSetColorRight</b><br/>
+<code>lbSetColorRight [idc: Number, index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>control: Control lbSetColorRight [index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the color of the item (right) with the given index of the listbox or combobox with id idc of the topmost user dialog to color.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetColorRight">Wiki page</a></p>

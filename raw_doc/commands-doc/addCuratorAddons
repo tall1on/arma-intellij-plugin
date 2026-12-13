@@ -1,0 +1,5 @@
+<b>addCuratorAddons</b><br/>
+<code>curatorObj: Object addCuratorAddons addons: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Allow curator use of given addon.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addCuratorAddons">Wiki page</a></p>

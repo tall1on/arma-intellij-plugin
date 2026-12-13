@@ -1,0 +1,5 @@
+<b>BIS_fnc_singleMissionName</b><br/>
+<code>BIS_fnc_singleMissionName -&gt; String</code><br/>
+Returns name of currently selected single mission.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_singleMissionName">Wiki page</a></p>

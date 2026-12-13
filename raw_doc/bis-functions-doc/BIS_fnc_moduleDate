@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleDate</b><br/>
+<code>BIS_fnc_moduleDate [logic: Object, null: Anything, [activated: Boolean]] -&gt; Boolean</code><br/>
+Used by the Date module.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleDate">Wiki page</a></p>

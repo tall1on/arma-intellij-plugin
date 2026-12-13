@@ -1,0 +1,5 @@
+<b>get3DENActionState</b><br/>
+<code>get3DENActionState action: String -&gt; Number</code><br/>
+Returns state of given Eden Editor action.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENActionState">Wiki page</a></p>

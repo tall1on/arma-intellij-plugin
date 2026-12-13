@@ -1,0 +1,7 @@
+<b>cutFadeOut</b><br/>
+<code>layer: Number cutFadeOut duration: Number -&gt; Nothing</code><br/>
+<code>layerName: String cutFadeOut duration: Number -&gt; Number</code><br/>
+Terminates the effect in the given layer by fading it out according to the given duration. If named layer is used and it doesn't exist, it will be allocated. For title layer see titleFadeOut.<br/>
+For greater efficiency and ease of moddability, it is recommended to use named layers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cutFadeOut">Wiki page</a></p>

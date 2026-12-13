@@ -1,0 +1,6 @@
+<b>setLocalWindParams</b><br/>
+<code>setLocalWindParams [strength: Number, diameter: Number] -&gt; Nothing</code><br/>
+Sets parameters for helicopter rotor wash.<br/>
+It affects the visual effect of a rotor's downwash, such as blown particles, vegetation wind effect and area size.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLocalWindParams">Wiki page</a></p>

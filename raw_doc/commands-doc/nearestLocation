@@ -1,0 +1,5 @@
+<b>nearestLocation</b><br/>
+<code>nearestLocation [position: Object | Position3dAGL | Position2d, locationType: String, [maxDistance: Number]] -&gt; Location</code><br/>
+Return the closest location of specified class to a given position. Checked range is unlimited (i.e. covers the whole map).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestLocation">Wiki page</a></p>

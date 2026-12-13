@@ -1,0 +1,5 @@
+<b>BIS_fnc_getObjectBBD</b><br/>
+<code>BIS_fnc_getObjectBBD [object: Object] -&gt; [Number, Number, Number]</code><br/>
+Get object boundingBoxReal max values and store them with setVariable [&quot;BIS_EGSpectator_objectBBD&quot;, [maxWidth, maxLength, maxHeight]] for later calls.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getObjectBBD">Wiki page</a></p>

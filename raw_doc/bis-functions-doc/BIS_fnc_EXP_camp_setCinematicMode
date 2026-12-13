@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_setCinematicMode</b><br/>
+<code>BIS_fnc_EXP_camp_setCinematicMode [[mode: Boolean], [fadeBlack: Number], [fadeSound: Number]] -&gt; Nothing</code><br/>
+Sets cinematic mode, with cinematic mode enabled the sounds are muted and screen is black.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_setCinematicMode">Wiki page</a></p>

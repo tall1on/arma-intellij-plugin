@@ -1,0 +1,5 @@
+<b>BIS_fnc_selectCrew</b><br/>
+<code>BIS_fnc_selectCrew [side: Side, configEntry: Config] -&gt; String</code><br/>
+Return an appropriate crew type for a certain vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_selectCrew">Wiki page</a></p>

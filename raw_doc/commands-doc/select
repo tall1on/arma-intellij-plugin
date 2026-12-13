@@ -1,0 +1,10 @@
+<b>select</b><br/>
+<code>array: Array&lt;Anything&gt; select index: Number -&gt; Anything</code><br/>
+<code>array: Array&lt;Anything&gt; select boolean: Boolean -&gt; Anything</code><br/>
+<code>config: Config select index: Number -&gt; Config</code><br/>
+<code>string: String select [start: Number, [length: Number]] -&gt; String</code><br/>
+<code>array: Array&lt;Anything&gt; select [start: Number, [count: Number]] -&gt; Array&lt;Anything&gt;</code><br/>
+<code>array: Array&lt;Anything&gt; select expression: Code -&gt; Array&lt;Anything&gt;</code><br/>
+Selects an element from an array, config entry from Config or substring from a string or a range from an array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Arrays, Strings, Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/select">Wiki page</a></p>

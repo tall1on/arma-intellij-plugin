@@ -1,0 +1,5 @@
+<b>kickPlayer</b><br/>
+<code>kickPlayer [unit: Object, [kickMessage: String]] -&gt; Boolean</code><br/>
+Kick the player controlling the provided unit from the server.<br/>
+<p><i>Groups: Argo | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kickPlayer">Wiki page</a></p>

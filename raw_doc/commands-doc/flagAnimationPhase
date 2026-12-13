@@ -1,0 +1,5 @@
+<b>flagAnimationPhase</b><br/>
+<code>flagAnimationPhase flag: Object -&gt; Number</code><br/>
+Returns flag position on the flag pole.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Flags | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flagAnimationPhase">Wiki page</a></p>

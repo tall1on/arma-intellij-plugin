@@ -1,0 +1,5 @@
+<b>setPilotCameraDirection</b><br/>
+<code>object: Object setPilotCameraDirection vector3D: Vector3d -&gt; Nothing</code><br/>
+Sets the direction of airplane's or helicopter's [pilotCamera](Arma 3: Targeting config reference#class pilotCamera).<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPilotCameraDirection">Wiki page</a></p>

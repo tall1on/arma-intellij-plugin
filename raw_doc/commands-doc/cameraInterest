@@ -1,0 +1,5 @@
+<b>cameraInterest</b><br/>
+<code>cameraInterest entity: Object -&gt; Number</code><br/>
+Return camera interest for given entity, as set by setCameraInterest, or as autodetected.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cameraInterest">Wiki page</a></p>

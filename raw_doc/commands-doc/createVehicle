@@ -1,0 +1,7 @@
+<b>createVehicle</b><br/>
+<code>type: String createVehicle position: Position -&gt; Object</code><br/>
+<code>createVehicle [type: String, position: Object | Position2d | Position3dATL | Position3dAGL, [markers: Array&lt;String&gt;], [placement: Number], [special: &quot;NONE&quot; | &quot;CAN_COLLIDE&quot; | &quot;FLY&quot;]] -&gt; Object</code><br/>
+Creates an empty object of given classname type.<br/>
+See Arma 3: Assets / Arma 3: createVehicle/vehicles, or CfgVehicles for earlier games.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createVehicle">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_isInZoom</b><br/>
+<code>BIS_fnc_isInZoom [[min: Number, max: Number]] -&gt; Boolean</code><br/>
+Checks if map zoom level is in between given interval.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isInZoom">Wiki page</a></p>

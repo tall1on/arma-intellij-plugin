@@ -1,0 +1,5 @@
+<b>setLightVolumeShape</b><br/>
+<code>lightReflector: Object setLightVolumeShape [shapePath: String, scale: [Number, Number, Number]] -&gt; Nothing</code><br/>
+Sets the #lightreflector's volume shape. An empty shape will switch the light off.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightVolumeShape">Wiki page</a></p>

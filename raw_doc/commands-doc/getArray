@@ -1,0 +1,5 @@
+<b>getArray</b><br/>
+<code>getArray config: Config -&gt; Array&lt;Anything&gt;</code><br/>
+Extract array from config entry.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getArray">Wiki page</a></p>

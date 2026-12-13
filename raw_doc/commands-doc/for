@@ -1,0 +1,7 @@
+<b>for</b><br/>
+<code>for arguments: String -&gt; ForType</code><br/>
+<code>for [init: Code, condition: Code, codeToExecute: Code] -&gt; ForType</code><br/>
+This operator creates a For Type which is used in the for-constructs.<br/>
+The alternative syntax for _array do _code is slower than the first syntax because the condition is checked in every iteration, and it has a few bugs.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/for">Wiki page</a></p>

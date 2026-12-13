@@ -1,0 +1,6 @@
+<b>animateBay</b><br/>
+<code>vehicle: Object animateBay [bay: Number, animphase: Number, [instant: Boolean]] -&gt; Nothing</code><br/>
+Forces animation of bay to given state, -1 for reset to engine handling, can cause weapon inoperative, because weapon is released when bay state == 1.<br/>
+While there is no getter to read the animation phase of the given bay, the animationPhase command can be used with the individual bay door name from animationNames as a workaround (See #Example 3).<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Animations, Vehicle Loadouts | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animateBay">Wiki page</a></p>

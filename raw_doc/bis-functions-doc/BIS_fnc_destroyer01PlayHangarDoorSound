@@ -1,0 +1,11 @@
+<b>BIS_fnc_destroyer01PlayHangarDoorSound</b><br/>
+<code>BIS_fnc_destroyer01PlayHangarDoorSound [shipPart: Object, [position: Position3dASL], [phase: Number]] -&gt; Nothing</code><br/>
+Plays the sounds of the destroyer's moving hangar doors with playSound3D (volume 5, audible up to 15 m):<br/>
+<ul>
+<li>a slam sound (A3\sounds_f\structures\doors\servoramp\servorampslam.wss)</li>
+<li>one second later, the servo sound (A3\sounds_f\structures\doors\servoramp\servorampsound_2.wss)</li>
+<li>the slam sound again once the part's Door_Hangar_1_1_open animation phase equals the target phase.</li>
+</ul>
+The function is spawned by...<br/>
+<p><i>Since: Arma 3 1.84 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01PlayHangarDoorSound">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>parsingNamespace</b><br/>
+<code>parsingNamespace -&gt; Namespace</code><br/>
+Returns the global namespace attached to config parser.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/parsingNamespace">Wiki page</a></p>

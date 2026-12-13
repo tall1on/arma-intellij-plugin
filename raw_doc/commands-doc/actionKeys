@@ -1,0 +1,12 @@
+<b>actionKeys</b><br/>
+<code>actionKeys userAction: String -&gt; Array&lt;Number&gt;</code><br/>
+<code>actionKeys [userAction: String] -&gt; Array&lt;String&gt;</code><br/>
+Returns Array containing dikCodes of keys, buttons and combos assigned to the given user action. Action names could be found in config class ControllerSchemes or user action names or user profile, for example:<br/>
+&lt;syntaxhighlight lang=&quot;cpp&quot;&gt;<br/>
+keyWatch[] = { 24 };<br/>
+&lt;/syntaxhighlight&gt;<br/>
+To retrieve the value, use the property name without 'key':<br/>
+actionKeys &quot;Watch&quot;; // 24<br/>
+In addition, some of the actions are also listed in...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionKeys">Wiki page</a></p>

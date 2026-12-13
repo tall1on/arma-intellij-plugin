@@ -1,0 +1,6 @@
+<b>setSystemOfUnits</b><br/>
+<code>setSystemOfUnits value: 0 | 1 | 2 -&gt; Nothing</code><br/>
+Set system of units. This will only impact gauges from advanced flight model.<br/>
+This command is buggy: any value other than 0 (metric) will display both units at the same time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Broken Commands | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSystemOfUnits">Wiki page</a></p>

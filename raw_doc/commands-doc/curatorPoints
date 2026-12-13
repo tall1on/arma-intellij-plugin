@@ -1,0 +1,5 @@
+<b>curatorPoints</b><br/>
+<code>curatorPoints curatorObj: Object -&gt; Number</code><br/>
+Returns number of points that curator have.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorPoints">Wiki page</a></p>

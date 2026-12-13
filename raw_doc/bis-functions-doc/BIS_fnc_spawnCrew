@@ -1,0 +1,6 @@
+<b>BIS_fnc_spawnCrew</b><br/>
+<code>BIS_fnc_spawnCrew [vehicle: Object, group: Group, [dummyMode: Boolean], [dummyType: String], [crewType: String]] -&gt; Array&lt;Anything&gt; | Number</code><br/>
+Function to fill all crew positions in a vehicle, including turrets.<br/>
+In dummy mode no objects are created and the returned array contains only ones; this mode can be used to count the actual crew of an existing vehicle or vehicle type (see also crew, fullCrew).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spawnCrew">Wiki page</a></p>

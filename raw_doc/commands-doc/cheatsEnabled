@@ -1,0 +1,5 @@
+<b>cheatsEnabled</b><br/>
+<code>cheatsEnabled -&gt; Boolean</code><br/>
+Checks whether cheats are enabled (whether the designers' version is running).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cheatsEnabled">Wiki page</a></p>

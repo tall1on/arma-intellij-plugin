@@ -1,0 +1,5 @@
+<b>assignedVehicles</b><br/>
+<code>assignedVehicles group: Group -&gt; Array&lt;Object&gt;</code><br/>
+Returns all vehicles added to the given Group with addVehicle.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedVehicles">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>waypointAttachedObject</b><br/>
+<code>waypointAttachedObject waypoint: Waypoint -&gt; Object</code><br/>
+Gets the object attached to the waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointAttachedObject">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>captive</b><br/>
+<code>captive object: Object -&gt; Boolean</code><br/>
+Returns the captive state of the given unit (set with setCaptive). A captive unit will not be attacked by its enemies.<br/>
+While a captive unit won't be attacked, it will still attack its enemies – be sure to setBehaviour &quot;CARELESS&quot; / removeAllWeapons accordingly.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/captive">Wiki page</a></p>

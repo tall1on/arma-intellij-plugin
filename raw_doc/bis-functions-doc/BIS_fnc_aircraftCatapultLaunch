@@ -1,0 +1,5 @@
+<b>BIS_fnc_aircraftCatapultLaunch</b><br/>
+<code>BIS_fnc_aircraftCatapultLaunch [aircraft: Object, [direction: Number]] -&gt; Nothing</code><br/>
+Accelerates an aircraft off the aircraft carrier. For this to work the aircraft must be properly configured in config. See Arma 3: Aircraft Systems for information about needed config changes.<br/>
+<p><i>Since: Arma 3 1.68 | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_aircraftCatapultLaunch">Wiki page</a></p>

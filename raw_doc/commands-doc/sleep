@@ -1,0 +1,9 @@
+<b>sleep</b><br/>
+<code>sleep delay: Number -&gt; Nothing</code><br/>
+Suspends code execution for given time in seconds. The sleep precision is given by a framerate, the delay given is the minimal delay expected. Must be called inside of a context which is interruptible, i.e. a script executed by execVM or spawn.<br/>
+script scheduler]] is busy.<br/>
+<ul>
+<li>this command will suspend the script as the game gets paused in single player (and will resume with it). To avoid this, use uiSleep.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sleep">Wiki page</a></p>

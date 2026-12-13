@@ -1,0 +1,7 @@
+<b>BIS_fnc_moduleDamage</b><br/>
+<code>BIS_fnc_moduleDamage [logic: Object, vehicles: Array&lt;Object&gt;, [isActivated: Boolean]] -&gt; Boolean</code><br/>
+Damage given vehicles.<br/>
+Regarding locality: if a hitpoint is defined,<br/>
+32 setHitPointDamage is used. Else,<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleDamage">Wiki page</a></p>

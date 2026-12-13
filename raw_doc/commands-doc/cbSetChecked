@@ -1,0 +1,5 @@
+<b>cbSetChecked</b><br/>
+<code>control: Control cbSetChecked state: Boolean -&gt; Nothing</code><br/>
+Sets the current state of a CT_CHECKBOX control. Use &quot;CheckedChanged&quot; control event handler with it.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cbSetChecked">Wiki page</a></p>

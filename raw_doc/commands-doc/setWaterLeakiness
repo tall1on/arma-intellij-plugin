@@ -1,0 +1,5 @@
+<b>setWaterLeakiness</b><br/>
+<code>obj: Object setWaterLeakiness leakiness: Number -&gt; Nothing</code><br/>
+Set an object's water intake ratio when immersed.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaterLeakiness">Wiki page</a></p>

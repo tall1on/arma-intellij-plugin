@@ -1,0 +1,6 @@
+<b>reverse</b><br/>
+<code>reverse array: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+<code>reverse string: String -&gt; String</code><br/>
+Reverses given array by reference (modifies the original array, just like resize). The alternative syntax can be used to reverse a ANSI string. If Unicode support is desired, see forceUnicode.<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/reverse">Wiki page</a></p>

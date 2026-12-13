@@ -1,0 +1,5 @@
+<b>triggerDynamicSimulation</b><br/>
+<code>unit: Object triggerDynamicSimulation trigger: Boolean -&gt; Nothing</code><br/>
+Controls the ability of given unit to activate entities with disabled Arma 3: Dynamic Simulation. If false dynamically disabled entities will not be activated by this unit's presence. This command has the same effect as the Eden Editor attribute *Wake-Up Dynamic Simulation*.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerDynamicSimulation">Wiki page</a></p>

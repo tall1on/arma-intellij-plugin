@@ -1,0 +1,6 @@
+<b>lnbGetColumnsPosition</b><br/>
+<code>lnbGetColumnsPosition _ctrl: Control -&gt; Array&lt;Number&gt;</code><br/>
+<code>lnbGetColumnsPosition idc: Number -&gt; Array&lt;Number&gt;</code><br/>
+Returns relative screen X of ListNBox control columns position [0.1,0.3,0.6...]. Use lnbSetColumnsPos to set positions.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbGetColumnsPosition">Wiki page</a></p>

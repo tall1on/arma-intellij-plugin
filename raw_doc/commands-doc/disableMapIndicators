@@ -1,0 +1,5 @@
+<b>disableMapIndicators</b><br/>
+<code>disableMapIndicators [disableFriendly: Boolean, disableEnemy: Boolean, disableMines: Boolean, disablePing: Boolean] -&gt; Nothing</code><br/>
+Command allows suppressing visualization of FRIENDLY, ENEMY, MINES and/or PING map indicators from difficulty setting EXTENDED MAP CONTENT.<br/>
+<p><i>Since: Arma 3 1.82 | Groups: Difficulty | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableMapIndicators">Wiki page</a></p>

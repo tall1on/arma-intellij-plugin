@@ -1,0 +1,5 @@
+<b>BIS_fnc_nearestPosition</b><br/>
+<code>BIS_fnc_nearestPosition [items: Array&lt;Object | Location | Group | String&gt;, origin: Object | Location | Group | String] -&gt; Object | Location | Group | String</code><br/>
+Function to find the nearest Object or position from a list, when compared to a given reference.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_nearestPosition">Wiki page</a></p>

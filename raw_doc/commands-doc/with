@@ -1,0 +1,6 @@
+<b>with</b><br/>
+<code>with namespace: Namespace -&gt; WithType</code><br/>
+Creates a With Type that is used inside a do construct in order to execute code inside a given namespace.<br/>
+To avoid the below-mentioned issue error (whether in scheduled or unscheduled environment) use setVariable/getVariable with the desired Namespace.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow, Namespaces | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/with">Wiki page</a></p>

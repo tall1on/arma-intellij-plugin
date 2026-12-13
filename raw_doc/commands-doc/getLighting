@@ -1,0 +1,5 @@
+<b>getLighting</b><br/>
+<code>getLighting -&gt; [ArrayColorRgb, Number, Vector3d, Number]</code><br/>
+Gets general environment's light settings.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Lights | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLighting">Wiki page</a></p>

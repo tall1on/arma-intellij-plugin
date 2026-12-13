@@ -1,0 +1,11 @@
+<b>addBackpackCargo</b><br/>
+<code>vehicle: Object addBackpackCargo [backpackClassName: String, count: Number] -&gt; Nothing</code><br/>
+Add backpack(s) to the cargo space of vehicle. Classname list of available backpacks is here.<br/>
+For a list of possible backpacks, see:<br/>
+<ul>
+<li>(arma2 1.50) Arma 2: Operation Arrowhead: Backpacks</li>
+<li>(arma3 1.00) Arma 3: CfgVehicles Equipment (starting with B_)</li>
+</ul>
+In<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addBackpackCargo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctSetValue</b><br/>
+<code>control: Control ctSetValue [index: Number, value: Number] -&gt; Nothing</code><br/>
+Associates metadata (number) with the row determined by the index. Returns Nothing.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctSetValue">Wiki page</a></p>

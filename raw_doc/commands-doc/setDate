@@ -1,0 +1,6 @@
+<b>setDate</b><br/>
+<code>setDate date: ArrayDate -&gt; Nothing</code><br/>
+Sets mission date and time. Players joining after mission start will get the current server date including the year.<br/>
+While the game creates February 29th in a leap year, it removes December 31st.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information, Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDate">Wiki page</a></p>

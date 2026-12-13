@@ -1,0 +1,5 @@
+<b>BIS_fnc_inv</b><br/>
+<code>BIS_fnc_inv [unit: Object] -&gt; Array&lt;Config&gt;</code><br/>
+Returns inventory contents of given vehicle (unit). For vehicles it returns mounted gun and its ammo, <b>not</b> cargo weapons and ammo.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_inv">Wiki page</a></p>

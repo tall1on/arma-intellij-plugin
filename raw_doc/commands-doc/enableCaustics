@@ -1,0 +1,5 @@
+<b>enableCaustics</b><br/>
+<code>enableCaustics bool: Boolean -&gt; Nothing</code><br/>
+Enable/disable caustics drawing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableCaustics">Wiki page</a></p>

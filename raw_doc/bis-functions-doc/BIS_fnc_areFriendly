@@ -1,0 +1,5 @@
+<b>BIS_fnc_areFriendly</b><br/>
+<code>BIS_fnc_areFriendly [side1: Side, side2: Side] -&gt; Boolean</code><br/>
+Function that takes two Sides and compares them, returning whether they are friendly or not.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_areFriendly">Wiki page</a></p>

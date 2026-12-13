@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeRespawnPosition</b><br/>
+<code>BIS_fnc_removeRespawnPosition [target: Namespace | Side | Group | Object, id: Number] -&gt; Boolean</code><br/>
+Remove a respawn position added by BIS_fnc_addRespawnPosition.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeRespawnPosition">Wiki page</a></p>

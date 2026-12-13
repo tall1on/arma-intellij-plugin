@@ -1,0 +1,5 @@
+<b>createDiarySubject</b><br/>
+<code>player: Object createDiarySubject [subject: String, displayName: String, [picture: String]] -&gt; Number</code><br/>
+Creates a new subject in the Diary.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createDiarySubject">Wiki page</a></p>

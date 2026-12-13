@@ -1,0 +1,5 @@
+<b>countType</b><br/>
+<code>type: String countType objects: Array&lt;Object&gt; -&gt; Number</code><br/>
+Count how many objects in the array are of given type. This command also works with parent classes like &quot;Air&quot;, &quot;Tank&quot;, and &quot;Car&quot;. For a full class reference see Classes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/countType">Wiki page</a></p>

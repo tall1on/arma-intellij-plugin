@@ -1,0 +1,5 @@
+<b>setHorizonParallaxCoef</b><br/>
+<code>setHorizonParallaxCoef coef: Number -&gt; Nothing</code><br/>
+Sets coef used to shift horizon position based on camera height (use 0 to disable shifting).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control, System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setHorizonParallaxCoef">Wiki page</a></p>

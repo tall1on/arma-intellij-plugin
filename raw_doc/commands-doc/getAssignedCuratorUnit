@@ -1,0 +1,5 @@
+<b>getAssignedCuratorUnit</b><br/>
+<code>getAssignedCuratorUnit curatorObj: Object -&gt; Object</code><br/>
+Returns unit assigned to curator logic.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAssignedCuratorUnit">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>removeVest</b><br/>
+<code>removeVest unit: Object -&gt; Nothing</code><br/>
+Removes vest from unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers, Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeVest">Wiki page</a></p>

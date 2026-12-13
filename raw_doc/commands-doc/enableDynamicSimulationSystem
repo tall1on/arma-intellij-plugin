@@ -1,0 +1,5 @@
+<b>enableDynamicSimulationSystem</b><br/>
+<code>enableDynamicSimulationSystem enable: Boolean -&gt; Nothing</code><br/>
+Enables or disables the whole Arma 3: Dynamic Simulation system<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableDynamicSimulationSystem">Wiki page</a></p>

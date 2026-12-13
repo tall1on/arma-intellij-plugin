@@ -1,0 +1,5 @@
+<b>removeGroupIcon</b><br/>
+<code>group: Group removeGroupIcon iconID: Number -&gt; Nothing</code><br/>
+Remove icon with given ID from group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeGroupIcon">Wiki page</a></p>

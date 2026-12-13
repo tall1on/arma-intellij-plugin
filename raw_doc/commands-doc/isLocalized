@@ -1,0 +1,5 @@
+<b>isLocalized</b><br/>
+<code>isLocalized stringName: String -&gt; Boolean</code><br/>
+Checks whether given *stringName* is localized.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Localization | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isLocalized">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isText</b><br/>
+<code>isText config: Config -&gt; Boolean</code><br/>
+Checks if config entry represents a text value.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isText">Wiki page</a></p>

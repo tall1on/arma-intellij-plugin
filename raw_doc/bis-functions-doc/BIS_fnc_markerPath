@@ -1,0 +1,5 @@
+<b>BIS_fnc_markerPath</b><br/>
+<code>BIS_fnc_markerPath [start: Position | Waypoint | Object | Location | String, end: Position | Waypoint | Object | Location | String, [spacing: Number], [params: Array&lt;Anything&gt;]] -&gt; Array&lt;String&gt;</code><br/>
+Create marker(s) between two points.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_markerPath">Wiki page</a></p>

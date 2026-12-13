@@ -1,0 +1,5 @@
+<b>setMarkerAlphaLocal</b><br/>
+<code>marker: String setMarkerAlphaLocal alpha: Number -&gt; Nothing</code><br/>
+Sets the marker alpha. See setMarkerAlpha.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerAlphaLocal">Wiki page</a></p>

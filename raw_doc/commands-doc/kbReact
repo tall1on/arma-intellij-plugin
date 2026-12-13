@@ -1,0 +1,5 @@
+<b>kbReact</b><br/>
+<code>person: Object kbReact [receiver: Object, topicName: String, sentenceID: String, [argumentArrayN: [String, Code, String, Array&lt;String&gt;]], ...] -&gt; Nothing</code><br/>
+Pass a non-verbal communication to the receiver. This command does <b>as if</b> the sentence was said and triggers the reaction scripts (AI FSM or player's conversation EH). See Conversations for more details.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbReact">Wiki page</a></p>

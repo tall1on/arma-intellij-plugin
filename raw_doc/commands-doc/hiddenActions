@@ -1,0 +1,6 @@
+<b>hiddenActions</b><br/>
+<code>hiddenActions filter: Array&lt;Number&gt; -&gt; Array&lt;Number&gt;</code><br/>
+This command is a work in progress and can evolve until release on stable branch.<br/>
+Getter for hideActions, see also shownAction.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hiddenActions">Wiki page</a></p>

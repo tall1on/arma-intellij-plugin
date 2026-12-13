@@ -1,0 +1,5 @@
+<b>initAmbientLife</b><br/>
+<code>initAmbientLife -&gt; Nothing</code><br/>
+Initialises the ambient life on local client from CfgWorlds &gt;&gt; worldName &gt;&gt; AmbientA3. Has no effect on dedicated server or headless client.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/initAmbientLife">Wiki page</a></p>

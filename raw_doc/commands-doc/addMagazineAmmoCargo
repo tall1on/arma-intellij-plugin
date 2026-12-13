@@ -1,0 +1,5 @@
+<b>addMagazineAmmoCargo</b><br/>
+<code>cargospace: Object addMagazineAmmoCargo [magazine: String, quantity: Number, ammocount: Number] -&gt; Nothing</code><br/>
+Adds magazines with specified ammo count to the cargo space of a vehicle or a container.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Vehicle Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazineAmmoCargo">Wiki page</a></p>

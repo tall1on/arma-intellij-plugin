@@ -1,0 +1,5 @@
+<b>clearMagazineCargo</b><br/>
+<code>clearMagazineCargo vehicleName: Object -&gt; Nothing</code><br/>
+Remove all magazines from the given vehicle's magazine cargo space.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearMagazineCargo">Wiki page</a></p>

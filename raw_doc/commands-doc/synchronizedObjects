@@ -1,0 +1,6 @@
+<b>synchronizedObjects</b><br/>
+<code>synchronizedObjects unit: Object -&gt; Array&lt;Object&gt;</code><br/>
+Return the list of objects synchronized with the given unit.<br/>
+synchronizedObjects only works on triggers and entities with AI (logics, soldiers/players, or vehicles that contain soldiers as the effective commander)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizedObjects">Wiki page</a></p>

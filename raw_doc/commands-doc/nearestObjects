@@ -1,0 +1,5 @@
+<b>nearestObjects</b><br/>
+<code>nearestObjects [position: Object | Position3dAGL | Position2d, types: Array&lt;String&gt;, radius: Number, [2Dmode: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of nearest objects of the given types to the given position or object, within the specified distance. If more than one object is found they will be ordered by proximity, the closest one will be first in the array. If an object is given as the center and the filter criteria applies to it, it will be the first result in the list. Alternatively, you can use nearObjects command, which doesn't sort results.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestObjects">Wiki page</a></p>

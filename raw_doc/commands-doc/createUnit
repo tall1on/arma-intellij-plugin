@@ -1,0 +1,6 @@
+<b>createUnit</b><br/>
+<code>group: Group createUnit [type: String, position: Object | Group | Position | Position2d, markers: Array&lt;String&gt;, placement: Number, special: &quot;NONE&quot; | &quot;FORM&quot; | &quot;CAN_COLLIDE&quot; | &quot;CARGO&quot;] -&gt; Object</code><br/>
+<code>type: String createUnit [position: Object | Group | Position | Position2d, group: Group, [init: String], [skill: Number], [rank: String]] -&gt; Nothing</code><br/>
+Create a unit of the provided CfgVehicles class.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createUnit">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_addVirtualItemCargo</b><br/>
+<code>BIS_fnc_addVirtualItemCargo [object: Object, itemClasses: Boolean | String | Array&lt;String&gt;, [addItemsGlobal: Boolean], [arsenal: Boolean], mode: -1, itemType: 0 | 1 | 2 | 3] -&gt; Array&lt;String&gt;</code><br/>
+Add virtual items to an object (e.g., ammo box). Virtual items can be selected in the Arsenal.<br/>
+If parameters 4 and 5 are used this function can replace BIS_fnc_addVirtualWeaponCargo, BIS_fnc_addVirtualMagazineCargo and BIS_fnc_addVirtualBackpackCargo.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addVirtualItemCargo">Wiki page</a></p>

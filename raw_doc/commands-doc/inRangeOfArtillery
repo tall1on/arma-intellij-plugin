@@ -1,0 +1,5 @@
+<b>inRangeOfArtillery</b><br/>
+<code>pos: Position inRangeOfArtillery [units: Array&lt;Object&gt;, magazineType: String] -&gt; Boolean</code><br/>
+Returns true if all given units are able to fire at given position with given magazineType.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inRangeOfArtillery">Wiki page</a></p>

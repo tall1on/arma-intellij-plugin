@@ -1,0 +1,5 @@
+<b>positionCameraToWorld</b><br/>
+<code>positionCameraToWorld cameraPos: Position3dRelative -&gt; Position3dAGL</code><br/>
+right|200pxGet the world coordinate space (<a href="Position#PositionAGL">AGL</a>) from a camera-relative position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control, Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/positionCameraToWorld">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_loadEntry</b><br/>
+<code>BIS_fnc_loadEntry [path: Array&lt;String&gt;, defaultConfig: Config] -&gt; Array&lt;Anything&gt; | Number | String</code><br/>
+Searches for config entry in mission, campaign and then in global config file.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_loadEntry">Wiki page</a></p>

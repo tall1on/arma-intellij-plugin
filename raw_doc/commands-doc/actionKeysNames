@@ -1,0 +1,7 @@
+<b>actionKeysNames</b><br/>
+<code>actionKeysNames userAction: String -&gt; String</code><br/>
+<code>actionKeysNames [userAction: String, maxKeys: Number, inputDevicePriority: String] -&gt; String</code><br/>
+Returns a list of button names assigned to the given user action.<br/>
+Action names can be found in config class ControllerSchemes or user action names.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionKeysNames">Wiki page</a></p>

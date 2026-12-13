@@ -1,0 +1,12 @@
+<b>intersect</b><br/>
+<code>[object: Object, lodName: String] intersect [begPos: Position3dAGL, endPos: Position3dAGL] -&gt; [String, Number]</code><br/>
+Finds named selections in object which are in specified LOD, intersected by given section of a line. Return value is in the form of [selection, distance]. Multiple returned arrays are nested within a single array. No intersection returns []. *lodName* could be one of the following:<br/>
+<ul>
+<li>&quot;FIRE&quot;</li>
+<li>&quot;VIEW&quot;</li>
+<li>&quot;GEOM&quot;</li>
+<li>&quot;IFIRE&quot; - (&quot;I&quot; stands for Indirect, almost the same as FIRE)</li>
+<li>(arma3 2.02) &quot;PHYSX&quot; - PhysX geometry LOD</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/intersect">Wiki page</a></p>

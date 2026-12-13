@@ -1,0 +1,5 @@
+<b>handgunWeapon</b><br/>
+<code>handgunWeapon unit: Object -&gt; String</code><br/>
+Returns the name of a unit's handgun (an empty string if there is none).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/handgunWeapon">Wiki page</a></p>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='pylonAction' version='2.22' game='arma3' format='1'>    <syntax>
+      <return><value type='ANYTHING' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='vehicle' optional='f' order='0'></param>
+          <param type='NUMBER' name='pylon' optional='f' order='1'><alt-types><t type='STRING'/></alt-types></param>
+          <param type='STRING' name='actionPath' optional='f' order='2'></param>
+          <param type='ANYTHING' name='arguments' optional='t' order='3'></param>
+        </array>
+    </syntax>
+</command>

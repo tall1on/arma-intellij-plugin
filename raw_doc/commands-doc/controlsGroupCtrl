@@ -1,0 +1,5 @@
+<b>controlsGroupCtrl</b><br/>
+<code>ctrlgrp: Control controlsGroupCtrl idc: Number -&gt; Control</code><br/>
+Returns a child control with specified idc from a controls group<br/>
+<p><i>Since: Arma 3 1.42 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/controlsGroupCtrl">Wiki page</a></p>

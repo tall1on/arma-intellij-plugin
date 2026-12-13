@@ -2,7 +2,7 @@ package com.kaylerrenslow.armaplugin.lang.sqf.psi;
 
 import com.intellij.codeInspection.ProblemsHolder;
 import com.intellij.codeInspection.ex.InspectionManagerEx;
-import com.intellij.testFramework.fixtures.LightCodeInsightFixtureTestCase;
+import com.intellij.testFramework.fixtures.BasePlatformTestCase;
 import com.kaylerrenslow.armaplugin.lang.sqf.SQFFileType;
 import com.kaylerrenslow.armaplugin.lang.sqf.syntax.CommandDescriptorCluster;
 import com.kaylerrenslow.armaplugin.lang.sqf.syntax.ValueType;
@@ -15,7 +15,7 @@ import org.jetbrains.annotations.Nullable;
  * @author Kayler
  * @since 11/16/2017
  */
-public abstract class SQFSyntaxCheckerTestHelper extends LightCodeInsightFixtureTestCase {
+public abstract class SQFSyntaxCheckerTestHelper extends BasePlatformTestCase {
 
 	/**
 	 * Parses the given text as SQF into a {@link SQFFile} and then runs

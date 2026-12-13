@@ -1,0 +1,5 @@
+<b>isEqualType</b><br/>
+<code>val1: Anything isEqualType val2: Anything -&gt; Boolean</code><br/>
+Compares two values' types. A much faster alternative to typeName a == typeName b.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualType">Wiki page</a></p>

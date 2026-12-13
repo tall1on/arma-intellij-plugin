@@ -1,0 +1,5 @@
+<b>moveToFailed</b><br/>
+<code>moveToFailed unit: Object -&gt; Boolean</code><br/>
+Check if latest low level moveTo command failed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveToFailed">Wiki page</a></p>

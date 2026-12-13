@@ -1,0 +1,5 @@
+<b>unitBackpack</b><br/>
+<code>unitBackpack unit: Object -&gt; Object</code><br/>
+Returns unit's backpack<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitBackpack">Wiki page</a></p>

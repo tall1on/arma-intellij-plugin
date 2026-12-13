@@ -1,0 +1,5 @@
+<b>move</b><br/>
+<code>group: Object | Group move position: Position2d | Position3dATL -&gt; Nothing</code><br/>
+Let group move to given position. Active waypoints will be ignored when command is used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/move">Wiki page</a></p>

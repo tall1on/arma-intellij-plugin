@@ -1,0 +1,5 @@
+<b>forceWeatherChange</b><br/>
+<code>forceWeatherChange -&gt; Nothing</code><br/>
+Forcibly applies previously set weather settings. Skips smooth transitions. This might cause lag.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceWeatherChange">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>lnbSetColorRight</b><br/>
+<code>lnbSetColorRight [idc: Number, [row: Number, column: Number], color: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetColorRight [[row: Number, column: Number], color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the right color.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetColorRight">Wiki page</a></p>

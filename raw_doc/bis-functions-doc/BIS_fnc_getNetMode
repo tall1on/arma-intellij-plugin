@@ -1,0 +1,5 @@
+<b>BIS_fnc_getNetMode</b><br/>
+<code>BIS_fnc_getNetMode -&gt; &quot;DedicatedServer&quot; | &quot;Server&quot; | &quot;HeadlessClient&quot; | &quot;Client&quot; | &quot;SinglePlayer&quot;</code><br/>
+Returns the current net mode as a string.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getNetMode">Wiki page</a></p>

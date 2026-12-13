@@ -1,0 +1,5 @@
+<b>BIS_fnc_markerToTrigger</b><br/>
+<code>BIS_fnc_markerToTrigger [markerName: String, trigger: Object, [localChange: Boolean]] -&gt; String</code><br/>
+Makes an existing or new marker cover a trigger area.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_markerToTrigger">Wiki page</a></p>

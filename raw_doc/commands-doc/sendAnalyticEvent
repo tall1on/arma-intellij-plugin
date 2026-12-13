@@ -1,0 +1,5 @@
+<b>sendAnalyticEvent</b><br/>
+<code>sendAnalyticEvent [eventName: String, keyValuePairs: [String, String | Number | Boolean | Array&lt;Anything&gt;]] -&gt; Boolean</code><br/>
+Generates new analytics events with given values, acceptable value types are string, scalar and bool.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendAnalyticEvent">Wiki page</a></p>

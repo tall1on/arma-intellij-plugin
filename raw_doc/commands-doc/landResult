@@ -1,0 +1,5 @@
+<b>landResult</b><br/>
+<code>landResult helicopter: Object -&gt; &quot;Found&quot; | &quot;NotFound&quot; | &quot;NotReady&quot; | &quot;&quot;</code><br/>
+Return the result of helicopter landing position searching (performed after the land command).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/landResult">Wiki page</a></p>

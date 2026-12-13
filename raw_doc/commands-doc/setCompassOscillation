@@ -1,0 +1,5 @@
+<b>setCompassOscillation</b><br/>
+<code>setCompassOscillation [angle: Number, frequencyMin: Number, frequencyMax: Number] -&gt; Nothing</code><br/>
+This command sets random heading on the player's compass (both in map and in 3D view) with given frequency, which is also randomised.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCompassOscillation">Wiki page</a></p>

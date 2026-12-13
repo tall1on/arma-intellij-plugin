@@ -1,0 +1,7 @@
+<b>BIS_fnc_diagAAR</b><br/>
+<code>BIS_fnc_diagAAR [] -&gt; Boolean</code><br/>
+<code>BIS_fnc_diagAAR [mode: &quot;Init&quot; | &quot;Init_List&quot; | &quot;Display_keydown&quot; | &quot;Timeline_sliderposchanged&quot; | &quot;ListMissions_lbselchanged&quot; | &quot;ListSessions_lbselchanged&quot; | ..., arguments: Array&lt;Anything&gt;] -&gt; Boolean</code><br/>
+Opens an <b>AAR</b> (After Action Review) display and fills it with data and Event Handlers. The display replays recordings made by BIS_fnc_diagAARrecord (recording is enabled by 1=diagAAR = 1; in the mission's Description.ext), which are stored in profileNamespace in the variable &quot;BIS_fnc_diagAAR_data&quot;.<br/>
+BIS_fnc_diagAARrecord <b>must</b> have been previously executed to have data to display. If there are no recordings...<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagAAR">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>markAsFinishedOnSteam</b><br/>
+<code>markAsFinishedOnSteam -&gt; Boolean</code><br/>
+Marks current mission as finished on Steam. Returns true if Steam query is successfully started or false otherwise.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markAsFinishedOnSteam">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_roundDir</b><br/>
+<code>BIS_fnc_roundDir [rawDirection: Number, [rounding: Number]] -&gt; Number</code><br/>
+Round direction to nearest set rounding; used for determining cardinal direction.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_roundDir">Wiki page</a></p>

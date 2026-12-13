@@ -1,0 +1,5 @@
+<b>isMultiplayerSolo</b><br/>
+<code>isMultiplayerSolo -&gt; Boolean</code><br/>
+Returns true when playing a game in <b>solo multiplayer</b> (for example Apex coop campaign PLAY SOLO option).<br/>
+<p><i>Since: Arma 3 1.66 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isMultiplayerSolo">Wiki page</a></p>

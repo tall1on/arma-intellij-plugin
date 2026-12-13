@@ -1,0 +1,5 @@
+<b>backpackItems</b><br/>
+<code>backpackItems unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Get array with all items (of any kind, even weapons) in backpack of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/backpackItems">Wiki page</a></p>

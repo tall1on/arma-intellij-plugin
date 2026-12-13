@@ -1,0 +1,6 @@
+<b>addMPEventHandler</b><br/>
+<code>object: Object addMPEventHandler [type: String, expression: String | Code] -&gt; Number</code><br/>
+Adds a multiplayer event handler (EH) to the given object and returns EH handle. See [Event Handlers](Category:Event Handlers).<br/>
+A Multiplayer Event Handler is <b>not</b> saved in a save file and therefore will not be restored on load - use it accordingly.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Event Handlers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMPEventHandler">Wiki page</a></p>

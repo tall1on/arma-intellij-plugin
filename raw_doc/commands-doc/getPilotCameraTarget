@@ -1,0 +1,5 @@
+<b>getPilotCameraTarget</b><br/>
+<code>getPilotCameraTarget object: Object -&gt; [Boolean, Position3dASL, Object]</code><br/>
+Returns the target of the object airplane or helicopter pilotCamera tracking. Returns [false, [0,0,0], objNull] if camera is not in a tracking mode or if object has no pilotCamera.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPilotCameraTarget">Wiki page</a></p>

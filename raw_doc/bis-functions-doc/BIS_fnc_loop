@@ -1,0 +1,5 @@
+<b>BIS_fnc_loop</b><br/>
+<code>BIS_fnc_loop [action: &quot;initialize&quot; | &quot;terminate&quot; | &quot;itemAdd&quot; | &quot;itemRemove&quot; | &quot;onEachFrame&quot; | &quot;itemExecute&quot;, parameters: Array&lt;Anything&gt;] -&gt; Nothing</code><br/>
+Loop stacked code/function with timing and conditional control. Code and conditions are executed in non-scheduled environment.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_loop">Wiki page</a></p>

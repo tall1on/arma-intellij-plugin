@@ -1,0 +1,6 @@
+<b>ctrlTextSelection</b><br/>
+<code>ctrlTextSelection control: Control -&gt; [Number, Number, String]</code><br/>
+Returns edit control text selection in format [start, length, selectedText].<br/>
+*length* can be negative if text selection is made from right to left. Use abs with *length* or count with selectedText if string length is required. *start* always indicates at what position in text the selection is started. The cursor position will always be at the end of the selection. So if selection is made from right to left the...<br/>
+<p><i>Since: Arma 3 2.00 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlTextSelection">Wiki page</a></p>

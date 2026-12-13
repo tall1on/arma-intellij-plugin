@@ -1,0 +1,6 @@
+<b>BIS_fnc_ambientAnim</b><br/>
+<code>BIS_fnc_ambientAnim [unit: Object, animationSet: String, equipmentLevel: String, [snapTo: Object], [interpolate: Boolean], [attachToLogic: Boolean]] -&gt; Nothing</code><br/>
+Play set of ambient animations on given unit. If the unit should react to combat, use BIS_fnc_ambientAnimCombat instead.<br/>
+Animations can be cancelled using _unit call BIS_fnc_ambientAnim__terminate.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientAnim">Wiki page</a></p>

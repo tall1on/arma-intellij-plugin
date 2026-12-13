@@ -1,0 +1,5 @@
+<b>forceRespawn</b><br/>
+<code>forceRespawn unit: Object -&gt; Nothing</code><br/>
+Forces the unit to respawn. The effect is as if the player pressed the RESPAWN button in the game pause menu; the unit is killed but there is no &quot;X was killed&quot; message and no score adjustment.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Multiplayer | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceRespawn">Wiki page</a></p>

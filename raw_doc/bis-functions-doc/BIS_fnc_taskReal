@@ -1,0 +1,6 @@
+<b>BIS_fnc_taskReal</b><br/>
+<code>BIS_fnc_taskReal [taskName: String, owner: Object] -&gt; Task</code><br/>
+Find the actual task associated with a task name assigned to a unit.<br/>
+See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskReal">Wiki page</a></p>

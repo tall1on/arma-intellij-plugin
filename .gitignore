@@ -1,11 +1,77 @@
-/com/kaylerrenslow/armaplugin/lang/sqf/raw_doc/
+# ==============================
+# Build output (Gradle / IntelliJ Platform Gradle Plugin)
+# ==============================
+.gradle/
+build/
+out/
+bin/
+.intellijPlatform/
+
+# Gradle-generated IDE module files (regenerated on import)
+*.iml
+
+# ==============================
+# IDE / editor local state
+# (shared project configuration in .idea/ IS versioned;
+#  only these per-user/per-machine files are excluded)
+# ==============================
 .idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/php.xml
+.idea/laravel-*.xml
+.idea/dataSources/
+.idea/dataSources.ids
+.idea/httpRequests/
+.idea/queries/
+.idea/phpunit/
+.idea/sonarlint/
+.idea/eclipseKeys.xml
+
+# Eclipse metadata (if imported)
+.classpath
+.project
+.settings/
+
+# ==============================
+# OS noise
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Logs, temp files, crash dumps
+# ==============================
+*.log
+logs/
+*.tmp
+*~
+*.swp
+*.swo
+hs_err_pid*
+.attach_pid*
+
+# Compiled classes outside build output (build/ itself is ignored above;
+# bundled jars under lib/ are versioned on purpose)
+*.class
+
+# Local machine configuration
+local.properties
+
+# ==============================
+# Python tooling (tools/)
+# ==============================
+__pycache__/
+*.pyc
+
+# ==============================
+# Legacy Arma Doc Downloader scratch output
+# (see "Arma Doc Downloader/" project)
+# ==============================
 /Arma Doc Downloader/commands.txt
 /Arma Doc Downloader/functions.txt
 /Arma Doc Downloader/arma3-functions-list.html
 /Arma Doc Downloader/arma3-commands-list.html
 /Arma Doc Downloader/arma3-functions/
 /Arma Doc Downloader/arma3-commands/
-/raw_doc/commands-doc/
-/raw_doc/bis-functions-doc/
-/syntax/*.xml

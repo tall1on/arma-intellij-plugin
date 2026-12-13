@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleRank</b><br/>
+<code>BIS_fnc_moduleRank [logic: Object, units: Array&lt;Object&gt;, [activated: Boolean]] -&gt; Boolean</code><br/>
+Used by the Set Rank module.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleRank">Wiki page</a></p>

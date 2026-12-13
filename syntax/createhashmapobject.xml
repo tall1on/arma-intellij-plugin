@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='createHashMapObject' version='2.14' game='arma3' format='1'>    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='HASHMAP' name='classDefinition' optional='f' order='0'><alt-types><t type='ARRAY'/></alt-types></param>
+          <param type='ANYTHING' name='constructorArguments' optional='t' order='1'></param>
+        </array>
+    </syntax>
+</command>

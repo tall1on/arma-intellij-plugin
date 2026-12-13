@@ -1,0 +1,5 @@
+<b>BIS_fnc_VRSpawnEffect</b><br/>
+<code>BIS_fnc_VRSpawnEffect [object: Object, [reverse: Boolean], [size: Number]] -&gt; Nothing</code><br/>
+VR (unit) spawn effect.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_VRSpawnEffect">Wiki page</a></p>

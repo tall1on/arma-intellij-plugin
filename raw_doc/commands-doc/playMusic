@@ -1,0 +1,12 @@
+<b>playMusic</b><br/>
+<code>playMusic musicName: String -&gt; Nothing</code><br/>
+<code>playMusic [musicName: String, start: Number] -&gt; Nothing</code><br/>
+Plays music defined in Description.ext's CfgMusic or config.cpp. If the *musicName* could not be found a message is logged into the .rpt file: Music &lt;*musicName*&gt; not found.<br/>
+<ul>
+<li>Arma 3: CfgMusic</li>
+<li>Arma 2: CfgMusic</li>
+<li>ArmA: Armed Assault: CfgMusic</li>
+<li>Operation Flashpoint: CfgMusic</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playMusic">Wiki page</a></p>

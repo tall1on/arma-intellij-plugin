@@ -1,0 +1,5 @@
+<b>setDestination</b><br/>
+<code>object: Object setDestination [position: Position, planningMode: String, forceReplan: Boolean] -&gt; Nothing</code><br/>
+Set the destination for path planning of the pilot.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDestination">Wiki page</a></p>

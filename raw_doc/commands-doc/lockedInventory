@@ -1,0 +1,5 @@
+<b>lockedInventory</b><br/>
+<code>lockedInventory vehicle: Object -&gt; Boolean</code><br/>
+Get a vehicle's inventory lock state. Can also be used on a unit's backback (see lockInventory).<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockedInventory">Wiki page</a></p>

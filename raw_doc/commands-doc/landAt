@@ -1,0 +1,12 @@
+<b>landAt</b><br/>
+<code>plane: Object landAt ID: Number -&gt; Nothing</code><br/>
+<code>plane: Object landAt airportObject: Object -&gt; Nothing</code><br/>
+<code>heli: Object landAt [position: Object | Position3dWorld, mode: String, [waitTime: Number], [putOnSurface: Boolean]] -&gt; Boolean</code><br/>
+<code>landAt heli: Object -&gt; [String, String, Position3dWorld, Number, String]</code><br/>
+Order an AI airplane to land at a given airport. <b>ID</b> is the number to identify which map airport you want the airplane to land at. See Arma: Airport IDs for more information. See also land.<br/>
+<ul>
+<li>(arma3 1.68)</li>
+</ul>
+Since (arma3 2.20)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Roads and Airports | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/landAt">Wiki page</a></p>

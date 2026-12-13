@@ -1,0 +1,6 @@
+<b>getShotParents</b><br/>
+<code>getShotParents projectile: Object -&gt; [Anything, Anything]</code><br/>
+Returns shot information for the given projectile.<br/>
+If shot was fired by a soldier on foot or in FFV position in vehicle, the soldier is returned for the vehicle.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getShotParents">Wiki page</a></p>

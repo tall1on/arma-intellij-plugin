@@ -1,0 +1,6 @@
+<b>removeDrawLinks</b><br/>
+<code>map: Control removeDrawLinks [from,param type]: [Anything, Anything] -&gt; Nothing</code><br/>
+Remove all drawn links for the given editor object for the given editor,object type. Pass an empty string as param type to remove all draw,links for an object.<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeDrawLinks">Wiki page</a></p>

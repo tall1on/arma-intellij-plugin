@@ -1,0 +1,5 @@
+<b>weaponsTurret</b><br/>
+<code>vehicle: Object weaponsTurret turretPath: TurretPath -&gt; Array&lt;String&gt;</code><br/>
+Returns all weapons of a given turret. Use turret path [-1] for driver's turret.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponsTurret">Wiki page</a></p>

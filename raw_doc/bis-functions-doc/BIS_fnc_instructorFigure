@@ -1,0 +1,15 @@
+<b>BIS_fnc_instructorFigure</b><br/>
+/*******************************************************************************<br/>
+Version:		0.1<br/>
+Name:			Instructor Figure<br/>
+DESCRIPTION:	www.<br/>
+PARAMETERS:		1) function called - string, list of functions:<br/>
+<ul>
+<li>Init</li>
+<li>Destroy</li>
+</ul>
+2) parameter for the function<br/>
+For more information see https://wiki.bistudio.com/index.php/A3_InstructorFigure<br/>
+RETURNED VALUE:	depends on the function called<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_instructorFigure">Wiki page</a></p>

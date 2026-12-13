@@ -1,0 +1,5 @@
+<b>curatorSelectionPreset</b><br/>
+<code>curatorSelectionPreset numkey: Number -&gt; Array&lt;Object&gt;</code><br/>
+Returns list of all objects stored in the given selection preset.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorSelectionPreset">Wiki page</a></p>

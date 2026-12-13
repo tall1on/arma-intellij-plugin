@@ -1,0 +1,6 @@
+<b>setWind</b><br/>
+<code>setWind [x: Number, y: Number, [forced: Boolean]] -&gt; Nothing</code><br/>
+Set current or permanent wind vector.<br/>
+The effect is global only if it is executed on the server. Wind set locally will sync back to server value in a while.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWind">Wiki page</a></p>

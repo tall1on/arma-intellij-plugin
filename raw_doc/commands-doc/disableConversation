@@ -1,0 +1,6 @@
+<b>disableConversation</b><br/>
+<code>unitName: Object disableConversation disable: Boolean -&gt; Nothing</code><br/>
+In theory disables the ability to talk to other people. In actuality, if true is given, the command increases unit's kbTell *IsSpeaking* status by 1, thus stopping unit from having a conversation. If false is given, the command decreases unit's kbTell *IsSpeaking* status by 1. The unit &quot;is speaking&quot; if *IsSpeaking &gt; 0*.<br/>
+kbTell *IsSpeaking* is a number that is increased or decreased by 1 internally. Default is 0, but...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableConversation">Wiki page</a></p>

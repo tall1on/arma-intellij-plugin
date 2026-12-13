@@ -1,0 +1,7 @@
+<b>setPilotCameraTarget</b><br/>
+<code>object: Object setPilotCameraTarget target: Object | Position3dASL -&gt; Boolean</code><br/>
+Sets an area or target to be tracked by the object airplane or helicopter pilotCamera.<br/>
+To track an object the vehicle has to have appropriate sensors (scanners) that can detect the given target type.<br/>
+Using objNull will unlock the camera<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPilotCameraTarget">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isAISteeringComponentEnabled</b><br/>
+<code>isAISteeringComponentEnabled vehicle: Object -&gt; Boolean</code><br/>
+Returns whether the AI steering component feature is enabled for the specified vehicle.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: AI Behaviour | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAISteeringComponentEnabled">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>addScore</b><br/>
+<code>unit: Object addScore score: Number -&gt; Nothing</code><br/>
+Adds a number to the score of a unit. Negative values will remove from the score.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addScore">Wiki page</a></p>

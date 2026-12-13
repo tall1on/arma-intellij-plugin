@@ -1,0 +1,5 @@
+<b>setPiPViewDistance</b><br/>
+<code>setPiPViewDistance distance: Number -&gt; Nothing</code><br/>
+Set the PiP (Picture-in-Picture) view distance. This has no impact if PiP is disabled (see isPiPEnabled).<br/>
+<p><i>Since: Arma 3 2.08 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPiPViewDistance">Wiki page</a></p>

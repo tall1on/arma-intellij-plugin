@@ -1,0 +1,5 @@
+<b>useAudioTimeForMoves</b><br/>
+<code>soldier: Object useAudioTimeForMoves toggle: Boolean -&gt; Nothing</code><br/>
+Switch between elapsed game time and audio time being used as animation timer. Used for audio/animation synchronization.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/useAudioTimeForMoves">Wiki page</a></p>

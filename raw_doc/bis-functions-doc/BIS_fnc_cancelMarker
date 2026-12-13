@@ -1,0 +1,5 @@
+<b>BIS_fnc_cancelMarker</b><br/>
+<code>BIS_fnc_cancelMarker [marker: String, [duration: Number], [fadeTime: Number], [sizeMultiplier: Number], [angleOffset: Number]] -&gt; Nothing</code><br/>
+Cancels a marker by a red 'X' marker. Also sets its variable to &quot;Canceled&quot; to true.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_cancelMarker">Wiki page</a></p>

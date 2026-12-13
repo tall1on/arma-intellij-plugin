@@ -1,0 +1,5 @@
+<b>getPilotCameraOpticsMode</b><br/>
+<code>getPilotCameraOpticsMode object: Object -&gt; Number</code><br/>
+Returns the optics mode index (zoom) for the pilotCamera<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPilotCameraOpticsMode">Wiki page</a></p>

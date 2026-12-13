@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='lbSortBy' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='controlOrIDC' optional='f' order='0'><alt-types><t type='NUMBER'/></alt-types></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='sortByType' optional='t' order='0'></param>
+          <param type='BOOLEAN' name='reversedOrder' optional='t' order='1'></param>
+          <param type='BOOLEAN' name='caseSensitive' optional='t' order='2'></param>
+          <param type='BOOLEAN' name='useTextRight' optional='t' order='3'></param>
+          <param type='BOOLEAN' name='unicodeOff' optional='t' order='4'></param>
+        </array>
+    </syntax>
+</command>

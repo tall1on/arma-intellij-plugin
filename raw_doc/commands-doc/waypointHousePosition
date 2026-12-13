@@ -1,0 +1,5 @@
+<b>waypointHousePosition</b><br/>
+<code>waypointHousePosition waypoint: Waypoint -&gt; Number</code><br/>
+Returns buildingPos index assigned to the waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointHousePosition">Wiki page</a></p>

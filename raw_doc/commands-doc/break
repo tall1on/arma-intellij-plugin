@@ -1,0 +1,5 @@
+<b>break</b><br/>
+<code>break -&gt; Nothing</code><br/>
+Skips all loop iterations (for, forEach, while, findIf etc).<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/break">Wiki page</a></p>

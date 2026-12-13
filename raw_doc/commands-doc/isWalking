@@ -1,0 +1,6 @@
+<b>isWalking</b><br/>
+<code>isWalking unitName: Object -&gt; Boolean</code><br/>
+Returns true if walk is <b>toggled</b> (default S in Arma 3).<br/>
+This command can still return true when the unit is sprinting or stopped; it only returns the <b>toggle</b> value of walking, not if the unit is walking right now.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isWalking">Wiki page</a></p>

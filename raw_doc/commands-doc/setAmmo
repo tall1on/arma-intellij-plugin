@@ -1,0 +1,5 @@
+<b>setAmmo</b><br/>
+<code>unit: Object setAmmo [weaponOrMuzzle: String, count: Number] -&gt; Nothing</code><br/>
+Sets custom ammo count in the currently loaded magazine of the specified weapon or muzzle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAmmo">Wiki page</a></p>

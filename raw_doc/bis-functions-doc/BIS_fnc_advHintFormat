@@ -1,0 +1,5 @@
+<b>BIS_fnc_advHintFormat</b><br/>
+<code>BIS_fnc_advHintFormat [topic: String, hint: String, subHint: String, colour: ArrayColorRgba] -&gt; [Config, String, String, String, String, String, Number, Boolean]</code><br/>
+Return formatted texts of a CfgHints hint.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_advHintFormat">Wiki page</a></p>

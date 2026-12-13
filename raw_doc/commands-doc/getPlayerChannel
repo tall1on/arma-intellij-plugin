@@ -1,0 +1,10 @@
+<b>getPlayerChannel</b><br/>
+<code>getPlayerChannel player: Object -&gt; Number</code><br/>
+Returns channel number for given player, <b>provided that player is SPEAKING</b>, otherwise -1. Having mic on is not enough, player has to make a sound. There are several limitations to this command:<br/>
+<ul>
+<li>It does not work on dedicated server, the return is always -1, only client can detect other client talking.</li>
+<li>Prior to Arma 3 v2.01.146856 did not detect when someone talked on direct chat at all anywhere.</li>
+<li>The client...</li>
+</ul>
+<p><i>Since: Arma 3 1.42 | Groups: Radio and Chat | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerChannel">Wiki page</a></p>

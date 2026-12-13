@@ -1,0 +1,6 @@
+<b>playerSide</b><br/>
+<code>playerSide -&gt; Side</code><br/>
+Returns the player's side. This is valid even when the player controlled person is dead (a difference from side player).<br/>
+playerSide will not change automatically if player joins a group on different side. However, selectPlayer command can and does change playerSide - see #Example 3 for information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playerSide">Wiki page</a></p>

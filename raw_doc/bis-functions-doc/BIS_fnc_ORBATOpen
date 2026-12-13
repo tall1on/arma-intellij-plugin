@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATOpen</b><br/>
+<code>BIS_fnc_ORBATOpen [path: Config, [display: Display], [tags: Array&lt;String&gt;], [numTiers: Number], [parameters: Array&lt;[Anything, Anything]&gt;]] -&gt; Display</code><br/>
+Opens the ORBAT Viewer.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATOpen">Wiki page</a></p>

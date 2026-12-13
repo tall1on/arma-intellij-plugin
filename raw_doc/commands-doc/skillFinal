@@ -1,0 +1,5 @@
+<b>skillFinal</b><br/>
+<code>unit: Object skillFinal skillName: &quot;aimingAccuracy&quot; | &quot;aimingShake&quot; | &quot;aimingSpeed&quot; | &quot;endurance&quot; | &quot;spotDistance&quot; | &quot;spotTime&quot; | ... -&gt; Number</code><br/>
+Returns final, recalculated sub skill value of given unit. (with regard to AI Level coefficient (Difficulty settings)).<br/>
+<p><i>Since: Arma 3 1.08 | Groups: AI Behaviour | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/skillFinal">Wiki page</a></p>

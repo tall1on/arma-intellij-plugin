@@ -1,0 +1,5 @@
+<b>BIS_fnc_enemyDetected</b><br/>
+<code>BIS_fnc_enemyDetected unit: Object -&gt; Boolean</code><br/>
+Returns true if unit knows about nearby enemy unit or driven vehicle.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_enemyDetected">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>getText</b><br/>
+<code>getText config: Config -&gt; String</code><br/>
+Extracts localized text from config entry, if entry is subject to localization, otherwise returns text value.<br/>
+To obtain the translation key itself, see getTextRaw.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getText">Wiki page</a></p>

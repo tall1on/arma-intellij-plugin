@@ -1,0 +1,5 @@
+<b>setTaskMarkerOffset</b><br/>
+<code>obj: Object setTaskMarkerOffset position: Position3dRelative -&gt; Nothing</code><br/>
+Sets the task marker position in model space.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTaskMarkerOffset">Wiki page</a></p>

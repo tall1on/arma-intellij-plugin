@@ -1,0 +1,6 @@
+<b>menuShortcut</b><br/>
+<code>menuShortcut [idc: Number, path: TreeViewPath] -&gt; Number</code><br/>
+<code>control: Control menuShortcut path: TreeViewPath -&gt; Number</code><br/>
+Returns shortcut related to menu entry on given path in form of a bitflag. To get the shortcut text use menuShortcutText.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuShortcut">Wiki page</a></p>

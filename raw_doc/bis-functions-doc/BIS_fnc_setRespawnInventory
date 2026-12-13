@@ -1,0 +1,5 @@
+<b>BIS_fnc_setRespawnInventory</b><br/>
+<code>BIS_fnc_setRespawnInventory [target: Namespace | Side | Group | Object, inventory: Array&lt;String&gt;] -&gt; [Anything, Anything]</code><br/>
+Set respawn loadouts.<br/>
+<p><i>Since: Arma 3 1.60 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setRespawnInventory">Wiki page</a></p>

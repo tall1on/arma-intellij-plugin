@@ -1,0 +1,5 @@
+<b>get3DENAttribute</b><br/>
+<code>entity: EdenEntity | EdenID get3DENAttribute attribute: String -&gt; Array&lt;Anything&gt;</code><br/>
+Returns the value of the given entity's attribute in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENAttribute">Wiki page</a></p>

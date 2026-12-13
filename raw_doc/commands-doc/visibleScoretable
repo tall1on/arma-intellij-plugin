@@ -1,0 +1,5 @@
+<b>visibleScoretable</b><br/>
+<code>visibleScoretable -&gt; Boolean</code><br/>
+Checks whether the score table is visible.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visibleScoretable">Wiki page</a></p>

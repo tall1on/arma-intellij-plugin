@@ -1,0 +1,5 @@
+<b>BIS_fnc_missileLaunchPositionFix</b><br/>
+<code>BIS_fnc_missileLaunchPositionFix [vehicle: Object, projectile: Object, selection: Object, projectileType: Object] -&gt; Boolean</code><br/>
+Workaround fix for ATGM/SAM launch positions<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missileLaunchPositionFix">Wiki page</a></p>

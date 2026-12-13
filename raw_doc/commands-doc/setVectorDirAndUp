@@ -1,0 +1,7 @@
+<b>setVectorDirAndUp</b><br/>
+<code>vehicle: Object setVectorDirAndUp [vectorDir: Vector3d, vectorUp: Vector3d] -&gt; Nothing</code><br/>
+right|300px Sets orientation of an object.<br/>
+The command takes 2 vector arrays, one for vectorDir and one for vectorUp.<br/>
+Default object orientation will always have vectorDir pointing forward (North) along Y axis and vectorUp pointing up along Z axis - [[0,1,0],[0,0,1]], as shown on the diagram below (see also BIS_fnc_transformVectorDirAndUp).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Vectors | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVectorDirAndUp">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setTimeMultiplier</b><br/>
+<code>setTimeMultiplier value: Number -&gt; Nothing</code><br/>
+Sets a time multiplier for in-game time. The command range is capped at 0.1 - 120 to avoid performance problems.<br/>
+<p><i>Since: Arma 3 1.26 | Groups: Time, Mission Information, Environment | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTimeMultiplier">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isTutHintsEnabled</b><br/>
+<code>isTutHintsEnabled -&gt; Boolean</code><br/>
+Returns the status of TUTORIAL HINTS setting in UI (OPTIONS &gt;&gt; GAME &gt;&gt; GENERAL &gt;&gt; TUTORIAL HINTS).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isTutHintsEnabled">Wiki page</a></p>

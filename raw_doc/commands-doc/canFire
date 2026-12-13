@@ -1,0 +1,7 @@
+<b>canFire</b><br/>
+<code>canFire unitName: Object -&gt; Boolean</code><br/>
+Returns true if the given vehicle is still able to fire.<br/>
+For the command to return true, vehicle must be alive, have weapon operator and the weapon cannot be damaged &amp;ge; 0.9 but can be empty due to running out of ammo.<br/>
+If mission starts with vehicle having no ammo or setVehicleAmmo 0 command is executed on the vehicle, then canFire will always report false for it.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canFire">Wiki page</a></p>

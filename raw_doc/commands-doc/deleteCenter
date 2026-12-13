@@ -1,0 +1,5 @@
+<b>deleteCenter</b><br/>
+<code>deleteCenter side: Side -&gt; Nothing</code><br/>
+In a nutshell, this command removes gaming Side (see createCenter). If a side has &gt;0 Groups it cannot be deleted. Center can only be created for: east, west, resistance, civilian and sideLogic, therefore only centers from the mentioned sides can be deleted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteCenter">Wiki page</a></p>

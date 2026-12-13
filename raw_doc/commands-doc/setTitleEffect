@@ -1,0 +1,5 @@
+<b>setTitleEffect</b><br/>
+<code>triggerOrWaypoint: Object | Waypoint setTitleEffect [type: &quot;NONE&quot; | &quot;OBJECT&quot; | &quot;RES&quot; | &quot;TEXT&quot;, effect: String, text: String] -&gt; Nothing</code><br/>
+Defines the title effect to show on activation via [Type, Effect, Text] where<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers, Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTitleEffect">Wiki page</a></p>

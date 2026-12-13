@@ -1,0 +1,6 @@
+<b>tvSetPictureRight</b><br/>
+<code>tvSetPictureRight [idc: Number, path: TreeViewPath, name: String] -&gt; Nothing</code><br/>
+<code>control: Control tvSetPictureRight [path: TreeViewPath, name: String] -&gt; Nothing</code><br/>
+Sets right picture on the tree view item defined by path.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetPictureRight">Wiki page</a></p>

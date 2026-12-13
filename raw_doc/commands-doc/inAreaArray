@@ -1,0 +1,7 @@
+<b>inAreaArray</b><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArray area: Object | Location | String -&gt; Array&lt;Object | Position&gt;</code><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArray [centre: Position2d | Position3dAGL | Object | Group, a: Number, b: Number, [angle: Number], [isRectangle: Boolean], [c: Number], [usePosWorld: Boolean]] -&gt; Array&lt;Object | Position&gt;</code><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArray [posN: Position, ...] -&gt; Array&lt;Object | Position&gt;</code><br/>
+Returns given list of Objects and/or Positions that are in the given area, area defined by a trigger, marker, location or array.<br/>
+<p><i>Since: Arma 3 1.66 | Groups: Triggers, Markers, Locations, Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inAreaArray">Wiki page</a></p>

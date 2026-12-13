@@ -1,0 +1,5 @@
+<b>addScoreSide</b><br/>
+<code>side: Side addScoreSide value: Number -&gt; Nothing</code><br/>
+Adds side score. This is shown in the MP score tab as the total score. <b>MP only</b>.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Sides, Multiplayer | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addScoreSide">Wiki page</a></p>

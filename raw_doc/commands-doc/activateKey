@@ -1,0 +1,6 @@
+<b>activateKey</b><br/>
+<code>activateKey keyname: String -&gt; Nothing</code><br/>
+Activates the given keyname for the current user profile. The keys are used to unlock missions or campaigns.<br/>
+See &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;keys&lt;/syntaxhighlight&gt;, &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;keysLimit&lt;/syntaxhighlight&gt; and &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;doneKeys&lt;/syntaxhighlight&gt; in the Mission Keys chapter.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/activateKey">Wiki page</a></p>

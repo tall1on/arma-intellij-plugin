@@ -1,0 +1,5 @@
+<b>detachChild</b><br/>
+<code>detachChild parent: Object -&gt; Nothing | Object</code><br/>
+Detaches previously attached with attachChild object.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/detachChild">Wiki page</a></p>

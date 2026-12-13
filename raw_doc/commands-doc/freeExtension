@@ -1,0 +1,6 @@
+<b>freeExtension</b><br/>
+<code>freeExtension extension: String -&gt; Boolean | Nothing</code><br/>
+Unloads given extension loaded previously with callExtension so that extension developer could rapidly tweak developed extension without restarting the game.<br/>
+This command was introduced in<br/>
+<p><i>Since: Arma 3 2.12 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/freeExtension">Wiki page</a></p>

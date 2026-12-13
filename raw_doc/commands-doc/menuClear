@@ -1,0 +1,6 @@
+<b>menuClear</b><br/>
+<code>menuClear idc: Number -&gt; Nothing</code><br/>
+<code>menuClear control: Control -&gt; Nothing</code><br/>
+Removes all entries from given menu strip.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuClear">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>periscopeElevation</b><br/>
+<code>vehicle: Object periscopeElevation turretPath: TurretPath -&gt; [Number, Boolean]</code><br/>
+Returns current periscope elevation value, see also elevatePeriscope.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation, Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/periscopeElevation">Wiki page</a></p>

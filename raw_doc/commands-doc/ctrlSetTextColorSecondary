@@ -1,0 +1,5 @@
+<b>ctrlSetTextColorSecondary</b><br/>
+<code>control: Control ctrlSetTextColorSecondary color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets the secondary text color of a text control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTextColorSecondary">Wiki page</a></p>

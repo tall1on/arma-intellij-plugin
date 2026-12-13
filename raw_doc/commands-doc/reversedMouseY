@@ -1,0 +1,5 @@
+<b>reversedMouseY</b><br/>
+<code>reversedMouseY -&gt; Boolean</code><br/>
+Returns true if mouse vertical axe is inverted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/reversedMouseY">Wiki page</a></p>

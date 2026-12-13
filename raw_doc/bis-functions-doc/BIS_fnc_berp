@@ -1,0 +1,5 @@
+<b>BIS_fnc_berp</b><br/>
+<code>BIS_fnc_berp [[a: Number], [b: Number], [delta: Number]] -&gt; Number</code><br/>
+Derivative of the <a href="https://en.wikipedia.org/wiki/Kelvin_functions">Kelvin function</a> <a href="https://en.wikipedia.org/wiki/Kelvin_functions#ber(x">ber</a>).<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_berp">Wiki page</a></p>

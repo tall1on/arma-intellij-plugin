@@ -1,0 +1,8 @@
+<b>lightIsOn</b><br/>
+<code>lightIsOn lamppost: Object -&gt; &quot;True&quot; | &quot;False&quot; | &quot;AUTO&quot; | &quot;ERROR&quot;</code><br/>
+Check if lampost is on (shining).<br/>
+A lamp state is <b>local</b> to each client (see switchLight).<br/>
+This command was originally designed to only work with CfgNonAIVehicles class &quot;StreetLamp&quot; only;<br/>
+since Arma 3 v1.92 this command was extended to work with street lights.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lightIsOn">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>showWarrant</b><br/>
+<code>showWarrant show: Boolean -&gt; Nothing</code><br/>
+Enable ID card. Obsolete command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction, Broken Commands | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showWarrant">Wiki page</a></p>

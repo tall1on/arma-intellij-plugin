@@ -1,0 +1,5 @@
+<b>BIS_fnc_richCurve_edenDrawControlPoints3D</b><br/>
+<code>BIS_fnc_richCurve_edenDrawControlPoints3D [curve: Object] -&gt; Nothing</code><br/>
+Draws the control points (keys) of a rich curve in the Eden Editor 3D view. For every key of the curve it draws three 2 m long lines from the key's position, showing the key's orientation: its direction (green), its up vector (blue) and the cross product of both (light red). If 3D icons are visible in Eden (see get3DENIconsVisible), the key's index is also written 4 m below the key, in green for a selected key and...<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_richCurve_edenDrawControlPoints3D">Wiki page</a></p>

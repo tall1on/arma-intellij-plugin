@@ -1,0 +1,5 @@
+<b>setRank</b><br/>
+<code>unitName: Object setRank rank: &quot;PRIVATE&quot; | &quot;CORPORAL&quot; | &quot;SERGEANT&quot; | &quot;LIEUTENANT&quot; | &quot;CAPTAIN&quot; | &quot;MAJOR&quot; | ... -&gt; Nothing</code><br/>
+Sets rank of given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setRank">Wiki page</a></p>

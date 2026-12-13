@@ -1,0 +1,9 @@
+<b>menuSetCheck</b><br/>
+<code>menuSetCheck [idc: Number, path: TreeViewPath, checked: Boolean] -&gt; Nothing</code><br/>
+<code>control: Control menuSetCheck [path: TreeViewPath, checked: Boolean] -&gt; Nothing</code><br/>
+Sets item on given path to be checked or not. By default menu strip entries are not checkable.<br/>
+Once this command was executed, an entry can become checked and unchecked.<br/>
+If an entry is checked is indicated by a tick to the left of the entry's text.<br/>
+Setting an entry to be checkable will overwrite set picture with menuSetPicture.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSetCheck">Wiki page</a></p>

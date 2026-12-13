@@ -1,0 +1,5 @@
+<b>isDedicated</b><br/>
+<code>isDedicated -&gt; Boolean</code><br/>
+Returns true if the machine executing the command is a dedicated multiplayer server. Returns false in single player.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isDedicated">Wiki page</a></p>

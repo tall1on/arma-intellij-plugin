@@ -1,0 +1,5 @@
+<b>setSimpleTaskAlwaysVisible</b><br/>
+<code>taskID: Task setSimpleTaskAlwaysVisible state: Boolean -&gt; Nothing</code><br/>
+Sets task's visibility.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSimpleTaskAlwaysVisible">Wiki page</a></p>

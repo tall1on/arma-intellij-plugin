@@ -1,0 +1,5 @@
+<b>selectRandom</b><br/>
+<code>selectRandom array: Array&lt;Anything&gt; -&gt; Anything</code><br/>
+Returns a random element from the given array. Engine solution to BIS_fnc_selectRandom<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectRandom">Wiki page</a></p>

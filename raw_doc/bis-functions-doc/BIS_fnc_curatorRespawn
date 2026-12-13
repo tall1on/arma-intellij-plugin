@@ -1,0 +1,7 @@
+<b>BIS_fnc_curatorRespawn</b><br/>
+<code>BIS_fnc_curatorRespawn [newUnit: Object, oldUnit: Object] -&gt; Boolean</code><br/>
+Restore unit for curators after respawn.<br/>
+When curator owner, it will transfer ownership to the new unit.<br/>
+When editable by curator, it will remove the dead unit and register the new one.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_curatorRespawn">Wiki page</a></p>

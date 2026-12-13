@@ -1,0 +1,5 @@
+<b>dynamicSimulationDistance</b><br/>
+<code>dynamicSimulationDistance category: &quot;Group&quot; | &quot;Vehicle&quot; | &quot;EmptyVehicle&quot; | &quot;Prop&quot; -&gt; Number</code><br/>
+A getter for setDynamicSimulationDistance.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/dynamicSimulationDistance">Wiki page</a></p>

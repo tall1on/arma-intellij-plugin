@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_manager_setState</b><br/>
+<code>BIS_fnc_EXP_camp_manager_setState [[state: String]] -&gt; Nothing</code><br/>
+Sets the mission state of an Apex campaign mission. The state is stored in the public missionNamespace variable &quot;BIS_coop_campaign_ss_state&quot; (broadcast to all machines) and the state's event is fired on the server with BIS_fnc_EXP_camp_manager_triggerEvent. Clients running BIS_fnc_EXP_camp_manager fire the event when they receive the new value.<br/>
+Called on a client, the function shows an error and does nothing.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_manager_setState">Wiki page</a></p>

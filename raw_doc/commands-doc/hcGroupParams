@@ -1,0 +1,12 @@
+<b>hcGroupParams</b><br/>
+<code>unit: Object hcGroupParams group: Group -&gt; Array&lt;Anything&gt;</code><br/>
+Returns parameters describing group in high command bar. Return value is array in format [groupName, teamName] or [] if error. Possible values for team name:<br/>
+<ul>
+<li>&quot;teammain&quot; (default)</li>
+<li>&quot;teamred&quot;</li>
+<li>&quot;teamgreen&quot;</li>
+<li>&quot;teamblue&quot;</li>
+<li>&quot;teamyellow&quot;</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hcGroupParams">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagMissionPositions</b><br/>
+<code>BIS_fnc_diagMissionPositions [[configPath: Config], [allUnits: Boolean], [isCampaign: Boolean]] -&gt; Boolean</code><br/>
+Displays positions of units from all missions<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagMissionPositions">Wiki page</a></p>

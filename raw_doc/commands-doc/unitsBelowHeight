@@ -1,0 +1,7 @@
+<b>unitsBelowHeight</b><br/>
+<code>units: Array&lt;Object&gt; unitsBelowHeight height: Number -&gt; Array&lt;Object&gt;</code><br/>
+<code>group: Group unitsBelowHeight height: Number -&gt; Array&lt;Object&gt;</code><br/>
+Returns units in group/array below given Above Terrain Level (ATL) altitude.<br/>
+an object's ATL altitude can be found with _altitude = (getPosATL _obj) select 2;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection, Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitsBelowHeight">Wiki page</a></p>

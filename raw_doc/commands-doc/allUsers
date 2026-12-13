@@ -1,0 +1,6 @@
+<b>allUsers</b><br/>
+<code>allUsers -&gt; Array&lt;String&gt;</code><br/>
+Returns a list of player ids of all the users on an MP server.<br/>
+This also lists Headless Clients.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Multiplayer, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allUsers">Wiki page</a></p>

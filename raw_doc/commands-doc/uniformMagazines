@@ -1,0 +1,5 @@
+<b>uniformMagazines</b><br/>
+<code>uniformMagazines unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Get array with all magazines from uniform of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/uniformMagazines">Wiki page</a></p>

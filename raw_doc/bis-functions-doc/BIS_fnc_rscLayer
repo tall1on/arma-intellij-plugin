@@ -1,0 +1,5 @@
+<b>BIS_fnc_rscLayer</b><br/>
+<code>BIS_fnc_rscLayer [layerName: String] -&gt; Number</code><br/>
+Register RSC layer and returns a <b>unique</b> ID.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_rscLayer">Wiki page</a></p>

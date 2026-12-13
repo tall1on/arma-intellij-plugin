@@ -1,0 +1,5 @@
+<b>BIS_fnc_enemySides</b><br/>
+<code>BIS_fnc_enemySides input: Object | Side -&gt; Array&lt;Side&gt;</code><br/>
+Returns sides hostile to the given side / object.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_enemySides">Wiki page</a></p>

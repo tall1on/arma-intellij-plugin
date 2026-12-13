@@ -1,0 +1,5 @@
+<b>create3DENComposition</b><br/>
+<code>create3DENComposition [configPath: Config, position: Position] -&gt; Array&lt;EdenEntity&gt;</code><br/>
+Create new Composition. To create individual entities, use create3DENEntity.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/create3DENComposition">Wiki page</a></p>

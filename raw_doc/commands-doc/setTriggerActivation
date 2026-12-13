@@ -1,0 +1,5 @@
+<b>setTriggerActivation</b><br/>
+<code>trigger: Object setTriggerActivation [by: &quot;NONE&quot; | &quot;EAST&quot; | &quot;WEST&quot; | &quot;GUER&quot; | &quot;CIV&quot; | &quot;LOGIC&quot; | ..., type: &quot;PRESENT&quot; | &quot;NOT PRESENT&quot; | &quot;WEST D&quot; | &quot;EAST D&quot; | &quot;GUER D&quot; | &quot;CIV D&quot;, repeating: Boolean, [persistent: Boolean]] -&gt; Nothing</code><br/>
+Defines the trigger activation type.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTriggerActivation">Wiki page</a></p>

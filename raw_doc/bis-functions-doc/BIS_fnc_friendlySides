@@ -1,0 +1,5 @@
+<b>BIS_fnc_friendlySides</b><br/>
+<code>BIS_fnc_friendlySides toCheck: Side | Object -&gt; Array&lt;Side&gt;</code><br/>
+Returns sides allied to the given side / object.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_friendlySides">Wiki page</a></p>

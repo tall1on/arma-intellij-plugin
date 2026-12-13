@@ -1,0 +1,17 @@
+<b>isRemoteExecuted</b><br/>
+<code>isRemoteExecuted -&gt; Boolean</code><br/>
+Returns true if the code context is being remote executed by remoteExec or remoteExecCall. In SP always returns false. See also isRemoteExecutedJIP:<br/>
+:{ class=&quot;wikitable align-center align-left-col-1 align-center-row-1&quot;<br/>
+! rowspan=&quot;2&quot;  command<br/>
+! rowspan=&quot;2&quot;  Single Player<br/>
+! colspan=&quot;2&quot;  Multiplayer<br/>
+! Direct remoteExec<br/>
+! JIP remoteExec<br/>
+isRemoteExecuted<br/>
+unchecked<br/>
+checked<br/>
+checked<br/>
+isRemoteExecutedJIP<br/>
+unchecked...<br/>
+<p><i>Since: Arma 3 1.66 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isRemoteExecuted">Wiki page</a></p>

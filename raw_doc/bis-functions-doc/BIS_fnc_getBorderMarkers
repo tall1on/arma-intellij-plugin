@@ -1,0 +1,5 @@
+<b>BIS_fnc_getBorderMarkers</b><br/>
+<code>BIS_fnc_getBorderMarkers -&gt; Array&lt;String&gt;</code><br/>
+Retrieves marker names used in the border restrictions module.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getBorderMarkers">Wiki page</a></p>

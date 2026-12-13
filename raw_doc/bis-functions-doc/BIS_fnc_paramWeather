@@ -1,0 +1,5 @@
+<b>BIS_fnc_paramWeather</b><br/>
+<code>BIS_fnc_paramWeather [0: Number] -&gt; Number</code><br/>
+Sets overcast using BIS_fnc_setOvercast.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_paramWeather">Wiki page</a></p>

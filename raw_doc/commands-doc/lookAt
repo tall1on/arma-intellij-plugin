@@ -1,0 +1,5 @@
+<b>lookAt</b><br/>
+<code>unit(s): Object | Array&lt;Object&gt; lookAt position: Object | Position3dAGL -&gt; Nothing</code><br/>
+Control what the unit(s) is/are looking at (target or Position). If target is used, it will get revealed fully.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lookAt">Wiki page</a></p>

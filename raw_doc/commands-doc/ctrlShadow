@@ -1,0 +1,5 @@
+<b>ctrlShadow</b><br/>
+<code>ctrlShadow control: Control -&gt; Number</code><br/>
+Returns 'shadow' property of the control (see ctrlSetShadow).<br/>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlShadow">Wiki page</a></p>

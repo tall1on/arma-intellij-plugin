@@ -1,0 +1,5 @@
+<b>setArmoryPoints</b><br/>
+<code>setArmoryPoints points: Number -&gt; Nothing</code><br/>
+Stores passed number into [USERNAME].ArmaXProfile file, where it assigns it as a value to *armoryPoints* entry. If entry doesn't exist, it is created.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setArmoryPoints">Wiki page</a></p>

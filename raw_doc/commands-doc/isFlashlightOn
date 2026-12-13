@@ -1,0 +1,5 @@
+<b>isFlashlightOn</b><br/>
+<code>unit: Object isFlashlightOn weapon: String -&gt; Boolean</code><br/>
+Returns true if there is a linked and enabled flashlight on a given weapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isFlashlightOn">Wiki page</a></p>

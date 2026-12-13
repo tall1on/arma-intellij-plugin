@@ -1,0 +1,5 @@
+<b>BIS_fnc_missionRespawnType</b><br/>
+<code>BIS_fnc_missionRespawnType type: Number | String -&gt; Number | String</code><br/>
+Return respawn type defined in Description.ext. Can return as Number (e.g 1) or String (e.g &quot;BIRD&quot;).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missionRespawnType">Wiki page</a></p>

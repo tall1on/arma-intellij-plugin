@@ -1,0 +1,9 @@
+<b>find</b><br/>
+<code>array: Array&lt;Anything&gt; find element: Anything -&gt; Number</code><br/>
+<code>string: String find substring: String -&gt; Number</code><br/>
+<code>string: String find [substring: String, indexStart: Number] -&gt; Number</code><br/>
+Searches for an array element within an array or an ANSI string within an ANSI string.<br/>
+If Unicode support is desired, see forceUnicode.<br/>
+Search is cASe-seNsItiVE!<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/find">Wiki page</a></p>

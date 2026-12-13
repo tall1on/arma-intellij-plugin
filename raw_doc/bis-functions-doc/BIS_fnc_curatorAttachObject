@@ -1,0 +1,5 @@
+<b>BIS_fnc_curatorAttachObject</b><br/>
+<code>BIS_fnc_curatorAttachObject [object: Object] -&gt; Boolean</code><br/>
+Attach an object on another one under cursor.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_curatorAttachObject">Wiki page</a></p>

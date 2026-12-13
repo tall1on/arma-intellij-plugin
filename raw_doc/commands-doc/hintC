@@ -1,0 +1,7 @@
+<b>hintC</b><br/>
+<code>hintC message: String -&gt; Nothing</code><br/>
+<code>title: String hintC message: String | StructuredText | Array&lt;String&gt; | Array&lt;StructuredText&gt; -&gt; Nothing</code><br/>
+Displays a very basic message dialog in the center of the screen. Player control is taken away until &quot;Continue&quot; is pressed. The message dialog can be dragged around on the screen. After &quot;Continue&quot; has been pressed, the content of the hintC is repeated in a normal hint.<br/>
+In Singleplayer, the game is paused while the message dialog is visible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction, Structured Text, Strings | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hintC">Wiki page</a></p>

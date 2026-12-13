@@ -1,0 +1,5 @@
+<b>BIS_fnc_ambientAnimGetParams</b><br/>
+<code>BIS_fnc_ambientAnimGetParams animType: &quot;STAND1&quot; | &quot;STAND2&quot; | &quot;STAND_U1&quot; | &quot;STAND_U2&quot; | &quot;STAND_U3&quot; | &quot;WATCH&quot; | ... -&gt; Array&lt;Anything&gt;</code><br/>
+Feeds params of given animset to BIS_fnc_ambientAnim.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientAnimGetParams">Wiki page</a></p>

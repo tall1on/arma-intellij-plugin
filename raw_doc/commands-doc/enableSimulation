@@ -1,0 +1,7 @@
+<b>enableSimulation</b><br/>
+<code>entity: Object enableSimulation state: Boolean -&gt; Nothing</code><br/>
+Enables / disables simulation for the given entity, e.g its animation and physics; it will still be able to take damage and report enemies.<br/>
+This command will affect entity simulation only locally.<br/>
+For a global and JIP enabled alternative, see enableSimulationGlobal.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableSimulation">Wiki page</a></p>

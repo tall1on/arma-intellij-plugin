@@ -1,0 +1,5 @@
+<b>currentMagazineDetail</b><br/>
+<code>currentMagazineDetail object: Object -&gt; String</code><br/>
+Returns description of vehicle's currently loaded magazine, its ammo count (current/default) and its id.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentMagazineDetail">Wiki page</a></p>

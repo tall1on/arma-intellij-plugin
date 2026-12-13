@@ -1,0 +1,9 @@
+<b>getHitIndex</b><br/>
+<code>vehicle: Object getHitIndex hitPartIndex: Number -&gt; Number</code><br/>
+Return current level of damage for a specific Hit Point (specified by its hit part index). All hit points can be obtained with getAllHitPointsDamage command.<br/>
+<ul>
+<li>0: no damage</li>
+<li>1: full damage</li>
+</ul>
+<p><i>Since: Arma 3 1.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getHitIndex">Wiki page</a></p>

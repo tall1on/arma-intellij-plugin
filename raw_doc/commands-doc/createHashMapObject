@@ -1,0 +1,5 @@
+<b>createHashMapObject</b><br/>
+<code>createHashMapObject [classDefinition: HashMapUnknown | Array&lt;Array&lt;Anything&gt;&gt;, [constructorArguments: Anything]] -&gt; HashMapUnknown</code><br/>
+Create a HashMap with an <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Object-Oriented Programming</a> behaviour.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createHashMapObject">Wiki page</a></p>

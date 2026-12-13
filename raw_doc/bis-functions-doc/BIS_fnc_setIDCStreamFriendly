@@ -1,0 +1,5 @@
+<b>BIS_fnc_setIDCStreamFriendly</b><br/>
+<code>BIS_fnc_setIDCStreamFriendly [target: Display | Control, [IDC: Number]] -&gt; Boolean</code><br/>
+Shows or hides UI control according to state of the Stream Friendly UI switch in Game Options.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setIDCStreamFriendly">Wiki page</a></p>

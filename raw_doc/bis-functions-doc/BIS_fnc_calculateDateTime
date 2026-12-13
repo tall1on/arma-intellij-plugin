@@ -1,0 +1,5 @@
+<b>BIS_fnc_calculateDateTime</b><br/>
+<code>BIS_fnc_calculateDateTime [[startDate: ArrayDate], [endDateOrOffset: ArrayDate | Number], [timeUnit: &quot;s&quot; | &quot;m&quot; | &quot;h&quot; | &quot;d&quot;]] -&gt; ArrayDate | Number</code><br/>
+Returns the end datetime if an offset is passed, or the offset between start and end dates.<br/>
+<p><i>Since: Arma 3 1.86 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_calculateDateTime">Wiki page</a></p>

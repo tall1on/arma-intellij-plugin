@@ -1,0 +1,10 @@
+<b>BIS_fnc_basicTask</b><br/>
+<code>BIS_fnc_basicTask [taskType: String, [taskNumber: Number], [params: Array&lt;Anything&gt;]] -&gt; Nothing</code><br/>
+Internally used <b>.fsm</b>.<br/>
+Compiled FSM that creates a predefined task for the player or changes its state. The only defined task type is &quot;ATTACK&quot;; its task ID is &quot;ATTACK_&quot; followed by the given number.<br/>
+<ul>
+<li>If the task does not exist yet, it is created with BIS_fnc_taskCreate (title &quot;Attack *name*&quot;, description &quot;Attack the location and neutralize all enemies.&quot;).</li>
+<li>If the task exists and its state is &quot;Assigned&quot; or...</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_basicTask">Wiki page</a></p>

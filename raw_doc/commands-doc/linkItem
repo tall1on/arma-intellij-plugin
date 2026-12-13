@@ -1,0 +1,5 @@
+<b>linkItem</b><br/>
+<code>unit: Object linkItem item: String -&gt; Nothing</code><br/>
+Create and assign item to the correct slot. If there is an item in the targeted slot, it gets replaced. See also assignItem.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/linkItem">Wiki page</a></p>

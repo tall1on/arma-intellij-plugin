@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbValueIndex</b><br/>
+<code>BIS_fnc_dbValueIndex [database: Array&lt;Anything&gt;, path: Array&lt;Anything&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns indexes leading to given value.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbValueIndex">Wiki page</a></p>

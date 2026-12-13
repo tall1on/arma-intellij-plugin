@@ -1,0 +1,11 @@
+<b>BIS_fnc_respawnEndMission</b><br/>
+<code>BIS_fnc_respawnEndMission -&gt; Nothing</code><br/>
+<code>BIS_fnc_respawnEndMission unit: Object -&gt; Nothing</code><br/>
+End a mission if all players are dead *and* there are no more respawn tickets (if any).<br/>
+<ul>
+<li><b>Standard syntax</b> is for when Respawn is &quot;NONE&quot;, &quot;BIRD&quot;, &quot;GROUP&quot; or &quot;SIDE&quot;</li>
+<li><b>Alternative syntax</b> is for when Respawn is &quot;INSTANT&quot; or &quot;BASE&quot;</li>
+</ul>
+Only works in Multiplayer!<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnEndMission">Wiki page</a></p>

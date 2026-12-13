@@ -1,0 +1,5 @@
+<b>AGLToASL</b><br/>
+<code>AGLToASL posAGL: Position3dAGL -&gt; Position3dASL</code><br/>
+Converts position from PositionAGL to PositionASL.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/AGLToASL">Wiki page</a></p>

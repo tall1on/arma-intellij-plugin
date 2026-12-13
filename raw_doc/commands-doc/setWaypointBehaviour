@@ -1,0 +1,5 @@
+<b>setWaypointBehaviour</b><br/>
+<code>waypoint: Waypoint setWaypointBehaviour mode: &quot;UNCHANGED&quot; | &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; -&gt; Nothing</code><br/>
+Switches the unit behaviour when the waypoint becomes active.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointBehaviour">Wiki page</a></p>

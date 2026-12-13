@@ -1,0 +1,10 @@
+<b>closeDisplay</b><br/>
+<code>display: Display closeDisplay exitCode: Number -&gt; Nothing</code><br/>
+Closes given display with exit code. It does not instantly close the display but does it on next simulation cycle. Most common exit codes are:<br/>
+&lt;syntaxhighlight lang=&quot;cpp&quot;&gt;<br/>
+#define IDC_OK		1 // emulate &quot;OK&quot; button<br/>
+#define IDC_CANCEL	2 // emulate &quot;Cancel&quot; button<br/>
+&lt;/syntaxhighlight&gt;<br/>
+Sometimes when one display is opened on top of another display the previous display may not close properly; some display EHs such as...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/closeDisplay">Wiki page</a></p>

@@ -1,0 +1,17 @@
+<b>BIS_fnc_sideName</b><br/>
+<code>BIS_fnc_sideName [input: Side | Number] -&gt; String</code><br/>
+Returns localized side name.<br/>
+<ul>
+<li>0 / opfor (east) = &quot;OPFOR&quot;</li>
+<li>1 / blufor (west) = &quot;BLUFOR&quot;</li>
+<li>2 / independent (resistance) = &quot;Independent&quot;</li>
+<li>3 / civilian = &quot;Civilian&quot;</li>
+<li>4 / sideUnknown = &quot;Unknown&quot;</li>
+<li>5 / sideEnemy = &quot;Enemy&quot;</li>
+<li>6 / sideFriendly = &quot;Friendly&quot;</li>
+<li>7 / sideLogic = &quot;Game Logic&quot;</li>
+<li>8 / sideEmpty = &quot;Empty&quot;</li>
+<li>9 / sideAmbientLife = &quot;Ambient life&quot;</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sideName">Wiki page</a></p>

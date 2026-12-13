@@ -1,0 +1,5 @@
+<b>load3DENScenario</b><br/>
+<code>load3DENScenario scenarioOrWorld: String -&gt; Boolean</code><br/>
+Load the provided scenario or an empty scenario in the provided world.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/load3DENScenario">Wiki page</a></p>

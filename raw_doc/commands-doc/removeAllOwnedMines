@@ -1,0 +1,5 @@
+<b>removeAllOwnedMines</b><br/>
+<code>removeAllOwnedMines unit: Object -&gt; Nothing</code><br/>
+Removes ownership of all owned mines/explosive devices of the given unit<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllOwnedMines">Wiki page</a></p>

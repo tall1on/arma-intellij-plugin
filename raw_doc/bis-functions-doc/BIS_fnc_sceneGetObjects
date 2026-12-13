@@ -1,0 +1,6 @@
+<b>BIS_fnc_sceneGetObjects</b><br/>
+<code>BIS_fnc_sceneGetObjects [centre: Object | String, [radius: Number], [type: String]] -&gt; ScriptHandle</code><br/>
+This function is broken (at least in<br/>
+This function gets objects (but centre object) positions and direction relative to the choosen object and copies the result to the clipboard via copyToClipboard.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneGetObjects">Wiki page</a></p>

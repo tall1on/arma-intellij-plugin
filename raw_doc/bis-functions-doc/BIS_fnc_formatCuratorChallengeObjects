@@ -1,0 +1,5 @@
+<b>BIS_fnc_formatCuratorChallengeObjects</b><br/>
+<code>BIS_fnc_formatCuratorChallengeObjects classes: Array&lt;String&gt; -&gt; String</code><br/>
+Format the list of objects compatible with curator challenge to be displayed in the task descriptipon.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_formatCuratorChallengeObjects">Wiki page</a></p>

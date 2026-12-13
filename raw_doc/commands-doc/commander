@@ -1,0 +1,5 @@
+<b>commander</b><br/>
+<code>commander vehicle: Object -&gt; Object</code><br/>
+In OFP it returns the commander of a vehicle. Since  it returns the primary observer. The commander of a vehicle can be found with effectiveCommander.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commander">Wiki page</a></p>

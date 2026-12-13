@@ -1,0 +1,5 @@
+<b>setVariable</b><br/>
+<code>varspace: Namespace | Object | Group | Location | TeamMember | Task | Control | Display setVariable [name: String, value: Anything, public: Boolean | Number | Array&lt;Number&gt;] -&gt; Nothing</code><br/>
+Set variable to given value in the variable space of given element. Can be used to broadcast variables over the network.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables, Namespaces, Multiplayer | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVariable">Wiki page</a></p>

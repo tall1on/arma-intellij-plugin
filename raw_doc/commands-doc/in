@@ -1,0 +1,10 @@
+<b>in</b><br/>
+<code>value: Anything in array: Array&lt;Anything&gt; -&gt; Boolean</code><br/>
+<code>unit: Object in vehicle: Object -&gt; Boolean</code><br/>
+<code>position: Position2d | Position3d in location: Location -&gt; Boolean</code><br/>
+<code>needle: String in haystack: String -&gt; Boolean</code><br/>
+<code>key: HashMapKey in hashMap: HashMapUnknown -&gt; Boolean</code><br/>
+Checks whether value is in array, unit is in vehicle, position is inside location or ANSI string is part of other ANSI string. If Unicode support is desired, see forceUnicode.<br/>
+String comparison is case-sensitive (see Examples <b>2</b> and <b>6</b>).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Arrays, Locations, HashMap, Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/in">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getWaterFillPercentage</b><br/>
+<code>getWaterFillPercentage obj: Object -&gt; Number</code><br/>
+Get an object's water filling.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWaterFillPercentage">Wiki page</a></p>

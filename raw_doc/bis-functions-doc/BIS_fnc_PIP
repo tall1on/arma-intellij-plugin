@@ -1,0 +1,5 @@
+<b>BIS_fnc_PIP</b><br/>
+<code>BIS_fnc_PIP [renderTarget: String, cameraParams: Object | [Position3d | [Object, Position3dRelative], Object | Position3d], [vehicle: Object], [replace: Boolean]] -&gt; Object</code><br/>
+Displays Picture in Picture.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_PIP">Wiki page</a></p>

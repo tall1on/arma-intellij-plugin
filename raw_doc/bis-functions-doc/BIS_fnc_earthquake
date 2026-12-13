@@ -1,0 +1,6 @@
+<b>BIS_fnc_earthquake</b><br/>
+<code>BIS_fnc_earthquake [[intensity: Number]] -&gt; Nothing</code><br/>
+Earthquake simulated through camera shake and sound. Stamina is impacted by the earthquake too.<br/>
+Earthquake will last between 13 and 20 seconds. While earthquake is in progress missionNamespace variable BIS_fnc_earthquake_inprogress will be true.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_earthquake">Wiki page</a></p>

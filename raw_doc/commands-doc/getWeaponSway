@@ -1,0 +1,5 @@
+<b>getWeaponSway</b><br/>
+<code>getWeaponSway unit: Object -&gt; Number</code><br/>
+Returns current size of weapon sway of a given unit, in radians. This command may still return a value greater 0 even if sway was effectively set to 0 with player setCustomAimCoef 0;.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Stamina System, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWeaponSway">Wiki page</a></p>

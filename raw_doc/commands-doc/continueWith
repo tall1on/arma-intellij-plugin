@@ -1,0 +1,7 @@
+<b>continueWith</b><br/>
+<code>continueWith return: Anything -&gt; Anything</code><br/>
+<code>scriptHandle: ScriptHandle continueWith code: Code -&gt; Nothing</code><br/>
+<code>scriptHandle: ScriptHandle continueWith [code: Code, args: Anything] -&gt; Nothing</code><br/>
+Skips the current loop iteration, continues with the next one and returns the given value.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/continueWith">Wiki page</a></p>

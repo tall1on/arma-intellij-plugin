@@ -1,0 +1,5 @@
+<b>formationTask</b><br/>
+<code>formationTask unit: Object -&gt; String</code><br/>
+Return the current task of the unit in the formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formationTask">Wiki page</a></p>

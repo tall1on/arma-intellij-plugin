@@ -1,0 +1,5 @@
+<b>BIS_fnc_errorParamsType</b><br/>
+<code>BIS_fnc_errorParamsType [[value: Anything], [method: &quot;isEqualType&quot; | &quot;isEqualTypeArray&quot; | &quot;isEqualTypeAll&quot; | &quot;isEqualTypeAny&quot; | &quot;isEqualTypeParams&quot;], [expected: Anything]] -&gt; Nothing</code><br/>
+Displays a parameter type error message (using BIS_fnc_error) explaining the problem.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_errorParamsType">Wiki page</a></p>

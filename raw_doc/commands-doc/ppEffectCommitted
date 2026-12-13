@@ -1,0 +1,6 @@
+<b>ppEffectCommitted</b><br/>
+<code>ppEffectCommitted effect: String -&gt; Boolean</code><br/>
+<code>ppEffectCommitted handle: Number -&gt; Boolean</code><br/>
+Check whether given post process effect is committed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectCommitted">Wiki page</a></p>

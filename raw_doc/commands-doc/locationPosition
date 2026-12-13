@@ -1,0 +1,5 @@
+<b>locationPosition</b><br/>
+<code>locationPosition location: Location -&gt; Position3dAGL</code><br/>
+Returns the position of a location. If the location is attached to an object, that object's position is returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/locationPosition">Wiki page</a></p>

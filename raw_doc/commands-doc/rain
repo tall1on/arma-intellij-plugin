@@ -1,0 +1,5 @@
+<b>rain</b><br/>
+<code>rain -&gt; Number</code><br/>
+Returns the current value of rain density.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rain">Wiki page</a></p>

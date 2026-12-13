@@ -1,0 +1,5 @@
+<b>BIS_fnc_helicopterGetHitpoints</b><br/>
+<code>BIS_fnc_helicopterGetHitpoints object: Object -&gt; Array&lt;String&gt;</code><br/>
+Return all hitpoints for a helicopter.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_helicopterGetHitpoints">Wiki page</a></p>

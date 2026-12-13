@@ -1,0 +1,8 @@
+<b>getHideFrom</b><br/>
+<code>object: Object getHideFrom enemy: Object -&gt; Position3dATL</code><br/>
+Returns the Position where object believes the enemy to be.<br/>
+If there is no direct line of sight between the object and the enemy, this position is extrapolated based on the last known position and speed of the enemy.<br/>
+A returned position of [0,0,0] implies that object does not know about enemy.<br/>
+If enemy is null it is some position in front of the object or enemy position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getHideFrom">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>BIS_fnc_carrier01EdenInit</b><br/>
+<code>BIS_fnc_carrier01EdenInit carrier: Object -&gt; Nothing</code><br/>
+Assembles a dynamic aircraft carrier in Eden Editor.<br/>
+The function reads the carrier base's multiStructureParts config array (pairs of part class name and memory point name), creates each part with createVehicle, aligns it with the base, places it at the base's memory point, disables its damage and stores the list of parts as [[part, memoryPoint], ...] in the base's public variable &quot;bis_carrierParts&quot;.<br/>
+Parts are...<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_carrier01EdenInit">Wiki page</a></p>

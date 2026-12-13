@@ -1,0 +1,5 @@
+<b>BIS_fnc_colorConfigToRGBA</b><br/>
+<code>BIS_fnc_colorConfigToRGBA configColor: Array&lt;Anything&gt; -&gt; ArrayColorRgba</code><br/>
+Converts config color format to RGBA array of numbers.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_colorConfigToRGBA">Wiki page</a></p>

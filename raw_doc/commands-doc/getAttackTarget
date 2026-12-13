@@ -1,0 +1,5 @@
+<b>getAttackTarget</b><br/>
+<code>getAttackTarget unit: Object -&gt; Object</code><br/>
+Returns the target given unit is engaging.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAttackTarget">Wiki page</a></p>

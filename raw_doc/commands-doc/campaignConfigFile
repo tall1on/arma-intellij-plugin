@@ -1,0 +1,5 @@
+<b>campaignConfigFile</b><br/>
+<code>campaignConfigFile -&gt; Config</code><br/>
+Returns root of campaign description.ext entries hierarchy.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/campaignConfigFile">Wiki page</a></p>

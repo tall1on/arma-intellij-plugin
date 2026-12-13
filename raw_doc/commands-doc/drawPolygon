@@ -1,0 +1,5 @@
+<b>drawPolygon</b><br/>
+<code>map: Control drawPolygon [polygon: Array&lt;Position3d&gt;, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Draws given polygon on the given map control with given color. The polygon must consist of at least 3 points. Unlike with other draw* commands and due to complexity, this command does not support filling of the polygon with color. Use drawTriangle command to construct and fill polygon shape as a workaround.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawPolygon">Wiki page</a></p>

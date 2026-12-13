@@ -1,0 +1,5 @@
+<b>BIS_fnc_showTime</b><br/>
+<code>BIS_fnc_showTime [startDate: ArrayDate, endDate: ArrayDate] -&gt; Number</code><br/>
+Shows time gap between two dates.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showTime">Wiki page</a></p>

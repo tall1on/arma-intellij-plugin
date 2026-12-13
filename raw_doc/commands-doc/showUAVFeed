@@ -1,0 +1,5 @@
+<b>showUAVFeed</b><br/>
+<code>showUAVFeed show: Boolean -&gt; Boolean</code><br/>
+Shows/hides video feed transmitted from UAV in its custom info panel.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Remote Control, Custom Panels | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showUAVFeed">Wiki page</a></p>

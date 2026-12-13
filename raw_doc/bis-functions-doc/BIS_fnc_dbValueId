@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbValueId</b><br/>
+<code>BIS_fnc_dbValueId valueString: String | Array&lt;Anything&gt; -&gt; Anything</code><br/>
+Converts string to value definition or vice versa.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbValueId">Wiki page</a></p>

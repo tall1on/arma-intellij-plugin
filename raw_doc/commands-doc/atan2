@@ -1,0 +1,11 @@
+<b>atan2</b><br/>
+<code>y: Number atan2 x: Number -&gt; Number</code><br/>
+right|300px ArcTangent of *y/x*. Used to determine the angle of a vector *[y,x]*. Result in Degrees between -180 and 180.<br/>
+This command can handle *x* being 0, unlike when using atan, and will return 90<br/>
+This command has higher precedence than the select command, therefore beware of the case below:<br/>
+&lt;sqf notrim&gt;<br/>
+_pos select 0  atan2 (_pos select 1) // error<br/>
+(_pos select 0) atan2 (_pos select 1) // OK<br/>
+&lt;/sqf&gt;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/atan2">Wiki page</a></p>

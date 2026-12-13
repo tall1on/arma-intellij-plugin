@@ -1,0 +1,9 @@
+<b>ctrlAngle</b><br/>
+<code>ctrlAngle control: Control -&gt; [Number, Number, Number]</code><br/>
+Gets rotation info of a control set as ST_PICTURE. Supported control types:<br/>
+<ul>
+<li>CT_STATIC</li>
+<li>(arma3 2.10) CT_ACTIVETEXT</li>
+</ul>
+<p><i>Since: Arma 3 1.52 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAngle">Wiki page</a></p>

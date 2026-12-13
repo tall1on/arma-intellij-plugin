@@ -1,0 +1,8 @@
+<b>say3D</b><br/>
+<code>from: Object | [Object, Object] say3D sound: String | [String, Number, Number, Boolean | Number, Number, Boolean, 0 | 1 | 2, Boolean] -&gt; Object</code><br/>
+Lets an object say given sound in 3D space.<br/>
+This allows broadcasting of positional music or sound from a source, without having to script a fade sound or music command. The source has to be alive.<br/>
+Compare this with say2D which will always play a sound at the location of the player after he has been in the vicinity of a broadcasting sound.<br/>
+Sound is defined in <a href="Description.ext#CfgSounds">&quot;CfgSounds&quot;</a> of the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/say3D">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>secondaryWeapon</b><br/>
+<code>secondaryWeapon unit: Object -&gt; String</code><br/>
+Returns the name of a unit's secondary weapon (launcher). To detect the weapon which is <b>currently</b> being used by the unit use currentWeapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/secondaryWeapon">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_deleteTask</b><br/>
+<code>BIS_fnc_deleteTask [taskID: String, [owner: String], [removeFromJIP: Boolean]] -&gt; Nothing</code><br/>
+Deletes given task. See Arma 3: Task Framework.<br/>
+<p><i>Since: Arma 3 1.06 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_deleteTask">Wiki page</a></p>

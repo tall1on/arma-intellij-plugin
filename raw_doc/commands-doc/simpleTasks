@@ -1,0 +1,5 @@
+<b>simpleTasks</b><br/>
+<code>simpleTasks unit: Object -&gt; Array&lt;Task&gt;</code><br/>
+Return all simple tasks assigned to given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/simpleTasks">Wiki page</a></p>

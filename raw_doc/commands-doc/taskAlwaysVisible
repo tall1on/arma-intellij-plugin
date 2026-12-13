@@ -1,0 +1,5 @@
+<b>taskAlwaysVisible</b><br/>
+<code>taskAlwaysVisible task: Task -&gt; Boolean</code><br/>
+Returns true if the task is flagged to be always visible or false if not.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskAlwaysVisible">Wiki page</a></p>

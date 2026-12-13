@@ -3,6 +3,7 @@ package com.kaylerrenslow.armaplugin;
 import com.intellij.openapi.module.Module;
 import com.intellij.openapi.module.ModuleUtil;
 import com.intellij.openapi.project.Project;
+import com.intellij.openapi.roots.ModuleRootManager;
 import com.intellij.openapi.roots.ProjectFileIndex;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.intellij.psi.PsiFile;
@@ -79,11 +80,10 @@ public class VirtualFileHeaderFileTextProvider implements HeaderFileTextProvider
 				if (module == null) {
 					return null;
 				}
-				srcRoot = module.getModuleFile();
-				if (srcRoot == null) {
-					return null;
-				}
-				srcRoot = srcRoot.getParent();
+				// Module.getModuleFile() is internal API; the first content root
+				// is the module directory in practice.
+				VirtualFile[] contentRoots = ModuleRootManager.getInstance(module).getContentRoots();
+				srcRoot = contentRoots.length > 0 ? contentRoots[0] : null;
 				if (srcRoot == null) {
 					return null;
 				}

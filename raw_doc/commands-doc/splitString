@@ -1,0 +1,6 @@
+<b>splitString</b><br/>
+<code>str: String splitString delimiters: String -&gt; Array&lt;String&gt;</code><br/>
+Splits the provided <b>ANSI</b> string into an array of tokens according to given delimiters.<br/>
+For Unicode support, see forceUnicode.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/splitString">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>roadAt</b><br/>
+<code>roadAt position: Object | Position3dAGL -&gt; Object</code><br/>
+Returns a road segment containing given position, objNull otherwise. Same as isOnRoad only returns the actual road object instead of boolean.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Roads and Airports | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/roadAt">Wiki page</a></p>

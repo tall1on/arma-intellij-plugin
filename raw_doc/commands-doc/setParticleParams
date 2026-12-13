@@ -1,0 +1,5 @@
+<b>setParticleParams</b><br/>
+<code>particleSource: Object setParticleParams array: ParticleArray -&gt; Nothing</code><br/>
+Set parameters to particle source. Array is in format ParticleArray.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setParticleParams">Wiki page</a></p>

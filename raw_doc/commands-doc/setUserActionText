@@ -1,0 +1,5 @@
+<b>setUserActionText</b><br/>
+<code>object: Object setUserActionText [actionIndex: Number, textMenu: String | StructuredText, [textWindowBackground: String | StructuredText], [textWindowForeground: String | StructuredText]] -&gt; Nothing</code><br/>
+right|350px Changes user added action (see addAction) menu item text.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUserActionText">Wiki page</a></p>

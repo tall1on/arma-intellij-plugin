@@ -1,0 +1,6 @@
+<b>BIS_fnc_objectSide</b><br/>
+<code>BIS_fnc_objectSide [target: Object, [boolean: Boolean]] -&gt; Side</code><br/>
+<code>BIS_fnc_objectSide target: Object -&gt; Side</code><br/>
+Returns object side as defined in config (i.e. not affected by dynamic changing like rating)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectSide">Wiki page</a></p>

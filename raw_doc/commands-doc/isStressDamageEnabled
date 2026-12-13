@@ -1,0 +1,6 @@
+<b>isStressDamageEnabled</b><br/>
+<code>isStressDamageEnabled -&gt; Boolean</code><br/>
+Returns true if stress damage is enabled in the game settings. A getter for enableStressDamage.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isStressDamageEnabled">Wiki page</a></p>

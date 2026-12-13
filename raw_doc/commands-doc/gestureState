@@ -1,0 +1,6 @@
+<b>gestureState</b><br/>
+<code>gestureState unitName: Object -&gt; String</code><br/>
+Returns the name of a unit's current gesture. Seems to be forced to lower case in Arma 3.<br/>
+This command is only for a man unit, other units such as animals cannot use this command.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Animations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gestureState">Wiki page</a></p>

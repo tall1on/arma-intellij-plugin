@@ -1,0 +1,5 @@
+<b>clearVehicleInit</b><br/>
+<code>clearVehicleInit objectName: Object -&gt; Nothing</code><br/>
+Clears the object's init.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearVehicleInit">Wiki page</a></p>

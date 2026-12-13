@@ -1,0 +1,5 @@
+<b>fillWeaponsFromPool</b><br/>
+<code>fillWeaponsFromPool unit: Object -&gt; Nothing</code><br/>
+Adds magazines from the campaign pool to the given unit, depending on his weapons. Available in campaigns only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fillWeaponsFromPool">Wiki page</a></p>

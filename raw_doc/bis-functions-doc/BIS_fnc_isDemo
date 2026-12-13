@@ -1,0 +1,5 @@
+<b>BIS_fnc_isDemo</b><br/>
+<code>BIS_fnc_isDemo -&gt; Boolean</code><br/>
+Returns true when game version is demo.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isDemo">Wiki page</a></p>

@@ -1,0 +1,10 @@
+<b>BIS_fnc_sceneMiscStuff</b><br/>
+<code>BIS_fnc_sceneMiscStuff [[cameraPositions: [Position, Position]], [skipInitBlackout: Boolean], [skipFinalBlackout: Boolean], [skipWeaponCheck: Boolean], [skipLoadingScreen: Boolean], [excludedObjects: Array&lt;Object&gt;]] -&gt; Nothing</code><br/>
+Prepares the player's surroundings for a scripted scene (cutscene) and restores them afterwards. The function:<br/>
+<ul>
+<li>fades out the music, clears the radio, disables sentences and waits until the camera at the player's position is preloaded (at most 6 seconds)</li>
+<li>creates the game logic BIS_sceneLogic (broadcast with publicVariable) through which the scene is controlled</li>
+<li>fades the screen to black (unless...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneMiscStuff">Wiki page</a></p>

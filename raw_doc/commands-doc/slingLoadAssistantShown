@@ -1,0 +1,5 @@
+<b>slingLoadAssistantShown</b><br/>
+<code>slingLoadAssistantShown -&gt; Boolean</code><br/>
+Returns true if Sling Load Assistant is open.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/slingLoadAssistantShown">Wiki page</a></p>

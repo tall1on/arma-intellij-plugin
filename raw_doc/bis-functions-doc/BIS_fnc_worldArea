@@ -1,0 +1,5 @@
+<b>BIS_fnc_worldArea</b><br/>
+<code>BIS_fnc_worldArea -&gt; Object</code><br/>
+Creates (or returns if it already exists) trigger with size of map.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_worldArea">Wiki page</a></p>

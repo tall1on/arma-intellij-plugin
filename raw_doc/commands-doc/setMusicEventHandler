@@ -1,0 +1,6 @@
+<b>setMusicEventHandler</b><br/>
+<code>setMusicEventHandler [type: String, function: String] -&gt; Nothing</code><br/>
+Sets given music track event handler. Will overwrite other music event handlers.<br/>
+Use addMusicEventHandler instead as it can stack music event handlers.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Event Handlers, Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMusicEventHandler">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>removeItemFromBackpack</b><br/>
+<code>unit: Object removeItemFromBackpack item: String -&gt; Nothing</code><br/>
+Removes item from soldier's backpack.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Containers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeItemFromBackpack">Wiki page</a></p>

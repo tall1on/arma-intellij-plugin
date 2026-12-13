@@ -1,13 +1,21 @@
 package com.kaylerrenslow.armaplugin;
 
+import com.intellij.openapi.actionSystem.ActionUpdateThread;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
+import org.jetbrains.annotations.NotNull;
 
 /**
  * @author Kayler
  * @since 12/07/2017
  */
 public class LaunchArmaDialogCreatorAction extends AnAction {
+
+	@NotNull
+	@Override
+	public ActionUpdateThread getActionUpdateThread() {
+		return ActionUpdateThread.BGT;
+	}
 
 	@Override
 	public void actionPerformed(AnActionEvent e) {

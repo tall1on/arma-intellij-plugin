@@ -1,0 +1,6 @@
+<b>setTargetSize</b><br/>
+<code>vehicle: Object setTargetSize [visualTargetSize: Number, irTargetSize: Number, radarTargetSize: Number] -&gt; [Number, Number, Number]</code><br/>
+Sets target size (see &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;irTargetSize&lt;/syntaxhighlight&gt; and others from vehicle config) override on vehicle.<br/>
+Passing an empty array returns the current values without modifying them, so this commands works as both getter and setter.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Sensors | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTargetSize">Wiki page</a></p>

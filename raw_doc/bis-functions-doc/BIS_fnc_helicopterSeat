@@ -1,0 +1,5 @@
+<b>BIS_fnc_helicopterSeat</b><br/>
+<code>BIS_fnc_helicopterSeat unit: Object -&gt; Number</code><br/>
+Check if unit sits on right or left seat.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_helicopterSeat">Wiki page</a></p>

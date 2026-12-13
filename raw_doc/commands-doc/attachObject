@@ -1,0 +1,5 @@
+<b>attachObject</b><br/>
+<code>location: Location attachObject object: Object -&gt; Nothing</code><br/>
+Attaches a location to the specified object. To detach a location, attach it to objNull.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachObject">Wiki page</a></p>

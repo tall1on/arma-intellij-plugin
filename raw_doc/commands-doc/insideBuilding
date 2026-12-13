@@ -1,0 +1,6 @@
+<b>insideBuilding</b><br/>
+<code>insideBuilding man: Object -&gt; Number</code><br/>
+Returns how much a man is inside a building. The value is the same as normally returned by weapons/ammo sound controller &quot;interior&quot;.<br/>
+It is possible to modify an individual object to use sound interior with enableAudioFeature.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/insideBuilding">Wiki page</a></p>

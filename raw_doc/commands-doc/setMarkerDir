@@ -1,0 +1,7 @@
+<b>setMarkerDir</b><br/>
+<code>markerName: String setMarkerDir angle: Number -&gt; Nothing</code><br/>
+Sets the orientation of the marker. Angle is in degrees.<br/>
+<b>Multiplayer optimisation:</b> Global marker commands always broadcast the *entire* marker state over the network.<br/>
+As such, the number of network messages exchanged when creating or editing a marker can be reduced by performing all but the last operation using local marker commands, then using a global marker command for the last change (and subsequent global...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerDir">Wiki page</a></p>

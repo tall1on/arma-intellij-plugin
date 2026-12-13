@@ -1,0 +1,5 @@
+<b>overcast</b><br/>
+<code>overcast -&gt; Number</code><br/>
+Return the current overcast level. Zero is clear skies, one is maximum cloud cover.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/overcast">Wiki page</a></p>

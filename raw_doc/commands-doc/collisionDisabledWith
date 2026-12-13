@@ -1,0 +1,5 @@
+<b>collisionDisabledWith</b><br/>
+<code>collisionDisabledWith obj: Object -&gt; [Object, Boolean]</code><br/>
+Returns the object, given object has collision disabled with and whether or not returned object has also collision disabled with given object.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/collisionDisabledWith">Wiki page</a></p>

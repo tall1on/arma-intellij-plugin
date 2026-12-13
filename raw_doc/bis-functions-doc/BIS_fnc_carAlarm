@@ -1,0 +1,5 @@
+<b>BIS_fnc_carAlarm</b><br/>
+<code>BIS_fnc_carAlarm [mode: &quot;init&quot; | &quot;play&quot;, car: Object] -&gt; Nothing</code><br/>
+Play car alarm effect.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_carAlarm">Wiki page</a></p>

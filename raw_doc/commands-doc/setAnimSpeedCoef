@@ -1,0 +1,5 @@
+<b>setAnimSpeedCoef</b><br/>
+<code>unit: Object setAnimSpeedCoef coef: Number -&gt; Nothing</code><br/>
+Sets a coefficient for animation speed (0.5 will play animations half the speed, 2 twice the speed).<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Animations, Stamina System | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAnimSpeedCoef">Wiki page</a></p>

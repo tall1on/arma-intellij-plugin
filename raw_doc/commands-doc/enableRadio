@@ -1,0 +1,6 @@
+<b>enableRadio</b><br/>
+<code>enableRadio state: Boolean -&gt; Nothing</code><br/>
+Enable and disable radio messages to be heard and shown in the left lower corner of the screen - the order-giving unit can still be heard direct-talking when in its vicinity. The AI will still follow orders.<br/>
+This command can be helpful during cutscenes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableRadio">Wiki page</a></p>

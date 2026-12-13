@@ -1,0 +1,5 @@
+<b>setTriggerInterval</b><br/>
+<code>trigger: Object setTriggerInterval interval: Number -&gt; Nothing</code><br/>
+Sets the interval in seconds for trigger condition check.<br/>
+<p><i>Since: Arma 3 1.98 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTriggerInterval">Wiki page</a></p>

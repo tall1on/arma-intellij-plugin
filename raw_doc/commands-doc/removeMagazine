@@ -1,0 +1,5 @@
+<b>removeMagazine</b><br/>
+<code>unitName: Object removeMagazine magazineName: String -&gt; Nothing</code><br/>
+Remove magazine from the unit or static weapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeMagazine">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>locked</b><br/>
+<code>locked vehicle: Object -&gt; Number | Boolean</code><br/>
+Check if vehicle is locked. If it is locked, Persons cannot mount / dismount without order.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/locked">Wiki page</a></p>

@@ -1,0 +1,10 @@
+<b>onEachFrame</b><br/>
+<code>onEachFrame statement: String | Code -&gt; Nothing</code><br/>
+Runs given statement every frame in an unscheduled environment.<br/>
+In order to keep compatibility between official and community content:<br/>
+<ul>
+<li>Since EachFrame Mission Event Handler]]</li>
+<li>Before that, the scripted version of the event handler should be used instead (using BIS_fnc_addStackedEventHandler and BIS_fnc_removeStackedEventHandler).</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onEachFrame">Wiki page</a></p>

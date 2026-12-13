@@ -1,0 +1,5 @@
+<b>markerPolyline</b><br/>
+<code>markerPolyline marker: String -&gt; Array&lt;Number&gt;</code><br/>
+Returns a polyline marker's path data.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerPolyline">Wiki page</a></p>

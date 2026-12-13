@@ -1,0 +1,5 @@
+<b>BIS_fnc_roundNum</b><br/>
+<code>BIS_fnc_roundNum [number: Number, factor: Number, [secondary factor: Number]] -&gt; Number</code><br/>
+Round a number to the provided factor.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_roundNum">Wiki page</a></p>

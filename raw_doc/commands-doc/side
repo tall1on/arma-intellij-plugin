@@ -1,0 +1,12 @@
+<b>side</b><br/>
+<code>side target: Object | Group | Location -&gt; Side</code><br/>
+Returns the side of a unit, vehicle, object or location.<br/>
+<ul>
+<li>side of a renegade soldier is sideEnemy</li>
+<li>side of an empty vehicle is civilian</li>
+<li>side of a crewed vehicle is, if present, commander's &gt; gunner's &gt; driver's or &gt; cargo's side, in this order</li>
+<li>side of a captive or dead unit is civilian. Use side group _unit to get the underlying side (see #Example 2)</li>
+<li>you can use playerSide to know the real player's side</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/side">Wiki page</a></p>

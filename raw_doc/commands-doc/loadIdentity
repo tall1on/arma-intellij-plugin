@@ -1,0 +1,5 @@
+<b>loadIdentity</b><br/>
+<code>unit: Object loadIdentity name: String -&gt; Boolean</code><br/>
+Loads person's identity from Objects.sav file in campaign directory (from entry name).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadIdentity">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>setPos</b><br/>
+<code>object: Object setPos pos: Position3dAGL | Position2d -&gt; Nothing</code><br/>
+Sets object position to format PositionAGLS (over surface). The Z value is used to calculate the nearest surface below the provided position. If the surface is close, it uses the Z position of the surface. Otherwise, Z value becomes the offset from that surface.<br/>
+It is recommended to <b>avoid</b> this command when placing objects above other objects, due to the unpredictable behavior described above.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPos">Wiki page</a></p>

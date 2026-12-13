@@ -1,0 +1,6 @@
+<b>lbData</b><br/>
+<code>lbData [idc: Number, index: Number] -&gt; String</code><br/>
+<code>control: Control lbData index: Number -&gt; String</code><br/>
+Returns the data set in given index of the CT_LISTBOX or CT_COMBO.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbData">Wiki page</a></p>

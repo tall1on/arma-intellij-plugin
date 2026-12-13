@@ -1,0 +1,5 @@
+<b>setFuelCargo</b><br/>
+<code>vehicle: Object setFuelCargo amount: Number -&gt; Nothing</code><br/>
+Sets fuel amount in cargo space of refuel vehicles. Note that the carrying capacity of each side's refuel trucks differ.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Vehicle Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFuelCargo">Wiki page</a></p>

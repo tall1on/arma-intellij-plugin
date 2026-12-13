@@ -1,0 +1,7 @@
+<b>checkVisibility</b><br/>
+<code>[ignore: Object, LOD: String, [ignore2: Object]] checkVisibility [beg: Position3dASL, end: Position3dASL] -&gt; Number</code><br/>
+{ class=&quot;wikitable float-right&quot;<br/>
+! style=&quot;width: 50%&quot;  Affected by<br/>
+! Not affected by<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/checkVisibility">Wiki page</a></p>

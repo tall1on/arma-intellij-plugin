@@ -1,0 +1,5 @@
+<b>leaderboardsRequestUploadScoreKeepBest</b><br/>
+<code>leaderboardsRequestUploadScoreKeepBest [boardName: String, score: Number, [details: Array&lt;Number&gt;]] -&gt; Boolean</code><br/>
+Starts async. operation to upload score to board with given name, value is only stored to board if it is better than one already in the board. The board has to be initialised before the call.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardsRequestUploadScoreKeepBest">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getForcedSpeed</b><br/>
+<code>getForcedSpeed entity: Object -&gt; Number</code><br/>
+Returns forced speed set with forceSpeed or -1 if not set.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getForcedSpeed">Wiki page</a></p>

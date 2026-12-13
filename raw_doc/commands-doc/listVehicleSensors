@@ -1,0 +1,5 @@
+<b>listVehicleSensors</b><br/>
+<code>listVehicleSensors vehicle: Object -&gt; Array&lt;Array&lt;String&gt;&gt;</code><br/>
+Returns an array of the sensors in the given vehicle's config (configFile &gt;&gt; &quot;CfgVehicles&quot; &gt;&gt; *vehicle* &gt;&gt; &quot;Components&quot; &gt;&gt; &quot;SensorsManagerComponent&quot; &gt;&gt; &quot;Components&quot;).<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/listVehicleSensors">Wiki page</a></p>

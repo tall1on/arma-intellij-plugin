@@ -1,0 +1,5 @@
+<b>numberToDate</b><br/>
+<code>numberToDate [year: Number, time: Number] -&gt; ArrayDate</code><br/>
+Convert float number to a date.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/numberToDate">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>copyToClipboard</b><br/>
+<code>copyToClipboard text: String -&gt; Nothing</code><br/>
+Copies ANSI text string to the clipboard. If Unicode support is desired, see forceUnicode.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/copyToClipboard">Wiki page</a></p>

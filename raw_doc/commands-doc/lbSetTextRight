@@ -1,0 +1,5 @@
+<b>lbSetTextRight</b><br/>
+<code>control: Control lbSetTextRight [row: Number, name: String] -&gt; Nothing</code><br/>
+Sets the text on the right side of the item with the given row index of the listbox or combobox with id idc of the topmost user dialog.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetTextRight">Wiki page</a></p>

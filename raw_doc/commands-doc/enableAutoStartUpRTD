@@ -1,0 +1,6 @@
+<b>enableAutoStartUpRTD</b><br/>
+<code>helicopterRTD: Object enableAutoStartUpRTD enable: Boolean -&gt; Nothing</code><br/>
+Toggle availability of the automated helicopter start-up and shutdown sequences.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAutoStartUpRTD">Wiki page</a></p>

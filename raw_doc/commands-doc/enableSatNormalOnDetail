@@ -1,0 +1,5 @@
+<b>enableSatNormalOnDetail</b><br/>
+<code>enableSatNormalOnDetail state: Boolean -&gt; Nothing</code><br/>
+Enables/Disables satellite normal map or detail maps.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableSatNormalOnDetail">Wiki page</a></p>

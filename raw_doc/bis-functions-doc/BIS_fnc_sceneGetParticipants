@@ -1,0 +1,5 @@
+<b>BIS_fnc_sceneGetParticipants</b><br/>
+<code>BIS_fnc_sceneGetParticipants [unit: Object, maxDistance: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+gets members of unit's group who are in unit's range.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneGetParticipants">Wiki page</a></p>

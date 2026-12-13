@@ -1,0 +1,7 @@
+<b>BIS_fnc_boatRack01ActionRemove</b><br/>
+<code>BIS_fnc_boatRack01ActionRemove [trigger: Object] -&gt; Nothing</code><br/>
+Part of the boat recovery system: removes the &quot;Recover Boat&quot; hold action that BIS_fnc_boatRack01ActionAdd added for the given boat rack trigger.<br/>
+It takes the boat stored on the trigger in the variable &quot;bis_loadedVehicle&quot;, looks in the boat's &quot;bis_attachedActionID&quot; list for the entry of this boat and trigger, removes that action with BIS_fnc_holdActionRemove and deletes the entry from the list.<br/>
+The function is...<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_boatRack01ActionRemove">Wiki page</a></p>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='inAreaArrayIndexes' version='2.14' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='ARRAY' name='positions' optional='f' order='0'></param>
+        <param type='OBJECT' name='area' optional='f' order='1'><alt-types><t type='LOCATION'/><t type='STRING'/></alt-types></param>
+    </syntax>
+    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='ARRAY' name='positions' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='centre' optional='f' order='0'><alt-types><t type='OBJECT'/><t type='GROUP'/></alt-types></param>
+          <param type='NUMBER' name='a' optional='f' order='1'></param>
+          <param type='NUMBER' name='b' optional='f' order='2'></param>
+          <param type='NUMBER' name='angle' optional='t' order='3'></param>
+          <param type='BOOLEAN' name='isRectangle' optional='t' order='4'></param>
+          <param type='NUMBER' name='c' optional='t' order='5'></param>
+          <param type='BOOLEAN' name='usePosWorld' optional='t' order='6'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='ARRAY' name='positions' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='posN' optional='t' order='0'></param>
+        </array>
+    </syntax>
+</command>

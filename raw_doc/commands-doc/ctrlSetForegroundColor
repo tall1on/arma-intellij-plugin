@@ -1,0 +1,6 @@
+<b>ctrlSetForegroundColor</b><br/>
+<code>control: Control ctrlSetForegroundColor color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets foreground color of the given control.<br/>
+Also try ctrlSetTextColor, if this command doesn't have the desired effect.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetForegroundColor">Wiki page</a></p>

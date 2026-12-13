@@ -1,0 +1,5 @@
+<b>unregisterTask</b><br/>
+<code>teamMember: TeamMember unregisterTask name: String -&gt; Boolean</code><br/>
+Unregisters a task type from given agent. The task type is the name given in CfgTasks classes in name property. Also available from registeredTasks array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unregisterTask">Wiki page</a></p>

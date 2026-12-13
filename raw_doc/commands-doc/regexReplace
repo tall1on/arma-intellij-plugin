@@ -1,0 +1,5 @@
+<b>regexReplace</b><br/>
+<code>haystack: String regexReplace [pattern: String, replaceString: String] -&gt; String</code><br/>
+Searches given *haystack* with given *pattern* and replaces all matches with given *replaceString*.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Strings - Regular Expression | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/regexReplace">Wiki page</a></p>

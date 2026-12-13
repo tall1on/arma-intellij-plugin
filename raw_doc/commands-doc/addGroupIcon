@@ -1,0 +1,5 @@
+<b>addGroupIcon</b><br/>
+<code>group: Group addGroupIcon [iconClass: String, [offset: Array&lt;Number&gt;]] -&gt; Number</code><br/>
+Adds icon to a group leader. Returns icon ID, Control icons visibility with setGroupIconsVisible. Since Arma 3 v2.22 the offset can be set separately for 2d and 3d.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addGroupIcon">Wiki page</a></p>

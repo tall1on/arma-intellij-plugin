@@ -1,0 +1,5 @@
+<b>saveJoysticks</b><br/>
+<code>saveJoysticks -&gt; Nothing</code><br/>
+Saves joysticks key mappings into the joysticks.cfg file. Engine add these joysticks to the Joystick Scheme mapping dialog in options controls section.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/saveJoysticks">Wiki page</a></p>

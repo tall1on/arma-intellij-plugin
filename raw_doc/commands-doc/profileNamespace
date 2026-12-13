@@ -1,0 +1,5 @@
+<b>profileNamespace</b><br/>
+<code>profileNamespace -&gt; Namespace</code><br/>
+Returns the global namespace attached to the active user profile. Use setVariable and getVariable to save and load data to and from this Namespace. A variable can be deleted by setting its value to nil. By default the variables set in this namespace will exist while the game is running, and variables are saved persistently when the game is closed. Saving can also be forced by using saveProfileNamespace to prevent...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/profileNamespace">Wiki page</a></p>

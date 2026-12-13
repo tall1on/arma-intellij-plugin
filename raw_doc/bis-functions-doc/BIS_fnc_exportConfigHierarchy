@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportConfigHierarchy</b><br/>
+<code>BIS_fnc_exportConfigHierarchy [config: Config, class: String] -&gt; String</code><br/>
+Export config hierarchy of given config.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportConfigHierarchy">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_isLooping</b><br/>
+<code>BIS_fnc_timeline_isLooping [timeline: Object] -&gt; Boolean</code><br/>
+Returns whether given timeline is in loop mode.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_isLooping">Wiki page</a></p>

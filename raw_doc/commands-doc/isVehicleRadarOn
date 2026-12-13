@@ -1,0 +1,5 @@
+<b>isVehicleRadarOn</b><br/>
+<code>isVehicleRadarOn vehicle: Object -&gt; Boolean</code><br/>
+Returns true if vehicle has active sensors on.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isVehicleRadarOn">Wiki page</a></p>

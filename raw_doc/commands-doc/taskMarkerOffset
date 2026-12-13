@@ -1,0 +1,5 @@
+<b>taskMarkerOffset</b><br/>
+<code>taskMarkerOffset unit: Object -&gt; [Anything, Anything, Anything]</code><br/>
+Returns model space position for the task marker<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskMarkerOffset">Wiki page</a></p>

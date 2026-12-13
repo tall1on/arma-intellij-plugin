@@ -1,0 +1,6 @@
+<b>ctrlClassName</b><br/>
+<code>ctrlClassName control: Control -&gt; String</code><br/>
+Returns the class name of a Control as it is defined in config. If you need config class of a game created Display, it is stored on display itself:<br/>
+_className = findDisplay 12 getVariable [&quot;BIS_fnc_initDisplay_configClass&quot;, &quot;&quot;]; // &quot;RscDiary&quot;<br/>
+<p><i>Since: Arma 3 1.26 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlClassName">Wiki page</a></p>

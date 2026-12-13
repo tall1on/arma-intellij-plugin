@@ -1,0 +1,5 @@
+<b>BIS_fnc_sandstorm</b><br/>
+<code>BIS_fnc_sandstorm [object: Object, [interval: Number], [brightness: Number], [newspapers: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Creates particle sandstorm round given object. The *newspapers* parameter is disabled in<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sandstorm">Wiki page</a></p>

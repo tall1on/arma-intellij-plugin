@@ -1,0 +1,5 @@
+<b>setDynamicSimulationDistance</b><br/>
+<code>category: &quot;Group&quot; | &quot;Vehicle&quot; | &quot;EmptyVehicle&quot; | &quot;Prop&quot; setDynamicSimulationDistance distance: Number -&gt; Nothing</code><br/>
+Sets activation distance of Arma 3: Dynamic Simulation for given category.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDynamicSimulationDistance">Wiki page</a></p>

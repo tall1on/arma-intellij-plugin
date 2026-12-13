@@ -1,0 +1,5 @@
+<b>setVehicleAmmo</b><br/>
+<code>vehicleName: Object setVehicleAmmo value: Number -&gt; Nothing</code><br/>
+Sets how much ammunition (compared to a full state defined by the vehicle type) the vehicle has. Note that the ammo will be added only to local turrets. To check locality of turret use turretLocal.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Vehicle Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleAmmo">Wiki page</a></p>

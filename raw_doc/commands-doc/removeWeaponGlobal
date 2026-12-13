@@ -1,0 +1,6 @@
+<b>removeWeaponGlobal</b><br/>
+<code>unit: Object removeWeaponGlobal weapon: String -&gt; Nothing</code><br/>
+<code>object: Object removeWeaponGlobal [weapon: String, [autoselect: String]] -&gt; Nothing</code><br/>
+Remove a weapon from a unit. An attempt to remove a weapon, which is not in unit's possession, is simply ignored.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Unit Inventory, Vehicle Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeWeaponGlobal">Wiki page</a></p>

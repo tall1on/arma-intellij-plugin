@@ -1,0 +1,12 @@
+<b>setTerrainHeight</b><br/>
+<code>setTerrainHeight [positionAndAltitudeArray: Array&lt;Position3dASL&gt;, [adjustObjects: Boolean]] -&gt; Nothing</code><br/>
+Set the current terrain's altitude on provided location(s).<br/>
+<ul>
+<li>Heightmap changes:</li>
+</ul>
+<b> are internally converted (rounded) to heightmap coordinates<br/>
+</b> are stored in the JIP queue<br/>
+<b> are </b>not<b> removed from the JIP queue if the values are set back to terrain's default value<br/>
+</b> are updated in the JIP queue for updated positions <b>if</b> the same group of positions are edited (order does not matter, but amount...<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Positions | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTerrainHeight">Wiki page</a></p>

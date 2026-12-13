@@ -1,0 +1,6 @@
+<b>BIS_fnc_execRemote</b><br/>
+<code>BIS_fnc_execRemote [[params: Anything], [functionName: String], targets: Boolean | Number | Object | Group | Side | String | Array&lt;Anything&gt;, [isPersistent: Boolean], [isCall: Boolean]] -&gt; [Anything, Anything, Anything, Anything, Anything, Anything]</code><br/>
+This function is now an alias to BIS_fnc_MP: its file only includes the code of BIS_fnc_MP, so it takes the same parameters and sends the given function or scripting command for remote execution through remoteExec or remoteExecCall.<br/>
+Use remoteExec and remoteExecCall instead!<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_execRemote">Wiki page</a></p>

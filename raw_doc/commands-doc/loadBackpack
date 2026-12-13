@@ -1,0 +1,5 @@
+<b>loadBackpack</b><br/>
+<code>loadBackpack unit: Object -&gt; Number</code><br/>
+Returns current percentage of mass from items stored in a backpack relative to the maximum capacity of the backpack.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadBackpack">Wiki page</a></p>

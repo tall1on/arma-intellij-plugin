@@ -1,0 +1,5 @@
+<b>setWaypointTimeout</b><br/>
+<code>waypoint: Waypoint setWaypointTimeout [min: Number, mid: Number, max: Number] -&gt; Nothing</code><br/>
+Defines the time between condition satisfaction and waypoint finish (randomly from min to max, with an average value mid).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointTimeout">Wiki page</a></p>

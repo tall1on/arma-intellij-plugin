@@ -1,0 +1,10 @@
+<b>BIS_fnc_dataTerminalColor</b><br/>
+<code>BIS_fnc_dataTerminalColor [dataTerminal: Object, step1color: &quot;blue&quot; | &quot;orange&quot; | &quot;green&quot; | &quot;red&quot; | &quot;purple&quot;, step2color: String, step3color: String] -&gt; Boolean</code><br/>
+Set Data Terminal colors for its different steps. Steps are:<br/>
+<ul>
+<li>closed terminal</li>
+<li>opening terminal</li>
+<li>emitting terminal.</li>
+</ul>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dataTerminalColor">Wiki page</a></p>

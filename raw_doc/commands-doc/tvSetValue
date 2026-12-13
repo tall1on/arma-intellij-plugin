@@ -1,0 +1,6 @@
+<b>tvSetValue</b><br/>
+<code>tvSetValue [idc: Number, path: Array&lt;Number&gt;, val: Number] -&gt; Nothing</code><br/>
+<code>ctrl: Control tvSetValue [path: Array&lt;Number&gt;, val: Number] -&gt; Nothing</code><br/>
+Sets scalar data to item on given path. IDC means id of parent Tree View. If the given value is not integer, it will be converted to integer<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetValue">Wiki page</a></p>

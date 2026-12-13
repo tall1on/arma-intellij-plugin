@@ -1,0 +1,5 @@
+<b>ctrlCreate</b><br/>
+<code>display: Display ctrlCreate [class: String | Config, idc: Number, [controlsGroup: Control]] -&gt; Control</code><br/>
+Creates a new control in the given display.<br/>
+<p><i>Since: Arma 3 1.26 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlCreate">Wiki page</a></p>

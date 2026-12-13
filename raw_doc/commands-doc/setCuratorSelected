@@ -1,0 +1,5 @@
+<b>setCuratorSelected</b><br/>
+<code>setCuratorSelected items: Array&lt;Object | Group | Waypoint | String&gt; -&gt; Nothing</code><br/>
+Clear and set the curator selected items. Leave the items array empty to clear curator selection.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCuratorSelected">Wiki page</a></p>

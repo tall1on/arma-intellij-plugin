@@ -1,0 +1,5 @@
+<b>missileTargetPos</b><br/>
+<code>missileTargetPos munition: Object -&gt; Position3dASL</code><br/>
+Returns a guided missile's target position.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missileTargetPos">Wiki page</a></p>

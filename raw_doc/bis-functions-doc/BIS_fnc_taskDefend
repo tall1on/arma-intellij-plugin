@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskDefend</b><br/>
+<code>BIS_fnc_taskDefend [group: Group, position: Position] -&gt; Boolean</code><br/>
+Group will man nearby static defenses within a 100 metre radius of the defense position and guard the position. Some units will man weapons, others will patrol and the remainder will sit on the ground.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskDefend">Wiki page</a></p>

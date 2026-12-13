@@ -1,0 +1,5 @@
+<b>setVelocity</b><br/>
+<code>object: Object setVelocity vector: Vector3d -&gt; Nothing</code><br/>
+Sets velocity vector of an object in m/s.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVelocity">Wiki page</a></p>

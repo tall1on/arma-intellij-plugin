@@ -1,0 +1,5 @@
+<b>getDammage</b><br/>
+<code>getDammage object: Object -&gt; Number</code><br/>
+Returns the object damage.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDammage">Wiki page</a></p>

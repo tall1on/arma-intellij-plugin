@@ -1,0 +1,5 @@
+<b>wingsForcesRTD</b><br/>
+<code>wingsForcesRTD RTD_helicopter: Object -&gt; Array&lt;Anything&gt;</code><br/>
+afm Returns force produced by wings.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/wingsForcesRTD">Wiki page</a></p>

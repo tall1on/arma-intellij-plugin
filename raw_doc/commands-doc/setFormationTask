@@ -1,0 +1,5 @@
+<b>setFormationTask</b><br/>
+<code>unit: Object setFormationTask task: String -&gt; Nothing</code><br/>
+Set the current task of the formation member. This command is not available in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFormationTask">Wiki page</a></p>

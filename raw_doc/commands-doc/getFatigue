@@ -1,0 +1,5 @@
+<b>getFatigue</b><br/>
+<code>getFatigue unit: Object -&gt; Number</code><br/>
+Returns fatigue of given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Stamina System | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getFatigue">Wiki page</a></p>

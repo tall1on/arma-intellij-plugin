@@ -1,0 +1,11 @@
+<b>getAllEnv3DSoundControllers</b><br/>
+<code>getAllEnv3DSoundControllers object: Object -&gt; Array&lt;[String, Number]&gt;</code><br/>
+Returns an array containing the names and values of environmental 3D sound controllers, variables that can be used in simple expressions when configuring sounds.<br/>
+<ul>
+<li>Controller names are case sensitive</li>
+<li>Wind param difference:</li>
+</ul>
+<b> wind is for </b>3D<b> controller<br/>
+</b> wind<b>y</b> is for <b>2D</b> controller (getAllEnvSoundControllers)<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAllEnv3DSoundControllers">Wiki page</a></p>

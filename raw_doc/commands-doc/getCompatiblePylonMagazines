@@ -1,0 +1,5 @@
+<b>getCompatiblePylonMagazines</b><br/>
+<code>vehicle: Object | String getCompatiblePylonMagazines pylon: Number | String -&gt; Array&lt;String&gt; | Array&lt;Array&lt;String&gt;&gt;</code><br/>
+Get array of compatible pylon magazines<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCompatiblePylonMagazines">Wiki page</a></p>

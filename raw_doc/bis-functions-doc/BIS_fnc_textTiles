@@ -1,0 +1,6 @@
+<b>BIS_fnc_textTiles</b><br/>
+<code>BIS_fnc_textTiles [content: String | StructuredText, position: Boolean | [Number, Number, Number, Number], [tileSize: Number | [Number, Number]], [duration: Number], [fadeInOutTime: Number | [Number, Number]], [tileTransparency: Number]] -&gt; Boolean</code><br/>
+right|400px<br/>
+Shows an animated text with background tiles.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_textTiles">Wiki page</a></p>

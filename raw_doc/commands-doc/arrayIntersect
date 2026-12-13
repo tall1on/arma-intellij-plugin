@@ -1,0 +1,8 @@
+<b>arrayIntersect</b><br/>
+<code>array1: Array&lt;Anything&gt; arrayIntersect array2: Array&lt;Anything&gt; -&gt; Array&lt;Anything&gt;</code><br/>
+Intersects two arrays returning an array of unique common elements, avoiding nil values.<br/>
+Using the same array as both parameters will return unique elements of that array.<br/>
+Intersects only the first dimension of said arrays.<br/>
+From Arma 3 v 2.14 the order of the intersected elements would follow 'array1' order<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/arrayIntersect">Wiki page</a></p>

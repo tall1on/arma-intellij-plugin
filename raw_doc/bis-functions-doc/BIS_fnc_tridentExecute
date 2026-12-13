@@ -1,0 +1,5 @@
+<b>BIS_fnc_tridentExecute</b><br/>
+<code>BIS_fnc_tridentExecute [side_1: Side, side_2: Side, codeFriendly: Code, codeEnemy: Code] -&gt; Boolean</code><br/>
+Execute a code based on Trident relationship.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_tridentExecute">Wiki page</a></p>

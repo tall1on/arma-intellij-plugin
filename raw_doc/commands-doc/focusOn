@@ -1,0 +1,5 @@
+<b>focusOn</b><br/>
+<code>focusOn -&gt; Object</code><br/>
+Returns the person the camera is focused on. If you need the vehicle, see cameraOn.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Camera Control, Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/focusOn">Wiki page</a></p>

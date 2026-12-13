@@ -1,0 +1,6 @@
+<b>worldToModel</b><br/>
+<code>model: Object worldToModel position: Position3dAGL | Position2d -&gt; Position3dRelative</code><br/>
+Converts position from world space to object model space.<br/>
+For scaled objects, the relative position will be divided by the object scale.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/worldToModel">Wiki page</a></p>

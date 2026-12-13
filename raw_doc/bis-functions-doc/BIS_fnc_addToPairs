@@ -1,0 +1,5 @@
+<b>BIS_fnc_addToPairs</b><br/>
+<code>BIS_fnc_addToPairs [array: Array&lt;Anything&gt;, key: String, [value: Number], [copyArray: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Adds given value to pair array, stored under unique key.<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addToPairs">Wiki page</a></p>

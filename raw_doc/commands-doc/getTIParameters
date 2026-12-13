@@ -1,0 +1,31 @@
+<b>getTIParameters</b><br/>
+<code>getTIParameters -&gt; HashMapUnknown</code><br/>
+Returns all Thermal Imaging parameters.<br/>
+{ class=&quot;wikitable align-center-col-2&quot;<br/>
+! Parameter<br/>
+! Default Value<br/>
+! Description<br/>
+OutputRangeStart<br/>
+0.1<br/>
+Thermal output minimal value<br/>
+OutputRangeWidth<br/>
+0.8<br/>
+Thermal output width<br/>
+FilmGrain<br/>
+1<br/>
+Film grain<br/>
+Blur<br/>
+1<br/>
+Blur<br/>
+UpdateHistogram<br/>
+1<br/>
+Histogram<br/>
+(arma3 2.20) MaxResolution<br/>
+-1<br/>
+Maximum vertical resolution<br/>
+}<br/>
+<ul>
+<li>The output formula is as follows: OutputRangeStart...</li>
+</ul>
+<p><i>Since: Arma 3 2.10 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTIParameters">Wiki page</a></p>

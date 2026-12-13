@@ -1,0 +1,5 @@
+<b>getPersonUsedDLCs</b><br/>
+<code>getPersonUsedDLCs unit: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns a list of all DLCs objects the unit is currently using. For example if a unit is inside a vehicle from DLC, it will return the code of that DLC.<br/>
+<p><i>Since: Arma 3 1.36 | Groups: Broken Commands, DLC | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPersonUsedDLCs">Wiki page</a></p>

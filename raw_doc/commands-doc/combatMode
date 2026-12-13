@@ -1,0 +1,5 @@
+<b>combatMode</b><br/>
+<code>combatMode group: Group | Object -&gt; &quot;BLUE&quot; | &quot;GREEN&quot; | &quot;WHITE&quot; | &quot;YELLOW&quot; | &quot;RED&quot; | &quot;ERROR&quot;</code><br/>
+Returns the combat mode of the given AI group. See setCombatMode for more information about combat modes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, AI Behaviour | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/combatMode">Wiki page</a></p>

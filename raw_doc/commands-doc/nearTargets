@@ -1,0 +1,5 @@
+<b>nearTargets</b><br/>
+<code>unit: Object nearTargets range: Number -&gt; Array&lt;[Anything, Anything, Anything, Anything, Anything, Anything]&gt;</code><br/>
+Returns a list of targets within the defined range. &quot;Targets&quot; are not restricted to enemy units.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearTargets">Wiki page</a></p>

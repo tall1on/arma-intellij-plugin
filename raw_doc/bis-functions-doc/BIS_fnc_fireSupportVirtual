@@ -1,0 +1,5 @@
+<b>BIS_fnc_fireSupportVirtual</b><br/>
+<code>BIS_fnc_fireSupportVirtual [target: Position | Object | String, [ammo: String], [radius: Number], [rounds: Number], [delay: [Number, Number] | Number], [conditionEnd: Code], [safezone: Number], [alt: Number], [speed: Number], [sounds: Array&lt;String&gt;]] -&gt; Boolean</code><br/>
+Fires virtual mortar/artillery fire support.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fireSupportVirtual">Wiki page</a></p>

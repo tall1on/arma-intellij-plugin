@@ -1,0 +1,5 @@
+<b>BIS_fnc_setVehicleMass</b><br/>
+<code>BIS_fnc_setVehicleMass [vehicle: Object, animationInformation: Boolean | Array&lt;Anything&gt;, [massDifference: Number]] -&gt; Boolean</code><br/>
+Set mass relative to the default vehicle mass (default mass being vehicle mass on first execution of this function).<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setVehicleMass">Wiki page</a></p>

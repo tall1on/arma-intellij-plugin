@@ -1,0 +1,6 @@
+<b>disableSerialization</b><br/>
+<code>disableSerialization -&gt; Nothing</code><br/>
+Disable saving of script containing this command. After this, the script can work with data types which do not support serialization (UI types).<br/>
+See Namespace serialization for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableSerialization">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>resize</b><br/>
+<code>array: Array&lt;Anything&gt; resize count: Number -&gt; Nothing</code><br/>
+<code>array: Array&lt;Anything&gt; resize [count: Number, fill: Anything] -&gt; Nothing</code><br/>
+Changes the size of the given array. The command does not return new array, it resizes the source array to the desired number of elements.<br/>
+If the new size is bigger than the current size, the new places are filled with nil. The [alternative syntax](#Syntax 2) allows to fill resized positions with a given value. Array and HashMap values are copied.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/resize">Wiki page</a></p>

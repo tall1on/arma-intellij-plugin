@@ -1,0 +1,5 @@
+<b>getDebriefingText</b><br/>
+<code>getDebriefingText end: String -&gt; Array&lt;String&gt;</code><br/>
+A getter for setDebriefingText.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDebriefingText">Wiki page</a></p>

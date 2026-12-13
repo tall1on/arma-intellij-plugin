@@ -1,0 +1,5 @@
+<b>getMissionOptions</b><br/>
+<code>getMissionOptions -&gt; HashMapUnknown</code><br/>
+Returns various mission options<br/>
+<p><i>Since: Arma 3 2.18 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionOptions">Wiki page</a></p>

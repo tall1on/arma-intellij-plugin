@@ -1,0 +1,5 @@
+<b>setLightIR</b><br/>
+<code>light: Object setLightIR value: Boolean -&gt; Nothing</code><br/>
+Sets lightpoint in infrared range.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightIR">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>values</b><br/>
+<code>values hashmap: HashMapUnknown -&gt; Array&lt;Anything&gt;</code><br/>
+Returns all values stored in the given HashMap. The order of the returned Array corresponds to the order of the Array returned by the keys command.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/values">Wiki page</a></p>

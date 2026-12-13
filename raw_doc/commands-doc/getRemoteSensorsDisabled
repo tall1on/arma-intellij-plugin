@@ -1,0 +1,5 @@
+<b>getRemoteSensorsDisabled</b><br/>
+<code>getRemoteSensorsDisabled -&gt; Boolean</code><br/>
+Get status of disabled raycasts for remote entities. See disableRemoteSensors for detailed description.<br/>
+<p><i>Since: Arma 3 1.52 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRemoteSensorsDisabled">Wiki page</a></p>

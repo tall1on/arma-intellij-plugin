@@ -1,0 +1,5 @@
+<b>BIS_fnc_setServerVariable</b><br/>
+<code>BIS_fnc_setServerVariable [[namespace: Namespace | Object | Group], varName: String, value: Anything] -&gt; Boolean</code><br/>
+Set variable stored only on server. Clients can the download it using BIS_fnc_getServerVariable. Used when you want to share variables only to specific clients to prevent large traffic.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setServerVariable">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>clearKillConfirmations</b><br/>
+<code>clearKillConfirmations -&gt; Nothing</code><br/>
+Clears the list of kill confirmations.<br/>
+<p><i>Groups: Argo | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearKillConfirmations">Wiki page</a></p>

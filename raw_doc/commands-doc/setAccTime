@@ -1,0 +1,5 @@
+<b>setAccTime</b><br/>
+<code>setAccTime accFactor: Number -&gt; Nothing</code><br/>
+Set simulation acceleration coefficient. May also be used to slow time in cutscenes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAccTime">Wiki page</a></p>

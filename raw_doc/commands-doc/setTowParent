@@ -1,0 +1,21 @@
+<b>setTowParent</b><br/>
+<code>towedVehicle: Object setTowParent towingVehicle: Object -&gt; Nothing</code><br/>
+{ class=&quot;wikitable float-right align-center-col-2 align-center-col-3&quot;<br/>
+! Simulation<br/>
+! Towable<br/>
+! Can Tow<br/>
+CarX<br/>
+checked<br/>
+checked<br/>
+TankX<br/>
+unchecked<br/>
+checked<br/>
+AirplaneX<br/>
+unchecked<br/>
+unchecked<br/>
+BoatX<br/>
+unchecked<br/>
+unchecked<br/>
+}<br/>
+<p><i>Since: Arma 3 2.06 | Groups: PhysX, Ropes and Sling Loading | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTowParent">Wiki page</a></p>

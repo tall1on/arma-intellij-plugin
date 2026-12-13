@@ -1,0 +1,6 @@
+<b>BIS_fnc_sortNum</b><br/>
+<code>BIS_fnc_sortNum array: Array&lt;Number&gt; -&gt; Array&lt;Anything&gt;</code><br/>
+Sorts an array of numbers from lowest (left) to highest (right). The passed array is modified by reference.<br/>
+This function uses the quick sort algorithm.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sortNum">Wiki page</a></p>

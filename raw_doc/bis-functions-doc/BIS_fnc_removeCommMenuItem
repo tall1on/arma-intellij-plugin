@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeCommMenuItem</b><br/>
+<code>BIS_fnc_removeCommMenuItem [owner: Object, itemID: Number] -&gt; Boolean</code><br/>
+Remove an item from the communication menu.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeCommMenuItem">Wiki page</a></p>

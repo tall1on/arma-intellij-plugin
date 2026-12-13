@@ -1,0 +1,6 @@
+<b>setVelocityTransformation</b><br/>
+<code>object: Object setVelocityTransformation [fromPosASL: Position3dASL, toPosASL: Position3dASL, fromVelocity: Vector3d, toVelocity: Vector3d, fromVectorDir: Vector3d, toVectorDir: Vector3d, fromVectorUp: Vector3d, toVectorUp: Vector3d, interval: Number, [customCenter: Position3dRelative]] -&gt; Nothing</code><br/>
+thumb|right<br/>
+Interpolates and applies PositionASL, velocity, vectorDir and vectorUp to the given object based on the interval value.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVelocityTransformation">Wiki page</a></p>

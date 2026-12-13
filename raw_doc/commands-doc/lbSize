@@ -1,0 +1,6 @@
+<b>lbSize</b><br/>
+<code>lbSize idc: Number -&gt; Number</code><br/>
+<code>lbSize control: Control -&gt; Number</code><br/>
+Returns the number of items in a CT_LISTBOX or CT_COMBO control. For CT_TOOLBOX size see lnbSize.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSize">Wiki page</a></p>

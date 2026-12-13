@@ -1,0 +1,5 @@
+<b>allowSprint</b><br/>
+<code>unit: Object allowSprint state: Boolean -&gt; Nothing</code><br/>
+Force player to run/jog if set to false.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowSprint">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>drawEllipse</b><br/>
+<code>map: Control drawEllipse [centre: Object | Position2d | Position3d, a: Number, b: Number, angle: Number, color: ArrayColorRgba, fill: String, [alignWithMap: Boolean]] -&gt; Nothing</code><br/>
+250px|right Draws an ellipse on the map. Just like with marker or trigger area, negative *a* and *b* will result in hexagon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawEllipse">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>switch</b><br/>
+<code>switch value: Anything -&gt; SwitchType</code><br/>
+Checks if the given parameter matches any case. If so, the code block of that case will be executed. After that the switch ends so no further cases will be checked.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switch">Wiki page</a></p>

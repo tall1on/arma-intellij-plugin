@@ -1,0 +1,5 @@
+<b>customRadio</b><br/>
+<code>unit: Object customRadio [customChannelID: Number, message: String] -&gt; Nothing</code><br/>
+Sends the message to the custom radio channel. The message is defined in the description.ext file or radio protocol.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Sounds, Custom Radio and Chat | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/customRadio">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>cameraOn</b><br/>
+<code>cameraOn -&gt; Object</code><br/>
+Returns the vehicle to which the camera is attached. If you need the person, see focusOn.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control, Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cameraOn">Wiki page</a></p>

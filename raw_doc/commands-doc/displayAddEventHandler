@@ -1,0 +1,8 @@
+<b>displayAddEventHandler</b><br/>
+<code>display: Display displayAddEventHandler [eventName: String, code: String | Code] -&gt; Number</code><br/>
+Adds an event handler to the given display. See User Interface Event Handlers for the full list of event names.<br/>
+If applicable, see DIK_KeyCodes for a list of key code constants, which are relevant to key related user interface events like: KeyDown &amp; KeyUp.<br/>
+Display EHs are processed from last to first added; an input override should be set up in the first added EH.<br/>
+The event handler ID can be accessed inside the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayAddEventHandler">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>preloadSound</b><br/>
+<code>preloadSound soundName: String -&gt; Boolean</code><br/>
+Makes sure that a sound can start playing without any delay once it is needed.<br/>
+Command works in Arma 3 but might not be implemented in earlier  installments.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preloadSound">Wiki page</a></p>

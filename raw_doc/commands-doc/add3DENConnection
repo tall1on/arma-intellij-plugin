@@ -1,0 +1,5 @@
+<b>add3DENConnection</b><br/>
+<code>add3DENConnection [type: String, from: Array&lt;EdenEntity&gt;, to: EdenEntity] -&gt; Nothing</code><br/>
+Connect entities together. Be aware to select the correct type of Eden Entities for the connection type.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/add3DENConnection">Wiki page</a></p>

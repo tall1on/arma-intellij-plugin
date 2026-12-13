@@ -1,0 +1,5 @@
+<b>fireAtTarget</b><br/>
+<code>sourceVehicle: Object fireAtTarget [targetVehicle: Object, [weaponMuzzleName: String]] -&gt; Boolean</code><br/>
+Remotely forces a unit to fire the given weapon. See also BIS_fnc_fire.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fireAtTarget">Wiki page</a></p>

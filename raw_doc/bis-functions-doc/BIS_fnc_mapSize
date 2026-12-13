@@ -1,0 +1,5 @@
+<b>BIS_fnc_mapSize</b><br/>
+<code>BIS_fnc_mapSize [terrainName: String] -&gt; Number</code><br/>
+Returns map size from config. Do not confuse with worldSize. The engine command calculates the map size and doesn't read it from config.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_mapSize">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>forEachReversed</b><br/>
+<code>code: Code forEachReversed array: Array&lt;Anything&gt; -&gt; Anything</code><br/>
+Executes the given command(s) on every item of an Array in reversed order, compared to forEach.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Program Flow, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forEachReversed">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getAnimationsQueue</b><br/>
+<code>getAnimationsQueue entity: Object -&gt; [Anything, Anything]</code><br/>
+Returns the primary and secondary animations queue of the entity. The primary queue contains the full motion path from current animation (animationState) to a target animation, while the secondary queue contains animations that are queued to be played after the target animation in primaryQueue is reached, e.g. due to using playMove or playAction.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAnimationsQueue">Wiki page</a></p>

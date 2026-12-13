@@ -1,0 +1,5 @@
+<b>vectorDistance</b><br/>
+<code>point1: Position3d | Position2d vectorDistance point2: Position3d | Position2d -&gt; Number</code><br/>
+Returns <a href="https://en.wikipedia.org/wiki/Euclidean_distance">Euclidean distance</a> between two points.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDistance">Wiki page</a></p>

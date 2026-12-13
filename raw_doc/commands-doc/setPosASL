@@ -1,0 +1,5 @@
+<b>setPosASL</b><br/>
+<code>object: Object setPosASL pos: Position3dASL -&gt; Nothing</code><br/>
+Sets the object position above sea level. Given position must be in PositionASL format.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPosASL">Wiki page</a></p>

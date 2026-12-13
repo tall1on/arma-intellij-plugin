@@ -1,0 +1,5 @@
+<b>getDLCAssetsUsageByName</b><br/>
+<code>getDLCAssetsUsageByName assetName: String -&gt; [Number, Number]</code><br/>
+Returns an array with the session and global time the asset has been used.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDLCAssetsUsageByName">Wiki page</a></p>

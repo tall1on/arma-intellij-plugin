@@ -1,0 +1,5 @@
+<b>BIS_fnc_radialRed</b><br/>
+<code>BIS_fnc_radialRed [victim: Object, bodyPart: String, damage: Number, [shooter: Object]] -&gt; Nothing</code><br/>
+Red radial postprocess (hit damage, fire damage). Parameters are the same as the first four of HandleDamage EH.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_radialRed">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='isMissionProfileNamespaceLoaded' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='BOOLEAN' order='0'></value></return>
+    </syntax>
+</command>

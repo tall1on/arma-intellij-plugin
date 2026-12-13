@@ -1,0 +1,6 @@
+<b>BIS_fnc_registerCuratorObject</b><br/>
+<code>BIS_fnc_registerCuratorObject [class: String, status: Boolean, cost: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+Get individual cost of an object.<br/>
+This function is obsolete.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_registerCuratorObject">Wiki page</a></p>

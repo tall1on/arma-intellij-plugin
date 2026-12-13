@@ -1,0 +1,5 @@
+<b>continue</b><br/>
+<code>continue -&gt; Nothing</code><br/>
+Skips current loop iteration and continues with the next one.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/continue">Wiki page</a></p>

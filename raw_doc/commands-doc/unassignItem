@@ -1,0 +1,5 @@
+<b>unassignItem</b><br/>
+<code>unit: Object unassignItem item: String -&gt; Nothing</code><br/>
+Unassigns existing item and tries to put it into inventory. If there is no space in inventory the item simply disappears. See also unlinkItem.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unassignItem">Wiki page</a></p>

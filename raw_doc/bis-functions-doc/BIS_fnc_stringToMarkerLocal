@@ -1,0 +1,5 @@
+<b>BIS_fnc_stringToMarkerLocal</b><br/>
+<code>BIS_fnc_stringToMarkerLocal data: String -&gt; String</code><br/>
+Converts serialized data from BIS_fnc_markerToString into a local map marker.<br/>
+<p><i>Since: Arma 3 1.92 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_stringToMarkerLocal">Wiki page</a></p>

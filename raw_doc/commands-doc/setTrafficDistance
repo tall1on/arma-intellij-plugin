@@ -1,0 +1,5 @@
+<b>setTrafficDistance</b><br/>
+<code>setTrafficDistance distance: Number -&gt; Nothing</code><br/>
+Set maximum ambient traffic draw distance (in 2D). This command does nothing in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTrafficDistance">Wiki page</a></p>

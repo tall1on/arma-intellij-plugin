@@ -1,0 +1,5 @@
+<b>ctrlStyle</b><br/>
+<code>ctrlStyle control: Control -&gt; Number</code><br/>
+Returns the provided control's style. See Arma: GUI Configuration#Control Styles.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlStyle">Wiki page</a></p>

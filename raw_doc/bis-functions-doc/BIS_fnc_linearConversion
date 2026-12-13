@@ -1,0 +1,6 @@
+<b>BIS_fnc_linearConversion</b><br/>
+<code>BIS_fnc_linearConversion [[minFrom: Number, maxFrom: Number], value: Number, [minTo: Number, maxTo: Number]] -&gt; Number</code><br/>
+Linear conversion of a value from one set to another<br/>
+This function became obsolete with the introduction of linearConversion.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_linearConversion">Wiki page</a></p>

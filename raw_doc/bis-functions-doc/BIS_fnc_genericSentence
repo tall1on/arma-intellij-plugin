@@ -1,0 +1,5 @@
+<b>BIS_fnc_genericSentence</b><br/>
+<code>BIS_fnc_genericSentence [class: String, [speaker: Object | Code], [delay: Number], [canRepeat: Boolean]] -&gt; Boolean</code><br/>
+Play generic sentence with probablity set by bis_genericSentenceMode variable (0.5 = 50%, 1 = 100%)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_genericSentence">Wiki page</a></p>

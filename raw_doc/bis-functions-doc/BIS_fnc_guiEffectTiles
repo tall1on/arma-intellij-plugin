@@ -1,0 +1,5 @@
+<b>BIS_fnc_guiEffectTiles</b><br/>
+<code>BIS_fnc_guiEffectTiles [display: Display] -&gt; Boolean</code><br/>
+Used in dialogs to animate background UAV tiles. See notes for a full working example.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_guiEffectTiles">Wiki page</a></p>

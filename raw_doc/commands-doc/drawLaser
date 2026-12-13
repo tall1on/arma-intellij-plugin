@@ -1,0 +1,5 @@
+<b>drawLaser</b><br/>
+<code>drawLaser [position: Position3dASL, direction: Array&lt;Vector3d&gt;, beamColor: ArrayColorRgb, dotColor: ArrayColorRgb | ArrayEmpty, dotSize: Number, beamThickness: Number, [beamMaxLength: Number], [isIR: Boolean]] -&gt; Nothing</code><br/>
+Draws a laserbeam and a lightpoint at the impact location of the laser.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Interaction, Lights | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawLaser">Wiki page</a></p>

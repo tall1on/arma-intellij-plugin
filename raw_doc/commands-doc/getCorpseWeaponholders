@@ -1,0 +1,5 @@
+<b>getCorpseWeaponholders</b><br/>
+<code>getCorpseWeaponholders corpse: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns primary and secondary weapon holders of a dead unit. If a unit had weapons at the moment of death, primary weapon is dropped into primary weaponholder and secondary weapon is dropped into secondary.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Unit Inventory, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCorpseWeaponholders">Wiki page</a></p>

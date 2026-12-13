@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagKeyTest</b><br/>
+<code>BIS_fnc_diagKeyTest mode: Number -&gt; String</code><br/>
+Returns all user actions according to mode.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagKeyTest">Wiki page</a></p>

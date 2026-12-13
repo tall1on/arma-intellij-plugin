@@ -1,0 +1,5 @@
+<b>BIS_fnc_randomNum</b><br/>
+<code>BIS_fnc_randomNum [min: Number, max: Number] -&gt; Number</code><br/>
+Returns a random (float) number between the two passed numbers. The order of parameters doesn't matter: it can be [min, max] or [max, min].<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_randomNum">Wiki page</a></p>

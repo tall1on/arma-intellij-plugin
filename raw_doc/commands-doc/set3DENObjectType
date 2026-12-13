@@ -1,0 +1,5 @@
+<b>set3DENObjectType</b><br/>
+<code>objects: Array&lt;Object&gt; set3DENObjectType classname: String -&gt; Nothing</code><br/>
+Sets the classname of one or more given Eden Editor objects. For Logic objects use set3DENLogicType.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENObjectType">Wiki page</a></p>

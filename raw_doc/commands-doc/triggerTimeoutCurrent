@@ -1,0 +1,5 @@
+<b>triggerTimeoutCurrent</b><br/>
+<code>triggerTimeoutCurrent trigger: Object -&gt; Number</code><br/>
+Returns current timeout of the given trigger or -1 if countdown is not in progress.<br/>
+<p><i>Since: Arma 3 1.08 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerTimeoutCurrent">Wiki page</a></p>

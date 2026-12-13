@@ -1,0 +1,5 @@
+<b>setCuratorCoef</b><br/>
+<code>curatorObj: Object setCuratorCoef [action: &quot;Place&quot; | &quot;Edit&quot; | &quot;Delete&quot; | &quot;Destroy&quot; | &quot;Group&quot; | &quot;Synchronize&quot;, coef: Number | Boolean] -&gt; Nothing</code><br/>
+Sets coef for some action (coef have to be bigger than -1 000 000, anything lower is considered as disabled action).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCuratorCoef">Wiki page</a></p>

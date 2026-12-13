@@ -1,0 +1,6 @@
+<b>lbSetPictureColorDisabled</b><br/>
+<code>lbSetPictureColorDisabled [idc: Number, index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>control: Control lbSetPictureColorDisabled [index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the disabled color of item's picture (left) with the given index of the listbox with id idc of the topmost user dialog to the given color. Color is in format Color (RGBA). Color which consists from only zeros means disable this override.<br/>
+<p><i>Since: Arma 3 1.20 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetPictureColorDisabled">Wiki page</a></p>

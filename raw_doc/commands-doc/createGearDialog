@@ -1,0 +1,6 @@
+<b>createGearDialog</b><br/>
+<code>createGearDialog [unit: Object, [resource: String]] -&gt; Nothing</code><br/>
+Opens gear dialog for given unit.<br/>
+action command can also be used:player action [&quot;Gear&quot;, player];<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createGearDialog">Wiki page</a></p>

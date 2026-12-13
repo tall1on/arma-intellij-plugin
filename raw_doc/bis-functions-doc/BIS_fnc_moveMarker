@@ -1,0 +1,5 @@
+<b>BIS_fnc_moveMarker</b><br/>
+<code>BIS_fnc_moveMarker [marker: String, newPosition: Position, [duration: Number], [interpolationType: Number]] -&gt; Nothing</code><br/>
+Moves marker to a new position<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moveMarker">Wiki page</a></p>

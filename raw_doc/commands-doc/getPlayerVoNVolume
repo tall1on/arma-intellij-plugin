@@ -1,0 +1,5 @@
+<b>getPlayerVoNVolume</b><br/>
+<code>getPlayerVoNVolume unit: Object -&gt; Number</code><br/>
+Gets provided player's Voice over Network (VoN) volume.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Radio and Chat | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerVoNVolume">Wiki page</a></p>

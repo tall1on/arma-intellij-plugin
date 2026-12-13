@@ -1,0 +1,6 @@
+<b>vectorSideVisual</b><br/>
+<code>vectorSideVisual object: Object -&gt; Vector3d</code><br/>
+thumb|right|An object with its [[vectorDirVisual, vectorUpVisual and vectorSideVisual (vectors not to scale)]]<br/>
+Returns an object's side vector in world space and render time scope.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Math - Vectors, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorSideVisual">Wiki page</a></p>

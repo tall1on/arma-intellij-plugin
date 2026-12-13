@@ -1,0 +1,10 @@
+<b>BIS_fnc_showRespawnMenuDisableItem</b><br/>
+<code>BIS_fnc_showRespawnMenuDisableItem [mode: String, uiControl: Control, listboxItem: Number | String, message: String, respawnReference: String] -&gt; Nothing</code><br/>
+Disables respawn loadout, role or position for Arma 3: Respawn.<br/>
+<ul>
+<li>Only role or only loadout can be limited at one moment, if there is limit for both, then only role uses limit.</li>
+<li>If the limit definition for role is called multiple times with different numbers, then the highest number is used.</li>
+<li>If disabling a position then respawnReference must be supplied</li>
+</ul>
+<p><i>Since: Arma 3 1.60 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showRespawnMenuDisableItem">Wiki page</a></p>

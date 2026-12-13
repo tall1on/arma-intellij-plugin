@@ -1,0 +1,5 @@
+<b>getPilotCameraRotation</b><br/>
+<code>getPilotCameraRotation object: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns rotation (relative to the centered camera position) of the object airplane or helicopter pilotCamera .<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPilotCameraRotation">Wiki page</a></p>

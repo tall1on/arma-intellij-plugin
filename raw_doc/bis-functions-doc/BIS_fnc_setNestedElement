@@ -1,0 +1,5 @@
+<b>BIS_fnc_setNestedElement</b><br/>
+<code>BIS_fnc_setNestedElement [array: Array&lt;Anything&gt;, path: Array&lt;Number&gt;, value: Anything] -&gt; Boolean</code><br/>
+Function to set an item in a nested array using a path. Modifies the array by reference.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setNestedElement">Wiki page</a></p>

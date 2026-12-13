@@ -1,0 +1,5 @@
+<b>ctrlSetFontH1</b><br/>
+<code>controlName: Control ctrlSetFontH1 fontName: String -&gt; Nothing</code><br/>
+Sets H1 font of given HTML control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontH1">Wiki page</a></p>

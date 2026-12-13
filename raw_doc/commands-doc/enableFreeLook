@@ -1,0 +1,5 @@
+<b>enableFreeLook</b><br/>
+<code>enableFreeLook enable: Boolean -&gt; Boolean</code><br/>
+Enables or disables the freelook toggle (2x Alt)<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableFreeLook">Wiki page</a></p>

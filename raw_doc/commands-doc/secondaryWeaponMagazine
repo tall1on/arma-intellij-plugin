@@ -1,0 +1,5 @@
+<b>secondaryWeaponMagazine</b><br/>
+<code>secondaryWeaponMagazine unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Collects all loaded magazines from all secondaryWeapon muzzles and returns them in Array, otherwise it returns []. This command is used for infantry weapons only.<br/>
+<p><i>Since: Arma 3 0.70 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/secondaryWeaponMagazine">Wiki page</a></p>

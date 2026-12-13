@@ -1,0 +1,5 @@
+<b>simulationEnabled</b><br/>
+<code>simulationEnabled entity: Object -&gt; Boolean</code><br/>
+Check if the entity has enabled simulation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/simulationEnabled">Wiki page</a></p>

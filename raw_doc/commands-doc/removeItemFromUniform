@@ -1,0 +1,5 @@
+<b>removeItemFromUniform</b><br/>
+<code>unit: Object removeItemFromUniform item: String -&gt; Nothing</code><br/>
+Removes item from soldier's uniform. Can be used with magazines and weapons too.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Containers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeItemFromUniform">Wiki page</a></p>

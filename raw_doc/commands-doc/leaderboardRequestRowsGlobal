@@ -1,0 +1,5 @@
+<b>leaderboardRequestRowsGlobal</b><br/>
+<code>leaderboardRequestRowsGlobal [leaderboard: String, offset: Number, rows: Number] -&gt; Boolean</code><br/>
+Requests given leaderboard to download values from global table.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardRequestRowsGlobal">Wiki page</a></p>

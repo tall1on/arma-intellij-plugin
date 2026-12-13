@@ -1,0 +1,6 @@
+<b>addMusicEventHandler</b><br/>
+<code>addMusicEventHandler [type: String, function: String | Code] -&gt; Number</code><br/>
+Adds playMusic event handler. Returns id of the handler or -1 when failed. Like addMissionEventHandler, the music event handler is attached to the mission.<br/>
+See Arma 3: Event Handlers#Music Event Handlers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers, Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMusicEventHandler">Wiki page</a></p>

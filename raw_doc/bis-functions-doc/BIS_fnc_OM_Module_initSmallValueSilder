@@ -1,0 +1,5 @@
+<b>BIS_fnc_OM_Module_initSmallValueSilder</b><br/>
+<code>BIS_fnc_OM_Module_initSmallValueSilder [ctrlSlider: Control, ctrlEdit: Control, [unit: String], [defaultValue: Number]] -&gt; Boolean</code><br/>
+Initialize slider with edit box showing its value supporting small decimal numbers.<br/>
+<p><i>Since: Arma 3 1.98 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_OM_Module_initSmallValueSilder">Wiki page</a></p>

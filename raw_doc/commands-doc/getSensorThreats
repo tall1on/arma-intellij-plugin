@@ -1,0 +1,5 @@
+<b>getSensorThreats</b><br/>
+<code>getSensorThreats vehicle: Object -&gt; Array&lt;[[Anything, Anything, Anything]]&gt;</code><br/>
+Returns vehicle sensors' threats.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Sensors | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSensorThreats">Wiki page</a></p>

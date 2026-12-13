@@ -1,0 +1,6 @@
+<b>ammo</b><br/>
+<code>unit: Object ammo muzzle: String -&gt; Number</code><br/>
+Check how many rounds are left in the currently loaded magazine in the given muzzle.<br/>
+In older titles and before<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ammo">Wiki page</a></p>

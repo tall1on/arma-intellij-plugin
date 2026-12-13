@@ -1,0 +1,5 @@
+<b>BIS_fnc_relPosObject</b><br/>
+<code>BIS_fnc_relPosObject [parent: Object, child: Object, relPos: Position, [direction: Number]] -&gt; Nothing</code><br/>
+Place an object relative to another object, like a *setRelPos* command.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_relPosObject">Wiki page</a></p>

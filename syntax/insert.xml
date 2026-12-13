@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='insert' version='2.02' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='ARRAY' name='array' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='index' optional='f' order='0'></param>
+          <param type='ARRAY' name='valuesToInsert' optional='f' order='1'></param>
+          <param type='BOOLEAN' name='onlyIfUnique' optional='t' order='2'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='STRING' order='0'></value></return>
+        <param type='STRING' name='string' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='index' optional='f' order='0'></param>
+          <param type='STRING' name='substring' optional='f' order='1'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='HASHMAP' name='hashMap' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ANYTHING' name='keyN' optional='t' order='0'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='HASHMAP' name='hashMap' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='BOOLEAN' name='splitArray' optional='f' order='0'></param>
+          <param type='ARRAY' name='keysAndValues' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

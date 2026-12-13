@@ -1,0 +1,8 @@
+<b>setRain</b><br/>
+<code>time: Number setRain rain: Number -&gt; Nothing</code><br/>
+<code>setRain rainParams: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+<code>setRain config: Config -&gt; Nothing</code><br/>
+Sets rain density smoothly over the given transition time. A transition time of zero means an immediate change.<br/>
+A rain density of zero is no rain, one is maximum rain. Rain is not possible when overcast is less than 0.7.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setRain">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>import</b><br/>
+<code>import variableName: String | Array&lt;String&gt; -&gt; Nothing</code><br/>
+Imports one or multiple local variables from the parent scope, and defines them as private variables in the current scope. It can bypass privateAll.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/import">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>leader</b><br/>
+<code>leader unitOrGroup: Object | Group | TeamMember -&gt; Object | TeamMember</code><br/>
+Returns the group leader for the given <b>unit</b> or <b>group</b>. For dead units, objNull is returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leader">Wiki page</a></p>

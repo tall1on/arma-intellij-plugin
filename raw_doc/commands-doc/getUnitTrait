@@ -1,0 +1,6 @@
+<b>getUnitTrait</b><br/>
+<code>unit: Object getUnitTrait skillName: String -&gt; Boolean | Number | Nothing</code><br/>
+Gets the current value of a trait of the given unit.<br/>
+For the default values see setUnitTrait.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnitTrait">Wiki page</a></p>

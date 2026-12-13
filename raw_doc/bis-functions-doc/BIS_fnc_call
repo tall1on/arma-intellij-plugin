@@ -1,0 +1,7 @@
+<b>BIS_fnc_call</b><br/>
+<code>BIS_fnc_call [params: Anything, code: Code] -&gt; Anything</code><br/>
+<code>BIS_fnc_call code: Code -&gt; Anything</code><br/>
+Execute given code with or without parameter.<br/>
+Since (arma3 1.50, use remoteExec/remoteExecCall instead.)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_call">Wiki page</a></p>

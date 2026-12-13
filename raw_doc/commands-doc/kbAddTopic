@@ -1,0 +1,6 @@
+<b>kbAddTopic</b><br/>
+<code>person: Object kbAddTopic [topicName: String, conversationFile: String, [fsmFile: String], [eventHandler: Code | String]] -&gt; Nothing</code><br/>
+Register conversation topic to given person. See Conversations for more details.<br/>
+Only the speaker(s) need to have the topic added.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbAddTopic">Wiki page</a></p>

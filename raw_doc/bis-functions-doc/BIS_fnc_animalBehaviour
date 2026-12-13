@@ -1,0 +1,5 @@
+<b>BIS_fnc_animalBehaviour</b><br/>
+<code>BIS_fnc_animalBehaviour [animal: Object] -&gt; Nothing</code><br/>
+Animal behaviour control. Called by Animals_F\Data\Scripts\main.fsm.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_animalBehaviour">Wiki page</a></p>

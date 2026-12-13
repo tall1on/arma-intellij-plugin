@@ -1,0 +1,6 @@
+<b>enginesTorqueRTD</b><br/>
+<code>enginesTorqueRTD RTD_helicopter: Object -&gt; Array&lt;Number&gt;</code><br/>
+Torque produced by engines in <b>N·m</b> (Newton &amp;times; meter).<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enginesTorqueRTD">Wiki page</a></p>

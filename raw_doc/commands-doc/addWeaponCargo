@@ -1,0 +1,6 @@
+<b>addWeaponCargo</b><br/>
+<code>vehicleName: Object addWeaponCargo [weaponName: String, count: Number] -&gt; Nothing</code><br/>
+Add weapons to the cargo space of vehicles, which can be taken out by infantry units. Ignores available cargo space.<br/>
+In<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWeaponCargo">Wiki page</a></p>

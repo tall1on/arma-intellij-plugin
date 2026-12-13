@@ -1,0 +1,5 @@
+<b>lockedDriver</b><br/>
+<code>lockedDriver vehicle: Object -&gt; Boolean</code><br/>
+Check whether driver position of the vehicle turret is locked.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockedDriver">Wiki page</a></p>

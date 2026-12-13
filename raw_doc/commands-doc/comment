@@ -1,0 +1,8 @@
+<b>comment</b><br/>
+<code>comment text: String -&gt; Nothing</code><br/>
+Defines a comment. See SQF Syntax#Comments to learn more about comments.<br/>
+This command is evaluated during execution, and as such is infinitely slower than other SQF comment methods (// comment or /* comment */) which get preprocessed and do not exist at runtime).<br/>
+See SQF Syntax for additional documentation on comments.<br/>
+This command is only used to place comments in unpreprocessed codes, such as trigger On...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/comment">Wiki page</a></p>

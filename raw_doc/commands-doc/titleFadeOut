@@ -1,0 +1,5 @@
+<b>titleFadeOut</b><br/>
+<code>titleFadeOut duration: Number -&gt; Nothing</code><br/>
+Terminate the title effect and set duration of the fade out phase to the given time. Same as cutFadeOut but for the title layer.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/titleFadeOut">Wiki page</a></p>

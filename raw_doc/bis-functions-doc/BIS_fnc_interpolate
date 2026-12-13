@@ -1,0 +1,5 @@
+<b>BIS_fnc_interpolate</b><br/>
+<code>BIS_fnc_interpolate [currentValue: Number, targetValue: Number, [delta: Number], [interpSpeed: Number]] -&gt; Number</code><br/>
+Interpolates scalar to target, starts fast, eases out<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_interpolate">Wiki page</a></p>

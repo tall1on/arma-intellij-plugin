@@ -1,0 +1,5 @@
+<b>BIS_fnc_slerp</b><br/>
+<code>BIS_fnc_slerp [currentValue: Array&lt;Anything&gt;, targetValue: Array&lt;Anything&gt;, alpha: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+Spherical lerp, for correct lerping of normalized direction vectors<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_slerp">Wiki page</a></p>

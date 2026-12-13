@@ -1,0 +1,6 @@
+<b>menuShortcutText</b><br/>
+<code>menuShortcutText [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control menuShortcutText path: TreeViewPath -&gt; String</code><br/>
+Returns a string containing shortcut text for menu item on the given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu, Broken Commands | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuShortcutText">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>setFace</b><br/>
+<code>person: Object setFace face: String -&gt; Nothing</code><br/>
+Set person's face. For a list of available faces, check Category:CfgIdentities or CfgFaces config.<br/>
+If the face is non-existent, the face is set to 'Default' and the error is logged in the .rpt file.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFace">Wiki page</a></p>

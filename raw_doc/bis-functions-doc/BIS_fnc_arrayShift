@@ -1,0 +1,5 @@
+<b>BIS_fnc_arrayShift</b><br/>
+<code>BIS_fnc_arrayShift [array: Array&lt;Anything&gt;] -&gt; Anything</code><br/>
+This function removes the first (leftmost) element of an array and returns it.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayShift">Wiki page</a></p>

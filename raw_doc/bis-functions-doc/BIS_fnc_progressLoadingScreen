@@ -1,0 +1,6 @@
+<b>BIS_fnc_progressLoadingScreen</b><br/>
+<code>BIS_fnc_progressLoadingScreen [progress: Number] -&gt; Number</code><br/>
+Progress scripted loading screen. The value will be preserved even when a new screen is opened.<br/>
+The loading screen can be force-ended with the [ENDLOAD cheat code](Arma 3: Cheats#ENDLOAD).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_progressLoadingScreen">Wiki page</a></p>

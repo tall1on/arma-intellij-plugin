@@ -1,0 +1,5 @@
+<b>removeEventHandler</b><br/>
+<code>target: Object | Group removeEventHandler [type: String, index: Number] -&gt; Nothing</code><br/>
+Removes a given Event Handler that was added with addEventHandler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeEventHandler">Wiki page</a></p>

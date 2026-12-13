@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskState</b><br/>
+<code>BIS_fnc_taskState taskID: String -&gt; &quot;AUTOASSIGNED&quot; | &quot;ASSIGNED&quot; | &quot;CREATED&quot; | &quot;SUCCEEDED&quot; | &quot;FAILED&quot; | &quot;CANCELED&quot;</code><br/>
+Returns task's state. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 0.76 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskState">Wiki page</a></p>

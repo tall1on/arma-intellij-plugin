@@ -1,0 +1,9 @@
+<b>BIS_fnc_3DENCamera</b><br/>
+<code>BIS_fnc_3DENCamera [mode: String] -&gt; Nothing</code><br/>
+Moves Eden's camera depending on one of two modes:<br/>
+<ul>
+<li>&quot;random&quot; - A random position over land preferring non forested areas</li>
+<li>&quot;selected&quot; - The current selected Eden entity or users cursor position if nothing is selected</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENCamera">Wiki page</a></p>

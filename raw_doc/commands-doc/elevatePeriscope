@@ -1,0 +1,9 @@
+<b>elevatePeriscope</b><br/>
+<code>vehicle: Object elevatePeriscope [turret: TurretPath, elevation: Number, [speed: Number | Boolean], [blockUserInput: Boolean]] -&gt; Nothing</code><br/>
+Elevates periscope of a vehicle. Vehicles in Arma 3 which are compatible with this tech are Strider, remote laser designators, the robot arm on Eddie, etc.<br/>
+Please note that SDV submarine has a different periscope, which is just an animated selection and could be raised and lowered with animate command.<br/>
+<ul>
+<li>a user can immediately override any elevation in progress by using assigned keyboard keys. To block user input...</li>
+</ul>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation, Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/elevatePeriscope">Wiki page</a></p>

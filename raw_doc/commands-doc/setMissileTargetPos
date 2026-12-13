@@ -1,0 +1,7 @@
+<b>setMissileTargetPos</b><br/>
+<code>munition: Object setMissileTargetPos position: Position3dATL -&gt; Nothing</code><br/>
+Sets a guided munition target position.<br/>
+The munition must have manualControl config entry to use this command.<br/>
+The target position has to be inside the missile's configured targeting cone for the command to work.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Object Manipulation, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMissileTargetPos">Wiki page</a></p>

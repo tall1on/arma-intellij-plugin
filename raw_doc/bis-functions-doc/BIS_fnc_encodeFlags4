@@ -1,0 +1,5 @@
+<b>BIS_fnc_encodeFlags4</b><br/>
+<code>BIS_fnc_encodeFlags4 flags: Array&lt;Number&gt; -&gt; Number</code><br/>
+Encodes array of unique 4-state flags (0,1,2,3) into a single number.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_encodeFlags4">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_controlPoint_getOwnerKey</b><br/>
+<code>BIS_fnc_controlPoint_getOwnerKey [controlPoint: Object] -&gt; Object</code><br/>
+Returns the key owner of given control point.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_controlPoint_getOwnerKey">Wiki page</a></p>

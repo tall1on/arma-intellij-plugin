@@ -1,0 +1,5 @@
+<b>setCuratorEditingAreaType</b><br/>
+<code>curatorObj: Object setCuratorEditingAreaType bool: Boolean -&gt; Nothing</code><br/>
+Set whether curator can edit in all editing areas (true) or outside of them (false).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCuratorEditingAreaType">Wiki page</a></p>

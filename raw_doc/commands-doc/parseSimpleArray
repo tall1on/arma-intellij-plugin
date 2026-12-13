@@ -1,0 +1,6 @@
+<b>parseSimpleArray</b><br/>
+<code>parseSimpleArray stringArray: String -&gt; Array&lt;Anything&gt;</code><br/>
+Converts given, formatted as simple array, String into a valid Array. Simple array is array consisting of Numbers, Strings, Booleans and Arrays of all of the above.<br/>
+This command is almost <b>4&amp;times; faster</b> than similar uncached call compile method. And because call compile is not required, it is also <b>more secure</b> and primarily intended for use with callExtension to parse the String output into Array.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Strings, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/parseSimpleArray">Wiki page</a></p>

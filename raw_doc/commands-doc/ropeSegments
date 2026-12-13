@@ -1,0 +1,5 @@
+<b>ropeSegments</b><br/>
+<code>ropeSegments rope: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns provided rope's segments.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ropeSegments">Wiki page</a></p>

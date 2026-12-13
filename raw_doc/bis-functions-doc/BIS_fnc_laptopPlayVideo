@@ -1,0 +1,5 @@
+<b>BIS_fnc_laptopPlayVideo</b><br/>
+<code>BIS_fnc_laptopPlayVideo laptop: Object -&gt; Nothing</code><br/>
+Plays an easter egg video on the screen of an old laptop.<br/>
+<p><i>Since: Arma 3 1.72 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_laptopPlayVideo">Wiki page</a></p>

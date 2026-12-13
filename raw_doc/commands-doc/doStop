@@ -1,0 +1,5 @@
+<b>doStop</b><br/>
+<code>doStop unit(s): Object | Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Order the given unit(s) to stop (without radio messages). The units stopped in this way will leave the groups formation. It will prevent them from moving around with their group (or formation leader), while still being able to turn around and even move to a new position if they see fit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doStop">Wiki page</a></p>

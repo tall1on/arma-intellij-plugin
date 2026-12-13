@@ -1,0 +1,5 @@
+<b>getLoadedModsInfo</b><br/>
+<code>getLoadedModsInfo -&gt; Array&lt;[Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything]&gt;</code><br/>
+Returns information about all loaded modifications.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLoadedModsInfo">Wiki page</a></p>

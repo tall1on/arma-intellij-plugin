@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATAnimate</b><br/>
+<code>BIS_fnc_ORBATAnimate [target: Config | Array&lt;Anything&gt;, zoom: Number, duration: Number] -&gt; Boolean</code><br/>
+Animates an ORBAT viewer.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATAnimate">Wiki page</a></p>

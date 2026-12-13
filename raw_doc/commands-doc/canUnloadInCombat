@@ -1,0 +1,5 @@
+<b>canUnloadInCombat</b><br/>
+<code>canUnloadInCombat vehicle: Object -&gt; Boolean</code><br/>
+Returns config value of unloadInCombat for a vehicle. Alternatively see getUnloadInCombat<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canUnloadInCombat">Wiki page</a></p>

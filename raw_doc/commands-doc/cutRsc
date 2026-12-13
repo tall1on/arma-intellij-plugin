@@ -1,0 +1,8 @@
+<b>cutRsc</b><br/>
+<code>cutRsc [class: String, effect: String, [speed: Number], [showInMap: Boolean], [drawOverHUD: Boolean]] -&gt; Nothing</code><br/>
+<code>layer: Number | String cutRsc [class: String, effect: String, [speed: Number], [showInMap: Boolean], [drawOverHUD: Boolean]] -&gt; Nothing | Number</code><br/>
+Display a resource defined in RscTitles of the mission's Description.ext, the campaign's description.ext or the global config.<br/>
+For greater efficiency and ease of modability, it is recommended to use named layers available with String and #Syntax 2.<br/>
+To avoid conflicts with existing layers it is recommended to register a layer with BIS_fnc_rscLayer and to start the name with a TAG:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cutRsc">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>setCombatBehaviour</b><br/>
+<code>unit: Object setCombatBehaviour behaviour: &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; -&gt; Nothing</code><br/>
+<code>group: Group setCombatBehaviour behaviour: &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; -&gt; Nothing</code><br/>
+Sets an individual unit entity behaviour (main syntax) or a group entity behaviour (alternative syntax). The group in this case is a Group entity and not a simple collection of units. To retrieve unit or group behaviour see combatBehaviour.<br/>
+See AI Behaviour for details of the effect of this command on AI units. Group behaviour usually is &quot;CARELESS&quot; or &quot;SAFE&quot;<br/>
+<p><i>Since: Arma 3 2.04 | Groups: AI Behaviour, Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCombatBehaviour">Wiki page</a></p>

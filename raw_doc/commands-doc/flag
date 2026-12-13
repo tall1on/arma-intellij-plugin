@@ -1,0 +1,5 @@
+<b>flag</b><br/>
+<code>flag unit: Object -&gt; Object</code><br/>
+Returns the original flag pole of the flag the unit is carrying.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Flags | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flag">Wiki page</a></p>

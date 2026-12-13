@@ -1,0 +1,5 @@
+<b>BIS_fnc_limitSupport</b><br/>
+<code>BIS_fnc_limitSupport [module: Object, supportType: &quot;Artillery&quot; | &quot;Transport&quot; | &quot;CAS_Heli&quot; | &quot;CAS_Bombing&quot; | &quot;Drop&quot;, quantity: Number] -&gt; Boolean</code><br/>
+Limits support runs during a mission.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_limitSupport">Wiki page</a></p>

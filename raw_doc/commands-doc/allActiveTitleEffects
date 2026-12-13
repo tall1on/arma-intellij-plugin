@@ -1,0 +1,5 @@
+<b>allActiveTitleEffects</b><br/>
+<code>allActiveTitleEffects -&gt; Array&lt;Number&gt;</code><br/>
+Returns a list of all layers that have currently active title effect. Numbers equal to or greater than 0 represent cut layers, where as -1 represents title layer (see Title Effect Type). Named layers are represented by their respective index.Effects created with titleText, titleRsc and titleObj commands do not have a numbered layer, so they are represented as -1 layer in the result. Effects created with cutText,...<br/>
+<p><i>Since: Arma 3 1.98 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allActiveTitleEffects">Wiki page</a></p>

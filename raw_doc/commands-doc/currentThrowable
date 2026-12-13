@@ -1,0 +1,5 @@
+<b>currentThrowable</b><br/>
+<code>currentThrowable unit: Object -&gt; [String, String, Array&lt;Number&gt;, Number]</code><br/>
+Returns currently selected throwable (and the muzzle it is loaded into), which will be launched if the user presses G.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Weapons, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentThrowable">Wiki page</a></p>

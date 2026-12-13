@@ -1,0 +1,6 @@
+<b>lbSetData</b><br/>
+<code>lbSetData [idc: Number, index: Number, data: String] -&gt; Nothing</code><br/>
+<code>control: Control lbSetData [index: Number, data: String] -&gt; Nothing</code><br/>
+Sets the additional text (invisible) in the item with the given index of the listbox or combobox with id idc of the topmost user dialog to the given data.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetData">Wiki page</a></p>

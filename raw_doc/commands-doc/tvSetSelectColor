@@ -1,0 +1,5 @@
+<b>tvSetSelectColor</b><br/>
+<code>ctrl: Control tvSetSelectColor [path: Array&lt;Number&gt;, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the select color of given path.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetSelectColor">Wiki page</a></p>

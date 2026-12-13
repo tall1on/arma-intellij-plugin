@@ -1,0 +1,5 @@
+<b>markerShape</b><br/>
+<code>markerShape name: String -&gt; &quot;&quot; | &quot;ICON&quot; | &quot;RECTANGLE&quot; | &quot;ELLIPSE&quot; | &quot;POLYLINE&quot; | &quot;TRIANGLE&quot; | ...</code><br/>
+Returns the shape of given marker. markerShape#Example_2<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerShape">Wiki page</a></p>

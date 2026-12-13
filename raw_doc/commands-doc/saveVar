@@ -1,0 +1,6 @@
+<b>saveVar</b><br/>
+<code>saveVar varname: String -&gt; Nothing</code><br/>
+Save variable value into the campaign space.<br/>
+This variable is available to all following missions in the campaign.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/saveVar">Wiki page</a></p>

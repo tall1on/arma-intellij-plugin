@@ -1,0 +1,8 @@
+<b>moveInGunner</b><br/>
+<code>unitName: Object moveInGunner vehicle: Object -&gt; Nothing</code><br/>
+Move the unit into vehicle gunner position (immediate, no animation).<br/>
+See AI Group Vehicle Management for more information.<br/>
+If the unit is already in a vehicle, nothing will happen.<br/>
+You should use moveOut to move the unit out of his vehicle before trying to move him into a new (or same) vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveInGunner">Wiki page</a></p>

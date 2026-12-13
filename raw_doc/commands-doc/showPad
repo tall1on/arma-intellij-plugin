@@ -1,0 +1,5 @@
+<b>showPad</b><br/>
+<code>showPad show: Boolean -&gt; Nothing</code><br/>
+Shows or hides the notebook on the map screen, if enabled for the mission. (default true). It is no longer relevant to Arma 2.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showPad">Wiki page</a></p>

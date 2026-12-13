@@ -1,0 +1,7 @@
+<b>setMarkerPolyline</b><br/>
+<code>marker: String setMarkerPolyline path: Array&lt;Number&gt; -&gt; Nothing</code><br/>
+Sets a polyline marker's path.<br/>
+<b>Multiplayer optimisation:</b> Global marker commands always broadcast the *entire* marker state over the network.<br/>
+As such, the number of network messages exchanged when creating or editing a marker can be reduced by performing all but the last operation using local marker commands, then using a global marker command for the last change (and subsequent global broadcast of all changes...<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerPolyline">Wiki page</a></p>

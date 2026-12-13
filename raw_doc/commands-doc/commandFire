@@ -1,0 +1,6 @@
+<b>commandFire</b><br/>
+<code>unit: Object | Array&lt;Object&gt; commandFire target: Object -&gt; Nothing</code><br/>
+Order the given unit to fire on the given target (via the radio).<br/>
+If the target is objNull, the unit is ordered to fire on its current target (set with doTarget or commandTarget).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandFire">Wiki page</a></p>

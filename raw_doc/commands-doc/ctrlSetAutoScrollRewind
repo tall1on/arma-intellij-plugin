@@ -1,0 +1,5 @@
+<b>ctrlSetAutoScrollRewind</b><br/>
+<code>control: Control ctrlSetAutoScrollRewind set: Boolean -&gt; Nothing</code><br/>
+Defines if scroll should rewind when auto-scroll reach end. Setter for ctrlAutoScrollRewind.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetAutoScrollRewind">Wiki page</a></p>

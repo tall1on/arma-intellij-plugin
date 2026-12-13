@@ -1,0 +1,5 @@
+<b>BIS_fnc_blinkMarker</b><br/>
+<code>BIS_fnc_blinkMarker [marker: String, [blinkDuration: Number], [blinkAmount: Number]] -&gt; Nothing</code><br/>
+Makes given marker blink.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_blinkMarker">Wiki page</a></p>

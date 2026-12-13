@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_manager_onPlayerRegistered</b><br/>
+<code>BIS_fnc_EXP_camp_manager_onPlayerRegistered [[player: Object], [listName: String]] -&gt; Nothing</code><br/>
+Registers a player as having finished a phase of the Apex campaign mission start (see BIS_fnc_EXP_camp_manager): the player is added (once) to the array stored in the server's missionNamespace variable *listName*. The array is not broadcast. Nothing is added if *player* is objNull.<br/>
+Called on a client, the function shows an error and does nothing.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_manager_onPlayerRegistered">Wiki page</a></p>

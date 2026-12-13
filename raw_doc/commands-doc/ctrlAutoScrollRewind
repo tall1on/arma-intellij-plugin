@@ -1,0 +1,5 @@
+<b>ctrlAutoScrollRewind</b><br/>
+<code>ctrlAutoScrollRewind control: Control -&gt; Boolean</code><br/>
+Returns true if auto-scroll should move back to start after it reaches the end.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control, GUI Control - ListBox, GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAutoScrollRewind">Wiki page</a></p>

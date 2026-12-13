@@ -1,0 +1,6 @@
+<b>lnbSetColor</b><br/>
+<code>lnbSetColor [idc: Number, [row: Number, column: Number], color: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetColor [[row: Number, column: Number], color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the color of the item with the given position of the 2D listbox. Color is in format Color (RGBA).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetColor">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>enableCollisionWith</b><br/>
+<code>vehicle1: Object enableCollisionWith vehicle2: Object -&gt; Nothing</code><br/>
+Cancels the effects of disableCollisionWith. The collision is always enabled for both objects in the arguments, i.e. vehicle1 with vehicle2 and vehicle2 with vehicle1<br/>
+Each object can contain only 1 reference to the object it disabled collision with. This command sets this reference to null. Therefore the command might not work as expected when trying to enable collisions with some objects but not other.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableCollisionWith">Wiki page</a></p>

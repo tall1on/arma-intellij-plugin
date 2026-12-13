@@ -1,0 +1,6 @@
+<b>BIS_fnc_arsenal</b><br/>
+<code>BIS_fnc_arsenal [mode: &quot;Open&quot; | &quot;Preload&quot; | &quot;AmmoboxInit&quot; | &quot;AmmoboxExit&quot;, params: Anything] -&gt; Nothing</code><br/>
+Function used for the Virtual Arsenal. The function features four different modes, each mode comes with its own parameters.<br/>
+If Arsenal is launched within the first second from the mission start, the unit loadout will be randomised.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arsenal">Wiki page</a></p>

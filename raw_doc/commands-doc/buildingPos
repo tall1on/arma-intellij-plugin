@@ -1,0 +1,5 @@
+<b>buildingPos</b><br/>
+<code>building: Object buildingPos index: Number -&gt; Position3dAGL</code><br/>
+Returns position of a given indexed position in a building.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/buildingPos">Wiki page</a></p>

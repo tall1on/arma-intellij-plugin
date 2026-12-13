@@ -1,0 +1,5 @@
+<b>setLightFlareMaxDistance</b><br/>
+<code>light: Object setLightFlareMaxDistance distance: Number -&gt; Nothing</code><br/>
+Sets max distance where the flare is visible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightFlareMaxDistance">Wiki page</a></p>

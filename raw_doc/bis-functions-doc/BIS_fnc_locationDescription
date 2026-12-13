@@ -1,0 +1,5 @@
+<b>BIS_fnc_locationDescription</b><br/>
+<code>BIS_fnc_locationDescription [position: Position] -&gt; String</code><br/>
+Return location description (e.g. &quot;NE of Agia Marina&quot;)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_locationDescription">Wiki page</a></p>

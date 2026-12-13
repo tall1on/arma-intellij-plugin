@@ -1,0 +1,5 @@
+<b>showWatch</b><br/>
+<code>showWatch show: Boolean -&gt; Nothing</code><br/>
+Shows or hides the watch on the map screen, if enabled for the mission and you possess the item. (default true)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showWatch">Wiki page</a></p>

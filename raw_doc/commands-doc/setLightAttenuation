@@ -1,0 +1,6 @@
+<b>setLightAttenuation</b><br/>
+<code>light: Object setLightAttenuation [start: Number, constant: Number, linear: Number, quadratic: Number, [hardlimitstart: Number], [hardlimitend: Number]] -&gt; Nothing</code><br/>
+Sets attenuation of light. Standard method of attenuation (1 / (constant + linear*dist + quadratic*dist*dist)).<br/>
+*start* param represents distance where the attenuation starts to take effects (dist = distance - start).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightAttenuation">Wiki page</a></p>

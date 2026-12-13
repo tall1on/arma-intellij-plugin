@@ -1,0 +1,5 @@
+<b>isManualFire</b><br/>
+<code>isManualFire vehicleName: Object -&gt; Boolean</code><br/>
+Returns true if manual fire is on. Manual fire could either be selected in vehicle action menu (if available) or with action &quot;ManualFire&quot; and &quot;ManualFireCancel&quot;. Always returns false for a soldier.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isManualFire">Wiki page</a></p>

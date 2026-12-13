@@ -1,0 +1,5 @@
+<b>armoryPoints</b><br/>
+<code>armoryPoints -&gt; Number</code><br/>
+Returns, stored in [USERNAME].ArmaXProfile, value of *armoryPoints* entry. If the entry doesn't exist, it returns 0.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/armoryPoints">Wiki page</a></p>

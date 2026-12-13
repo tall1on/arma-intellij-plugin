@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getOrDefault' version='2.02' game='arma3' format='1'>    <syntax>
+      <return><value type='ANYTHING' order='0'></value></return>
+        <param type='HASHMAP' name='hashMap' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ANYTHING' name='key' optional='f' order='0'></param>
+          <param type='ANYTHING' name='defaultValue' optional='t' order='1'></param>
+          <param type='BOOLEAN' name='setDefault' optional='t' order='2'></param>
+        </array>
+    </syntax>
+</command>

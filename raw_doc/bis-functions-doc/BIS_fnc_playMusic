@@ -1,0 +1,5 @@
+<b>BIS_fnc_playMusic</b><br/>
+<code>BIS_fnc_playMusic [class: String, start: Number, volume: Number] -&gt; Boolean</code><br/>
+Plays given song.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_playMusic">Wiki page</a></p>

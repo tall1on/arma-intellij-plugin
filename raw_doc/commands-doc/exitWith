@@ -1,0 +1,6 @@
+<b>exitWith</b><br/>
+<code>ifType: IfType exitWith code: Code -&gt; Anything</code><br/>
+Exits the <b>current</b> code scope. Often used for exiting do, for, count, forEach or the whole script.<br/>
+See Variables#Local Variables Scope for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/exitWith">Wiki page</a></p>

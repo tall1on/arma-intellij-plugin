@@ -1,0 +1,7 @@
+<b>canSuspend</b><br/>
+<code>canSuspend -&gt; Boolean</code><br/>
+Returns true if sleep, uiSleep or waitUntil commands can be used in the current scope.<br/>
+Usually when suspension is not allowed but used, for example when code is executed in unscheduled environment, the script engine would ignore any suspension command and throw error: &quot;Suspending not allowed in this context&quot;.<br/>
+Using canSuspend command allows to detect the correct environment for the code.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canSuspend">Wiki page</a></p>

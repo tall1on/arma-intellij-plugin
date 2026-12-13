@@ -1,0 +1,6 @@
+<b>BIS_fnc_boatRack01Init</b><br/>
+<code>BIS_fnc_boatRack01Init [boatRack: Object] -&gt; ScriptHandle</code><br/>
+Main function of the boat recovery system, which lets a player drive a boat onto a boat rack and load it with a hold action. The boat rack must support Vehicle in Vehicle transport.<br/>
+The function is called by the init event handler of the boat rack's class. It does nothing in the Eden Editor or when the boat rack is objNull.<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_boatRack01Init">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setSimpleTaskDescription</b><br/>
+<code>task: Task setSimpleTaskDescription [description: String, descriptionShort: String, descriptionHUD: String] -&gt; Nothing</code><br/>
+Attach descriptions to the simple task.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSimpleTaskDescription">Wiki page</a></p>

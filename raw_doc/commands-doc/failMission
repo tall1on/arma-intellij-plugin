@@ -1,0 +1,5 @@
+<b>failMission</b><br/>
+<code>failMission endtype: String -&gt; Nothing</code><br/>
+Finish the mission. If the server is set to run persistent mission, failMission will not end the mission when last player gets kicked to the lobby. Use endMission to end the mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/failMission">Wiki page</a></p>

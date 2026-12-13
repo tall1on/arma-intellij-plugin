@@ -1,0 +1,9 @@
+<b>canMove</b><br/>
+<code>canMove vehicle: Object -&gt; Boolean</code><br/>
+Returns if the given vehicle is still able to move.<br/>
+<ul>
+<li>This command does not check for the amount of fuel the vehicle has, except for helicopters and airplanes.</li>
+<li>A helicopter with a damaged tail rotor may return that it cannot move, where a skilled pilot could use it.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canMove">Wiki page</a></p>

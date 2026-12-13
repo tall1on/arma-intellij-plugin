@@ -1,0 +1,9 @@
+<b>setDetailMapBlendPars</b><br/>
+<code>setDetailMapBlendPars [fullDetail: Number, noDetail: Number] -&gt; Nothing</code><br/>
+Sets the detail texture map blend pars. Allows for smooth transition between detailed and undetailed terrain texture at distance.<br/>
+<ul>
+<li>If *noDetail* &amp;gt; *fullDetail*, the texture detail will incur smooth transition in the area between the thresholds.</li>
+<li>If *noDetail* &amp;lt;= *fullDetail*, there will be obvious visible edge between texture detail changes at *fullDetail* distance.</li>
+</ul>
+<p><i>Since: Arma 3 1.02 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDetailMapBlendPars">Wiki page</a></p>

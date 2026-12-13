@@ -1,0 +1,5 @@
+<b>get3DENSelected</b><br/>
+<code>get3DENSelected type: &quot;object&quot; | &quot;group&quot; | &quot;trigger&quot; | &quot;logic&quot; | &quot;waypoint&quot; | &quot;marker&quot; | ... -&gt; Array&lt;EdenEntity&gt;</code><br/>
+Returns an array of all selected Eden Editor Entities of the given type.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENSelected">Wiki page</a></p>

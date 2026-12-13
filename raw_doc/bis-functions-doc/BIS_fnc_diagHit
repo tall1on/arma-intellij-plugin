@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagHit</b><br/>
+<code>BIS_fnc_diagHit -&gt; Boolean</code><br/>
+Tracks received wounds. (getNumber (missionConfigFile &gt;&gt; &quot;diagHit&quot;) &gt; 0) has to be true.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagHit">Wiki page</a></p>

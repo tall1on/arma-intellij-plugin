@@ -1,0 +1,6 @@
+<b>sliderSpeed</b><br/>
+<code>sliderSpeed idc: Number -&gt; [Number, Number, Number]</code><br/>
+<code>sliderSpeed control: Control -&gt; [Number, Number, Number]</code><br/>
+Returns slider step value for line and page movement of CT_SLIDER or CT_XSLIDER.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sliderSpeed">Wiki page</a></p>

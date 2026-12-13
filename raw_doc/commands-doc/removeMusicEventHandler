@@ -1,0 +1,5 @@
+<b>removeMusicEventHandler</b><br/>
+<code>removeMusicEventHandler [type: String, id: Number] -&gt; Nothing</code><br/>
+Removes specified music track event handler. See Arma 3: Event Handlers#Music Event Handlers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers, Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeMusicEventHandler">Wiki page</a></p>

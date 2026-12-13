@@ -1,0 +1,9 @@
+<b>private</b><br/>
+<code>private variableName: String -&gt; Nothing</code><br/>
+<code>private variableNameList: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Sets a variable to the innermost scope. See also param and params.<br/>
+<ul>
+<li>private variables <b>must</b> start with an underscore: c= private '''overwriting a local variable of the same name]].</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/private">Wiki page</a></p>

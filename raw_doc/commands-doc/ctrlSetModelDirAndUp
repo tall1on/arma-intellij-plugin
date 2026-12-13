@@ -1,0 +1,5 @@
+<b>ctrlSetModelDirAndUp</b><br/>
+<code>control: Control ctrlSetModelDirAndUp dirAndUp: [Vector3d, Vector3d] -&gt; Nothing</code><br/>
+Sets orientation of 3D control model. It is similar to setVectorDirAndUp command for an object.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetModelDirAndUp">Wiki page</a></p>

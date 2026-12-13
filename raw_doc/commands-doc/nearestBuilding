@@ -1,0 +1,5 @@
+<b>nearestBuilding</b><br/>
+<code>nearestBuilding position: Object | Position2d | Position3dAGL -&gt; Object</code><br/>
+Finds the nearest building to a given object or position. A &quot;building&quot; is defined as an object that is of class &quot;House&quot; and contains a path LOD.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestBuilding">Wiki page</a></p>

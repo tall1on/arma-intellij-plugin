@@ -1,0 +1,5 @@
+<b>isClass</b><br/>
+<code>isClass config: Config -&gt; Boolean</code><br/>
+Check if config entry represents config class.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isClass">Wiki page</a></p>

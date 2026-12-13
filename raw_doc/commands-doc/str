@@ -1,0 +1,5 @@
+<b>str</b><br/>
+<code>str value: Anything -&gt; String</code><br/>
+Converts any value into a string, depending on its type. If an Object has a vehicleVarName, it is returned (see #Example 4).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/str">Wiki page</a></p>

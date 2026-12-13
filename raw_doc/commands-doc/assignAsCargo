@@ -1,0 +1,6 @@
+<b>assignAsCargo</b><br/>
+<code>unitName: Object assignAsCargo vehicleName: Object -&gt; Nothing</code><br/>
+Assign a unit as cargo of a vehicle. Used together with orderGetIn to order a unit to get in as cargo into a specific vehicle. Before usage of this command a subordinate unit has not got the option to get into the cargo space of the vehicle.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignAsCargo">Wiki page</a></p>

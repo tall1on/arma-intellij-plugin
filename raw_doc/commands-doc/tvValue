@@ -1,0 +1,6 @@
+<b>tvValue</b><br/>
+<code>tvValue [idc: Number, path: Array&lt;Number&gt;] -&gt; Number</code><br/>
+<code>ctrl: Control tvValue path: Array&lt;Number&gt; -&gt; Number</code><br/>
+Returns numeric value set for given tree view path.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvValue">Wiki page</a></p>

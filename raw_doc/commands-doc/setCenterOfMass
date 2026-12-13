@@ -1,0 +1,6 @@
+<b>setCenterOfMass</b><br/>
+<code>myObject: Object setCenterOfMass [centerOfMass: Position3dRelative, time: Number] -&gt; Nothing</code><br/>
+<code>myObject: Object setCenterOfMass centerOfMass: Position3dRelative -&gt; Nothing</code><br/>
+Changes the center of mass of an object smoothly during the given time (in seconds). A time of zero (or using the alternative syntax) means an immediate change.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: PhysX | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCenterOfMass">Wiki page</a></p>

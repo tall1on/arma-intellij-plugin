@@ -1,0 +1,5 @@
+<b>curatorEditableObjects</b><br/>
+<code>curatorEditableObjects curatorObj: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns all editable objects which belong to a curator.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorEditableObjects">Wiki page</a></p>

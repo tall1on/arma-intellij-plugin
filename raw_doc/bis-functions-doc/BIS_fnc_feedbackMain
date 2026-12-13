@@ -1,0 +1,5 @@
+<b>BIS_fnc_feedbackMain</b><br/>
+<code>BIS_fnc_feedbackMain [] -&gt; Number</code><br/>
+Main feedback FSM, used for feedback effects (fatigue, drowning, injury etc.). Internal use only.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_feedbackMain">Wiki page</a></p>

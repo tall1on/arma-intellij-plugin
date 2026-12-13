@@ -1,0 +1,5 @@
+<b>waterDamaged</b><br/>
+<code>waterDamaged object: Object -&gt; Boolean</code><br/>
+Checks if the engine was water damaged. When a vehicle is Drowned, the engine gets water damaged and might need full repair either with setDamage or setHitPointDamage to be able to start.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waterDamaged">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_addRespawnInventory</b><br/>
+<code>BIS_fnc_addRespawnInventory [target: Namespace | Side | Group | Object, inventoryParams: String | [String, Number, Number]] -&gt; [Anything, Anything]</code><br/>
+Add a respawn inventory for respawn menu.<br/>
+<p><i>Since: Arma 3 1.60 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addRespawnInventory">Wiki page</a></p>

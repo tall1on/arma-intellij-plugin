@@ -1,0 +1,5 @@
+<b>setMarkerAlpha</b><br/>
+<code>marker: String setMarkerAlpha alpha: Number -&gt; Nothing</code><br/>
+Sets the marker alpha. This is a modifier to the existing markerColor and will be applied on top of the marker color alpha. The marker is modified on all computers in a network session.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerAlpha">Wiki page</a></p>

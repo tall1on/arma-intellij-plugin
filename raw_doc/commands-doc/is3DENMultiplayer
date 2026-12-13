@@ -1,0 +1,5 @@
+<b>is3DENMultiplayer</b><br/>
+<code>is3DENMultiplayer -&gt; Boolean</code><br/>
+Returns true if the Eden Editor is in multiplayer mode.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/is3DENMultiplayer">Wiki page</a></p>

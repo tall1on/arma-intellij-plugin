@@ -1,0 +1,5 @@
+<b>groupOwner</b><br/>
+<code>groupOwner group: Group -&gt; Number</code><br/>
+Returns the machine network ID of the client to which the group is local. This command only works when called from the server. When called from a client, it always returns 0.<br/>
+<p><i>Since: Arma 3 1.40 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupOwner">Wiki page</a></p>

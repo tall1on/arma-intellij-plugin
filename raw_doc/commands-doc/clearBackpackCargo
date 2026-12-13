@@ -1,0 +1,5 @@
+<b>clearBackpackCargo</b><br/>
+<code>clearBackpackCargo box: Object -&gt; Nothing</code><br/>
+Removes all backpacks from ammo box (or any general weapon holder container).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearBackpackCargo">Wiki page</a></p>

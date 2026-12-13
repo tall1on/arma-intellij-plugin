@@ -1,0 +1,5 @@
+<b>markerSize</b><br/>
+<code>markerSize markerName: String -&gt; [Number, Number]</code><br/>
+Returns marker size. This command is identical to getMarkerSize.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerSize">Wiki page</a></p>

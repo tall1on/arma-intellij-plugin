@@ -1,0 +1,5 @@
+<b>add3DENEventHandler</b><br/>
+<code>add3DENEventHandler [type: String, code: Code] -&gt; Number</code><br/>
+Adds an Eden Editor Event Handler.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/add3DENEventHandler">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setMarkerPosLocal</b><br/>
+<code>markerName: String setMarkerPosLocal position: Position2d | Position3dAGL | Object -&gt; Nothing</code><br/>
+Moves the marker. If position is given in 3D format, z coordinate is stored with the marker and will be used when marker is passed to commands like createVehicle, createUnit, createAgent, createMine, setVehiclePosition for example. In case of an object, the object's model [0,0,0] is used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerPosLocal">Wiki page</a></p>

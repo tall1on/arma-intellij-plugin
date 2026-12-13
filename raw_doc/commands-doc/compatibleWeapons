@@ -1,0 +1,5 @@
+<b>compatibleWeapons</b><br/>
+<code>compatibleWeapons name: String -&gt; Array&lt;[String, String]&gt;</code><br/>
+Returns all compatible weapons for given weapon item, weapon magazine or weapon slot.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/compatibleWeapons">Wiki page</a></p>

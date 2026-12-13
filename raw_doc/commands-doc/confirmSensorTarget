@@ -1,0 +1,5 @@
+<b>confirmSensorTarget</b><br/>
+<code>vehicle: Object confirmSensorTarget [side: Side, isConfirmed: Boolean] -&gt; Nothing</code><br/>
+Sets for which Side the entity becomes a &quot;confirmed hostile&quot; target - a target that becomes highlighted red on the sensors display.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/confirmSensorTarget">Wiki page</a></p>

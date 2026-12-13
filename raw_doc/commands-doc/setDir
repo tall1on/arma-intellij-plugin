@@ -1,0 +1,7 @@
+<b>setDir</b><br/>
+<code>object: Object setDir heading: Number -&gt; Nothing</code><br/>
+Sets object heading. Angles are measured in degrees clockwise from north; the regular range goes from 0 to 360 (0° = N, 90° = E, 180° = S, 270° = W). Negative angles represent counter-clockwise angles.<br/>
+This command resets the object's velocity and vectorUp!<br/>
+In *some* earlier titles (<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDir">Wiki page</a></p>

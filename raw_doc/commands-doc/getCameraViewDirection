@@ -1,0 +1,5 @@
+<b>getCameraViewDirection</b><br/>
+<code>getCameraViewDirection unit: Object -&gt; Vector3d</code><br/>
+Returns the direction unit is looking in render time scope. While for AI the origin for the view direction vector can be taken from eyePos unit, for human player the origin should be taken from player camera position positionCameraToWorld [0,0,0]<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCameraViewDirection">Wiki page</a></p>

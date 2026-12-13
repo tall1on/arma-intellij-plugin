@@ -1,0 +1,5 @@
+<b>BIS_fnc_aircraftTailhookAi</b><br/>
+<code>BIS_fnc_aircraftTailhookAi [params: [Object, Boolean], isLanding: Boolean] -&gt; Nothing</code><br/>
+Handles landing on the aircraft carrier for AI and player autopilot.<br/>
+<p><i>Since: Arma 3 1.70 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_aircraftTailhookAi">Wiki page</a></p>

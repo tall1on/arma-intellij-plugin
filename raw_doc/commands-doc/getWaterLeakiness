@@ -1,0 +1,5 @@
+<b>getWaterLeakiness</b><br/>
+<code>getWaterLeakiness obj: Object -&gt; Number</code><br/>
+Get an object's water intake ratio when immersed.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWaterLeakiness">Wiki page</a></p>

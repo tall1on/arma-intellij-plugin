@@ -1,0 +1,5 @@
+<b>isIRLaserOn</b><br/>
+<code>unit: Object isIRLaserOn weapon: String -&gt; Boolean</code><br/>
+Returns true if there is a linked and enabled IR on the given weapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isIRLaserOn">Wiki page</a></p>

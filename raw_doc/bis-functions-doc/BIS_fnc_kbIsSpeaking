@@ -1,0 +1,5 @@
+<b>BIS_fnc_kbIsSpeaking</b><br/>
+<code>BIS_fnc_kbIsSpeaking unit: Object -&gt; Boolean</code><br/>
+Check if speaker is locked for different conversation.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbIsSpeaking">Wiki page</a></p>

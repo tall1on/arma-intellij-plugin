@@ -1,0 +1,6 @@
+<b>titleRsc</b><br/>
+<code>titleRsc [text: String, type: String, [speed: Number], [showInMap: Boolean]] -&gt; Nothing</code><br/>
+Displays a resource defined in RscTitles. Also see cutRsc, with these two commands you can show two different resources at once.<br/>
+(arma3 1.58 Multiple layers and map overlays are possible with cutRsc which provides more options and handles layers better.)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/titleRsc">Wiki page</a></p>

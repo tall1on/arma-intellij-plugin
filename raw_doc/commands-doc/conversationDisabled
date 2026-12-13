@@ -1,0 +1,5 @@
+<b>conversationDisabled</b><br/>
+<code>conversationDisabled unit: Object -&gt; Boolean</code><br/>
+A getter for disableConversation.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/conversationDisabled">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>addMagazineGlobal</b><br/>
+<code>unit: Object addMagazineGlobal magazineName: String -&gt; Nothing</code><br/>
+Adds magazine to a unit regardless of locality. This command can also be used to add magazine to a vehicle, like a static gun, for example.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazineGlobal">Wiki page</a></p>

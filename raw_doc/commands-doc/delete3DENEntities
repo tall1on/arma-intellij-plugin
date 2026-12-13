@@ -1,0 +1,5 @@
+<b>delete3DENEntities</b><br/>
+<code>delete3DENEntities entities: Array&lt;EdenEntity | EdenID&gt; -&gt; Nothing</code><br/>
+Delete given entities in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/delete3DENEntities">Wiki page</a></p>

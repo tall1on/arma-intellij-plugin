@@ -1,0 +1,5 @@
+<b>BIS_fnc_addScore</b><br/>
+<code>BIS_fnc_addScore [object: Object, number: Number] -&gt; Number</code><br/>
+Adds a set amount of points to the score of a unit *(MP only)*<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addScore">Wiki page</a></p>

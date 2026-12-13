@@ -1,0 +1,5 @@
+<b>BIS_fnc_showCuratorAttributes</b><br/>
+<code>BIS_fnc_showCuratorAttributes [target: Object | Group | Waypoint | String] -&gt; Boolean</code><br/>
+Show attributes window of an entity. When no attributes are available, no window is opened.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showCuratorAttributes">Wiki page</a></p>

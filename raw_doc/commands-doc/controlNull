@@ -1,0 +1,5 @@
+<b>controlNull</b><br/>
+<code>controlNull -&gt; Control</code><br/>
+A non-existing Control. To compare non-existent objects use isNull or isEqualTo (see examples).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/controlNull">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>revealMine</b><br/>
+<code>side: Side revealMine mine: Object -&gt; Nothing</code><br/>
+Sets given mine as known to the side. (Knowledge about a mine is always shared across all units in a side.)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/revealMine">Wiki page</a></p>

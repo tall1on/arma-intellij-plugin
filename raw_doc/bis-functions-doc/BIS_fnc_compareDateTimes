@@ -1,0 +1,5 @@
+<b>BIS_fnc_compareDateTimes</b><br/>
+<code>BIS_fnc_compareDateTimes [date1: ArrayDate, date2: ArrayDate] -&gt; Boolean | Array&lt;Anything&gt;</code><br/>
+Returns the newer date or returns true if they are identical.<br/>
+<p><i>Since: Arma 3 1.86 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_compareDateTimes">Wiki page</a></p>

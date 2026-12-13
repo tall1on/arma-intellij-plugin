@@ -1,0 +1,5 @@
+<b>ctrlSetTextColor</b><br/>
+<code>control: Control ctrlSetTextColor color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets text color of given control. As of Arma 3 v1.40 this command can also be used to change fill-color of a CT_PROGRESS control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTextColor">Wiki page</a></p>

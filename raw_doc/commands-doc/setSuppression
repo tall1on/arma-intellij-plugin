@@ -1,0 +1,5 @@
+<b>setSuppression</b><br/>
+<code>unit: Object setSuppression value: Number -&gt; Nothing</code><br/>
+Sets the given suppression value for the given unit.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSuppression">Wiki page</a></p>

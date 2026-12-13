@@ -1,0 +1,5 @@
+<b>HUDMovementLevels</b><br/>
+<code>HUDMovementLevels -&gt; [Number, Number, Number, Number, Number, Number, Position | Object]</code><br/>
+Returns movement borders for HUD<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/HUDMovementLevels">Wiki page</a></p>

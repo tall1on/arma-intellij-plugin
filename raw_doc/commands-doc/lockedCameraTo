@@ -1,0 +1,6 @@
+<b>lockedCameraTo</b><br/>
+<code>vehicle: Object lockedCameraTo turretPath: TurretPath -&gt; Nothing | Object | Position3dASL</code><br/>
+Return the turret lock target.<br/>
+The command is local to the <b>turret</b>, not the vehicle.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Camera Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockedCameraTo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_mapAnimAdd</b><br/>
+<code>BIS_fnc_mapAnimAdd [[duration: Number], [toZoom: Number], [toPosition: Position], [interpModeZoom: Number], [interpModePosition: Number], [fromZoom: Number], [fromPosition: Position]] -&gt; Nothing</code><br/>
+Similar to mapAnimAdd, yet it provides additional parameters to allow for a non-linear zoom and various position interpolation modes.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_mapAnimAdd">Wiki page</a></p>

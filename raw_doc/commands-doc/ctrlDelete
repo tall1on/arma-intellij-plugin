@@ -1,0 +1,6 @@
+<b>ctrlDelete</b><br/>
+<code>ctrlDelete control: Control -&gt; Boolean</code><br/>
+Deletes given control. The control has to be created either by script with ctrlCreate or to have deletable property in config set to 1. Use ctrlShow false and ctrlEnable false to disable controls that cannot be deleted. Returns Boolean indicating  whether the deletion was successful.<br/>
+Using ctrlDelete in a UI eventhandler called by the to be deleted control will crash the game! This also happens when a controls...<br/>
+<p><i>Since: Arma 3 1.26 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlDelete">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>binocular</b><br/>
+<code>binocular unit: Object -&gt; String</code><br/>
+Returns class name of currently used binocular weapon.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/binocular">Wiki page</a></p>

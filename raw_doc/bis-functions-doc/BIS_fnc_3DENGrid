@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENGrid</b><br/>
+<code>BIS_fnc_3DENGrid [mode: &quot;increase&quot; | &quot;decrease&quot; | &quot;init&quot; | &quot;OnGridChange&quot;, input: [Control, Config]] -&gt; Nothing</code><br/>
+Handles action when grid button is pressed in the toolbar in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENGrid">Wiki page</a></p>

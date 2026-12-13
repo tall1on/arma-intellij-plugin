@@ -1,0 +1,6 @@
+<b>getServerInfo</b><br/>
+<code>getServerInfo -&gt; HashMapUnknown</code><br/>
+Get the current server instance's settings from [server config](Arma 3: Server Config File).<br/>
+Player-hosted (non-dedicated) servers have fewer entries as they do not use a server config file.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getServerInfo">Wiki page</a></p>

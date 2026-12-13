@@ -1,0 +1,5 @@
+<b>teamMemberNull</b><br/>
+<code>teamMemberNull -&gt; TeamMember</code><br/>
+A non-existent Team Member. To compare non-existent team members use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teamMemberNull">Wiki page</a></p>

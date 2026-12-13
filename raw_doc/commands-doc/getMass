@@ -1,0 +1,5 @@
+<b>getMass</b><br/>
+<code>getMass object: Object -&gt; Number</code><br/>
+Returns mass of a PhysX object.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: PhysX | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMass">Wiki page</a></p>

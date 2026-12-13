@@ -1,0 +1,5 @@
+<b>teamType</b><br/>
+<code>teamType team: TeamMember -&gt; String</code><br/>
+Returns a type of given team.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teamType">Wiki page</a></p>

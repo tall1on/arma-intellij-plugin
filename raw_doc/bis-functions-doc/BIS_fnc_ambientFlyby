@@ -1,0 +1,6 @@
+<b>BIS_fnc_ambientFlyby</b><br/>
+<code>BIS_fnc_ambientFlyby [startPos: Position, endPos: Position3dAGL, [altitude: Number], [speedMode: String], [classname: String], [side: Side]] -&gt; Boolean</code><br/>
+Spawns an air unit that moves from point A to point B, never engaging nor being engaged. It is set as captive and will despawn once it reaches its destination.<br/>
+Created vehicle is set captive, making its side civilian.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientFlyby">Wiki page</a></p>

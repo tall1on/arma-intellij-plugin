@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01InitHullNumbers</b><br/>
+<code>BIS_fnc_destroyer01InitHullNumbers [shipPart: Object, [number: Number], [selection: Number]] -&gt; Nothing</code><br/>
+Sets the number shown on one of the destroyer's hull number selections. It applies the texture \A3\Boat_F_Destroyer\Destroyer_01\Data\Destroyer_01_N_0*&lt;number&gt;*_co.paa to the given hidden selection of a ship part with setObjectTextureGlobal. Because the number is put after a fixed &quot;0&quot; in the file name, it is meant to be a single digit (0..9).<br/>
+The function is called by the expressions of the destroyer's custom hull...<br/>
+<p><i>Since: Arma 3 1.84 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01InitHullNumbers">Wiki page</a></p>

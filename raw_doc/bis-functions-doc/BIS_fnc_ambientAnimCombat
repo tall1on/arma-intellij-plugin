@@ -1,0 +1,6 @@
+<b>BIS_fnc_ambientAnimCombat</b><br/>
+<code>BIS_fnc_ambientAnimCombat [unit: Object, [animationSet: &quot;STAND&quot; | &quot;STAND_IA&quot; | &quot;SIT_LOW&quot; | &quot;KNEEL&quot; | &quot;LEAN&quot; | &quot;WATCH&quot; | ...], [equipmentLevel: &quot;NONE&quot; | &quot;LIGHT&quot; | &quot;MEDIUM&quot; | &quot;FULL&quot; | &quot;ASIS&quot; | &quot;RANDOM&quot;], [condition: Code | String], [behaviour: String]] -&gt; Nothing</code><br/>
+Play set of ambient animations on given unit AND allows the unit to leave the ambient state and engage enemy or move away.<br/>
+Animations can be cancelled using _unit call BIS_fnc_ambientAnim__terminate.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientAnimCombat">Wiki page</a></p>

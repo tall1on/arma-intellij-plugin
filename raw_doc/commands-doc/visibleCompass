@@ -1,0 +1,5 @@
+<b>visibleCompass</b><br/>
+<code>visibleCompass -&gt; Boolean</code><br/>
+Checks if the player has compass opened and visible. Keep in mind that the GPS minimap in Arma 3 also shows the direction.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visibleCompass">Wiki page</a></p>

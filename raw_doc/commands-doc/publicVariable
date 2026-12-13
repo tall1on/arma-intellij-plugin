@@ -1,0 +1,5 @@
+<b>publicVariable</b><br/>
+<code>publicVariable varName: String -&gt; Nothing</code><br/>
+Reliably broadcasts missionNamespace variable and its <b>current</b> value to all computers (server/client).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Variables | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/publicVariable">Wiki page</a></p>

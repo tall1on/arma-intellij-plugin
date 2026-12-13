@@ -1,0 +1,5 @@
+<b>getForcedFlagTexture</b><br/>
+<code>getForcedFlagTexture object: Object -&gt; String</code><br/>
+A getter for forceFlagTexture. Forced texture is different from your normal flag texture, which can be retrieved with flagTexture<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Flags | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getForcedFlagTexture">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_hasItem</b><br/>
+<code>BIS_fnc_hasItem [object: Object | Group, item: String, [searchCrew: Boolean]] -&gt; Boolean</code><br/>
+Returns true if object contains given item in inventory / cargo storage.<br/>
+This function performs a deep search of inventory / cargo storage, thus is not suitable for per-frame execution.<br/>
+<p><i>Since: Arma 3 1.94 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_hasItem">Wiki page</a></p>

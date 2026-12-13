@@ -1,0 +1,5 @@
+<b>getEnvSoundController</b><br/>
+<code>position: Position getEnvSoundController controller: String -&gt; Number</code><br/>
+Returns value of the specified controller, see getAllEnvSoundControllers<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getEnvSoundController">Wiki page</a></p>

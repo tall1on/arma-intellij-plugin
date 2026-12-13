@@ -1,0 +1,5 @@
+<b>taskDescription</b><br/>
+<code>taskDescription task: Task -&gt; [String, String, Waypoint]</code><br/>
+Returns the sub-parts of the task description.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskDescription">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>formation</b><br/>
+<code>formation target: Object | Group | TeamMember -&gt; &quot;COLUMN&quot; | &quot;STAG COLUMN&quot; | &quot;WEDGE&quot; | &quot;ECH LEFT&quot; | &quot;ECH RIGHT&quot; | &quot;VEE&quot; | ...</code><br/>
+Returns the current formation of a group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formation">Wiki page</a></p>

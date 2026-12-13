@@ -1,0 +1,5 @@
+<b>enableEngineArtillery</b><br/>
+<code>enableEngineArtillery enabled: Boolean -&gt; Nothing</code><br/>
+Enable/disable the artillery engine. This allows the user to use the artillery computer on mortar/artillery, and for AI to use it for indirect fire.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableEngineArtillery">Wiki page</a></p>

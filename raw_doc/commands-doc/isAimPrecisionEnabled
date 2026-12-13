@@ -1,0 +1,5 @@
+<b>isAimPrecisionEnabled</b><br/>
+<code>isAimPrecisionEnabled unit: Object -&gt; Boolean</code><br/>
+Returns true if procedural aiming precision affects weapon sway.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAimPrecisionEnabled">Wiki page</a></p>

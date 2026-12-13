@@ -1,0 +1,5 @@
+<b>BIS_fnc_setTask</b><br/>
+<code>BIS_fnc_setTask [taskId: String | [String, String], target: Boolean | Object | Group | Side | Array&lt;Object | Group | Side&gt;, description: [String, String, String] | String, [destination: Object | Position | [Object, Boolean]], state: String | Boolean, [priority: Number], [showNotification: Boolean], [isGlobal: Boolean], [type: String], [visibleIn3D: Boolean]] -&gt; String</code><br/>
+Set task parameters.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setTask">Wiki page</a></p>

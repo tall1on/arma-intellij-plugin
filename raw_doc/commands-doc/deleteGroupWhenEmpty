@@ -1,0 +1,7 @@
+<b>deleteGroupWhenEmpty</b><br/>
+<code>group: Group deleteGroupWhenEmpty delete: Boolean -&gt; Nothing</code><br/>
+Marks given group for auto-deletion when group is empty.<br/>
+true will mark the group for auto-deletion once empty, false will simply unmark the group that was marked previously.<br/>
+This command does <b>not</b> prevent group deletion (through e.g deleteGroup or any engine group management).<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteGroupWhenEmpty">Wiki page</a></p>

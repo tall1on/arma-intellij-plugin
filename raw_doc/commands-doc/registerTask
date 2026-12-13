@@ -1,0 +1,5 @@
+<b>registerTask</b><br/>
+<code>teamMember: TeamMember registerTask entryName: String -&gt; Boolean</code><br/>
+Registers a new task type. Parameters are defined in the given config class (subclass of CfgTasks)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/registerTask">Wiki page</a></p>

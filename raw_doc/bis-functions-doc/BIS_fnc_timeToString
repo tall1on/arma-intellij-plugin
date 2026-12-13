@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeToString</b><br/>
+<code>BIS_fnc_timeToString [time: Number, [format: &quot;HH&quot; | &quot;HH:MM&quot; | &quot;HH:MM:SS&quot; | &quot;HH:MM:SS:MM&quot; | &quot;ARRAY&quot;]] -&gt; String | Array&lt;Anything&gt;</code><br/>
+This function returns a 24-hour time as a string (or array) from a decimal.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeToString">Wiki page</a></p>

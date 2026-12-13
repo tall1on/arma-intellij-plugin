@@ -1,0 +1,5 @@
+<b>isStaminaEnabled</b><br/>
+<code>isStaminaEnabled unit: Object -&gt; Boolean</code><br/>
+Check if stamina depletion is enabled.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isStaminaEnabled">Wiki page</a></p>

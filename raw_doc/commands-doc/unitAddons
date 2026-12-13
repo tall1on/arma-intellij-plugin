@@ -1,0 +1,5 @@
+<b>unitAddons</b><br/>
+<code>unitAddons className: String -&gt; Array&lt;String&gt;</code><br/>
+Returns list with addons the unit belongs to.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitAddons">Wiki page</a></p>

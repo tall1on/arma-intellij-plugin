@@ -1,0 +1,5 @@
+<b>synchronizedTriggers</b><br/>
+<code>synchronizedTriggers waypoint: Waypoint -&gt; Array&lt;Object&gt;</code><br/>
+Returns the list of triggers synchronized with a given waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizedTriggers">Wiki page</a></p>

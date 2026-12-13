@@ -1,0 +1,6 @@
+<b>unitIsUAV</b><br/>
+<code>unitIsUAV object: Object -&gt; Boolean</code><br/>
+Returns whether or not the given transport object is a drone (UAV, UGV), regardless of if it has a crew or if it is empty,<br/>
+corresponding to the &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;isUAV&lt;/syntaxhighlight&gt; transport parameter.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitIsUAV">Wiki page</a></p>

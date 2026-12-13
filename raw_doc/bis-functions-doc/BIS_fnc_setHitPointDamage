@@ -1,0 +1,5 @@
+<b>BIS_fnc_setHitPointDamage</b><br/>
+<code>BIS_fnc_setHitPointDamage [object: Object, hitPoint: String, damage: Number, [useDependency: Boolean]] -&gt; Nothing</code><br/>
+Sets damage to HitPoint with dependency or not.<br/>
+<p><i>Since: Arma 3 1.68 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setHitPointDamage">Wiki page</a></p>

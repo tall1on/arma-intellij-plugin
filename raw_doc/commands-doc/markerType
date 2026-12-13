@@ -1,0 +1,5 @@
+<b>markerType</b><br/>
+<code>markerType markerName: String -&gt; String</code><br/>
+Gets type of marker. See CfgMarkers for a list of standard markers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerType">Wiki page</a></p>

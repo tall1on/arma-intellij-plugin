@@ -1,0 +1,15 @@
+<b>ctrlSetBackgroundColor</b><br/>
+<code>control: Control ctrlSetBackgroundColor color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets background color of given control. Only affects:<br/>
+<ul>
+<li>CT_COMBO</li>
+<li>CT_STATIC</li>
+<li>CT_STRUCTURED_TEXT</li>
+<li>CT_MAP</li>
+<li>CT_MAP_MAIN</li>
+<li>(arma3 2.02) CT_BUTTON</li>
+<li>(arma3 2.02) CT_SHORTCUTBUTTON</li>
+<li>(arma3 2.02) CT_ACTIVETEXT</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetBackgroundColor">Wiki page</a></p>

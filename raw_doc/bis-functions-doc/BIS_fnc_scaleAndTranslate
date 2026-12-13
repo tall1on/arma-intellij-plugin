@@ -1,0 +1,5 @@
+<b>BIS_fnc_scaleAndTranslate</b><br/>
+<code>BIS_fnc_scaleAndTranslate [picture: Control, [scaleFactor: Number], [pivot: &quot;topLeft&quot; | &quot;topCenter&quot; | &quot;topRight&quot; | &quot;centerLeft&quot; | &quot;center&quot; | &quot;centerRight&quot; | ...], [translation: [Anything, Anything]], [durationOrSpeed: Number], [isDuration: Boolean], [fade: Number]] -&gt; Number</code><br/>
+Translates, scales (with pivot) and fades a picture control over time.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_scaleAndTranslate">Wiki page</a></p>

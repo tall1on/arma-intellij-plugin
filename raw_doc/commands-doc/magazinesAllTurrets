@@ -1,0 +1,6 @@
+<b>magazinesAllTurrets</b><br/>
+<code>magazinesAllTurrets vehicle: Object -&gt; Array&lt;[String, TurretPath, Number, Number, Number]&gt;</code><br/>
+<code>magazinesAllTurrets [vehicle: Object, excludePersonTurrets: Boolean] -&gt; Array&lt;[String, TurretPath, Number, Number, Number]&gt;</code><br/>
+Returns all magazines (including empty) from all vehicle turrets (including driver turret [-1]) and their ammo counts. Since Arma 3 v2.08.148327 it is possible to exclude person turrets from returned results.<br/>
+<p><i>Since: Arma 3 1.52 | Groups: Turrets | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazinesAllTurrets">Wiki page</a></p>

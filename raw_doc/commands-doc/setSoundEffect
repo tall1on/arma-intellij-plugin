@@ -1,0 +1,6 @@
+<b>setSoundEffect</b><br/>
+<code>trigger: Object setSoundEffect [sound: String, voice: String, soundEnv: String, soundDet: String] -&gt; Nothing</code><br/>
+<code>waypoint: Waypoint setSoundEffect [sound: String, voice: String] -&gt; Nothing</code><br/>
+Defines the different sound effects for a trigger or a waypoint. To stop any sound, deactivate the trigger (might take up to 0.5 seconds to stop) or delete the trigger/waypoint (immediate).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds, Triggers, Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSoundEffect">Wiki page</a></p>

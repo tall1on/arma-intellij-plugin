@@ -1,0 +1,7 @@
+<b>emptyPositions</b><br/>
+<code>vehicle: Object emptyPositions position: &quot;Commander&quot; | &quot;Driver&quot; | &quot;Gunner&quot; | &quot;Cargo&quot; | &quot;&quot; | &quot;CargoNoFFV&quot; | ... -&gt; Number</code><br/>
+<code>vehicle: Object emptyPositions [position: String, [ignoreLocked: Boolean]] -&gt; Number</code><br/>
+Returns the number of given empty positions in the vehicle.<br/>
+To return the actual units in the vehicle use fullCrew. However if only the number is desired, use emptyPositions because it is faster.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/emptyPositions">Wiki page</a></p>

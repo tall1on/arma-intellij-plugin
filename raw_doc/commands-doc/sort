@@ -1,0 +1,5 @@
+<b>sort</b><br/>
+<code>array: Array&lt;Anything&gt; sort order: Boolean -&gt; Nothing</code><br/>
+Attempts to sort given array either in ascending (true) or descending (false) order. This will <b>modify</b> the original array!<br/>
+<p><i>Since: Arma 3 1.44 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sort">Wiki page</a></p>

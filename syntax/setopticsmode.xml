@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='setOpticsMode' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='unit' optional='f' order='0'></param>
+        <param type='STRING' name='mode' optional='f' order='1'><alt-types><t type='NUMBER'/><t type='ARRAY'/></alt-types></param>
+    </syntax>
+</command>

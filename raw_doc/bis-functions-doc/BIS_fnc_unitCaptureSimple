@@ -1,0 +1,6 @@
+<b>BIS_fnc_unitCaptureSimple</b><br/>
+<code>BIS_fnc_unitCaptureSimple [unit: Object, duration: Array&lt;Anything&gt;, [FPS: Number], [firing: Boolean], [startTime: Number]] -&gt; ScriptHandle</code><br/>
+Records movement data of input unit over a specified period of time. Simplified.<br/>
+Pressing the Esc key, the duration ending, or the unit dying ends the recording.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitCaptureSimple">Wiki page</a></p>

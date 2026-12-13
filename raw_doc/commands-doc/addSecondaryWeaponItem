@@ -1,0 +1,5 @@
+<b>addSecondaryWeaponItem</b><br/>
+<code>unit: Object addSecondaryWeaponItem item: String -&gt; Nothing</code><br/>
+Adds weapon item, including magazine, directly to the secondaryWeapon. This is used for infantry weapons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addSecondaryWeaponItem">Wiki page</a></p>

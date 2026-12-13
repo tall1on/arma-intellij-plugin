@@ -1,0 +1,5 @@
+<b>createMine</b><br/>
+<code>createMine [type: String, position: Object | Position3dAGL, markers: Array&lt;String&gt;, placement: Number] -&gt; Object</code><br/>
+Creates a mine of the given type.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createMine">Wiki page</a></p>

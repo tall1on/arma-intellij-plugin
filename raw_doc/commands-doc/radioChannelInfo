@@ -1,0 +1,6 @@
+<b>radioChannelInfo</b><br/>
+<code>radioChannelInfo customChannelID: Number -&gt; [ArrayColorRgba, String, String, Array&lt;Object&gt;, Boolean, Boolean, String]</code><br/>
+<code>radioChannelInfo option: Boolean -&gt; Array&lt;[ArrayColorRgba, String, String, Array&lt;Object&gt;, Boolean, Boolean, String]&gt;</code><br/>
+Obtains custom radio channel's details. if 'customChannelID' is invalid, the return is either the first custom radio channel (customChannelID &lt; firstCCChannel) or the last (customChannelID &gt; lastCCChannel). 'inUse' true indicates if the channel was made available using radioChannelCreate, false means it can be created.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Radio and Chat, Custom Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelInfo">Wiki page</a></p>

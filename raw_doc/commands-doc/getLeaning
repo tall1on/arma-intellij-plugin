@@ -1,0 +1,5 @@
+<b>getLeaning</b><br/>
+<code>getLeaning unit: Object -&gt; Number</code><br/>
+Returns the leaning factor of the given unit.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLeaning">Wiki page</a></p>

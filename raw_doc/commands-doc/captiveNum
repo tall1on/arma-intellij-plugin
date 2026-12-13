@@ -1,0 +1,5 @@
+<b>captiveNum</b><br/>
+<code>captiveNum unit: Object -&gt; Number</code><br/>
+Checks whether the unit is a captive. If the unit is a vehicle, its commander is checked instead.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/captiveNum">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>teamSwitch</b><br/>
+<code>teamSwitch -&gt; Nothing</code><br/>
+Invoke the Team Switch dialog (force it even when conditions are not met).<br/>
+There has to be at least one playable unit for team switch to work, and for this command to work in MP, respawn type in description.ext should be 5 (SIDE).<br/>
+When player switches and leaves behind AI unit, you need to enable &quot;TeamSwitch&quot; AI on it _unit enableAI &quot;TeamSwitch&quot; so that the unit continues with waypoints.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Team Switch | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teamSwitch">Wiki page</a></p>

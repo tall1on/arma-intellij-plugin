@@ -1,0 +1,5 @@
+<b>BIS_fnc_dirIndicator</b><br/>
+<code>BIS_fnc_dirIndicator [origin: Object, target: Code | String | Object | Position, [color: ArrayColorRgba], [sizeCoef: Number]] -&gt; ScriptHandle</code><br/>
+Show a 4-directions indicator.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dirIndicator">Wiki page</a></p>

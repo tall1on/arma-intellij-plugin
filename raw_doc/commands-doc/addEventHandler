@@ -1,0 +1,10 @@
+<b>addEventHandler</b><br/>
+<code>target: Object | Group addEventHandler [type: String, code: Code | String] -&gt; Number</code><br/>
+Adds an Event Handler to the given object.<br/>
+<ul>
+<li>As many Event Handlers of any type can be added - existing Event Handlers do not get overwritten</li>
+<li>Use removeEventHandler to remove an Event Handler</li>
+</ul>
+Read Event Handlers for more information and a list of all available Event Handlers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addEventHandler">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getCruiseControl</b><br/>
+<code>getCruiseControl vehicle: Object -&gt; [Number, Boolean]</code><br/>
+Returns cruise control settings set with setCruiseControl command.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Unit Control, Object Manipulation | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCruiseControl">Wiki page</a></p>

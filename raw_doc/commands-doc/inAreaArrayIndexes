@@ -1,0 +1,7 @@
+<b>inAreaArrayIndexes</b><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArrayIndexes area: Object | Location | String -&gt; Array&lt;Number&gt;</code><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArrayIndexes [centre: Position | Object | Group, a: Number, b: Number, [angle: Number], [isRectangle: Boolean], [c: Number], [usePosWorld: Boolean]] -&gt; Array&lt;Number&gt;</code><br/>
+<code>positions: Array&lt;Object | Position&gt; inAreaArrayIndexes [posN: Position, ...] -&gt; Array&lt;Number&gt;</code><br/>
+Returns indices of positions that are within the provided area.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Triggers, Markers, Locations, Positions, Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inAreaArrayIndexes">Wiki page</a></p>

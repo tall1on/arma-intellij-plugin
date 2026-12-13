@@ -1,0 +1,5 @@
+<b>BIS_fnc_missionSelector</b><br/>
+<code>BIS_fnc_missionSelector [[area: Array&lt;Number&gt;], [mapCenter: Position2d], [missionsArray: Array&lt;[Position, String, String, String, Code]&gt;]] -&gt; Number</code><br/>
+Function that draws clickable, hoverable and animated icons on the map that execute a user-defined code when pressed.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missionSelector">Wiki page</a></p>

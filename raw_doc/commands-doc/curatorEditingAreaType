@@ -1,0 +1,5 @@
+<b>curatorEditingAreaType</b><br/>
+<code>curatorEditingAreaType curator: Object -&gt; Boolean</code><br/>
+Returns type of edit areas assigned to curator (blacklist/whitelist).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorEditingAreaType">Wiki page</a></p>

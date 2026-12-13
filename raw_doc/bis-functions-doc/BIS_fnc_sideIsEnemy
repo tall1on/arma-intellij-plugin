@@ -1,0 +1,5 @@
+<b>BIS_fnc_sideIsEnemy</b><br/>
+<code>BIS_fnc_sideIsEnemy [sideA: Side, sideB: Side] -&gt; Boolean</code><br/>
+Determines if side B is enemy to side A the way the game engine does it. The relationship table can be found here:  Side Relations.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sideIsEnemy">Wiki page</a></p>

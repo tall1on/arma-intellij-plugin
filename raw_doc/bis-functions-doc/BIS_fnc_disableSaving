@@ -1,0 +1,5 @@
+<b>BIS_fnc_disableSaving</b><br/>
+<code>BIS_fnc_disableSaving id: String -&gt; Boolean</code><br/>
+Controls the disabling of saving, stacking each request to prevent saving being enabled too early.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_disableSaving">Wiki page</a></p>

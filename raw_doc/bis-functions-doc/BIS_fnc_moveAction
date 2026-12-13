@@ -1,0 +1,5 @@
+<b>BIS_fnc_moveAction</b><br/>
+<code>BIS_fnc_moveAction [unit: Object, [returnConfig: Boolean]] -&gt; Config | String</code><br/>
+Return current move action (used in playAction, playActionNow and switchAction)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moveAction">Wiki page</a></p>

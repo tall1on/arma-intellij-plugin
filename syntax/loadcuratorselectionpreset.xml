@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='loadCuratorSelectionPreset' version='2.14' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='NUMBER' name='numkey' optional='f' order='1'></param>
+    </syntax>
+</command>

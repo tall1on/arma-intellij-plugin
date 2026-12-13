@@ -1,0 +1,6 @@
+<b>BIS_fnc_returnVehicleTurrets</b><br/>
+<code>BIS_fnc_returnVehicleTurrets [configEntry: Config] -&gt; Array&lt;TurretPath&gt;</code><br/>
+Return the path to all turrets and sub-turrets in a vehicle.<br/>
+Does not seem to work in<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_returnVehicleTurrets">Wiki page</a></p>

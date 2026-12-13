@@ -1,0 +1,6 @@
+<b>setBleedingRemaining</b><br/>
+<code>unit: Object setBleedingRemaining time: Number -&gt; Nothing</code><br/>
+Sets for how many seconds injured unit leaves blood trail.<br/>
+The unit damage must be &gt;= 0.1 for this command to have an effect, otherwise, the getBleedingRemaining will return 0 and no blood trail is left behind.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setBleedingRemaining">Wiki page</a></p>

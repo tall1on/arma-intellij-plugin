@@ -1,0 +1,5 @@
+<b>BIS_fnc_lerpVector</b><br/>
+<code>BIS_fnc_lerpVector [currentValue: Array&lt;Anything&gt;, targetValue: Array&lt;Anything&gt;, alpha: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+Given two different vectors A and B, think of a straight line drawn between them, *alpha* saying how far along that line is the wanted vector.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_lerpVector">Wiki page</a></p>

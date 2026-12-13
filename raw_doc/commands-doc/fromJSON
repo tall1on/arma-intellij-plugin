@@ -1,0 +1,5 @@
+<b>fromJSON</b><br/>
+<code>fromJSON jsonValue: String -&gt; HashMapUnknown | Array&lt;Anything&gt; | Number | String | Boolean | Nothing</code><br/>
+Obtain the game value from the provided <a href="https://en.wikipedia.org/wiki/JSON">JSON</a>-formatted string.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fromJSON">Wiki page</a></p>

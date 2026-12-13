@@ -1,0 +1,5 @@
+<b>enableSimulationGlobal</b><br/>
+<code>entity: Object enableSimulationGlobal enable: Boolean -&gt; Nothing</code><br/>
+Enable or disable simulation for given entity, globally. Has the same effect as enableSimulation when used in singleplayer.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableSimulationGlobal">Wiki page</a></p>

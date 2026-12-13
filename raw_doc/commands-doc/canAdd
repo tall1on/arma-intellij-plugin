@@ -1,0 +1,9 @@
+<b>canAdd</b><br/>
+<code>object: Object canAdd item: String -&gt; Boolean</code><br/>
+<code>object: Object canAdd [item: String, count: Number, [ignoreSoldierMaxLoad: Boolean]] -&gt; Boolean</code><br/>
+<code>weapon: String canAdd item: String -&gt; Boolean</code><br/>
+<code>weapon: String canAdd [attachment: String, slot: String] -&gt; Boolean</code><br/>
+<code>weapon: String canAdd [magazine: String, muzzle: String] -&gt; Boolean</code><br/>
+Checks if given object can be stored in inventory of given object or any inventory container (uniform, vest, backpack) of given unit.<br/>
+<p><i>Since: Arma 3 0.70 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canAdd">Wiki page</a></p>

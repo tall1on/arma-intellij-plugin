@@ -1,0 +1,5 @@
+<b>breakTo</b><br/>
+<code>breakTo name: String -&gt; Nothing</code><br/>
+Breaks block to scope named *name*.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/breakTo">Wiki page</a></p>

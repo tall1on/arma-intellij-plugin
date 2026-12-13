@@ -1,0 +1,5 @@
+<b>BIS_fnc_sortBy</b><br/>
+<code>BIS_fnc_sortBy [array: Array&lt;Anything&gt;, parameters: Array&lt;Anything&gt;, [algorithm: Code], [direction: String], [filter: Code]] -&gt; Array&lt;Anything&gt;</code><br/>
+Sorts an array according to given algorithm. See sort for simple sorts.<br/>
+<p><i>Since: Arma 3 0.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sortBy">Wiki page</a></p>

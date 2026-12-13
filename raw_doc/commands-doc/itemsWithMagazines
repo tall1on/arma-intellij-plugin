@@ -1,0 +1,5 @@
+<b>itemsWithMagazines</b><br/>
+<code>itemsWithMagazines unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns combined array including all unit's stored items and all unit's stored magazines and all unit's <b>stored</b> weapons. Loaded magazines such as currentMagazine, primaryWeaponMagazine, secondaryWeaponMagazine, handgunMagazine, binocularMagazine as well as assignedItems are excluded.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/itemsWithMagazines">Wiki page</a></p>

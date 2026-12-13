@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getTextWidth' version='1.98' game='arma3' format='1'>    <syntax>
+      <return><value type='NUMBER' order='0'></value></return>
+        <param type='STRING' name='text' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='font' optional='t' order='0'></param>
+          <param type='NUMBER' name='size' optional='t' order='1'></param>
+        </array>
+    </syntax>
+</command>

@@ -1,0 +1,5 @@
+<b>joinString</b><br/>
+<code>array: Array&lt;Anything&gt; joinString separator: String -&gt; String</code><br/>
+Joins *array* into String with provided *separator*. Array can be of mixed types, all elements will be converted to String prior to joining, but the fastest operation is on the array of Strings.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/joinString">Wiki page</a></p>

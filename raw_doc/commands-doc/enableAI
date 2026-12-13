@@ -1,0 +1,7 @@
+<b>enableAI</b><br/>
+<code>unit: Object enableAI skilltype: String -&gt; Nothing</code><br/>
+Enables parts of the AI behavior that was disabled by disableAI.<br/>
+When player switches and leaves behind AI unit, you need to enable &quot;TeamSwitch&quot; AI on it _unit enableAI &quot;TeamSwitch&quot;; so that the unit continues with waypoints.<br/>
+Since Arma 3 v1.96 it is possible to return the state of the given AI flag via checkAIFeature or set it using alias command enableAIFeature.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: AI Behaviour | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAI">Wiki page</a></p>

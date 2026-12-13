@@ -1,0 +1,6 @@
+<b>ctrlSetChecked</b><br/>
+<code>control: Control ctrlSetChecked checked: Boolean -&gt; Nothing</code><br/>
+<code>control: Control ctrlSetChecked [index: Number, checked: Boolean] -&gt; Nothing</code><br/>
+Sets checked state of a CT_CHECKBOXES control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetChecked">Wiki page</a></p>

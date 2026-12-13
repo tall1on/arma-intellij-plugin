@@ -1,0 +1,6 @@
+<b>vectorDirVisual</b><br/>
+<code>vectorDirVisual object: Object -&gt; Vector3d</code><br/>
+thumb|right|An object with its [[vectorDirVisual, vectorUpVisual and vectorSideVisual (vectors not to scale)]]<br/>
+Returns an object's direction vector in world space and render time scope.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Math - Vectors, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDirVisual">Wiki page</a></p>

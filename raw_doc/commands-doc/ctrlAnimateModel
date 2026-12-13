@@ -1,0 +1,5 @@
+<b>ctrlAnimateModel</b><br/>
+<code>control: Control ctrlAnimateModel [source: String, phase: Number, speed: Boolean | Number] -&gt; Nothing</code><br/>
+Process an animation of 3D Arma: GUI Configuration. Command uses name defined by source property and works similar like animateSource command.<br/>
+<p><i>Since: Arma 3 1.84 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAnimateModel">Wiki page</a></p>

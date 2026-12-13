@@ -1,0 +1,5 @@
+<b>forceWalk</b><br/>
+<code>unit: Object forceWalk value: Boolean -&gt; Nothing</code><br/>
+Forces unit to walk even if run or sprint is selected.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Stamina System | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceWalk">Wiki page</a></p>

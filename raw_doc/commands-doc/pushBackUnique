@@ -1,0 +1,6 @@
+<b>pushBackUnique</b><br/>
+<code>array: Array&lt;Anything&gt; pushBackUnique element: Anything -&gt; Number</code><br/>
+Adds element to the back of the given array but only if it is unique to the array. The index of the added element is returned upon success, otherwise -1. This command modifies the original array.<br/>
+Adding string elements is <b>case sensitive</b>.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pushBackUnique">Wiki page</a></p>

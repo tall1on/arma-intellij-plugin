@@ -1,0 +1,7 @@
+<b>BIS_fnc_transformVectorDirAndUp</b><br/>
+<code>BIS_fnc_transformVectorDirAndUp [[vectorDirAndUp: [Anything, Anything]], [yaw: Number], [pitch: Number], [roll: Number]] -&gt; [Anything, Anything]</code><br/>
+300px|right<br/>
+Rotates both vectorDir and vectorUp on 3 axes: z (yaw), x (pitch) and y (roll). Positive angle direction is according to the <a href="https://en.wikipedia.org/wiki/Right-hand_rule">right hand rule</a>.<br/>
+The vectors are rotated first on <b>z</b> axis then on <b>x</b> axis then on <b>y</b> axis. For example standard [[0,1,0],[0,0,1]] pair rotated 90 degrees on every axis will result in [[0,0,1],[0,-1,0]]<br/>
+<p><i>Since: Arma 3 1.98 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_transformVectorDirAndUp">Wiki page</a></p>

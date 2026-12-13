@@ -1,0 +1,6 @@
+<b>BIS_fnc_dirTo</b><br/>
+<code>BIS_fnc_dirTo [param1: Position | Object, param2: Position | Object] -&gt; Number</code><br/>
+Function which returns vector direction from pos1 to pos2.<br/>
+Use obj1 getDir obj2 instead of BIS_fnc_dirTo.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dirTo">Wiki page</a></p>

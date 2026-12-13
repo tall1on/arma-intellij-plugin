@@ -1,0 +1,5 @@
+<b>getUnitState</b><br/>
+<code>getUnitState unit: Object -&gt; &quot;WAIT&quot; | &quot;INIT&quot; | &quot;INITFAILED&quot; | &quot;BUSY&quot; | &quot;OK&quot; | &quot;DELAY&quot; | ...</code><br/>
+Returns current state of the given AI unit.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: AI Behaviour | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnitState">Wiki page</a></p>

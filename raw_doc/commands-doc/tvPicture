@@ -1,0 +1,6 @@
+<b>tvPicture</b><br/>
+<code>tvPicture [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>ctrl: Control tvPicture path: TreeViewPath -&gt; String</code><br/>
+Returns name of picture from item pointed to by path. IDC means id of parent Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvPicture">Wiki page</a></p>

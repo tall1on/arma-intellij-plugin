@@ -1,0 +1,6 @@
+<b>lnbClear</b><br/>
+<code>lnbClear idc: Number -&gt; Nothing</code><br/>
+<code>lnbClear ctrl: Control -&gt; Nothing</code><br/>
+Clears all items in the given listbox or combobox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbClear">Wiki page</a></p>

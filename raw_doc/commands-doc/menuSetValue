@@ -1,0 +1,6 @@
+<b>menuSetValue</b><br/>
+<code>menuSetValue [idc: Number, path: TreeViewPath, value: Number] -&gt; Nothing</code><br/>
+<code>control: Control menuSetValue [path: TreeViewPath, value: Number] -&gt; Nothing</code><br/>
+Sets new value into menu entry on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSetValue">Wiki page</a></p>

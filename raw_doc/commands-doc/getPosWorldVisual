@@ -1,0 +1,5 @@
+<b>getPosWorldVisual</b><br/>
+<code>getPosWorldVisual object: Object -&gt; Position3dASL</code><br/>
+Returns the provided object's, model centre position in render version in format PositionASL, rather than transformed boundingCenter or LandContact vertices.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosWorldVisual">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>ctrlEnable</b><br/>
+<code>ctrlEnable [idc: Number, enable: Boolean] -&gt; Nothing</code><br/>
+<code>controlName: Control ctrlEnable enable: Boolean -&gt; Nothing</code><br/>
+Enables or disables a control of the currently active user dialog.<br/>
+Disabled controls cannot be clicked onto.<br/>
+Read Arma: GUI Configuration for more information about user dialogs and controls.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlEnable">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>boundingBoxReal</b><br/>
+<code>boundingBoxReal object: Object -&gt; Position3dRelative</code><br/>
+<code>clippingType: 0 | 1 | 2 | 3 boundingBoxReal object: Object -&gt; Position3dRelative</code><br/>
+<code>boundingBoxReal [object: Object, LOD: &quot;Memory&quot; | &quot;Geometry&quot; | &quot;FireGeometry&quot; | &quot;LandContact&quot; | &quot;HitPoints&quot; | &quot;ViewGeometry&quot; | Number] -&gt; Position3dRelative</code><br/>
+right|200px Returns a raw bounding box of given object in model coordinates space. This command is similar to boundingBox but gives more precise measurements.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/boundingBoxReal">Wiki page</a></p>

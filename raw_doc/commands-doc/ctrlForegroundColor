@@ -1,0 +1,5 @@
+<b>ctrlForegroundColor</b><br/>
+<code>ctrlForegroundColor control: Control -&gt; ArrayColorRgba</code><br/>
+Returns control's foreground color.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlForegroundColor">Wiki page</a></p>

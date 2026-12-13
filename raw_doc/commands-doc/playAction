@@ -1,0 +1,5 @@
+<b>playAction</b><br/>
+<code>soldier: Object playAction action: String -&gt; Nothing</code><br/>
+When used on a person, a smooth transition to the given action will be initiated.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Animations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playAction">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbClassId</b><br/>
+<code>BIS_fnc_dbClassId text: String -&gt; String</code><br/>
+Converts string to class definition.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbClassId">Wiki page</a></p>

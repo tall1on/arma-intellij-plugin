@@ -1,0 +1,5 @@
+<b>buildingExit</b><br/>
+<code>building: Object buildingExit index: Number -&gt; Position</code><br/>
+Returns the given indexed exit in a building. The returned value is in format Position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/buildingExit">Wiki page</a></p>

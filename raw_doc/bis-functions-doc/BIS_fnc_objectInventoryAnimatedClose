@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectInventoryAnimatedClose</b><br/>
+<code>BIS_fnc_objectInventoryAnimatedClose [object: Object, animationArray: [String, Number]] -&gt; Nothing</code><br/>
+Animates an object being closed, for example a drawer. The counter set by BIS_fnc_objectInventoryAnimatedOpen gets reset when this function is called.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectInventoryAnimatedClose">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_initSliderValue</b><br/>
+<code>BIS_fnc_initSliderValue [ctrlSlider: Control, ctrlEdit: Control, unit: String, default: Number] -&gt; Nothing</code><br/>
+Initialises a slider attribute control within the Eden Editor. Can also be used outside of Eden Editor. The slider and the edit control have to share the same controls group!<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initSliderValue">Wiki page</a></p>

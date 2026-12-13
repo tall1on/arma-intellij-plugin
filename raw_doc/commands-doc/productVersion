@@ -1,0 +1,6 @@
+<b>productVersion</b><br/>
+<code>productVersion -&gt; [String, String, Number, Number, String, Boolean, String, String, String]</code><br/>
+Returns the product's friendly name, identifier, version and build number.<br/>
+The command has been upgraded to also returns branch identifier, whether or not the game was launched using mods, the platform and the architecture.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/productVersion">Wiki page</a></p>

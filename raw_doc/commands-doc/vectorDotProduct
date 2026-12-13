@@ -1,0 +1,5 @@
+<b>vectorDotProduct</b><br/>
+<code>vector1: Array&lt;Number&gt; vectorDotProduct vector2: Array&lt;Number&gt; -&gt; Number</code><br/>
+Dot product of two 3D vectors.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDotProduct">Wiki page</a></p>

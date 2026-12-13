@@ -1,0 +1,5 @@
+<b>BIS_fnc_addSupportLink</b><br/>
+<code>BIS_fnc_addSupportLink [requesterUnit: Object, requesterMod: Object, providerMod: Object] -&gt; Nothing</code><br/>
+Adds support types during a mission.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addSupportLink">Wiki page</a></p>

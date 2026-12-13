@@ -1,0 +1,5 @@
+<b>BIS_fnc_findExtreme</b><br/>
+<code>BIS_fnc_findExtreme [numbers: Array&lt;Number&gt;, mode: Number] -&gt; Number</code><br/>
+Returns the minimum or maximum value in an array of numbers.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findExtreme">Wiki page</a></p>

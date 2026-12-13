@@ -1,0 +1,5 @@
+<b>turretOwner</b><br/>
+<code>vehicle: Object turretOwner turretPath: TurretPath -&gt; Number</code><br/>
+Returns id of the turret's owner. Returns 0 on non-server and SP.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Turrets | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/turretOwner">Wiki page</a></p>

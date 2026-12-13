@@ -1,0 +1,5 @@
+<b>removeAllUserActionEventHandlers</b><br/>
+<code>removeAllUserActionEventHandlers [keyName: String, eventType: &quot;Activate&quot; | &quot;Deactivate&quot; | &quot;Analog&quot;] -&gt; Nothing</code><br/>
+Removes all UserAction event handlers of the given type which were added by addUserActionEventHandler.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllUserActionEventHandlers">Wiki page</a></p>

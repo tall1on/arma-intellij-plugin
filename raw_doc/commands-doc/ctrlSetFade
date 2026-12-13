@@ -1,0 +1,8 @@
+<b>ctrlSetFade</b><br/>
+<code>controlName: Control ctrlSetFade fade: Number -&gt; Nothing</code><br/>
+Sets wanted transparency for control animation. Requires ctrlCommit to commit changes. To hide or show a control instantly, use ctrlShow.<br/>
+If there are multiple (interactable) controls on top of each other but the top-most control is faded using ctrlSetFade 1,<br/>
+this control will interfere with other controls that were defined earlier and in the exact same position.<br/>
+To counter that, the faded control <b>must</b> be...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFade">Wiki page</a></p>

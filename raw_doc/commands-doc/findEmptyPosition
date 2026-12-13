@@ -1,0 +1,6 @@
+<b>findEmptyPosition</b><br/>
+<code>center: Position2d | Position3d findEmptyPosition [areaRadius: Number, maxDistance: Number, [vehicleType: String]] -&gt; Position3d</code><br/>
+Searches for an empty area around the specified position, starting from the *center* looking for an empty *areaRadius* and looks as far away as *areaRadius* + *maxDistance*.<br/>
+This command ignores moving objects present within the search area. The search area can be preloaded with findEmptyPositionReady command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/findEmptyPosition">Wiki page</a></p>

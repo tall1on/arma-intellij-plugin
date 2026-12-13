@@ -1,0 +1,5 @@
+<b>setCollisionLight</b><br/>
+<code>vehicle: Object setCollisionLight set: Boolean -&gt; Nothing</code><br/>
+Switches collision lights of a vehicle on/off.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Lights | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCollisionLight">Wiki page</a></p>

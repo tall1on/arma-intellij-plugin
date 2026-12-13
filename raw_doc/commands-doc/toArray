@@ -1,0 +1,8 @@
+<b>toArray</b><br/>
+<code>toArray string: String -&gt; Array&lt;Number&gt;</code><br/>
+<code>toArray hashMap: HashMapUnknown -&gt; Array&lt;Anything&gt;</code><br/>
+<code>hashMap: HashMapUnknown toArray splitArrays: Boolean -&gt; Array&lt;Anything&gt;</code><br/>
+Converts the supplied String into an Array of Numbers. The numbers in the created array are the decimal <a href="https://en.wikipedia.org/wiki/Unicode">Unicode</a> representations of characters.<br/>
+Since v2.04 this command can also handle HashMaps. See alternative syntax.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Arrays, HashMap, Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toArray">Wiki page</a></p>

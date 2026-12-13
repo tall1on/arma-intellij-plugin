@@ -1,0 +1,5 @@
+<b>onBriefingPlan</b><br/>
+<code>onBriefingPlan soundName: String -&gt; Nothing</code><br/>
+Select a sound declared in the Description.ext of the mission to be played the first time the Plan tab is selected in the briefing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers, Sounds, Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onBriefingPlan">Wiki page</a></p>

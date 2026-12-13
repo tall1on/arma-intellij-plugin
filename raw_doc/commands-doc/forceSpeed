@@ -1,0 +1,6 @@
+<b>forceSpeed</b><br/>
+<code>object: Object forceSpeed speed: Number -&gt; Nothing</code><br/>
+Force the speed limit on given object (object will never attempt to move faster than given by forceSpeed). Use negative value to return to default behaviour.<br/>
+This has no effect on players.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceSpeed">Wiki page</a></p>

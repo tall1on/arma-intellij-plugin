@@ -1,0 +1,5 @@
+<b>unassignTeam</b><br/>
+<code>unassignTeam vehicleName: Object -&gt; Nothing</code><br/>
+Unassigns the unit (in the case of a vehicle its commander unit) from his team. This is equal to unit assignTeam &quot;MAIN&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unassignTeam">Wiki page</a></p>

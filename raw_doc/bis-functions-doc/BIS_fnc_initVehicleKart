@@ -1,0 +1,5 @@
+<b>BIS_fnc_initVehicleKart</b><br/>
+<code>BIS_fnc_initVehicleKart [kart: Object, [number: Array&lt;Number&gt;], [livery: Number], [raceTeam: Number]] -&gt; Boolean</code><br/>
+Customise given kart and its driver.<br/>
+<p><i>Since: Arma 3 1.20 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initVehicleKart">Wiki page</a></p>

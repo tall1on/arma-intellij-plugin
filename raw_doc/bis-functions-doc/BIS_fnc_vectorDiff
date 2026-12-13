@@ -1,0 +1,6 @@
+<b>BIS_fnc_vectorDiff</b><br/>
+<code>BIS_fnc_vectorDiff [vector1: Array&lt;Anything&gt;, vector2: Array&lt;Anything&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns a vector that is the difference between two vectors.<br/>
+Use vectorDiff instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorDiff">Wiki page</a></p>

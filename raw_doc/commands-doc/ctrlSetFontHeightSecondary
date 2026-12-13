@@ -1,0 +1,5 @@
+<b>ctrlSetFontHeightSecondary</b><br/>
+<code>ctrl: Control ctrlSetFontHeightSecondary value: Number -&gt; Nothing</code><br/>
+Sets the font size of the secondary text of given control.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontHeightSecondary">Wiki page</a></p>

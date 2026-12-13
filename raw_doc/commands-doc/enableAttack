@@ -1,0 +1,5 @@
+<b>enableAttack</b><br/>
+<code>group: Object | Group enableAttack enable: Boolean -&gt; Nothing</code><br/>
+Set if leader can issue attack commands to the soldiers in his group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAttack">Wiki page</a></p>

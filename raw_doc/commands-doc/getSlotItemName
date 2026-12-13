@@ -1,0 +1,5 @@
+<b>getSlotItemName</b><br/>
+<code>unit: Object getSlotItemName slot: 603 | 605 | 608 | 609 | 610 | 611 -&gt; String</code><br/>
+Returns the name of assigned item in given slot or the empty string.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSlotItemName">Wiki page</a></p>

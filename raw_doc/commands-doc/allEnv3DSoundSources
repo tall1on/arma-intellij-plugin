@@ -1,0 +1,5 @@
+<b>allEnv3DSoundSources</b><br/>
+<code>allEnv3DSoundSources -&gt; Array&lt;Object&gt;</code><br/>
+Returns all environmental 3D sound sources (Objects) like trees and houses in camera vicinity.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allEnv3DSoundSources">Wiki page</a></p>

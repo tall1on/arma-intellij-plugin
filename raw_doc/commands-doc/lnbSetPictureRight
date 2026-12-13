@@ -1,0 +1,7 @@
+<b>lnbSetPictureRight</b><br/>
+<code>lnbSetPictureRight [idc: Number, [row: Number, column: Number], path: String] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetPictureRight [[row: Number, column: Number], path: String] -&gt; Nothing</code><br/>
+Sets the cell's right-picture. The picture is set to the end of the <b>row</b>, the *column* parameter does not matter.<br/>
+The picture is searched in the mission, directory, the campaign directory's dtaExt subdirectory, and the data bank (or directory).<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetPictureRight">Wiki page</a></p>

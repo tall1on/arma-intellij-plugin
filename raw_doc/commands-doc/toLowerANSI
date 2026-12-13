@@ -1,0 +1,8 @@
+<b>toLowerANSI</b><br/>
+<code>toLowerANSI string: String -&gt; String</code><br/>
+thumb|right|ISO-8859-1<br/>
+Converts the supplied string to all lower case characters fast (could be 3&amp;times; faster than toLower).<br/>
+<a href="https://stackoverflow.com/questions/701882/what-is-ansi-format/701920">ANSI</a> in this case refers to <a href="https://en.wikipedia.org/wiki/ISO/IEC_8859-1">ISO-8859-1</a> code page.<br/>
+The command is primary designed to convert characters with codes 0...127 however it will also convert other characters in...<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toLowerANSI">Wiki page</a></p>

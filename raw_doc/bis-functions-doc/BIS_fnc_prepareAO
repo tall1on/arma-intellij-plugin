@@ -1,0 +1,5 @@
+<b>BIS_fnc_prepareAO</b><br/>
+<code>BIS_fnc_prepareAO [density: Number] -&gt; Nothing</code><br/>
+Spawns random patrols and/or vehicles in trigger areas with proper names. Side selected in the triggers &quot;Activation&quot; listbox will determine the side of the spawned asset(s).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_prepareAO">Wiki page</a></p>

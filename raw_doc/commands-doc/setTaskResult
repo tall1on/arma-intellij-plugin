@@ -1,0 +1,5 @@
+<b>setTaskResult</b><br/>
+<code>task: Task setTaskResult [state: String, result: Anything] -&gt; Nothing</code><br/>
+Set a result of the task.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTaskResult">Wiki page</a></p>

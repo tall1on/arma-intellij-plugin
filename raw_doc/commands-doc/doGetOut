@@ -1,0 +1,5 @@
+<b>doGetOut</b><br/>
+<code>doGetOut units: Object | Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Orders one or multiple units to get out from the vehicle (silently). Same as commandGetOut with latter being shown via radio chat.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doGetOut">Wiki page</a></p>

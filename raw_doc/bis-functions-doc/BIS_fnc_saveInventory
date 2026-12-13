@@ -1,0 +1,5 @@
+<b>BIS_fnc_saveInventory</b><br/>
+<code>BIS_fnc_saveInventory [unit: Object, input: [Namespace | Group | Object, String], [params: Array&lt;Anything&gt;], [delete: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Save unit's loadout.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_saveInventory">Wiki page</a></p>

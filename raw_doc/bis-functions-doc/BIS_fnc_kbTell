@@ -1,0 +1,5 @@
+<b>BIS_fnc_kbTell</b><br/>
+<code>BIS_fnc_kbTell [topic: String, [container: String], [section: Array&lt;Anything&gt; | String], radioMode: Boolean | String | Number | Object | Code, code: Code | [Code, Anything], speakers: Array&lt;Object&gt; | Boolean, [soundVolume: Number], [radioProtocol: Boolean]] -&gt; Nothing</code><br/>
+Play given sentence/conversation. Script terminates itself when conversation is finished.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbTell">Wiki page</a></p>

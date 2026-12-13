@@ -1,0 +1,5 @@
+<b>attachedObjects</b><br/>
+<code>attachedObjects obj: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of objects attached to the given object.<br/>
+<p><i>Since: Arma 3 1.14 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachedObjects">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_version</b><br/>
+<code>BIS_fnc_version -&gt; Array&lt;Number&gt;</code><br/>
+Detects which <b>Arma 2</b> expansions and addons are available. Only works in Arma 2/Arma 2: OA.<br/>
+arma2acr is not detected by this function.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_version">Wiki page</a></p>

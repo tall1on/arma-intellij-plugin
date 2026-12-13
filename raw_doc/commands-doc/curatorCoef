@@ -1,0 +1,5 @@
+<b>curatorCoef</b><br/>
+<code>curatorObj: Object curatorCoef action: String -&gt; Number</code><br/>
+Returns current coeficient setting.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorCoef">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getVideoOptions</b><br/>
+<code>getVideoOptions -&gt; HashMapUnknown</code><br/>
+Obtain the current system's video settings.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getVideoOptions">Wiki page</a></p>

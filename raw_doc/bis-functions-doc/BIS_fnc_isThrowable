@@ -1,0 +1,6 @@
+<b>BIS_fnc_isThrowable</b><br/>
+<code>BIS_fnc_isThrowable magazine: String -&gt; Boolean</code><br/>
+Returns true if given magazine is throwable.<br/>
+see isThrowable.|arma3|2.18<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isThrowable">Wiki page</a></p>

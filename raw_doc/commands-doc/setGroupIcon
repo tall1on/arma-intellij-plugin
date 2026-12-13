@@ -1,0 +1,5 @@
+<b>setGroupIcon</b><br/>
+<code>group: Group setGroupIcon [id: Number, icon: String, [offset: Array&lt;Number&gt;]] -&gt; Nothing</code><br/>
+Sets group icon properties. Since Arma 3 v2.22 the offset can be set separately for 2d and 3d.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupIcon">Wiki page</a></p>

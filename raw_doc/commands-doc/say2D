@@ -1,0 +1,5 @@
+<b>say2D</b><br/>
+<code>from: Object | [Object, Object] say2D sound: String | [String, Number, Number] -&gt; Nothing</code><br/>
+Plays given sound in 2D.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/say2D">Wiki page</a></p>

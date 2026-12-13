@@ -1,0 +1,6 @@
+<b>enableStressDamage</b><br/>
+<code>enableStressDamage state: Boolean -&gt; Nothing</code><br/>
+Toggles stress damage in Advanced Flight Model, which otherwise could be manually toggles in game setting: Options &amp;gt; Game &amp;gt; Helicopter Flight Model &amp;gt; Advanced &amp;gt; Stress Damage.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableStressDamage">Wiki page</a></p>

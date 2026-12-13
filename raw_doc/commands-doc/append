@@ -1,0 +1,6 @@
+<b>append</b><br/>
+<code>array1: Array&lt;Anything&gt; append array2: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+Appends array2 to the back of array1 modifying array1. See insert for an &quot;appendUnique&quot; equivalent.<br/>
+append does not return array, it modifies the existing array. If you need to return a copy, use &quot;+&quot;: array3 = array1 + array2;<br/>
+<p><i>Since: Arma 3 1.40 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/append">Wiki page</a></p>

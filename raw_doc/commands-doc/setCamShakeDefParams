@@ -1,0 +1,5 @@
+<b>setCamShakeDefParams</b><br/>
+<code>setCamShakeDefParams [power: Number, duration: Number, frequency: Number, minSpeed: Number, minMass: Number, caliberCoefHit: Number, vehicleCoef: Number] -&gt; Nothing</code><br/>
+Sets camera shake default parameters.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCamShakeDefParams">Wiki page</a></p>

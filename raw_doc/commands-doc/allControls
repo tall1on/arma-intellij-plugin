@@ -1,0 +1,6 @@
+<b>allControls</b><br/>
+<code>allControls display: Display -&gt; Array&lt;Control&gt;</code><br/>
+<code>allControls controlsGroup: Control -&gt; Array&lt;Control&gt;</code><br/>
+Returns a list of all controls in the provided display or controls group, including &quot;sub&quot;-controls from other CT_CONTROLS_GROUPs.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allControls">Wiki page</a></p>

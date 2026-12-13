@@ -1,0 +1,5 @@
+<b>clearBackpackCargoGlobal</b><br/>
+<code>clearBackpackCargoGlobal unit: Object -&gt; Nothing</code><br/>
+Removes all backpacks from the vehicle cargo space; MP-synchronised.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearBackpackCargoGlobal">Wiki page</a></p>

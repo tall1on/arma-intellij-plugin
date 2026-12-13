@@ -1,0 +1,5 @@
+<b>ctrlMapDir</b><br/>
+<code>ctrlMapDir ctrl: Control -&gt; Number</code><br/>
+Returns the current orientation angle of the map control in degrees.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapDir">Wiki page</a></p>

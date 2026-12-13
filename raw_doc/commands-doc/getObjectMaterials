@@ -1,0 +1,6 @@
+<b>getObjectMaterials</b><br/>
+<code>getObjectMaterials obj: Object -&gt; Array&lt;String&gt;</code><br/>
+<code>obj: Object getObjectMaterials sels: Array&lt;Number | String&gt; -&gt; Array&lt;String&gt;</code><br/>
+Gets all custom materials associated with the object.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectMaterials">Wiki page</a></p>

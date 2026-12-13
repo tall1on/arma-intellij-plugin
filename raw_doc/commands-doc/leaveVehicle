@@ -1,0 +1,7 @@
+<b>leaveVehicle</b><br/>
+<code>group: Group | Object leaveVehicle vehicle: Object -&gt; Nothing</code><br/>
+Ceases the using of the vehicle by a group and unassigns vehicle from the group.<br/>
+If the argument is a single unit, the vehicle will be unassigned from unit's group.<br/>
+After vehicle is unassigned from the group, each individual crew member then unassigned from the vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Groups | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaveVehicle">Wiki page</a></p>

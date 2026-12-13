@@ -1,0 +1,5 @@
+<b>removeBackpack</b><br/>
+<code>removeBackpack unit: Object -&gt; Nothing</code><br/>
+Removes unit's backpack<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeBackpack">Wiki page</a></p>

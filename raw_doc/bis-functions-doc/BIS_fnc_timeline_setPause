@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_setPause</b><br/>
+<code>BIS_fnc_timeline_setPause [timeline: Object, [pause: Boolean]] -&gt; Nothing</code><br/>
+Pauses or unpauses timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_setPause">Wiki page</a></p>

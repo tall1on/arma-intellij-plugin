@@ -1,0 +1,5 @@
+<b>aimedAtTarget</b><br/>
+<code>vehicle: Object aimedAtTarget [target: Object, [weapon: String]] -&gt; Number</code><br/>
+Returns how good a vehicle's weapon is aimed at the target.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/aimedAtTarget">Wiki page</a></p>

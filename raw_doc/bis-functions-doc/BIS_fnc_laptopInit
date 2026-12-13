@@ -1,0 +1,6 @@
+<b>BIS_fnc_laptopInit</b><br/>
+<code>BIS_fnc_laptopInit laptop: Object -&gt; Nothing | Number</code><br/>
+Adds an Easter egg to the laptop, that is active only if the mission date is set to <b>2001-06-22</b>.<br/>
+Best used with the Old Laptop.<br/>
+<p><i>Since: Arma 3 1.72 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_laptopInit">Wiki page</a></p>

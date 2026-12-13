@@ -1,0 +1,5 @@
+<b>do</b><br/>
+<code>construct: WhileType do code: Code -&gt; Anything</code><br/>
+Executes *code*. Used as part of a construct, such as while, with, for and switch. The *code* is always executed in missionNamespace unless do is used with with as an argument.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/do">Wiki page</a></p>

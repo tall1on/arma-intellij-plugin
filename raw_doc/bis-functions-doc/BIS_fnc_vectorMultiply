@@ -1,0 +1,5 @@
+<b>BIS_fnc_vectorMultiply</b><br/>
+<code>BIS_fnc_vectorMultiply [vector: Array&lt;Number&gt;, factor: Number] -&gt; Array&lt;Number&gt;</code><br/>
+Multiplies 3D vector by a scalar. Use vectorMultiply instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorMultiply">Wiki page</a></p>

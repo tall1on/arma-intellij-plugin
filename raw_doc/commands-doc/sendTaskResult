@@ -1,0 +1,5 @@
+<b>sendTaskResult</b><br/>
+<code>task: Task sendTaskResult [state,result,sentence]: [Anything, Anything, Anything] -&gt; Nothing</code><br/>
+Send a result of the task to the task sender.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendTaskResult">Wiki page</a></p>

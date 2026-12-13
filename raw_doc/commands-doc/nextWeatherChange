@@ -1,0 +1,5 @@
+<b>nextWeatherChange</b><br/>
+<code>nextWeatherChange -&gt; Number</code><br/>
+Return the remaining time (in seconds) over which the current weather change will occur.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nextWeatherChange">Wiki page</a></p>

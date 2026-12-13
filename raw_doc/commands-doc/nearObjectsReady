@@ -1,0 +1,5 @@
+<b>nearObjectsReady</b><br/>
+<code>position: Object | Position3dAGL | Position2d nearObjectsReady radius: Number -&gt; Boolean</code><br/>
+Check whether all data are loaded to nearObjects will return in reasonable time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearObjectsReady">Wiki page</a></p>

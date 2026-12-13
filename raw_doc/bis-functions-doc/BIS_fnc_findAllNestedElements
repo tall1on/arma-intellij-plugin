@@ -1,0 +1,5 @@
+<b>BIS_fnc_findAllNestedElements</b><br/>
+<code>BIS_fnc_findAllNestedElements [array: Array&lt;Anything&gt;, query: Anything] -&gt; Array&lt;Array&lt;Number&gt;&gt;</code><br/>
+Returns array of paths to all matching elements in deeply nested array, similar to BIS_fnc_findNestedElement but with all occurences.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findAllNestedElements">Wiki page</a></p>

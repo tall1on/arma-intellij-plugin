@@ -1,0 +1,5 @@
+<b>removeCuratorCameraArea</b><br/>
+<code>curatorObj: Object removeCuratorCameraArea cameraAreaID: Number -&gt; Nothing</code><br/>
+Removes curator camera area.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeCuratorCameraArea">Wiki page</a></p>

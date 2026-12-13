@@ -1,0 +1,5 @@
+<b>typeName</b><br/>
+<code>typeName anything: Anything -&gt; String</code><br/>
+Returns the Data Type of an expression.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/typeName">Wiki page</a></p>

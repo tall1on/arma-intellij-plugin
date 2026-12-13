@@ -1,0 +1,5 @@
+<b>selectDiarySubject</b><br/>
+<code>player: Object selectDiarySubject subject: String -&gt; Boolean</code><br/>
+Selects a subject page in the diary. The subject page is selected but the command does not open the map by default, which could be opened with openMap if necessary.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectDiarySubject">Wiki page</a></p>

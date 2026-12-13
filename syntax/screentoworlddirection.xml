@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='screenToWorldDirection' version='2.18' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='ARRAY' name='screen' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='OBJECT' name='camera' optional='f' order='0'></param>
+        <param type='ARRAY' name='position' optional='f' order='1'></param>
+    </syntax>
+</command>

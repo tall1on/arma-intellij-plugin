@@ -1,0 +1,5 @@
+<b>openYoutubeVideo</b><br/>
+<code>openYoutubeVideo youTubeUrl: String -&gt; Boolean</code><br/>
+Opens Steam overlay with given YT video. Video URL is the end part of the YT URL, starting with <b>watch?v=...</b>. If the user has Steam overlay disabled, the command will display appropriate message to the user and return false.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openYoutubeVideo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>createHashMap</b><br/>
+<code>createHashMap -&gt; HashMapUnknown</code><br/>
+Creates a new empty HashMap.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createHashMap">Wiki page</a></p>

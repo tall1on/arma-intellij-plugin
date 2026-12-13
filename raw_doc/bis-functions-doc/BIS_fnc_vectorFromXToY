@@ -1,0 +1,8 @@
+<b>BIS_fnc_vectorFromXToY</b><br/>
+<code>BIS_fnc_vectorFromXToY [vector1: Array&lt;Anything&gt;, vector2: Array&lt;Anything&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns a unit vector that 'points' from *vector1* to *vector2*.<br/>
+This is a very useful function as it can be used with the velocity command to move an object from one position to another (i.e *vector1* to *vector2*).<br/>
+Ensure both positions are found using getPosASL.<br/>
+Since (arma3 1.26 For better performance, use the vectorFromTo command instead.)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorFromXToY">Wiki page</a></p>

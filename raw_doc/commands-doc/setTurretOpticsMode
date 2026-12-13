@@ -1,0 +1,6 @@
+<b>setTurretOpticsMode</b><br/>
+<code>obj: Object setTurretOpticsMode mode: Number -&gt; Nothing</code><br/>
+<code>obj: Object setTurretOpticsMode [turretPath: TurretPath, opticModeIndex: Number] -&gt; Nothing</code><br/>
+Set the current optics mode of the optics in the turret occupied by the specified unit. Alternatively, you can specify a vehicle and turret path instead of a unit. Optic modes refer to the different fields of view (FOV) or zoom levels of an optic.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Turrets | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTurretOpticsMode">Wiki page</a></p>

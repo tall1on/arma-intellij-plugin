@@ -1,0 +1,7 @@
+<b>allowCrewInImmobile</b><br/>
+<code>vehicle: Object allowCrewInImmobile allow: Boolean -&gt; Nothing</code><br/>
+<code>vehicle: Object allowCrewInImmobile [brokenWheels: Boolean, upsideDown: Boolean] -&gt; Nothing</code><br/>
+If true, units will remain in a vehicle with broken tracks/wheels; they will still eject if the vehicle is drowning, about to explode or upside down for a while.<br/>
+The [alternative syntax](#Syntax 2) provides the ability to keep the crew in vehicle when it is upside down.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowCrewInImmobile">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>environmentEnabled</b><br/>
+<code>environmentEnabled -&gt; [Boolean, Boolean, Number]</code><br/>
+Returns status of enableEnvironment command<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Environment, Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/environmentEnabled">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>endMission</b><br/>
+<code>endMission endType: String -&gt; Nothing</code><br/>
+Finish the mission.<br/>
+<b>Mission saves are deleted</b>. Use failMission if they should not be.<br/>
+To maintain<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/endMission">Wiki page</a></p>

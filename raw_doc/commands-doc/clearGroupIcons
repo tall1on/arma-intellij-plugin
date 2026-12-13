@@ -1,0 +1,5 @@
+<b>clearGroupIcons</b><br/>
+<code>clearGroupIcons group: Group -&gt; Nothing</code><br/>
+Removes all icons from group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearGroupIcons">Wiki page</a></p>

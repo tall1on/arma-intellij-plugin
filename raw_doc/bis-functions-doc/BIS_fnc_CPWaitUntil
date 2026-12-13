@@ -1,0 +1,5 @@
+<b>BIS_fnc_CPWaitUntil</b><br/>
+<code>BIS_fnc_CPWaitUntil [[condition: Code], [interval: Number]] -&gt; Nothing</code><br/>
+Function waits until condition becomes true. Condition is checked with given interval.<br/>
+<p><i>Since: Arma 3 1.72 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_CPWaitUntil">Wiki page</a></p>

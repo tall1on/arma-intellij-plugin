@@ -1,0 +1,9 @@
+<b>addBackpackCargoGlobal</b><br/>
+<code>vehicle: Object addBackpackCargoGlobal [packClassName: String, count: Number] -&gt; Nothing</code><br/>
+Add backpack(s) to the cargo space of vehicle.<br/>
+Classname list of available backpacks:<br/>
+<ul>
+<li>Arma 3 backpacks - objects starting with &quot;B_&quot;, starts near [&quot;B_AssaultPack_khk&quot;](Arma 3: CfgVehicles Equipment#Bag Base)</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addBackpackCargoGlobal">Wiki page</a></p>

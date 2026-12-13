@@ -1,0 +1,6 @@
+<b>camSetDir</b><br/>
+<code>camera: Object camSetDir azimuth: Number -&gt; Nothing</code><br/>
+<code>camera: Object camSetDir direction: Vector3d -&gt; Nothing</code><br/>
+Sets the orientation of the given camera in the direction of the given vector. Needs camCommit. Since (arma3 0.50), only the second syntax with a Vector3D is available.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetDir">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>hideObject</b><br/>
+<code>hideObject object: Object -&gt; Nothing</code><br/>
+<code>object: Object hideObject hidden: Boolean -&gt; Nothing</code><br/>
+Hide entity. Can be used on soldiers and vehicles, also on static objects.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hideObject">Wiki page</a></p>

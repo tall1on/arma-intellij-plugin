@@ -1,0 +1,7 @@
+<b>waypointAttachVehicle</b><br/>
+<code>waypoint: Waypoint waypointAttachVehicle vehicleName: Object -&gt; Nothing</code><br/>
+Attaches the Waypoint to the provided vehicle Object.<br/>
+Use this command to associate a transport with &quot;GETIN&quot; waypoint, other types of waypoints might or might not work.<br/>
+See also setWaypointType to set the waypoint type to &quot;GETIN&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointAttachVehicle">Wiki page</a></p>

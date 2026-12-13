@@ -1,0 +1,5 @@
+<b>sendCloudRequest</b><br/>
+<code>sendCloudRequest [requestName: String, [callback: String], [data: Anything], [httpMethod: &quot;POST&quot; | &quot;GET&quot; | &quot;DELETE&quot; | &quot;PUT&quot;]] -&gt; Boolean</code><br/>
+Same behaviour as sendCloudRequestServer; use this or sendCloudRequestClient instead.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendCloudRequest">Wiki page</a></p>

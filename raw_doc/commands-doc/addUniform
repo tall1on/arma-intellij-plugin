@@ -1,0 +1,6 @@
+<b>addUniform</b><br/>
+<code>unit: Object addUniform type: String -&gt; Nothing</code><br/>
+Create a new uniform and try to link it into uniform slot (given uniform has to be supported by allowedUniforms list of target soldier).<br/>
+To check if a uniform is allowed use isUniformAllowed, and to force an incompatible uniform use forceAddUniform.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addUniform">Wiki page</a></p>

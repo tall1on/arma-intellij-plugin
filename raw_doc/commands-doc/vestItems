@@ -1,0 +1,5 @@
+<b>vestItems</b><br/>
+<code>vestItems unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Get array with all items (of any kind, even weapons) from vest.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vestItems">Wiki page</a></p>

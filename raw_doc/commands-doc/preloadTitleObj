@@ -1,0 +1,5 @@
+<b>preloadTitleObj</b><br/>
+<code>preloadTitleObj [name: String, type: String, [speed: Number], [showInMap: Boolean]] -&gt; Boolean</code><br/>
+Preloads data for the given resource object.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preloadTitleObj">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>removeUserActionEventHandler</b><br/>
+<code>removeUserActionEventHandler [keyName: String, event: &quot;Activate&quot; | &quot;Deactivate&quot; | &quot;Analog&quot;, index: Number] -&gt; Nothing</code><br/>
+Removes a UserAction event handler. For a list of available UserAction event handlers, see: Arma 3: Mission Event Handlers.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeUserActionEventHandler">Wiki page</a></p>

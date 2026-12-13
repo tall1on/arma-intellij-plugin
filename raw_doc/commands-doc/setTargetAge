@@ -1,0 +1,5 @@
+<b>setTargetAge</b><br/>
+<code>object: Object setTargetAge age: &quot;ACTUAL&quot; | &quot;5 MIN&quot; | &quot;10 MIN&quot; | &quot;15 MIN&quot; | &quot;30 MIN&quot; | &quot;60 MIN&quot; | ... -&gt; Nothing</code><br/>
+Sets how the target is known to the other centers. They behave like the target was seen age seconds ago.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTargetAge">Wiki page</a></p>

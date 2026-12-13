@@ -1,0 +1,5 @@
+<b>swimInDepth</b><br/>
+<code>unit: Object swimInDepth value: Number -&gt; Nothing</code><br/>
+Sets the target depth level for swimming soldier. Depth should be a negative number.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/swimInDepth">Wiki page</a></p>

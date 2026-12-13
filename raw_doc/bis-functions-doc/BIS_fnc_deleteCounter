@@ -1,0 +1,5 @@
+<b>BIS_fnc_deleteCounter</b><br/>
+<code>BIS_fnc_deleteCounter [varName: String | [Anything, Anything]] -&gt; Nothing</code><br/>
+Delete the provided counter added by BIS_fnc_counter.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_deleteCounter">Wiki page</a></p>

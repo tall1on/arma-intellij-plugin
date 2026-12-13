@@ -1,0 +1,5 @@
+<b>visibleMap</b><br/>
+<code>visibleMap -&gt; Boolean</code><br/>
+Return true if the main map is shown (active). In Arma 3 it also returns true if the respawn screen map is visible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map, Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visibleMap">Wiki page</a></p>

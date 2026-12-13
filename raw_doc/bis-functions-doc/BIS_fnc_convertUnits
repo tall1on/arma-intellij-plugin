@@ -1,0 +1,5 @@
+<b>BIS_fnc_convertUnits</b><br/>
+<code>BIS_fnc_convertUnits [value: Number, from: Number, [to: Number], [mode: Number], [precision: Number]] -&gt; Number | String</code><br/>
+Converts values to a target system of units.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_convertUnits">Wiki page</a></p>

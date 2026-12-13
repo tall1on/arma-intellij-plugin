@@ -1,0 +1,8 @@
+<b>addWeaponGlobal</b><br/>
+<code>object: Object addWeaponGlobal weapon: String -&gt; Nothing</code><br/>
+<code>object: Object addWeaponGlobal [weapon: String, [autoselect: String]] -&gt; Nothing</code><br/>
+Add a weapon to a unit. Infantry units can only carry weapons in their respective slots (primary, secondary and handgun),<br/>
+the addWeaponGlobal command will replace the weapon currently in a slot with the added weapon if it shares the same slot.<br/>
+This command can link items to respective slots as well, in which case the functionality is identical to linkItem.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Vehicle Inventory, Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWeaponGlobal">Wiki page</a></p>

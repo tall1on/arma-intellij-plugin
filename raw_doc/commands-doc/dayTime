@@ -1,0 +1,5 @@
+<b>dayTime</b><br/>
+<code>dayTime -&gt; Number</code><br/>
+Returns the current in-game time in hours. For a formatted version of time, see BIS_fnc_timeToString.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment, Mission Information, Time | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/dayTime">Wiki page</a></p>

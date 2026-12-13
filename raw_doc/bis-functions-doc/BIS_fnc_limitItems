@@ -1,0 +1,5 @@
+<b>BIS_fnc_limitItems</b><br/>
+<code>BIS_fnc_limitItems [unit: Object, [chanceNVG: Number], [chanceBino: Number], [chanceGPS: Number], [chanceMap: Number], [chanceRadio: Number], [chanceCompass: Number], [chanceWatch: Number]] -&gt; Boolean</code><br/>
+Keeps or removes unit's items (including NVGs and binocular/designator) based on probability user sets.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_limitItems">Wiki page</a></p>

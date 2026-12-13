@@ -1,0 +1,5 @@
+<b>forcedMap</b><br/>
+<code>forcedMap -&gt; [Boolean, Boolean]</code><br/>
+Returns if map was forced by using forceMap command or openMap command with force option<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Map, Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forcedMap">Wiki page</a></p>

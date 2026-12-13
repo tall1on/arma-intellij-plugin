@@ -1,0 +1,5 @@
+<b>assert</b><br/>
+<code>assert condition: Boolean -&gt; Boolean</code><br/>
+Tests a condition and if the condition is false, displays error on screen (if -showscripterrors enabled) and logs error into .rpt file. It does not interrupt the script execution.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assert">Wiki page</a></p>

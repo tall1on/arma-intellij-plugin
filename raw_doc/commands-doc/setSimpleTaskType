@@ -1,0 +1,5 @@
+<b>setSimpleTaskType</b><br/>
+<code>task: Task setSimpleTaskType taskType: String -&gt; Nothing</code><br/>
+Attach type to the simple task. See Default Task Types.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSimpleTaskType">Wiki page</a></p>

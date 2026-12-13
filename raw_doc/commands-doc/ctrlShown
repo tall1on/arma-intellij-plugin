@@ -1,0 +1,5 @@
+<b>ctrlShown</b><br/>
+<code>ctrlShown controlName: Control -&gt; Boolean</code><br/>
+Returns whether given control is shown.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlShown">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>lockedCargo</b><br/>
+<code>vehicle: Object lockedCargo cargoIndex: Number -&gt; Boolean</code><br/>
+Check whether cargo position of the vehicle is locked.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockedCargo">Wiki page</a></p>

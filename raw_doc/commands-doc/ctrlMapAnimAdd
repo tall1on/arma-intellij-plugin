@@ -1,0 +1,5 @@
+<b>ctrlMapAnimAdd</b><br/>
+<code>map: Control ctrlMapAnimAdd [time: Number, zoom: Number, position: Position2d | Position3d | Object] -&gt; Nothing</code><br/>
+Adds the next frame to the map animation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapAnimAdd">Wiki page</a></p>

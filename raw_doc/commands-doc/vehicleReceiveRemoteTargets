@@ -1,0 +1,5 @@
+<b>vehicleReceiveRemoteTargets</b><br/>
+<code>vehicleReceiveRemoteTargets vehicle: Object -&gt; Boolean</code><br/>
+Gets whether the vehicle can acquire targets via datalink from the Side center.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vehicleReceiveRemoteTargets">Wiki page</a></p>

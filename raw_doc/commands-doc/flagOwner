@@ -1,0 +1,5 @@
+<b>flagOwner</b><br/>
+<code>flagOwner flag: Object -&gt; Object</code><br/>
+Returns the global owner of a flag. A getter for setFlagOwner. Note that owner of a flag is Object rather than Number, as how it is usually with other owner commands<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Flags | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flagOwner">Wiki page</a></p>

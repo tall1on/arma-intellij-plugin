@@ -1,0 +1,6 @@
+<b>getShotInfo</b><br/>
+<code>getShotInfo shot: Object -&gt; [Number, Number, Number, Boolean, Boolean, Boolean, Boolean, Boolean, Object, Object]</code><br/>
+<code>shot: Object getShotInfo index: Number -&gt; Anything</code><br/>
+Returns various properties for the given shot.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getShotInfo">Wiki page</a></p>

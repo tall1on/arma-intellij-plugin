@@ -1,0 +1,5 @@
+<b>BIS_fnc_missionFlow</b><br/>
+<code>BIS_fnc_missionFlow -&gt; Nothing</code><br/>
+This function is automatically run in post-init by a CfgFunctions declaration. If the mission contains a missionFlow.fsm file, it will be loaded, otherwise an empty, default one will be used.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missionFlow">Wiki page</a></p>

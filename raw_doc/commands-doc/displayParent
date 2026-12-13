@@ -1,0 +1,5 @@
+<b>displayParent</b><br/>
+<code>displayParent display: Display -&gt; Display</code><br/>
+Returns parent display of the given display.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayParent">Wiki page</a></p>

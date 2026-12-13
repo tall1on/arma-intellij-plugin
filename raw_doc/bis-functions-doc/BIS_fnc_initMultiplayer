@@ -1,0 +1,5 @@
+<b>BIS_fnc_initMultiplayer</b><br/>
+<code>BIS_fnc_initMultiplayer -&gt; Nothing</code><br/>
+Multiplayer mission init, executed automatically upon mission start. This is an internal function.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initMultiplayer">Wiki page</a></p>

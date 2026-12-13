@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENIntel</b><br/>
+<code>BIS_fnc_3DENIntel [controlGroup: Control, value: Number] -&gt; Nothing</code><br/>
+Is used to set the weather settings in Eden Editor. Internal use only.<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENIntel">Wiki page</a></p>

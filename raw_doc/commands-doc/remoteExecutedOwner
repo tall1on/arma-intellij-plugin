@@ -1,0 +1,12 @@
+<b>remoteExecutedOwner</b><br/>
+<code>remoteExecutedOwner -&gt; Number</code><br/>
+Returns the machine network ID of the client that initiated Remote Execution.<br/>
+Running this command<br/>
+<ul>
+<li>in a Single Player environment</li>
+<li>outside of a remote-executed context</li>
+<li>in a remote-executed context received from a Headless Client</li>
+</ul>
+will return <b>0</b> by design. To check if the context is remote executed, use isRemoteExecuted or isRemoteExecutedJIP.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remoteExecutedOwner">Wiki page</a></p>

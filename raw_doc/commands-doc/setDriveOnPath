@@ -1,0 +1,5 @@
+<b>setDriveOnPath</b><br/>
+<code>vehicleName: Object setDriveOnPath points: Array&lt;Position&gt; -&gt; Nothing</code><br/>
+Sets the path to follow for AI driver. Note that unitReady will return true even if AI is still driving through the points.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDriveOnPath">Wiki page</a></p>

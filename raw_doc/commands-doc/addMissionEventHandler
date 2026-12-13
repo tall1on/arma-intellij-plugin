@@ -1,0 +1,5 @@
+<b>addMissionEventHandler</b><br/>
+<code>addMissionEventHandler [event: String, expression: Code | String, [arguments: Array&lt;Anything&gt;]] -&gt; Number</code><br/>
+Adds event handler attached to the current mission and returns event handler handle. For the list of available mission event handlers see: Arma 3: Mission Event Handlers<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMissionEventHandler">Wiki page</a></p>

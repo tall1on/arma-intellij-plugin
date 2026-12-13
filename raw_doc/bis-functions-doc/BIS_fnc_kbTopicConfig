@@ -1,0 +1,7 @@
+<b>BIS_fnc_kbTopicConfig</b><br/>
+<code>BIS_fnc_kbTopicConfig [missionName: String, topic: String] -&gt; Config</code><br/>
+Reads the configs to return a matching config &amp;gt;&amp;gt; CfgSentences &amp;gt;&amp;gt; missionName &amp;gt;&amp;gt; topic entry.<br/>
+Configs are checked in that order: configFile, campaignConfigFile, missionConfigFile.<br/>
+This function is intended to be used by BIS_fnc_kbTell only.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbTopicConfig">Wiki page</a></p>

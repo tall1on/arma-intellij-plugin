@@ -1,0 +1,5 @@
+<b>removeAllItemsWithMagazines</b><br/>
+<code>removeAllItemsWithMagazines unit: Object -&gt; Nothing</code><br/>
+Removes all itemsWithMagazines from the uniform, vest and backpack. Command essentially clears all unit's containers.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Unit Inventory, Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllItemsWithMagazines">Wiki page</a></p>

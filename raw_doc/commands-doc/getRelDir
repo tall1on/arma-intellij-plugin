@@ -1,0 +1,6 @@
+<b>getRelDir</b><br/>
+<code>object: Object getRelDir position: Object | Position2d | Position3d -&gt; Number</code><br/>
+Returns direction, which is relative to object's current direction, from given object to another object or position in the range from 0 to 360, the equivalent of BIS_fnc_relativeDirTo.<br/>
+Taking the current direction of the object into account.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRelDir">Wiki page</a></p>

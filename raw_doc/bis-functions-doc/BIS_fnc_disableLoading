@@ -1,0 +1,5 @@
+<b>BIS_fnc_disableLoading</b><br/>
+<code>BIS_fnc_disableLoading -&gt; Boolean</code><br/>
+Disables the load/restart button. Currently only for BIS_fnc_cinemaBorder used within the Prologue and Survive campaigns. Only works in single player.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_disableLoading">Wiki page</a></p>

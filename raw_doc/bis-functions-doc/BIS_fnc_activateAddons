@@ -1,0 +1,5 @@
+<b>BIS_fnc_activateAddons</b><br/>
+<code>BIS_fnc_activateAddons [addons: Array&lt;String&gt;] -&gt; Array&lt;String&gt;</code><br/>
+Activate addons upon mission start. Doesn't work when the mission is already running.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_activateAddons">Wiki page</a></p>

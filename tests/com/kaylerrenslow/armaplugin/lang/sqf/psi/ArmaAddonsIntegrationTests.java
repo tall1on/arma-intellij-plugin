@@ -1,7 +1,7 @@
 package com.kaylerrenslow.armaplugin.lang.sqf.psi;
 
 import com.intellij.openapi.module.Module;
-import com.intellij.testFramework.fixtures.LightCodeInsightFixtureTestCase;
+import com.intellij.testFramework.fixtures.BasePlatformTestCase;
 import com.kaylerrenslow.armaDialogCreator.arma.header.HeaderFile;
 import com.kaylerrenslow.armaplugin.ArmaPluginUserData;
 import com.kaylerrenslow.armaplugin.lang.header.HeaderConfigFunction;
@@ -20,7 +20,7 @@ import java.util.List;
  * @author Kayler
  * @since 12/28/2017
  */
-public class ArmaAddonsIntegrationTests extends LightCodeInsightFixtureTestCase {
+public class ArmaAddonsIntegrationTests extends BasePlatformTestCase {
 
 	@Override
 	public void setUp() throws Exception {

@@ -1,0 +1,5 @@
+<b>removeDiaryRecord</b><br/>
+<code>unit: Object removeDiaryRecord [subject: String, diaryRecord: DiaryRecord] -&gt; Nothing</code><br/>
+Remove a log record.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Briefing | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeDiaryRecord">Wiki page</a></p>

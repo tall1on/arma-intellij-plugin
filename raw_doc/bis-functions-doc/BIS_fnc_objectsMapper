@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectsMapper</b><br/>
+<code>BIS_fnc_objectsMapper [[position: Position2d], [azimuth: Number], objectsArray: Array&lt;Anything&gt;, [badChance: Number]] -&gt; Array&lt;Object&gt;</code><br/>
+Takes an array of data about a dynamic object template and creates the objects.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectsMapper">Wiki page</a></p>

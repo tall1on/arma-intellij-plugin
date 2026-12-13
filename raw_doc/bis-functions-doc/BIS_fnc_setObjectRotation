@@ -1,0 +1,5 @@
+<b>BIS_fnc_setObjectRotation</b><br/>
+<code>BIS_fnc_setObjectRotation [object: Object, rotation: [Number, Number, Number]] -&gt; Nothing</code><br/>
+Set object rotation.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setObjectRotation">Wiki page</a></p>

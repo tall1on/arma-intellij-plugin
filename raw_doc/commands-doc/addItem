@@ -1,0 +1,5 @@
+<b>addItem</b><br/>
+<code>unit: Object addItem item: String -&gt; Nothing</code><br/>
+Creates new item and tries to add it into inventory. Inventory must have enough space to accomodate new item or command will fail.The item can also be a weapon or a magazine.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addItem">Wiki page</a></p>

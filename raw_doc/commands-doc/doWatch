@@ -1,0 +1,6 @@
+<b>doWatch</b><br/>
+<code>unit(s): Object | Array&lt;Object&gt; doWatch position: Position -&gt; Nothing</code><br/>
+<code>unit(s): Object | Array&lt;Object&gt; doWatch target: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to watch the given position or target (without radio messages). Use objNull as the target to order a unit to stop watching a position/target.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doWatch">Wiki page</a></p>

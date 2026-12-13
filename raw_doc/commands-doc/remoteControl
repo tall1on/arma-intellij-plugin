@@ -1,0 +1,5 @@
+<b>remoteControl</b><br/>
+<code>who: Object remoteControl whom: Object -&gt; Nothing</code><br/>
+Switches on remote control of the unit. The command was 32 prior to (arma3 2.14)). For more info see Remote Control Tutorial.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Remote Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remoteControl">Wiki page</a></p>

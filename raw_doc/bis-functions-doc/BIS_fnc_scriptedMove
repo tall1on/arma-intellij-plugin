@@ -1,0 +1,5 @@
+<b>BIS_fnc_scriptedMove</b><br/>
+<code>BIS_fnc_scriptedMove [unitOrGroup: Object | Group, waypoints: Array&lt;Position&gt;, [code: Code | Array&lt;Anything&gt;], [walkAnim: String], [completionRadius: Number], [endAnim: Number]] -&gt; ScriptHandle | String | Nothing</code><br/>
+Forces a unit to turn towards and walk to provided destination(s). Will not work on player. When Group is used as argument, the function will be automatically executed for each unit in the group.<br/>
+<p><i>Since: Arma 3 2.10 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_scriptedMove">Wiki page</a></p>

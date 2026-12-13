@@ -1,0 +1,6 @@
+<b>remoteControlled</b><br/>
+<code>remoteControlled unitOrPlayer: Object -&gt; Object</code><br/>
+Returns the player controlling the given unit if the argument is the unit, or the unit controlled by the player if the argument is the player.<br/>
+See also Remote Control Tutorial.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Remote Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remoteControlled">Wiki page</a></p>

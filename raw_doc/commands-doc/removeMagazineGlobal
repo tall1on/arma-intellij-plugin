@@ -1,0 +1,5 @@
+<b>removeMagazineGlobal</b><br/>
+<code>unit: Object removeMagazineGlobal magazineName: String -&gt; Nothing</code><br/>
+Removes the magazine from the unit.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeMagazineGlobal">Wiki page</a></p>

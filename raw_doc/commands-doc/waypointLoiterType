@@ -1,0 +1,5 @@
+<b>waypointLoiterType</b><br/>
+<code>waypointLoiterType waypoint: Waypoint -&gt; String</code><br/>
+Gets the waypoint loiter type. Waypoint uses format Waypoint.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointLoiterType">Wiki page</a></p>

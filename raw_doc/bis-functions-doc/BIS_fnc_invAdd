@@ -1,0 +1,5 @@
+<b>BIS_fnc_invAdd</b><br/>
+<code>BIS_fnc_invAdd [object: Object, class: String, [force: Boolean]] -&gt; Boolean | Array&lt;Anything&gt;</code><br/>
+Adds item to inventory - checks if there is room for it. Checks if add was done by engine.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_invAdd">Wiki page</a></p>

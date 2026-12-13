@@ -1,0 +1,5 @@
+<b>BIS_fnc_dynamicText</b><br/>
+<code>BIS_fnc_dynamicText [text: String, [x: Number | [Number, Number]], [y: Number | [Number, Number]], [duration: Number], [fadeInTime: Number], [deltaY: Number], rscLayer: Number] -&gt; Nothing</code><br/>
+Shows dynamic opening credits or any type of text.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dynamicText">Wiki page</a></p>

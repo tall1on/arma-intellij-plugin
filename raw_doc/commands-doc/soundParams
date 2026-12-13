@@ -1,0 +1,5 @@
+<b>soundParams</b><br/>
+<code>soundParams sound: Number | Object | NetObject -&gt; [String, Number, Number, Number, Number, Boolean, Object] | Array&lt;Number&gt;</code><br/>
+Returns various params for the given sound. The sound has to be playing otherwise command returns empty array []. In case of say3D, the sound is put in the queue so unless the sound is started instantly with 'playMode' 1 or 2, it will also return [].<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/soundParams">Wiki page</a></p>

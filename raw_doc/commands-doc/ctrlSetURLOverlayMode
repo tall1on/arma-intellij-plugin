@@ -1,0 +1,10 @@
+<b>ctrlSetURLOverlayMode</b><br/>
+<code>control: Control ctrlSetURLOverlayMode mode: Number -&gt; Nothing</code><br/>
+Sets how to handle opening of URL, default browser or Steam overlay. Possible values:<br/>
+<ul>
+<li>0 - default browser</li>
+<li>1 - Steam overlay if enabled, otherwise default browser</li>
+<li>2 - Steam overlay, shows error message box if disabled (the box has a button to continue with default browser)</li>
+</ul>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetURLOverlayMode">Wiki page</a></p>

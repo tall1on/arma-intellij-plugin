@@ -1,0 +1,5 @@
+<b>getObjectID</b><br/>
+<code>getObjectID object: Object -&gt; String</code><br/>
+Returns Visitor ID of the given object. Visitor IDs of static map objects can change if map is in development and updated with new static objects.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectID">Wiki page</a></p>

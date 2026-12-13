@@ -1,0 +1,6 @@
+<b>BIS_fnc_posDegToUTM</b><br/>
+<code>BIS_fnc_posDegToUTM [longitude: Number, latitude: Number, [zone: Number]] -&gt; Array&lt;Number&gt;</code><br/>
+Generate a <a href="https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#UTM_zone">UTM Zone</a>, Easting and Northing from lat and long fields.<br/>
+It uses <a href="https://en.wikipedia.org/wiki/North_American_Datum">NAD83 constants</a>.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_posDegToUTM">Wiki page</a></p>

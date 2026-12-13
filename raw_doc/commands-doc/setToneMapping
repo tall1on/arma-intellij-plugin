@@ -1,0 +1,6 @@
+<b>setToneMapping</b><br/>
+<code>setToneMapping toneName: &quot;Arma&quot; | &quot;Filmic&quot; | &quot;Reinhard&quot; -&gt; Nothing</code><br/>
+Applies a specific tone mapping to the game. The tone mapping can be edited with setToneMappingParams.<br/>
+This command is not present in<br/>
+<p><i>Since: ARMA2OA 1.62 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setToneMapping">Wiki page</a></p>

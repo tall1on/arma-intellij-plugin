@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportCfgMagazines</b><br/>
+<code>BIS_fnc_exportCfgMagazines [[classes: Array&lt;String&gt;]] -&gt; Boolean</code><br/>
+Export list of magazines for text= Arma 3 Assets.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportCfgMagazines">Wiki page</a></p>

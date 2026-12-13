@@ -1,0 +1,5 @@
+<b>createMarker</b><br/>
+<code>createMarker [name: String, position: Position2d | Position3dAGL | Object, [channel: Number], [creator: Object]] -&gt; String</code><br/>
+Creates a new map marker at the given position. The marker will be created for every connected player as well as all JIP players. The marker name has to be unique; the command will be ignored if a marker with the given name already exists.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createMarker">Wiki page</a></p>

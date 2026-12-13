@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskParent</b><br/>
+<code>BIS_fnc_taskParent taskName: String -&gt; String</code><br/>
+Return a sub-task's parent task. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskParent">Wiki page</a></p>

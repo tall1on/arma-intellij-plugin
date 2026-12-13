@@ -1,0 +1,5 @@
+<b>BIS_fnc_liveFeed</b><br/>
+<code>BIS_fnc_liveFeed [source: Object | Position, target: Object | Position, receiver: Object, [effect: Number]] -&gt; Boolean</code><br/>
+Display a live feed.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_liveFeed">Wiki page</a></p>

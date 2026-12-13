@@ -1,0 +1,5 @@
+<b>synchronizeTrigger</b><br/>
+<code>trigger: Object synchronizeTrigger waypoints: Array&lt;Waypoint&gt; -&gt; Nothing</code><br/>
+Synchronizes the trigger with zero or more waypoints.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers, Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizeTrigger">Wiki page</a></p>

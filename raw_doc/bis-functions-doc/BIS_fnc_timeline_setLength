@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_setLength</b><br/>
+<code>BIS_fnc_timeline_setLength [timeline: Object, [length: Number]] -&gt; Nothing</code><br/>
+Set's the length of this timeline in seconds.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_setLength">Wiki page</a></p>

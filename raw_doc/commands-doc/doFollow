@@ -1,0 +1,5 @@
+<b>doFollow</b><br/>
+<code>unit: Object | Array&lt;Object&gt; doFollow unitLead: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to follow another from his own group as his formation leader (without radio messages).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doFollow">Wiki page</a></p>

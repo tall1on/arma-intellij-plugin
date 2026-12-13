@@ -1,0 +1,5 @@
+<b>doMove</b><br/>
+<code>unit(s): Object | Array&lt;Object&gt; doMove position: Position -&gt; Nothing</code><br/>
+Order the given unit(s) to move to the given position (without radio messages). Upon reaching its destination, if it is the group leader it will order the group to form around it's new position. If it is not the leader, it will immediately be ordered to return to formation by the group leader and begin moving back to the group. Use doStop to stop units returning to formation. moveToCompleted will return true when a...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doMove">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getTurretLimits</b><br/>
+<code>vehicle: Object getTurretLimits turret: TurretPath -&gt; [Number, Number, Number, Number, Boolean]</code><br/>
+Returns the rotation and elevation limits for the given turret.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Turrets | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTurretLimits">Wiki page</a></p>

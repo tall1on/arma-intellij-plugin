@@ -1,0 +1,5 @@
+<b>setFormDir</b><br/>
+<code>group: Object | Group setFormDir heading: Number -&gt; Nothing</code><br/>
+Sets group formation heading. Accepted heading range is 0 to 360. Formation is facing this direction unless enemy is seen. When group is moving, this value is overridden by movement direction. If the new direction is noticeably different from the old direction (approx +/- 15 degrees), units will change positions changing formationDirection.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFormDir">Wiki page</a></p>

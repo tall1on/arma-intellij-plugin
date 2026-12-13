@@ -1,0 +1,5 @@
+<b>BIS_fnc_uniqueClasses</b><br/>
+<code>BIS_fnc_uniqueClasses [config: Config, code: Code] -&gt; Array&lt;Anything&gt;</code><br/>
+Composes an array of classes with unique param (based on returned value of passed code). If class inherits the param from parent, it's not listed.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_uniqueClasses">Wiki page</a></p>

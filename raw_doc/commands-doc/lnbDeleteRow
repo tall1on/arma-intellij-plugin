@@ -1,0 +1,6 @@
+<b>lnbDeleteRow</b><br/>
+<code>_ctrl: Control lnbDeleteRow row: Number -&gt; Nothing</code><br/>
+<code>lnbDeleteRow [idc: Number, row: Number] -&gt; Nothing</code><br/>
+Removes row with the given index from the given listbox or combobox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbDeleteRow">Wiki page</a></p>

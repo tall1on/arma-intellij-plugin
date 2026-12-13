@@ -1,0 +1,5 @@
+<b>getDLCUsageTime</b><br/>
+<code>getDLCUsageTime appId: Number -&gt; Number</code><br/>
+Returns total time the assets of the given DLC have been used. See Arma 3 DLCs &amp; Expansions for a list of DLCs and ids.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDLCUsageTime">Wiki page</a></p>

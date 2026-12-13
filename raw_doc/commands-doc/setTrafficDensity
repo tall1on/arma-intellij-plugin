@@ -1,0 +1,5 @@
+<b>setTrafficDensity</b><br/>
+<code>setTrafficDensity [density: Number, xMin: Number, xMax: Number, zMin: Number, zMax: Number] -&gt; Nothing</code><br/>
+Set the density of ambient cars in a rectangle (in cars per kilometer). This command does nothing in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTrafficDensity">Wiki page</a></p>

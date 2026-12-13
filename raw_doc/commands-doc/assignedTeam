@@ -1,0 +1,5 @@
+<b>assignedTeam</b><br/>
+<code>assignedTeam unitName: Object -&gt; &quot;MAIN&quot; | &quot;RED&quot; | &quot;GREEN&quot; | &quot;BLUE&quot; | &quot;YELLOW&quot; | &quot;&quot;</code><br/>
+Returns the team the unit belongs to.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedTeam">Wiki page</a></p>

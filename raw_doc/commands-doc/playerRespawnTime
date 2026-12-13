@@ -1,0 +1,5 @@
+<b>playerRespawnTime</b><br/>
+<code>playerRespawnTime -&gt; Number</code><br/>
+Return the player's remaining time before respawn, or -1 if it is not available (such as when the player is alive).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playerRespawnTime">Wiki page</a></p>

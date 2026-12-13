@@ -1,0 +1,6 @@
+<b>getAssetDLCInfo</b><br/>
+<code>getAssetDLCInfo asset: Object | String -&gt; [Boolean, Boolean, Boolean, Boolean, String, String]</code><br/>
+<code>getAssetDLCInfo [class: String, [config: Config]] -&gt; [Boolean, Boolean, Boolean, Boolean, String, String]</code><br/>
+Returns DLC information about given object or model. The alt syntax quieries config and finds config defined model.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAssetDLCInfo">Wiki page</a></p>

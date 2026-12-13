@@ -1,0 +1,5 @@
+<b>setUnitRecoilCoefficient</b><br/>
+<code>unitName: Object setUnitRecoilCoefficient coefficient: Number -&gt; Nothing</code><br/>
+Proportionaly increase/decrease unit's recoil. Drives muzzle up with every shot when supplied positive number and down when negative. 0 cancels recoil.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitRecoilCoefficient">Wiki page</a></p>

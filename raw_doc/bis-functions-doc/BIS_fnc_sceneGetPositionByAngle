@@ -1,0 +1,12 @@
+<b>BIS_fnc_sceneGetPositionByAngle</b><br/>
+/*******************************************************************************<br/>
+*<br/>
+*	version: 	1.0<br/>
+*	name:		sceneGetPositionByAngle<br/>
+*	description:	returns new calculated position of object from angle and distance from specified object<br/>
+*	parameters:	described below<br/>
+*	return value:	array of new coordinates [x, y]<br/>
+*<br/>
+placeholder<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneGetPositionByAngle">Wiki page</a></p>

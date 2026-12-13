@@ -1,0 +1,5 @@
+<b>forEachMember</b><br/>
+<code>command: Code forEachMember team: TeamMember -&gt; Nothing</code><br/>
+Executes the given command recursively for both teams and agents that are members of the given team. For teams only use forEachMemberTeam. For agents only use forEachMemberAgent.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forEachMember">Wiki page</a></p>

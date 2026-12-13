@@ -1,0 +1,6 @@
+<b>lnbCurSelRow</b><br/>
+<code>lnbCurSelRow idc: Number -&gt; Number</code><br/>
+<code>lnbCurSelRow ctrl: Control -&gt; Number</code><br/>
+Returns the index of the selected row id 2D listbox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbCurSelRow">Wiki page</a></p>

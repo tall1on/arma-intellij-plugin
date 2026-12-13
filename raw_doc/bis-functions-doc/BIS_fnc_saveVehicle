@@ -1,0 +1,5 @@
+<b>BIS_fnc_saveVehicle</b><br/>
+<code>BIS_fnc_saveVehicle [object: Object, target: [Namespace | Group | Object, String], [params: Array&lt;Anything&gt;], [delete: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Save vehicle's params (textures, animations, crew).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_saveVehicle">Wiki page</a></p>

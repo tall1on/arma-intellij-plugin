@@ -1,0 +1,5 @@
+<b>ctrlSetTooltipMaxWidth</b><br/>
+<code>ctrl: Control ctrlSetTooltipMaxWidth width: Number -&gt; Number</code><br/>
+Set maximum width of a control's tooltip.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTooltipMaxWidth">Wiki page</a></p>

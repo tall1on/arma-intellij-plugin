@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportCfgPatches</b><br/>
+<code>BIS_fnc_exportCfgPatches [[config: String], classes: Array&lt;String&gt;] -&gt; Boolean</code><br/>
+Export list of addons for Community Wiki - link= y.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportCfgPatches">Wiki page</a></p>

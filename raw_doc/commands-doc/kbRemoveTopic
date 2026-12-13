@@ -1,0 +1,5 @@
+<b>kbRemoveTopic</b><br/>
+<code>person: Object kbRemoveTopic topicName: String -&gt; Nothing</code><br/>
+Unregister conversation topic from given person. See Conversations for more details.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbRemoveTopic">Wiki page</a></p>

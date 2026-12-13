@@ -1,0 +1,6 @@
+<b>BIS_fnc_getCfgDataArray</b><br/>
+<code>BIS_fnc_getCfgDataArray config: Config -&gt; Array&lt;Anything&gt; | Nothing</code><br/>
+<code>BIS_fnc_getCfgDataArray array: Array&lt;String&gt; -&gt; Array&lt;Anything&gt; | Nothing</code><br/>
+Gets an array defined in Config. If the value is not an array, it is retyped into one.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getCfgDataArray">Wiki page</a></p>

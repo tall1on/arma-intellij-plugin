@@ -1,0 +1,7 @@
+<b>BIS_fnc_paramIn</b><br/>
+<code>BIS_fnc_paramIn [input: Array&lt;Anything&gt;, index: Number, [defaultValue: Anything], [dataTypes: Array&lt;Anything&gt;], [requiredCount: Number | Array&lt;Anything&gt;]] -&gt; Anything</code><br/>
+See BIS_fnc_param.<br/>
+Overloading default values is disabled in this variant.<br/>
+It's intended to be used where _this is not used as an input param.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_paramIn">Wiki page</a></p>

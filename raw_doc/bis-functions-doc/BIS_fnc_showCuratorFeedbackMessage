@@ -1,0 +1,5 @@
+<b>BIS_fnc_showCuratorFeedbackMessage</b><br/>
+<code>BIS_fnc_showCuratorFeedbackMessage [curator: Object, messageInfo: Number | String] -&gt; Boolean</code><br/>
+Show feedback message when illegal operation is attempted in curator interface.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showCuratorFeedbackMessage">Wiki page</a></p>

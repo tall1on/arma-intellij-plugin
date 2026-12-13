@@ -1,0 +1,5 @@
+<b>BIS_fnc_debugProfile</b><br/>
+<code>BIS_fnc_debugProfile -&gt; Nothing</code><br/>
+Purges user profile from unwanted BIS_fnc_diagAAR data. If more than 7500 entries are found, the user is asked to delete profileNamespace variable <b>BIS_fnc_diagAAR_data</b>.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_debugProfile">Wiki page</a></p>

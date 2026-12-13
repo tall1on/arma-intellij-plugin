@@ -1,0 +1,5 @@
+<b>setDiarySubjectPicture</b><br/>
+<code>unit: Object setDiarySubjectPicture [subject: String, picture: String] -&gt; Nothing</code><br/>
+Sets a picture to be displayed on the right of the Diary subject. The picture can also be set during custom Diary subject creation, but this command also allows to change icon for the fixed subjects, like &quot;Tasks&quot;, &quot;Diary&quot;, &quot;Units&quot;, &quot;Players&quot; and &quot;Statistics&quot;.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Briefing | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDiarySubjectPicture">Wiki page</a></p>

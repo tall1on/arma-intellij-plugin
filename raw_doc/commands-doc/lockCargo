@@ -1,0 +1,7 @@
+<b>lockCargo</b><br/>
+<code>vehicle: Object lockCargo lock: Boolean -&gt; Nothing</code><br/>
+<code>vehicle: Object lockCargo [index: Number, lock: Boolean] -&gt; Nothing</code><br/>
+Lock all cargo positions of a vehicle or lock by index.<br/>
+This command will remove user &quot;get in&quot; action (not get out) but will also stop player getting into vehicle via script commands (e.g moveInCargo) unlike lock command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockCargo">Wiki page</a></p>

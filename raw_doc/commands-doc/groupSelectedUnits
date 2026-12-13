@@ -1,0 +1,5 @@
+<b>groupSelectedUnits</b><br/>
+<code>groupSelectedUnits unit: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns selected units in source group for normal commanding mode (individual units). For the High Command equivalent, see hcSelected.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupSelectedUnits">Wiki page</a></p>

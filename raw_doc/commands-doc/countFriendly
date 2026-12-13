@@ -1,0 +1,5 @@
+<b>countFriendly</b><br/>
+<code>unit: Object countFriendly others: Array&lt;Object&gt; -&gt; Number</code><br/>
+Count how many units in the array are considered friendly to the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/countFriendly">Wiki page</a></p>

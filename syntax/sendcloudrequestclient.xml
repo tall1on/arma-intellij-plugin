@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='sendCloudRequestClient' version='' game='arma3' format='1'>    <syntax>
+      <return><value type='BOOLEAN' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='requestName' optional='f' order='0'></param>
+          <param type='STRING' name='callback' optional='t' order='1'></param>
+          <param type='ANYTHING' name='data' optional='t' order='2'></param>
+          <param type='STRING' name='httpMethod' optional='t' order='3'></param>
+        </array>
+    </syntax>
+</command>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_unitPlayFiring</b><br/>
+<code>BIS_fnc_unitPlayFiring [unit: Object, data: Array&lt;Anything&gt;, [stateIgnore: Boolean]] -&gt; ScriptHandle</code><br/>
+Plays back input weapon fire data on input unit.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitPlayFiring">Wiki page</a></p>

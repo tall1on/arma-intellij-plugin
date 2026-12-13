@@ -1,0 +1,5 @@
+<b>showCommandingMenu</b><br/>
+<code>showCommandingMenu name: String -&gt; Nothing</code><br/>
+Create the commanding menu described by the given config class or menu name. When the name is empty, the current menu is hidden.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showCommandingMenu">Wiki page</a></p>

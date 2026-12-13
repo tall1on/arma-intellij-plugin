@@ -1,0 +1,5 @@
+<b>onBriefingNotes</b><br/>
+<code>onBriefingNotes soundName: String -&gt; Nothing</code><br/>
+Select a sound declared in the Description.ext of the mission to be played the first time the Notes tab is selected in the briefing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds, Briefing, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onBriefingNotes">Wiki page</a></p>

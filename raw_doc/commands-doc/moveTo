@@ -1,0 +1,5 @@
+<b>moveTo</b><br/>
+<code>unit: Object moveTo position: Position3dATL -&gt; Nothing</code><br/>
+Low level command to person to move to given position. It is good to check first if AI pilot unit state is COMPLETED moveToCompleted first as this command will set unit into WAIT state waiting for instruction, but only if the unit has COMPLETED.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveTo">Wiki page</a></p>

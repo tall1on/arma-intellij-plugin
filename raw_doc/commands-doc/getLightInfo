@@ -1,0 +1,6 @@
+<b>getLightInfo</b><br/>
+<code>getLightInfo light: Object -&gt; [Number, ArrayColorRgb, ArrayColorRgb, Boolean, Boolean, Boolean, Number, Number, Array&lt;Number&gt;, [Object, Position], Array&lt;Number&gt;, [String, Array&lt;Number&gt;]]</code><br/>
+<code>light: Object getLightInfo index: Number -&gt; Anything</code><br/>
+Returns various properties for the given #lightpoint or #lightreflector. ConePars and VolumeShapePars are exclusive properties of #lightreflector only.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLightInfo">Wiki page</a></p>

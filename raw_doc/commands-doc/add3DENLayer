@@ -1,0 +1,5 @@
+<b>add3DENLayer</b><br/>
+<code>parentLayerID: Number add3DENLayer name: String -&gt; Number</code><br/>
+Adds an editing layer in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/add3DENLayer">Wiki page</a></p>

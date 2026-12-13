@@ -1,0 +1,5 @@
+<b>BIS_fnc_loadFunctions</b><br/>
+<code>BIS_fnc_loadFunctions [fileDirectory: String, prefix: String, nameVars: Array&lt;String&gt; | Array&lt;Array&lt;Anything&gt;&gt;, global: Boolean] -&gt; Boolean</code><br/>
+Compile scripts and save them into globally available functions. Defines _fnc_scriptName variable.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_loadFunctions">Wiki page</a></p>

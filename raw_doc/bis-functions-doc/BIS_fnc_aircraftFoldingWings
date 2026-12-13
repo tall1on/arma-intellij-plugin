@@ -1,0 +1,12 @@
+<b>BIS_fnc_aircraftFoldingWings</b><br/>
+<code>BIS_fnc_aircraftFoldingWings [aircraft: Object, [animationState: Boolean]] -&gt; Nothing</code><br/>
+Handles foldable wings of aircrafts. Is supposed to be used from within class Eventhandlers of the vehicle. See Arma 3: Aircraft Systems for information about needed config changes.<br/>
+&lt;syntaxhighlight lang=&quot;cpp&quot;&gt;<br/>
+class Eventhandlers : Eventhandlers<br/>
+{<br/>
+engine = &quot;_this call BIS_fnc_aircraftFoldingWings&quot;;<br/>
+gear = &quot;_this call BIS_fnc_aircraftFoldingWings&quot;;<br/>
+};<br/>
+&lt;/syntaxhighlight&gt;<br/>
+<p><i>Since: Arma 3 1.70 | Effect: Global | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_aircraftFoldingWings">Wiki page</a></p>

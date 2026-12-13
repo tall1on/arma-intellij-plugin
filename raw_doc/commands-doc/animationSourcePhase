@@ -1,0 +1,5 @@
+<b>animationSourcePhase</b><br/>
+<code>object: Object animationSourcePhase source: String -&gt; Number</code><br/>
+Returns current animation phase of given source. Similar to animationPhase or doorPhase but designed to complement animateSource. This command could be used to obtain relative turret direction and gun elevation on a vehicle (see #Example 2).<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animationSourcePhase">Wiki page</a></p>

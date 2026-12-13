@@ -1,0 +1,5 @@
+<b>sqrt</b><br/>
+<code>sqrt x: Number -&gt; Number</code><br/>
+Returns square root of x.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sqrt">Wiki page</a></p>

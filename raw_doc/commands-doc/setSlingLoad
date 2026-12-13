@@ -1,0 +1,5 @@
+<b>setSlingLoad</b><br/>
+<code>heli: Object setSlingLoad cargo: Object -&gt; Boolean</code><br/>
+Creates a sling loading from a helicopter to an entity if possible. To unload cargo, pass objNull as second param. FROM object has to be a helicoper, alive with rope attachment enabled, TO object has to be an entity, alive with rope attachment enabled.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSlingLoad">Wiki page</a></p>

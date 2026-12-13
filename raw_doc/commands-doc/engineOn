@@ -1,0 +1,5 @@
+<b>engineOn</b><br/>
+<code>vehicle: Object engineOn state: Boolean -&gt; Nothing</code><br/>
+Activates and deactivates the engine of a vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/engineOn">Wiki page</a></p>

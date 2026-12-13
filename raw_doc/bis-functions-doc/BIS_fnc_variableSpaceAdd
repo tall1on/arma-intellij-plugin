@@ -1,0 +1,5 @@
+<b>BIS_fnc_variableSpaceAdd</b><br/>
+<code>BIS_fnc_variableSpaceAdd [object: Object, varName: String, element: Anything, [global: Boolean], [inArray: Boolean]] -&gt; Anything</code><br/>
+Add element to variable from someone's variable space.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_variableSpaceAdd">Wiki page</a></p>

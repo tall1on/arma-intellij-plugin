@@ -1,0 +1,5 @@
+<b>ctrlAutoScrollSpeed</b><br/>
+<code>ctrlAutoScrollSpeed control: Control -&gt; Number</code><br/>
+Returns number of seconds to auto-scroll one line. -1 if auto-scroll is disabled. -2 if scrollbar not present.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control, GUI Control - ListBox, GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAutoScrollSpeed">Wiki page</a></p>

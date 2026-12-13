@@ -1,0 +1,5 @@
+<b>getSteamFriendsServers</b><br/>
+<code>getSteamFriendsServers -&gt; Array&lt;Array&lt;String&gt;&gt;</code><br/>
+Returns servers information of Steam friends currently playing the game.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSteamFriendsServers">Wiki page</a></p>

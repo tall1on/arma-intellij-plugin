@@ -1,0 +1,5 @@
+<b>BIS_fnc_isDateTimeNewer</b><br/>
+<code>BIS_fnc_isDateTimeNewer [date1: ArrayDate, date2: ArrayDate] -&gt; Boolean</code><br/>
+Returns true if the first passed datetime is newer than the second one.<br/>
+<p><i>Since: Arma 3 1.86 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isDateTimeNewer">Wiki page</a></p>

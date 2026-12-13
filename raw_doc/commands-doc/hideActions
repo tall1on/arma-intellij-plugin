@@ -1,0 +1,6 @@
+<b>hideActions</b><br/>
+<code>hideActions [mode: Number | String | Boolean, actions: Array&lt;Number&gt;] -&gt; Nothing</code><br/>
+This command is a work in progress and can evolve until release on stable branch.<br/>
+Hides/unhides user UI actions given by their enum number (see shownAction).<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hideActions">Wiki page</a></p>

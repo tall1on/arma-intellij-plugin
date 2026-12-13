@@ -1,0 +1,6 @@
+<b>doTarget</b><br/>
+<code>unit: Object | Array&lt;Object&gt; doTarget target: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to target the given target (without radio messages).<br/>
+Targeting can be stopped by _unit doWatch objNull; or_unit commandWatch objNull;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doTarget">Wiki page</a></p>

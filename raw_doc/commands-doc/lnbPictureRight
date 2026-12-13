@@ -1,0 +1,6 @@
+<b>lnbPictureRight</b><br/>
+<code>lnbPictureRight [idc: Number, [row: Number, column: Number]] -&gt; String</code><br/>
+<code>ctrl: Control lnbPictureRight [row: Number, column: Number] -&gt; String</code><br/>
+Returns the right picture of given row. The *column* parameter does not matter.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbPictureRight">Wiki page</a></p>

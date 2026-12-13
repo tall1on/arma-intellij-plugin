@@ -1,0 +1,5 @@
+<b>triggerText</b><br/>
+<code>triggerText trigger: Object -&gt; String</code><br/>
+Returns trigger text.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerText">Wiki page</a></p>

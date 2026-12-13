@@ -1,0 +1,10 @@
+<b>BIS_fnc_selectRandomWeighted</b><br/>
+<code>BIS_fnc_selectRandomWeighted itemsAndWeights: Array&lt;Anything&gt; -&gt; Anything</code><br/>
+<code>BIS_fnc_selectRandomWeighted [items: Array&lt;Anything&gt;, weights: Array&lt;Number&gt;] -&gt; Anything</code><br/>
+Selects a random item from an array, taking into account item weight.<br/>
+<ul>
+<li>The weights do not have to total to 1</li>
+<li>The length of weights and items arrays may not match, in which case the shortest array is used for length</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_selectRandomWeighted">Wiki page</a></p>

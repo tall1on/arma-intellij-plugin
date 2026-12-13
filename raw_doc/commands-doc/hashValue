@@ -1,0 +1,6 @@
+<b>hashValue</b><br/>
+<code>hashValue value: Array&lt;Anything&gt; | Boolean | Code | Config | Group | HashMapUnknown | Namespace | Number | Object | ScriptHandle | Side | String -&gt; String</code><br/>
+Processes provided *value*'s hash, and encodes it using <a href="https://en.wikipedia.org/wiki/Base64">Base64</a>. The hash algorithm is <a href="https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function">FNV-1A 64bit</a>.<br/>
+A hash value remains the same between game restarts but for Object and Group type, their hash being based on their netId.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hashValue">Wiki page</a></p>

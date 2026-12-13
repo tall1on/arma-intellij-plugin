@@ -1,0 +1,5 @@
+<b>BIS_fnc_pulsate</b><br/>
+<code>BIS_fnc_pulsate [frequency: Number] -&gt; Number</code><br/>
+Pulsates a value from 0 to 1.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_pulsate">Wiki page</a></p>

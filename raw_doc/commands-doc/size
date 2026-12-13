@@ -1,0 +1,5 @@
+<b>size</b><br/>
+<code>size location: Location -&gt; [Number, Number]</code><br/>
+Returns a location's size.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/size">Wiki page</a></p>

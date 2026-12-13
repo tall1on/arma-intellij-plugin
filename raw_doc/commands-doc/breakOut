@@ -1,0 +1,10 @@
+<b>breakOut</b><br/>
+<code>breakOut name: String -&gt; Nothing</code><br/>
+<code>value: Anything breakOut name: String -&gt; Anything</code><br/>
+Breaks out of the scope with given <b>name</b>.<br/>
+<ul>
+<li>An unknown scopeName name will cause the script error Generic error in expression</li>
+<li>If multiple scopes with the same <b>name</b> exist, the command will break out the nearest scope. See #Example 3.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/breakOut">Wiki page</a></p>

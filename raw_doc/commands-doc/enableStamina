@@ -1,0 +1,5 @@
+<b>enableStamina</b><br/>
+<code>unit: Object enableStamina enabled: Boolean -&gt; Nothing</code><br/>
+Enable/disable stamina system<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableStamina">Wiki page</a></p>

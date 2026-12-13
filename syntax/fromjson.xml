@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='fromJSON' version='2.18' game='arma3' format='1'>    <syntax>
+      <return><value type='HASHMAP' order='0'></value><alt-types><t type='ARRAY'/><t type='NUMBER'/><t type='STRING'/><t type='BOOLEAN'/><t type='NOTHING'/></alt-types></return>
+        <param type='STRING' name='jsonValue' optional='f' order='1'></param>
+    </syntax>
+</command>

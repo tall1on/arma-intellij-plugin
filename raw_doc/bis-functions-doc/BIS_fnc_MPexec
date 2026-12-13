@@ -1,0 +1,6 @@
+<b>BIS_fnc_MPexec</b><br/>
+<code>BIS_fnc_MPexec [packetName: String, packetValue: [Anything, Anything, Anything, Anything, Anything]] -&gt; Boolean</code><br/>
+Execute received remote execution. This function is used by BIS_fnc_MP and should not be called directly.<br/>
+Obsolete and entirely effectless (empty file) since (arma3 1.52 and the introduction of remoteExec/remoteExecCall.)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_MPexec">Wiki page</a></p>

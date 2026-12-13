@@ -1,0 +1,5 @@
+<b>vehicles</b><br/>
+<code>vehicles -&gt; Array&lt;Object&gt;</code><br/>
+Returns an array of all vehicles available to current client. This command returns both empty and crewed vehicles but not soldiers. It will also return &quot;WeaponHolderSimulated&quot; of dead bodies (weapon on the ground). Vehicles created with createVehicleLocal will only be returned on the client that created them.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vehicles">Wiki page</a></p>

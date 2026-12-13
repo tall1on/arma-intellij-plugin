@@ -1,0 +1,14 @@
+<b>currentTasks</b><br/>
+<code>currentTasks teamMember: TeamMember -&gt; Array&lt;Task&gt;</code><br/>
+Returns array with all uncompleted tasks for the given agent.<br/>
+getVariable could be used on Task to get the following special local variables from the task:<br/>
+<ul>
+<li>&quot;_this&quot; Team Member - the teamMember agent the task is assigned to</li>
+<li>&quot;_taskType&quot; String - the name of the task (see registeredTasks)</li>
+<li>&quot;_thisCreated&quot; Number - 1 or 0</li>
+<li>&quot;_thisRunning&quot; Number - 1 or 0</li>
+<li>&quot;_totalCreated&quot; Number - total number of tasks</li>
+</ul>
+*...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentTasks">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctrlScale</b><br/>
+<code>ctrlScale control: Control -&gt; Number</code><br/>
+Returns the current scale of the control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlScale">Wiki page</a></p>

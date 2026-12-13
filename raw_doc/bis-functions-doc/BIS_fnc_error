@@ -1,0 +1,6 @@
+<b>BIS_fnc_error</b><br/>
+<code>BIS_fnc_error [message: String, [paramN: Anything], ...] -&gt; Array&lt;Anything&gt;</code><br/>
+300px|right<br/>
+Logs an error message and shows an ingame error message. The message is shown when either of the following is true:<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_error">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>formationPosition</b><br/>
+<code>formationPosition unit: Object -&gt; Position</code><br/>
+Return position of unit in the formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formationPosition">Wiki page</a></p>

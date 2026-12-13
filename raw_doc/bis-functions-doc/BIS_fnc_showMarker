@@ -1,0 +1,5 @@
+<b>BIS_fnc_showMarker</b><br/>
+<code>BIS_fnc_showMarker [marker: String, [duration: Number], [finalAlpha: Number]] -&gt; Nothing</code><br/>
+Gradual revealing of a marker by setting its alpha to its original alpha or to a user-specified alpha.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showMarker">Wiki page</a></p>

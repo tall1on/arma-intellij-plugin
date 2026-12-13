@@ -1,0 +1,9 @@
+<b>addMagazine</b><br/>
+<code>unitName: Object addMagazine magazineName: String -&gt; Nothing</code><br/>
+<code>unitName: Object addMagazine [magazineName: String, ammoCount: Number] -&gt; Nothing</code><br/>
+Adds a magazine to a person. Infantry units can only carry a specific number of magazines, once the magazine slots are filled (or uniform/vest/bagpack are full in Arma 3), any further addMagazine commands are ignored.<br/>
+If class of magazine does not exist, an error message is printed in [.rpt](Crash Files):<br/>
+player addMagazine &quot;dasdsa&quot;; // .rpt: Given magazine[dasdsa] not found<br/>
+Use addMagazine *before* addWeapon for...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazine">Wiki page</a></p>

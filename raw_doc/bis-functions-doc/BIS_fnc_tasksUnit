@@ -1,0 +1,5 @@
+<b>BIS_fnc_tasksUnit</b><br/>
+<code>BIS_fnc_tasksUnit target: Object -&gt; Array&lt;String&gt;</code><br/>
+Grab all tasks currently created for a given unit. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_tasksUnit">Wiki page</a></p>

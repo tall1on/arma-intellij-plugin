@@ -1,0 +1,5 @@
+<b>setWaypointType</b><br/>
+<code>waypoint: Waypoint setWaypointType type: &quot;MOVE&quot; | &quot;DESTROY&quot; | &quot;GETIN&quot; | &quot;SAD&quot; | &quot;JOIN&quot; | &quot;LEADER&quot; | ... -&gt; Nothing</code><br/>
+Sets the waypoint type of given waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointType">Wiki page</a></p>

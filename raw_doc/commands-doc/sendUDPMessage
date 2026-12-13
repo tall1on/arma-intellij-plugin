@@ -1,0 +1,5 @@
+<b>sendUDPMessage</b><br/>
+<code>sendUDPMessage [ip: String, port: Number, message: String] -&gt; Boolean</code><br/>
+Send message to given address using UDP protocol. Returns false if the message has not been delivered<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendUDPMessage">Wiki page</a></p>

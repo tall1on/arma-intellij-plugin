@@ -1,0 +1,5 @@
+<b>camPrepareRelPos</b><br/>
+<code>camera: Object camPrepareRelPos position: Position3dRelative -&gt; Nothing</code><br/>
+Prepares the camera position relative to the current position of the currect target (see camPrepareTarget). Needs the call of camCommitPrepared to be conducted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camPrepareRelPos">Wiki page</a></p>

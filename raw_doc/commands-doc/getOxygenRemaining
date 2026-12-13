@@ -1,0 +1,5 @@
+<b>getOxygenRemaining</b><br/>
+<code>getOxygenRemaining unit: Object -&gt; Number</code><br/>
+Returns amount of remaining oxygen.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getOxygenRemaining">Wiki page</a></p>

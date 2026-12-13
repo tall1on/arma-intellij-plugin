@@ -1,0 +1,6 @@
+<b>createHashMapFromArray</b><br/>
+<code>createHashMapFromArray [keyN: HashMapKey, valueN: Anything, ...] -&gt; HashMapUnknown</code><br/>
+<code>keys: Array&lt;HashMapKey&gt; createHashMapFromArray values: Array&lt;Anything&gt; -&gt; HashMapUnknown</code><br/>
+Creates a new HashMap and initializes it from a key-value pair array<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createHashMapFromArray">Wiki page</a></p>

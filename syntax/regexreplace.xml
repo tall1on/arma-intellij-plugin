@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='regexReplace' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='STRING' order='0'></value></return>
+        <param type='STRING' name='haystack' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='pattern' optional='f' order='0'></param>
+          <param type='STRING' name='replaceString' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

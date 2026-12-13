@@ -1,0 +1,5 @@
+<b>showCuratorCompass</b><br/>
+<code>showCuratorCompass bool: Boolean -&gt; Nothing</code><br/>
+Hides or shows compass in curator interface.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showCuratorCompass">Wiki page</a></p>

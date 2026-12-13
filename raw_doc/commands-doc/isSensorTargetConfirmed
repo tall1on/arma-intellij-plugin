@@ -1,0 +1,5 @@
+<b>isSensorTargetConfirmed</b><br/>
+<code>unit: Object isSensorTargetConfirmed side: Side -&gt; Boolean</code><br/>
+Returns if given unit is confirmed target for given side.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSensorTargetConfirmed">Wiki page</a></p>

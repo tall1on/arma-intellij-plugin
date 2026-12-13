@@ -1,0 +1,5 @@
+<b>showWaypoint</b><br/>
+<code>waypoint: Waypoint showWaypoint show: &quot;NEVER&quot; | &quot;EASY&quot; | &quot;ALWAYS&quot; -&gt; Nothing</code><br/>
+Defines how waypoints are shown to the player in map view. For 3D HUD visibility see setWaypointVisible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showWaypoint">Wiki page</a></p>

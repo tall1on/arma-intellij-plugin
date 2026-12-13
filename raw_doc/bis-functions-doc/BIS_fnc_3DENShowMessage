@@ -1,0 +1,12 @@
+<b>BIS_fnc_3DENShowMessage</b><br/>
+<code>BIS_fnc_3DENShowMessage [text: String, [title: String], buttonOK: String | Boolean | [String | Boolean, Code], buttonCancel: String | Boolean | [String | Boolean, Code], [icon: String], [parentDisplay: Display]] -&gt; Display</code><br/>
+Shows a pop-up message.<br/>
+In order to skip any optional parameter in between other parameters, send nil as parameter.<br/>
+The following stringtable entries are useful to add custom Code but keep the default button texts:<br/>
+<ul>
+<li>&quot;STR_DISP_OK&quot;</li>
+<li>&quot;STR_DISP_CLOSE&quot;</li>
+<li>&quot;STR_DISP_CANCEL&quot;</li>
+</ul>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENShowMessage">Wiki page</a></p>

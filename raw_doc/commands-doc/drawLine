@@ -1,0 +1,5 @@
+<b>drawLine</b><br/>
+<code>map: Control drawLine [from: Object | Position2d | Position3d, to: Object | Position2d | Position3d, color: ArrayColorRgba, [width: Number]] -&gt; Nothing</code><br/>
+Draw a line on the map. Can decrease framerate!<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawLine">Wiki page</a></p>

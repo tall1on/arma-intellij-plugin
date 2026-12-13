@@ -1,0 +1,5 @@
+<b>exp</b><br/>
+<code>exp x: Number -&gt; Number</code><br/>
+Exponential function with the base <a href="https://en.wikipedia.org/wiki/E_(mathematical_constant">e</a>). Equal to e^x. thumb|See how green and blue are identical except for the offset<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/exp">Wiki page</a></p>

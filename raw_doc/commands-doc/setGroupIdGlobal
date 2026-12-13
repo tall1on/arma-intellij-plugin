@@ -1,0 +1,5 @@
+<b>setGroupIdGlobal</b><br/>
+<code>group: Object | Group setGroupIdGlobal [format: String, keywordN: String, ...] -&gt; Nothing</code><br/>
+A global equivalent of  setGroupId.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Groups | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupIdGlobal">Wiki page</a></p>

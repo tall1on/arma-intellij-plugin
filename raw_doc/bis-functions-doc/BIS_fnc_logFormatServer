@@ -1,0 +1,6 @@
+<b>BIS_fnc_logFormatServer</b><br/>
+<code>BIS_fnc_logFormatServer [text: String | Anything, argumentN: Anything, ...] -&gt; Boolean</code><br/>
+Logs (using diag_log) a debug message (profileName, playerUID, _fnc_scriptName, provided text) to <b>server</b>'s .RPT. In singleplayer, BIS_fnc_logFormat is used.<br/>
+allowFunctionsLog has to be set to <b>1</b> in Description.ext for this function to have any effect.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_logFormatServer">Wiki page</a></p>

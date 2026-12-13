@@ -1,0 +1,5 @@
+<b>loadMagazine</b><br/>
+<code>transport: Object loadMagazine [turretPath: TurretPath, weaponName: String, magazineName: String] -&gt; Nothing</code><br/>
+Initiates the loading action on given weapon of the turret of a transport. So the new magazine is not available instantly, yet according to the reloadTime.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons, Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadMagazine">Wiki page</a></p>

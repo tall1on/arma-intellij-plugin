@@ -1,0 +1,5 @@
+<b>setCruiseControl</b><br/>
+<code>vehicle: Object setCruiseControl [speed: Number, autoThrust: Boolean] -&gt; Nothing</code><br/>
+Limits or sets <b>local player-controlled</b> vehicle's speed through cruise control.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Unit Control, Object Manipulation | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCruiseControl">Wiki page</a></p>

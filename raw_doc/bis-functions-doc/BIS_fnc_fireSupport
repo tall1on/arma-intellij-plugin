@@ -1,0 +1,5 @@
+<b>BIS_fnc_fireSupport</b><br/>
+<code>BIS_fnc_fireSupport [arty: Object, target: Position | Object | String, mag: String, radius: Number, rounds: Number, delay: [Number, Number] | Number, conditionEnd: Code, safezone: Number] -&gt; Boolean</code><br/>
+Mortar/artillery fire support.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fireSupport">Wiki page</a></p>

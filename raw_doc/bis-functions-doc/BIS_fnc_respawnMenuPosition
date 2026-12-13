@@ -1,0 +1,5 @@
+<b>BIS_fnc_respawnMenuPosition</b><br/>
+<code>BIS_fnc_respawnMenuPosition [player: Object, [respawnDelay: Number], [revive: Boolean]] -&gt; Nothing</code><br/>
+Shows respawn menu. Closes it if the player is alive.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnMenuPosition">Wiki page</a></p>

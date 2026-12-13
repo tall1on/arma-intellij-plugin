@@ -1,0 +1,5 @@
+<b>getCustomSoundController</b><br/>
+<code>getCustomSoundController [vehicle: Object, controller: String] -&gt; Number</code><br/>
+Returns current value set to the controller (see setCustomSoundController).<br/>
+<p><i>Since: Arma 3 1.86 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCustomSoundController">Wiki page</a></p>

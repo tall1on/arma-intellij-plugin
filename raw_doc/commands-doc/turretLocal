@@ -1,0 +1,5 @@
+<b>turretLocal</b><br/>
+<code>vehicle: Object turretLocal turretPath: TurretPath -&gt; Boolean</code><br/>
+Checks if a turret is local.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Turrets | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/turretLocal">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_setRain</b><br/>
+<code>BIS_fnc_setRain rainParams: Array&lt;Anything&gt; | Config -&gt; Boolean</code><br/>
+A helper function for setting rainParams in multiplayer. The call to the function could be placed in init.sqf to sync rainParams between all clients and JIP. Alternatively execute on server.<br/>
+<p><i>Since: Arma 3 2.10 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setRain">Wiki page</a></p>

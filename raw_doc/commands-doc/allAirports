@@ -1,0 +1,5 @@
+<b>allAirports</b><br/>
+<code>allAirports -&gt; [Array&lt;Number&gt;, Array&lt;Object&gt;]</code><br/>
+Returns all map airports, both static and dynamic.<br/>
+<p><i>Since: Arma 3 1.76 | Groups: Roads and Airports | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allAirports">Wiki page</a></p>

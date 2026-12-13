@@ -1,0 +1,6 @@
+<b>BIS_fnc_endLoadingScreen</b><br/>
+<code>BIS_fnc_endLoadingScreen screenId: String -&gt; Boolean</code><br/>
+Unregister a loading screen. When none other remains, end the loading.<br/>
+The loading screen can be force-ended with the [ENDLOAD cheat code](Arma 3: Cheats#ENDLOAD).<br/>
+<p><i>Since: Arma 3 0.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_endLoadingScreen">Wiki page</a></p>

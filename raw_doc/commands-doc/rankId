@@ -1,0 +1,5 @@
+<b>rankId</b><br/>
+<code>rankId unit: Object -&gt; Number</code><br/>
+Return the rank of the given unit for comparison.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rankId">Wiki page</a></p>

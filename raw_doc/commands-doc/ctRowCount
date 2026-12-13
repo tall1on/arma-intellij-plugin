@@ -1,0 +1,5 @@
+<b>ctRowCount</b><br/>
+<code>ctRowCount control: Control -&gt; Number</code><br/>
+Returns number of rows (headers not included) in the RscControlsTable.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctRowCount">Wiki page</a></p>

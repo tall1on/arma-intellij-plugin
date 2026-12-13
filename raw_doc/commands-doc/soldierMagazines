@@ -1,0 +1,5 @@
+<b>soldierMagazines</b><br/>
+<code>soldierMagazines unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Get array with all magazines of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/soldierMagazines">Wiki page</a></p>

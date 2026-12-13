@@ -1,0 +1,6 @@
+<b>BIS_fnc_relativeDirTo</b><br/>
+<code>BIS_fnc_relativeDirTo [from: Object, to: Object | Position] -&gt; Number</code><br/>
+Returns the relative direction from object 1 to object/position 2. Return value is always in between 0 and 360.<br/>
+Use getRelDir instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_relativeDirTo">Wiki page</a></p>

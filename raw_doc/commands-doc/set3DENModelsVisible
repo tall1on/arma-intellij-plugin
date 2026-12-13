@@ -1,0 +1,5 @@
+<b>set3DENModelsVisible</b><br/>
+<code>set3DENModelsVisible [map: Boolean, scene: Boolean] -&gt; Nothing</code><br/>
+Enables or disables trigger area visibility.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENModelsVisible">Wiki page</a></p>

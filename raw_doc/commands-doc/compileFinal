@@ -1,0 +1,6 @@
+<b>compileFinal</b><br/>
+<code>compileFinal expression: String | Code | HashMapUnknown -&gt; Code | HashMapUnknown</code><br/>
+Compiles an expression / takes an existing HashMap and makes it final, preventing it from being modified or overwritten (by = assignation, publicVariable, set or any other command).<br/>
+This feature is only available in the retail version of<br/>
+<p><i>Since: Arma 3 0.56 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/compileFinal">Wiki page</a></p>

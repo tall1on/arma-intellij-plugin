@@ -1,0 +1,5 @@
+<b>get3DENLayerEntities</b><br/>
+<code>get3DENLayerEntities layerID: Number -&gt; Array&lt;EdenEntity&gt;</code><br/>
+Return all entities and sub-layer in Eden Entity layer. In order to get all layer entities during a scenario use getMissionLayerEntities.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENLayerEntities">Wiki page</a></p>

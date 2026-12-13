@@ -1,0 +1,6 @@
+<b>magazinesDetail</b><br/>
+<code>magazinesDetail vehicle: Object -&gt; Array&lt;String&gt;</code><br/>
+<code>magazinesDetail [vehicle: Object, [includeEmpty: Boolean], [includeLoaded: Boolean]] -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of strings with description of all vehicle's magazines, their ammo count (current/default) and their ids for the primary gunner.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazinesDetail">Wiki page</a></p>

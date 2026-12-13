@@ -1,0 +1,5 @@
+<b>addItemPool</b><br/>
+<code>addItemPool [itemName: String, count: Number] -&gt; Nothing</code><br/>
+Adds count items of type name into the weapon pool (used in the campaign to transfer items to the next mission)<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addItemPool">Wiki page</a></p>

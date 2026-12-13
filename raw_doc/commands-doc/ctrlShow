@@ -1,0 +1,6 @@
+<b>ctrlShow</b><br/>
+<code>ctrlShow [idc: Number, show: Boolean] -&gt; Nothing</code><br/>
+<code>control: Control ctrlShow show: Boolean -&gt; Nothing</code><br/>
+Shows or hides a control, or group of controls together with all the controls inside that group of controls.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlShow">Wiki page</a></p>

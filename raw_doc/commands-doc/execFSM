@@ -1,0 +1,8 @@
+<b>execFSM</b><br/>
+<code>arguments: Anything execFSM fsmFilePath: String -&gt; Number</code><br/>
+<code>execFSM fsmFilePath: String -&gt; Number</code><br/>
+<code>arguments: Anything execFSM [fsmFilePath: String, allowTermination: Boolean] -&gt; Number</code><br/>
+<code>execFSM [fsmFilePath: String, allowTermination: Boolean] -&gt; Number</code><br/>
+Execute scripted FSM and return the FSM handle or 0 when failed. The FSM file is first searched in the mission folder, then in the campaign scripts folder and finally in the global scripts folder. Argument (if any) are available in _this variable inside FSM. Variables set inside FSMs can be read/modified externally, using setFSMVariable and getFSMVariable commands.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/execFSM">Wiki page</a></p>

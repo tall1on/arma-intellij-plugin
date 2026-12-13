@@ -1,0 +1,5 @@
+<b>BIS_fnc_lookAtArray</b><br/>
+<code>BIS_fnc_lookAtArray [initialize: Boolean, lookAtData: Array&lt;[Object, Number, Boolean, Code]&gt;] -&gt; Nothing</code><br/>
+Executes a code when one of the specified objects is looked at (player's cursor pointed towards it) for enough time<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_lookAtArray">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_selectRandom</b><br/>
+<code>BIS_fnc_selectRandom values: Array&lt;Anything&gt; -&gt; Anything</code><br/>
+Selects one of the arguments at random.<br/>
+Use selectRandom instead.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_selectRandom">Wiki page</a></p>

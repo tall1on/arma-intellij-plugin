@@ -1,0 +1,5 @@
+<b>weaponDisassemblyEnabled</b><br/>
+<code>weaponDisassemblyEnabled entity: Object -&gt; Boolean</code><br/>
+Returns if weapon disassembly is enabled. As disassembly can be enabled/disabled on both player and weapon, it might be necessary to check both.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponDisassemblyEnabled">Wiki page</a></p>

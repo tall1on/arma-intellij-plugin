@@ -1,0 +1,5 @@
+<b>getDLCAssetsUsage</b><br/>
+<code>getDLCAssetsUsage -&gt; Array&lt;[String, Number, Number, Number]&gt;</code><br/>
+Returns an array of the DLC usage times.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDLCAssetsUsage">Wiki page</a></p>

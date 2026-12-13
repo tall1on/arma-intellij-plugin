@@ -1,0 +1,5 @@
+<b>removeBinocularItem</b><br/>
+<code>unit: Object removeBinocularItem item: String -&gt; Nothing</code><br/>
+Removes given weapon item, including magazine, from the binocular weapon.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeBinocularItem">Wiki page</a></p>

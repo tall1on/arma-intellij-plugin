@@ -8,6 +8,7 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 import javax.swing.*;
+import java.awt.BorderLayout;
 import java.io.File;
 import java.util.ResourceBundle;
 
@@ -22,6 +23,24 @@ public class ArmaPluginSettingsForm {
 	private JTextField tfArmaToolsDir;
 
 	public ArmaPluginSettingsForm() {
+		// Plain Swing construction (previously an IntelliJ GUI Designer .form;
+		// forms instrumentation is no longer supported by the Gradle build).
+		panelRoot = new JPanel(new BorderLayout());
+		tfArmaToolsDir = new JTextField(40);
+		panelForTfArmaToolsDir = new TextFieldWithBrowseButton(tfArmaToolsDir, e -> {
+			JFileChooser fc = new JFileChooser();
+			fc.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
+			fc.showDialog(panelRoot, getBundle().getString("ApplicationSettings.ArmaToolsConfig.select"));
+			File file = fc.getSelectedFile();
+
+			if (file == null) {
+				return;
+			}
+			tfArmaToolsDir.setText(file.getAbsolutePath());
+		});
+		btnTestDir = new JButton(getBundle().getString("ApplicationSettings.ArmaToolsConfig.test"));
+		btnTestDir.setToolTipText(getBundle().getString("ApplicationSettings.ArmaToolsConfig.test-tooltip"));
+
 		btnTestDir.addActionListener(e -> {
 			boolean validAToolsDirectory = false;
 			if (tfArmaToolsDir.getText() != null) {
@@ -30,28 +49,17 @@ public class ArmaPluginSettingsForm {
 			new ArmaToolsDirOkDialog(validAToolsDirectory).show();
 
 		});
+
+		JPanel row = new JPanel();
+		row.add(new JLabel(getBundle().getString("ApplicationSettings.ArmaToolsConfig.current-directory")));
+		row.add(panelForTfArmaToolsDir);
+		row.add(btnTestDir);
+		panelRoot.add(row, BorderLayout.NORTH);
 	}
 
 	@NotNull
 	public JPanel getPanelRoot() {
 		return panelRoot;
-	}
-
-	private void createUIComponents() {
-		tfArmaToolsDir = new JTextField(40);
-		{
-			panelForTfArmaToolsDir = new TextFieldWithBrowseButton(tfArmaToolsDir, e -> {
-				JFileChooser fc = new JFileChooser();
-				fc.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
-				fc.showDialog(panelRoot, getBundle().getString("ApplicationSettings.ArmaToolsConfig.select"));
-				File file = fc.getSelectedFile();
-
-				if (file == null) {
-					return;
-				}
-				tfArmaToolsDir.setText(file.getAbsolutePath());
-			});
-		}
 	}
 
 	@NotNull

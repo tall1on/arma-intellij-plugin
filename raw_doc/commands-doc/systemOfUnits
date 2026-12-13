@@ -1,0 +1,10 @@
+<b>systemOfUnits</b><br/>
+<code>systemOfUnits -&gt; Number</code><br/>
+Returns the currently selected system of units.<br/>
+<ul>
+<li>0: Metric</li>
+<li>1: Mixed (ground vehicles use Metric / air vehicles use Imperial)</li>
+<li>2: Imperial</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/systemOfUnits">Wiki page</a></p>

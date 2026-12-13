@@ -1,0 +1,5 @@
+<b>BIS_fnc_loadInventory</b><br/>
+<code>BIS_fnc_loadInventory [unit: Object, loadout: Config | [Namespace | Group | Object, String], [ignore: Array&lt;String&gt;]] -&gt; Boolean</code><br/>
+Adds a predefined loadout (either via CfgVehicles, CfgRespawnInventory, or a custom inventory saved via BIS_fnc_saveInventory) to a specified unit.<br/>
+<p><i>Since: Arma 3 0.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_loadInventory">Wiki page</a></p>

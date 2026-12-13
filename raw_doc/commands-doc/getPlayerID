@@ -1,0 +1,5 @@
+<b>getPlayerID</b><br/>
+<code>getPlayerID unit: Object -&gt; String</code><br/>
+Returns user DirectPlay ID, which can be used with getUserInfo, and is found in allMapMarkers results and in some mission event handlers such as PlayerConnected.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Multiplayer, Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerID">Wiki page</a></p>

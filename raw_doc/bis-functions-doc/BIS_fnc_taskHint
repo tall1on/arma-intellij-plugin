@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskHint</b><br/>
+<code>BIS_fnc_taskHint [taskName: String, taskState: &quot;CREATED&quot; | &quot;ASSIGNED&quot; | &quot;SUCCEEDED&quot; | &quot;FAILED&quot; | &quot;CANCELED&quot;] -&gt; Boolean</code><br/>
+Shows a task hint. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskHint">Wiki page</a></p>

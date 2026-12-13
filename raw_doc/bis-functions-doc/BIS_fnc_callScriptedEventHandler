@@ -1,0 +1,5 @@
+<b>BIS_fnc_callScriptedEventHandler</b><br/>
+<code>BIS_fnc_callScriptedEventHandler [namespace: Namespace | Object | Group | Location | Boolean | Control | Display, name: String, arguments: Array&lt;Anything&gt;, [returnResults: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Calls all the codes assigned to scripted event handler with given name. Since (arma3 1.68) the code receives current EH id in the special variable: _thisScriptedEventHandler<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_callScriptedEventHandler">Wiki page</a></p>

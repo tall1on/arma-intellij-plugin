@@ -1,0 +1,5 @@
+<b>ctAddRow</b><br/>
+<code>ctAddRow control: Control -&gt; Array&lt;Anything&gt;</code><br/>
+Adds one row of controls according to the RowTemplate class. It returns an array containing row index and array of created controls in a format [&lt;rowIndex&gt;, [&lt;control0&gt;, &lt;control1&gt;...&lt;control n&gt;]].<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctAddRow">Wiki page</a></p>

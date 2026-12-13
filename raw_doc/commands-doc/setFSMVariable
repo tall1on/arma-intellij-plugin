@@ -1,0 +1,5 @@
+<b>setFSMVariable</b><br/>
+<code>handle: Number setFSMVariable [name: String, value: Anything] -&gt; Nothing</code><br/>
+Set variable to given value in the variable space of given FSM.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFSMVariable">Wiki page</a></p>

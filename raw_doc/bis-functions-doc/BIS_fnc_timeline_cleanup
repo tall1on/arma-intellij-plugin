@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_cleanup</b><br/>
+<code>BIS_fnc_timeline_cleanup [timeline: Object] -&gt; Nothing</code><br/>
+Destroys timeline and all related objects.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_cleanup">Wiki page</a></p>

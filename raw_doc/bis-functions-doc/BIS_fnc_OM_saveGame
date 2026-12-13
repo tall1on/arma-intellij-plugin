@@ -1,0 +1,5 @@
+<b>BIS_fnc_OM_saveGame</b><br/>
+<code>BIS_fnc_OM_saveGame -&gt; Nothing</code><br/>
+Saves the game - simply calls saveGame.<br/>
+<p><i>Since: Arma 3 1.98 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_OM_saveGame">Wiki page</a></p>

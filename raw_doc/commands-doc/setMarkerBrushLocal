@@ -1,0 +1,5 @@
+<b>setMarkerBrushLocal</b><br/>
+<code>markerName: String setMarkerBrushLocal brush: String -&gt; Nothing</code><br/>
+Selects the fill texture for the marker (&quot;RECTANGLE&quot; or &quot;ELLIPSE&quot;). Brush is the name of the subclass in CfgMarkerBrushes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerBrushLocal">Wiki page</a></p>

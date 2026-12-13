@@ -1,0 +1,5 @@
+<b>terrainIntersect</b><br/>
+<code>terrainIntersect [start: Position3dAGL, end: Position3dAGL] -&gt; Boolean</code><br/>
+Checks for intersection of terrain between two AGL positions. Returns true if intersects with terrain. For ASL variant see terrainIntersectASL.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/terrainIntersect">Wiki page</a></p>

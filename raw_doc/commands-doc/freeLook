@@ -1,0 +1,5 @@
+<b>freeLook</b><br/>
+<code>freeLook -&gt; Boolean</code><br/>
+Returns if freelook is active on the current machine's controlled character.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/freeLook">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>effectiveCommander</b><br/>
+<code>effectiveCommander vehicle: Object -&gt; Object</code><br/>
+Returns the effective commander of the vehicle. Effective commander is the player whom driver AI will listen to.<br/>
+So if in a tank there is a gunner and a commander and AI driver, if the effectiveCommander is gunner, then gunner pressing W A S D will give AI orders to move.<br/>
+If gunner jumps out and then enters a tank again, the effectiveCommander role most likely has changed to commander that remained in tank. Also the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/effectiveCommander">Wiki page</a></p>

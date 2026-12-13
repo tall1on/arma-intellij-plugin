@@ -1,0 +1,5 @@
+<b>vestContainer</b><br/>
+<code>vestContainer unit: Object -&gt; Object</code><br/>
+Returns a cargo container of a unit's vest.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Containers, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vestContainer">Wiki page</a></p>

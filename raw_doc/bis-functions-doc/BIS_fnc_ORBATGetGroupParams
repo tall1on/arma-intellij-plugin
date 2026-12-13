@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATGetGroupParams</b><br/>
+<code>BIS_fnc_ORBATGetGroupParams [path: Config] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns group params from CfgORBAT.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATGetGroupParams">Wiki page</a></p>

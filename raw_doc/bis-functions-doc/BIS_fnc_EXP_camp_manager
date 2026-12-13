@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_manager</b><br/>
+<code>BIS_fnc_EXP_camp_manager [[introVideos: Array&lt;String&gt;], [introVideosSubtitles: Array&lt;String&gt;], [minWaitDelay: Number], [minLoadoutDelay: Number], [maxWaitDelay: Number], [maxLoadoutDelay: Number], [wantsLoadoutSelection: Boolean], [noCinematics: Boolean]] -&gt; Nothing</code><br/>
+Synchronises the start of an Apex campaign mission between the server and the clients by moving the mission through the states &quot;Waiting&quot;, &quot;Intro&quot;, &quot;Loadout&quot; and &quot;Started&quot;. Each state change fires a scripted event (see BIS_fnc_EXP_camp_manager_triggerEvent).<br/>
+The function is spawned on every machine by the campaign's shared init script (\A3\Missions_F_Exp\Campaign\Scripts\init.sqf, included by each mission's...<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_manager">Wiki page</a></p>

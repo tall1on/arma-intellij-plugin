@@ -1,0 +1,6 @@
+<b>lbAdd</b><br/>
+<code>lbAdd [idc: Number, text: String] -&gt; Number</code><br/>
+<code>control: Control lbAdd text: String -&gt; Number</code><br/>
+Adds an item with the given text to the CT_LISTBOX or CT_COMBO or CT_TOOLBOX.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbAdd">Wiki page</a></p>

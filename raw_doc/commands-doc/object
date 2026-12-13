@@ -1,0 +1,6 @@
+<b>object</b><br/>
+<code>object id: Number -&gt; Object</code><br/>
+Returns Object with given id. Object's id can be checked in mission editor.<br/>
+This command was removed as of<br/>
+<p><i>Since: ARMA1 1.00 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/object">Wiki page</a></p>

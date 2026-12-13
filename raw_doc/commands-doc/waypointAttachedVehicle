@@ -1,0 +1,5 @@
+<b>waypointAttachedVehicle</b><br/>
+<code>waypointAttachedVehicle waypoint: Waypoint -&gt; Object</code><br/>
+Gets the vehicle attached to the waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointAttachedVehicle">Wiki page</a></p>

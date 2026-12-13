@@ -1,0 +1,5 @@
+<b>BIS_fnc_drawBoundingBox</b><br/>
+<code>BIS_fnc_drawBoundingBox [[objects: Array&lt;Object&gt;], [color: ArrayColorRgba], [draw: Boolean]] -&gt; Boolean</code><br/>
+Draws bounding box around given objects.<br/>
+<p><i>Since: Arma 3 1.98 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_drawBoundingBox">Wiki page</a></p>

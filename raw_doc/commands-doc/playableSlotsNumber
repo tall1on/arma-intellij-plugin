@@ -1,0 +1,6 @@
+<b>playableSlotsNumber</b><br/>
+<code>playableSlotsNumber side: Side -&gt; Number</code><br/>
+Returns the number of available slots in mission per side (both empty and taken).<br/>
+In singleplayer mission, it returns number of playable units per side.<br/>
+<p><i>Since: Arma 3 1.06 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playableSlotsNumber">Wiki page</a></p>

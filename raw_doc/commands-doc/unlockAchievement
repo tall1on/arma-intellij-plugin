@@ -1,0 +1,5 @@
+<b>unlockAchievement</b><br/>
+<code>unlockAchievement name: String -&gt; Boolean</code><br/>
+Unlocks the given achievement. The achievements are listed in CfgAchievements, however none of the currently listed achievements is used in Arma 3, hence the command always returns false.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unlockAchievement">Wiki page</a></p>

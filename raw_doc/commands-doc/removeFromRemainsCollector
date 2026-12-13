@@ -1,0 +1,5 @@
+<b>removeFromRemainsCollector</b><br/>
+<code>removeFromRemainsCollector remains: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Removes vehicles/units from the garbage collector, so they do not get deleted automatically; added earlier with addToRemainsCollector.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeFromRemainsCollector">Wiki page</a></p>

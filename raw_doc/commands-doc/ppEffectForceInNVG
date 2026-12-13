@@ -1,0 +1,5 @@
+<b>ppEffectForceInNVG</b><br/>
+<code>ppHandle: Number ppEffectForceInNVG force: Boolean -&gt; Nothing</code><br/>
+Forces use of Post Process Effects in NVG.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectForceInNVG">Wiki page</a></p>

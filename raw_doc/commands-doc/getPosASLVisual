@@ -1,0 +1,5 @@
+<b>getPosASLVisual</b><br/>
+<code>getPosASLVisual object: Object -&gt; Position3dASL</code><br/>
+Returns an object's rendered ASL position (z value above sea level) in render time scope.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosASLVisual">Wiki page</a></p>

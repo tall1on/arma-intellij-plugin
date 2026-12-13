@@ -1,0 +1,5 @@
+<b>waypointCompletionRadius</b><br/>
+<code>waypointCompletionRadius waypoint: Waypoint -&gt; Number</code><br/>
+Gets the radius around the waypoint where the waypoint is completed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointCompletionRadius">Wiki page</a></p>

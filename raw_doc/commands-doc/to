@@ -1,0 +1,5 @@
+<b>to</b><br/>
+<code>forType: ForType to b: Number -&gt; ForType</code><br/>
+Continue sequence of for construct. It sets the end value of the index variable.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/to">Wiki page</a></p>

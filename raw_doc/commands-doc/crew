@@ -1,0 +1,5 @@
+<b>crew</b><br/>
+<code>crew vehicleName: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns the crew (both dead and alive) of the given vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/crew">Wiki page</a></p>

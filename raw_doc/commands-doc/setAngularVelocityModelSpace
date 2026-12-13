@@ -1,0 +1,6 @@
+<b>setAngularVelocityModelSpace</b><br/>
+<code>obj: Object setAngularVelocityModelSpace vector: Vector3d -&gt; Nothing</code><br/>
+Sets the angular velocity of the object in model space as a 3D vector. The units are in Rad/s and rotations are clockwise.<br/>
+Angular velocity is limited to a range of +-1000 Rad/s.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAngularVelocityModelSpace">Wiki page</a></p>

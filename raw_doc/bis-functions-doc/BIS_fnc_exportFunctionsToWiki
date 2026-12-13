@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportFunctionsToWiki</b><br/>
+<code>BIS_fnc_exportFunctionsToWiki [[filter: [String | Array&lt;String&gt;, String | Array&lt;String&gt;, String | Array&lt;String&gt;]], [timestamp: String]] -&gt; String</code><br/>
+Export function descriptions to Community Wiki. Exported text will be copied to clipboard in XML format.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportFunctionsToWiki">Wiki page</a></p>

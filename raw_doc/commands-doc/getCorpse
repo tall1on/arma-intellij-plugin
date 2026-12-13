@@ -1,0 +1,5 @@
+<b>getCorpse</b><br/>
+<code>getCorpse weaponholder: Object -&gt; Object</code><br/>
+Returns the corpse associated with given weaponholder. When unit is killed and had a weapon, the weapon is placed inside &quot;WeaponHolderSimulated&quot; and dropped together with the unit. This command returns the dead body associated with this weaponholder.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Unit Inventory, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCorpse">Wiki page</a></p>

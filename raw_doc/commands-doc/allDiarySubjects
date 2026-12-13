@@ -1,0 +1,5 @@
+<b>allDiarySubjects</b><br/>
+<code>allDiarySubjects person: Object -&gt; [String, String, String, Number, Boolean, Boolean]</code><br/>
+Returns array with all Diary subjects available to the given person. See Diary for the explanation on the available subjects and their structure.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Briefing | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allDiarySubjects">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>mapAnimAdd</b><br/>
+<code>mapAnimAdd [time: Number, zoom: Number, position: Object | Position2d | Position3d] -&gt; Nothing</code><br/>
+Add next frame to map animation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mapAnimAdd">Wiki page</a></p>

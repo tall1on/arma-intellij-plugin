@@ -1,0 +1,5 @@
+<b>setCuratorSelectionPreset</b><br/>
+<code>numkey: Number setCuratorSelectionPreset objects: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Set the list of objects in the given selection preset. Only Object is supported in selection presets, unlike curatorSelected which also returns the selected Group, Waypoint, and Marker String<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCuratorSelectionPreset">Wiki page</a></p>

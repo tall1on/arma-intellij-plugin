@@ -1,0 +1,5 @@
+<b>leaderboardRequestRowsFriends</b><br/>
+<code>leaderboardRequestRowsFriends boardName: String -&gt; Boolean</code><br/>
+Requests given leaderboard to download friends rows from the given leaderboard<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardRequestRowsFriends">Wiki page</a></p>

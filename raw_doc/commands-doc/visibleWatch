@@ -1,0 +1,5 @@
+<b>visibleWatch</b><br/>
+<code>visibleWatch -&gt; Boolean</code><br/>
+Checks if the player has watch opened and visible. Keep in mind that the GPS minimap in Arma 3 also shows the time.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visibleWatch">Wiki page</a></p>

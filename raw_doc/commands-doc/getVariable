@@ -1,0 +1,16 @@
+<b>getVariable</b><br/>
+<code>varspace: Namespace | Object | Display | Control | Group | Location | Task | TeamMember getVariable name: String -&gt; Anything | Nothing</code><br/>
+<code>varspace: Namespace | Object | Display | Control | Group | Location | Task | TeamMember getVariable [name: String, defaultValue: Anything] -&gt; Anything</code><br/>
+Returns the value of variable in the variable space assigned to various data types.<br/>
+All available data types combinations:<br/>
+{ class=&quot;wikitable&quot;<br/>
+!colspan=&quot;2&quot;Primary syntax (String) !! colspan=&quot;2&quot;Alternative syntax (Array)<br/>
+<b>Code</b><br/>
+<b>Since</b><br/>
+<b>Code</b><br/>
+<b>Since</b><br/>
+Namespace getVariable String  -  Namespace getVariable Array  Arma 2: OA v1.60<br/>
+Object getVariable String  -  Object getVariable Array  -<br/>
+Group getVariable...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables, Namespaces, Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getVariable">Wiki page</a></p>

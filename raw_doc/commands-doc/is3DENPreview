@@ -1,0 +1,5 @@
+<b>is3DENPreview</b><br/>
+<code>is3DENPreview -&gt; Boolean</code><br/>
+Returns true if the Eden Editor is currently in mission preview mode, single player or multiplayer. (see also is3DEN, is3DENMultiplayer)<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/is3DENPreview">Wiki page</a></p>

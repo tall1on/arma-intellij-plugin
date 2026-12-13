@@ -1,0 +1,5 @@
+<b>showCompass</b><br/>
+<code>showCompass show: Boolean -&gt; Nothing</code><br/>
+Shows or hides the compass on the map screen, if enabled for the mission and you possess the item. (default true)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showCompass">Wiki page</a></p>

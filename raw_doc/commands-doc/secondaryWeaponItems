@@ -1,0 +1,5 @@
+<b>secondaryWeaponItems</b><br/>
+<code>secondaryWeaponItems unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns array with all items assigned to the secondaryWeapon except magazines. Use secondaryWeaponMagazine command for the latter. This command is used for infantry weapons only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/secondaryWeaponItems">Wiki page</a></p>

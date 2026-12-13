@@ -1,0 +1,5 @@
+<b>BIS_fnc_runLater</b><br/>
+<code>BIS_fnc_runLater [id: String, code: Code | String, timer: Number, timerType: String, condition: Code] -&gt; Nothing</code><br/>
+Stack code/function that should be run later, after some time/frames or/and custom condition. Internally calls BIS_fnc_loop.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_runLater">Wiki page</a></p>

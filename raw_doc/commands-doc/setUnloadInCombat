@@ -1,0 +1,5 @@
+<b>setUnloadInCombat</b><br/>
+<code>vehicle: Object setUnloadInCombat [allowCargo: Boolean, allowTurrets: Boolean] -&gt; Nothing</code><br/>
+Sets whether or not cargo or turret units *should* get out of vehicle when in combat. If <b>true</b>, vehicle will stop and units will dismount. Vehicle must be local. The command resets last time unit had reacted to an enemy as well as forcing orderGetIn false if canUnloadInCombat is permitted by config<br/>
+<p><i>Since: Arma 3 1.36 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnloadInCombat">Wiki page</a></p>

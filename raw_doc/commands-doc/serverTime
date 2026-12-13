@@ -1,0 +1,7 @@
+<b>serverTime</b><br/>
+<code>serverTime -&gt; Number</code><br/>
+Returns the time since latest server (re)start in seconds.<br/>
+The time returned is different to the time returned by time and diag_tickTime commands on server.<br/>
+Known issues before (arma3 1.86)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time, Mission Information, Multiplayer | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverTime">Wiki page</a></p>

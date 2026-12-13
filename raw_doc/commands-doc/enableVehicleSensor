@@ -1,0 +1,5 @@
+<b>enableVehicleSensor</b><br/>
+<code>vehicle: Object enableVehicleSensor [componentName: String, enabled: Boolean] -&gt; Nothing</code><br/>
+Enable/disable given sensor<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Sensors | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableVehicleSensor">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>drawIcon</b><br/>
+<code>map: Control drawIcon [texture: String, color: ArrayColorRgba, position: Object | Position2d | Position3d, width: Number, height: Number, angle: Number, [text: String], [shadow: Number | Boolean], [textSize: Number], [font: String], [align: &quot;left&quot; | &quot;right&quot; | &quot;center&quot;]] -&gt; Nothing</code><br/>
+Draws an icon on the map.<br/>
+As this command needs to be called every frame, it is preferable using the onDraw UI Event Handler.<br/>
+Some useful icons can be found in configFile &gt;&gt; &quot;CfgVehicleIcons&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawIcon">Wiki page</a></p>

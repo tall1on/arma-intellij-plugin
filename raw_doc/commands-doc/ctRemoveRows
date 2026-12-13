@@ -1,0 +1,5 @@
+<b>ctRemoveRows</b><br/>
+<code>ctrl: Control ctRemoveRows [indexN: Number, ...] -&gt; Nothing</code><br/>
+Takes array of row indices as a parameter and removes rows with those indices. Indices of remaining rows will be recomputed.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctRemoveRows">Wiki page</a></p>

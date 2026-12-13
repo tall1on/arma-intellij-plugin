@@ -1,0 +1,6 @@
+<b>createSimpleObject</b><br/>
+<code>createSimpleObject [shapeName: String, positionWorld: Position3dASL, [local: Boolean]] -&gt; Object</code><br/>
+<code>createSimpleObject [className: String, positionASL: Position3dASL, [local: Boolean]] -&gt; Object</code><br/>
+Create object with given shape defined as path to .p3d model. Supported LODs include Geometry, Fire Geometry, Roadway, View Geometry and ShadowVolume. Supported features include collision, texturing, animation, penetration, AI spotting occlusion, and surface specific sounds (like footsteps). Unsupported features include PhysX, damage, AI pathfinding (causes walking through walls), and built-in lights.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Object Manipulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createSimpleObject">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_terrainGradAngle</b><br/>
+Returns the gradient angle (in radians) of the terrain at a specified position and a compass direction.<br/>
+It is an angle of the slope of a tangent plane to the terrain at the specified position in the specified direction.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_terrainGradAngle">Wiki page</a></p>

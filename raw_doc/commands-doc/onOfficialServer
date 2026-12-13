@@ -1,0 +1,5 @@
+<b>onOfficialServer</b><br/>
+<code>onOfficialServer -&gt; Boolean</code><br/>
+Get if the current machine is an official server or is connected to one.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onOfficialServer">Wiki page</a></p>

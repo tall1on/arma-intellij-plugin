@@ -1,0 +1,6 @@
+<b>nearObjects</b><br/>
+<code>position: Position | Position2d | Object nearObjects radius: Number -&gt; Array&lt;Object&gt;</code><br/>
+<code>position: Position3dAGL | Position2d | Object nearObjects [typeName: String, radius: Number] -&gt; Array&lt;Object&gt;</code><br/>
+Find objects (Units, Vehicles, Dead, Map Objects) in a sphere with given radius. The first object in the returned array is *not* necessarily the closest one. If you need returned objects to be sorted by distance, use nearestObjects. If typeName is given, only objects of given type (or its subtype) are listed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearObjects">Wiki page</a></p>

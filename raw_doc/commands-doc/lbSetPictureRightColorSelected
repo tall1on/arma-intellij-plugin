@@ -1,0 +1,6 @@
+<b>lbSetPictureRightColorSelected</b><br/>
+<code>control: Control lbSetPictureRightColorSelected [index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the selected color of the second (right aligned) picture of the item with the given index of the listbox with id idc of the topmost user dialog to the given color.<br/>
+Color which consists from only zeros means disable this override.<br/>
+<p><i>Since: Arma 3 1.20 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetPictureRightColorSelected">Wiki page</a></p>

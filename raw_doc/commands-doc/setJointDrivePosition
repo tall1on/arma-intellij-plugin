@@ -1,0 +1,7 @@
+<b>setJointDrivePosition</b><br/>
+<code>joint: Object | NetObject setJointDrivePosition pos: Vector3d -&gt; Nothing</code><br/>
+WIP Requires that a linear &quot;drive&quot; has been configured in attachChild.<br/>
+Sets the joints target position (relative to the joint's own position).<br/>
+The drive will then behave like a spring (springParameters are configured in the drive), trying to pull the child object to the desired position.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setJointDrivePosition">Wiki page</a></p>

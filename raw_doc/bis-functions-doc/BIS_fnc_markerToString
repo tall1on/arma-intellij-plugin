@@ -1,0 +1,5 @@
+<b>BIS_fnc_markerToString</b><br/>
+<code>BIS_fnc_markerToString [markerName: String, [delimiter: String]] -&gt; String</code><br/>
+Converts existing marker to String, for example: &quot;|marker_0|[3799.0110,2781.9880,0.0000]|mil_pickup|ICON|[1,1]|0|Solid|Default|1|You are here&quot;<br/>
+<p><i>Since: Arma 3 1.92 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_markerToString">Wiki page</a></p>

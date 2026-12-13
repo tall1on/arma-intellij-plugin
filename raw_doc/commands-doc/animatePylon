@@ -1,0 +1,5 @@
+<b>animatePylon</b><br/>
+<code>vehicle: Object animatePylon [pylon: Number | String, animphase: Number, [instant: Boolean]] -&gt; Nothing</code><br/>
+Force animation of pylon to given state, -1 for reset to engine handling, can cause weapon inoperative, because weapon is released  when pylon state == 1.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Animations, Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animatePylon">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_distance2D</b><br/>
+<code>BIS_fnc_distance2D [param1: Object | Position | Position2d, param2: Object | Position | Position2d] -&gt; Number</code><br/>
+Returns the distance between two objects or positions.<br/>
+Use distance2D instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_distance2D">Wiki page</a></p>

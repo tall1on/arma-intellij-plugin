@@ -1,0 +1,5 @@
+<b>setWaypointCompletionRadius</b><br/>
+<code>waypoint: Waypoint setWaypointCompletionRadius radius: Number -&gt; Nothing</code><br/>
+The completion radius allows units to call the waypoint completed once they are inside of the given circle. If the given radius is less than unit’s or vehicle’s configured 'precision' then the latter is used. For example tank precision is 10m, if the given radius is 5m, the final radius will be 10m. For units in player’s group there is an additional multiplier x5 to the configured precision. Units that are fleeing...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointCompletionRadius">Wiki page</a></p>

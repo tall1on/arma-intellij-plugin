@@ -1,0 +1,6 @@
+<b>BIS_fnc_shutdown</b><br/>
+<code>BIS_fnc_shutdown -&gt; Nothing</code><br/>
+Shut downs the game.<br/>
+this function will only close the game once back to the main menu.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_shutdown">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_sceneSetPosFormation</b><br/>
+<code>BIS_fnc_sceneSetPosFormation [units: Array&lt;Object&gt;, initiator: Object, partner: Object, formation: String, debug: Number, [angleOffset: Number]] -&gt; Nothing</code><br/>
+Adjusts units into a pre-determined formation, using a few variables. Part of S.C.E.N.E.S function group.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneSetPosFormation">Wiki page</a></p>

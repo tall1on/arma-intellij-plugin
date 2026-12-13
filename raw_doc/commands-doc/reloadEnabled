@@ -1,0 +1,5 @@
+<b>reloadEnabled</b><br/>
+<code>reloadEnabled unitName: Object -&gt; Boolean</code><br/>
+A getter for enableReload. The value returned is wether or not auto-reload is enabled for current client only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/reloadEnabled">Wiki page</a></p>

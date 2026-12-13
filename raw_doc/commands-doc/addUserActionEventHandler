@@ -1,0 +1,5 @@
+<b>addUserActionEventHandler</b><br/>
+<code>addUserActionEventHandler [keyName: String, event: &quot;Activate&quot; | &quot;Deactivate&quot; | &quot;Analog&quot;, expression: Code] -&gt; Number</code><br/>
+Adds a user action event handler to the current mission and returns its event handler index.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addUserActionEventHandler">Wiki page</a></p>

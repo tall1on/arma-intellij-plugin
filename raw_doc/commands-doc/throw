@@ -1,0 +1,6 @@
+<b>throw</b><br/>
+<code>throw exception: Anything -&gt; Nothing</code><br/>
+<code>ifType: IfType throw exception: Anything -&gt; Nothing</code><br/>
+Throws an exception. The exception is processed by first catch block. This command will terminate further execution of the code.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/throw">Wiki page</a></p>

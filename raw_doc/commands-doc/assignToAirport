@@ -1,0 +1,6 @@
+<b>assignToAirport</b><br/>
+<code>plane: Object assignToAirport id: Number -&gt; Nothing</code><br/>
+<code>plane: Object assignToAirport target: Object -&gt; Nothing</code><br/>
+Assigns a plane to an airport ID or object.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Roads and Airports | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignToAirport">Wiki page</a></p>

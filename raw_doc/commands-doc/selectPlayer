@@ -1,0 +1,11 @@
+<b>selectPlayer</b><br/>
+<code>selectPlayer unitName: Object -&gt; Nothing</code><br/>
+Move player into given unit. Some usage advices:<br/>
+<ul>
+<li>Avoid using selectPlayer on editor-placed units in multiplayer, as it may, on occasion, lead to some undefined behaviour.</li>
+<li>If you need to selectPlayer into another unit, consider creating a unit dynamically.Before</li>
+</ul>
+Creating and immediately selecting player into newly created unit could cause all sort of problems due to possible delay in unit initialisation.<br/>
+Give the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Multiplayer | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectPlayer">Wiki page</a></p>

@@ -1,0 +1,9 @@
+<b>attachTo</b><br/>
+<code>object1: Object attachTo [object2: Object | Group, [offset: Position3dRelative], [memPoint: String], [followBoneRotation: Boolean]] -&gt; Nothing</code><br/>
+Attaches an object to another object.<br/>
+<ul>
+<li>The offset is applied to the object center unless a memory point is provided, in which case the offset will be applied to the memory point position.</li>
+<li>If no offset is specified, the current offset between the two objects will be used.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachTo">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>BIS_fnc_destroyer01AnimateHangarDoors</b><br/>
+<code>BIS_fnc_destroyer01AnimateHangarDoors [shipPart: Object, [phase: Number], [instant: Boolean]] -&gt; Nothing</code><br/>
+Opens or closes the destroyer's hangar doors by animating the six animations Door_Hangar_1_1_open ... Door_Hangar_1_3_open and Door_Hangar_2_1_open ... Door_Hangar_2_3_open of the given ship part to the given phase.<br/>
+Unless the animation is instant, it also spawns BIS_fnc_destroyer01PlayHangarDoorSound at the part's Door_Hangar_SoundPos memory point.<br/>
+The function is spawned by...<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01AnimateHangarDoors">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctSetCurSel</b><br/>
+<code>control: Control ctSetCurSel index: Number -&gt; Nothing</code><br/>
+Selects the line with the given index. Will take only rows, but not headers into account. -1 deselects all. Returns Nothing.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctSetCurSel">Wiki page</a></p>

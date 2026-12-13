@@ -1,0 +1,6 @@
+<b>configClasses</b><br/>
+<code>condition: String configClasses config: Config -&gt; Array&lt;Config&gt;</code><br/>
+<code>configClasses [config: Config, depth: Number, includeInherited: Boolean, allSubclasses: Boolean, [classNames: Boolean]] -&gt; Array&lt;Config | String&gt;</code><br/>
+Returns an array of config entries which meet criteria in condition code. Command iterates through all available config sub classes of the given config class. Current looked at config is stored in _x variable (similar to alternative count command implementation). Condition has to return true in order for the looked at config to be added to the resulting array. Slightly faster than configProperties, but doesn't...<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configClasses">Wiki page</a></p>

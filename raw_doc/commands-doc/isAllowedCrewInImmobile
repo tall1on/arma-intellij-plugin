@@ -1,0 +1,5 @@
+<b>isAllowedCrewInImmobile</b><br/>
+<code>isAllowedCrewInImmobile vehicle: Object -&gt; Boolean</code><br/>
+Whether or not units can be in a vehicle with broken tracks/wheels.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAllowedCrewInImmobile">Wiki page</a></p>

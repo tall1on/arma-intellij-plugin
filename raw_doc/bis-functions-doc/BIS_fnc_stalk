@@ -1,0 +1,5 @@
+<b>BIS_fnc_stalk</b><br/>
+<code>BIS_fnc_stalk [stalker: Group, stalked: Group, [refresh: Number], [radius: Number], [endCondition: Code], [endDestination: String | Position | Object | Number]] -&gt; Boolean</code><br/>
+Continuously set WP of one group to a different group to hunt it. It does not change the group's behaviour.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_stalk">Wiki page</a></p>

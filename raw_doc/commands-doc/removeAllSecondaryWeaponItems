@@ -1,0 +1,5 @@
+<b>removeAllSecondaryWeaponItems</b><br/>
+<code>removeAllSecondaryWeaponItems unit: Object -&gt; Nothing</code><br/>
+Removes all items from secondaryWeapon, except magazine.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllSecondaryWeaponItems">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>getEventHandlerInfo</b><br/>
+<code>oper: Object | Group | Control | Display getEventHandlerInfo [type: String, id: Number] -&gt; [Boolean, Boolean, Number]</code><br/>
+<code>getEventHandlerInfo [type: String, id: Number] -&gt; [Boolean, Boolean, Number]</code><br/>
+Queries given event handler's information.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getEventHandlerInfo">Wiki page</a></p>

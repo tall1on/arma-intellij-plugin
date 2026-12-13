@@ -1,0 +1,6 @@
+<b>rotorsForcesRTD</b><br/>
+<code>rotorsForcesRTD helicopter: Object -&gt; Array&lt;Array&lt;Number&gt;&gt;</code><br/>
+Returns force produced by rotors.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rotorsForcesRTD">Wiki page</a></p>

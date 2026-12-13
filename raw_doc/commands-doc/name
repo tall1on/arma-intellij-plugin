@@ -1,0 +1,9 @@
+<b>name</b><br/>
+<code>name object: Object -&gt; String</code><br/>
+<code>name location: Location -&gt; String</code><br/>
+<code>name namespace: Namespace -&gt; &quot;mission&quot; | &quot;profile&quot; | &quot;ui&quot; | &quot;parsing&quot; | &quot;local&quot; | &quot;missionprofile&quot; | ...</code><br/>
+<code>name scriptHandle: ScriptHandle -&gt; String</code><br/>
+When argument is Object, the command returns the name given to a unit using the setIdentity instruction or selected randomly by the game engine if setIdentity has not been used on the unit.<br/>
+If used on vehicle, name of first crew member (in order commander, driver, gunner). If used on an object, &quot;Error: No unit&quot; is being returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity, Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/name">Wiki page</a></p>

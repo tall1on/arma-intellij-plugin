@@ -1,0 +1,5 @@
+<b>displayNull</b><br/>
+<code>displayNull -&gt; Display</code><br/>
+A non-existing Display. To compare non-existent displays use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayNull">Wiki page</a></p>

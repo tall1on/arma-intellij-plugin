@@ -1,0 +1,5 @@
+<b>fadeRadio</b><br/>
+<code>time: Number fadeRadio volume: Number -&gt; Nothing</code><br/>
+Changes the radio volume smoothly within the given time. The player's in-game setting is not changed by this command: Final Volume<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fadeRadio">Wiki page</a></p>

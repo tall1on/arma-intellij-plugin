@@ -1,0 +1,6 @@
+<b>getRespawnVehicleInfo</b><br/>
+<code>getRespawnVehicleInfo vehicle: Object -&gt; [Number, Number, Boolean, Boolean, Boolean, Object, Number, Side, Boolean, Boolean, Boolean, String, Number, Number, Number]</code><br/>
+<code>vehicle: Object getRespawnVehicleInfo index: Number -&gt; Anything</code><br/>
+Returns various properties for the respawning vehicle (see Vehicle Respawn). All properties are synched over the network and should be the same on every client including JIP.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRespawnVehicleInfo">Wiki page</a></p>

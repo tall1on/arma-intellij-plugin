@@ -1,0 +1,5 @@
+<b>BIS_fnc_getName</b><br/>
+<code>BIS_fnc_getName [object: Object] -&gt; String</code><br/>
+Returns name of a unit. Name of unit is stored in it is namespace so it can be retrieved later, mainly for when unit dies. Name is stored in the variable <b>BIS_fnc_getName_name</b>.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getName">Wiki page</a></p>

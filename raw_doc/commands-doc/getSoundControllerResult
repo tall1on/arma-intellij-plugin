@@ -1,0 +1,5 @@
+<b>getSoundControllerResult</b><br/>
+<code>vehicle: Object getSoundControllerResult config: Config -&gt; Number</code><br/>
+Returns the calculated value of simple expression defined in config. Config could be any config entry, even mission config entry. It is more important that the vehicle is a transport and not any object. If the expression contains sound controllers, the controller values will be taken from the given vehicle.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSoundControllerResult">Wiki page</a></p>

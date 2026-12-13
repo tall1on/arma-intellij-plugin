@@ -1,0 +1,7 @@
+<b>unassignVehicle</b><br/>
+<code>unassignVehicle unitName: Object -&gt; Nothing</code><br/>
+Unassigns individual unit from a vehicle, usually previously assigned with *assignAsXXX* command, i.e removes assignedVehicleRole of the unit.<br/>
+If the unit is currently in that vehicle, the group leader will issue an order to disembark.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unassignVehicle">Wiki page</a></p>

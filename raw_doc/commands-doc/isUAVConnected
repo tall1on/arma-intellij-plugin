@@ -1,0 +1,5 @@
+<b>isUAVConnected</b><br/>
+<code>isUAVConnected uav: Object -&gt; Boolean</code><br/>
+Returns true if UAV is connected to some terminal. Terminal connection is handled locally, therefore the result of this command will be returned only for the client on which this command is executed.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Remote Control | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isUAVConnected">Wiki page</a></p>

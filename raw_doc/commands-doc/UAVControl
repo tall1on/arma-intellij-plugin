@@ -1,0 +1,9 @@
+<b>UAVControl</b><br/>
+<code>UAVControl uav: Object -&gt; [Object, String] | [Object, String, Object, String]</code><br/>
+<code>UAVControl [uav: Object, option: &quot;driver&quot; | &quot;gunner&quot; | &quot;crew&quot; | &quot;all&quot; | &quot;allbutcrew&quot; | &quot;allbutdead&quot;] -&gt; Array&lt;Object&gt;</code><br/>
+Returns array with current operator of UAV and his vehicle role in UAV.<br/>
+If nobody is controlling the UAV, the command tries to find if player has terminal connected to this UAV.<br/>
+If nobody is connected, objNull is used as returned operator (see #Example 2).<br/>
+The possible outputs are:<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Remote Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/UAVControl">Wiki page</a></p>

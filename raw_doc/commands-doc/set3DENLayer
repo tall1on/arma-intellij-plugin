@@ -1,0 +1,5 @@
+<b>set3DENLayer</b><br/>
+<code>entity: EdenEntity set3DENLayer layerID: Number -&gt; Boolean</code><br/>
+Set layer for Eden Entity.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENLayer">Wiki page</a></p>

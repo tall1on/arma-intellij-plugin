@@ -1,0 +1,5 @@
+<b>ropeEndPosition</b><br/>
+<code>ropeEndPosition rope: Object -&gt; [Position3dAGL, Position3dAGL]</code><br/>
+Returns start and end positions for the given rope. If command fails, empty array [] is returned.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ropeEndPosition">Wiki page</a></p>

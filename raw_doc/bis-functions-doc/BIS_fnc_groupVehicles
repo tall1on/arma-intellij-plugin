@@ -1,0 +1,5 @@
+<b>BIS_fnc_groupVehicles</b><br/>
+<code>BIS_fnc_groupVehicles [target: Object | Group, assignedVeh: Boolean] -&gt; Array&lt;Object&gt;</code><br/>
+Returns all vehicles a group possesses, assigned vehicles can be included.<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_groupVehicles">Wiki page</a></p>

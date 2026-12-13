@@ -1,0 +1,5 @@
+<b>ctrlMapWorldToScreen</b><br/>
+<code>control: Control ctrlMapWorldToScreen position: Position2d | Position3d -&gt; Position2d</code><br/>
+Converts world coordinates into map screen coordinates. This command is identical to posWorldToScreen.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapWorldToScreen">Wiki page</a></p>

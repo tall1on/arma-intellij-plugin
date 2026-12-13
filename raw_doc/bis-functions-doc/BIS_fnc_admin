@@ -1,0 +1,5 @@
+<b>BIS_fnc_admin</b><br/>
+<code>BIS_fnc_admin -&gt; 0 | 1 | 2</code><br/>
+Returns the admin state of a client the function is called on. Complements admin script command and used for self check on a local client.<br/>
+<p><i>Since: Arma 3 1.70 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_admin">Wiki page</a></p>

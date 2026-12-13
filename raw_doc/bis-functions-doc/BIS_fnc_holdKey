@@ -1,0 +1,5 @@
+<b>BIS_fnc_holdKey</b><br/>
+<code>BIS_fnc_holdKey [[display: Display], [key: Number], [time: Number], [code: Code], [control: Control]] -&gt; Nothing</code><br/>
+Function that executes code when a key has been held down for a long enough time - &quot;Hold X to Advance&quot; text is displayed when any key is pressed.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_holdKey">Wiki page</a></p>

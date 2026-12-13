@@ -1,0 +1,6 @@
+<b>visiblePosition</b><br/>
+<code>visiblePosition object: Object -&gt; Position3dAGLS</code><br/>
+Returns an object's rendered position (z value above surface underneath) in render time scope. Same as getPosVisual.<br/>
+This command must <b>not</b> be used for actual 3D calculations. See getPos for an explanation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions, Render Time Scope | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visiblePosition">Wiki page</a></p>

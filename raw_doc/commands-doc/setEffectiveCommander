@@ -1,0 +1,7 @@
+<b>setEffectiveCommander</b><br/>
+<code>vehicle: Object setEffectiveCommander person: Object -&gt; Nothing</code><br/>
+Sets effectiveCommander of the given vehicle. Effective commander is the person who commands the vehicle, i.e. gives commands to the driver.<br/>
+Every time a person gets in or out of a vehicle, effective commander eligibility is recalculated by the engine based on the current crew.<br/>
+Use this command to force desired effective commander.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Unit Control | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setEffectiveCommander">Wiki page</a></p>

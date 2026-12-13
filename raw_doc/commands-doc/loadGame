@@ -1,0 +1,7 @@
+<b>loadGame</b><br/>
+<code>loadGame -&gt; Nothing</code><br/>
+Loads game from the last autosave made with saveGame.<br/>
+If no autosave exists, restarts the mission. When used in campaign it will also deduct 1 life, defined in:<br/>
+campaignConfigFile &gt;&gt; &quot;Campaign&quot; / &quot;ChapterName&quot; / &quot;MissionName&quot; / &quot;lives&quot;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadGame">Wiki page</a></p>

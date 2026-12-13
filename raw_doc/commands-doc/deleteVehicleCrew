@@ -1,0 +1,7 @@
+<b>deleteVehicleCrew</b><br/>
+<code>vehicle: Object deleteVehicleCrew unit: Object -&gt; Nothing</code><br/>
+<code>deleteVehicleCrew vehicle: Object -&gt; Nothing</code><br/>
+Deletes a member of or the whole crew of a vehicle. Human players cannot be deleted.<br/>
+This command attempts to move the given crew member out before deleting it. Made especially for deleting dead crew members, as using conventional deleteVehicle leads to all sorts of bugs and ghost objects. While the argument is global, you should take extra steps and execute this where vehicle is local as moving units out of the...<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteVehicleCrew">Wiki page</a></p>

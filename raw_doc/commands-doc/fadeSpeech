@@ -1,0 +1,10 @@
+<b>fadeSpeech</b><br/>
+<code>time: Number fadeSpeech volume: Number -&gt; Nothing</code><br/>
+Changes the master speech volume smoothly within the given time. The default volume is 1.0. Some of the sounds that play through speech channel are:<br/>
+<ul>
+<li>Tactical Ping sound</li>
+<li>playSound when *isSpeech* argument is true</li>
+<li>say3D when *isSpeech* argument is true</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fadeSpeech">Wiki page</a></p>

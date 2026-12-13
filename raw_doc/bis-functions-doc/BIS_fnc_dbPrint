@@ -1,0 +1,6 @@
+<b>BIS_fnc_dbPrint</b><br/>
+<code>BIS_fnc_dbPrint [database: Array&lt;Anything&gt;, tabs: Number] -&gt; String</code><br/>
+Copy Scripted Database content into clipboard for evaluation. Text will be formatted as config.<br/>
+(arma3 1.92 The function does not insert semicolons at the end of values (not intentional?). You have to manually add them to make the config functional.)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbPrint">Wiki page</a></p>

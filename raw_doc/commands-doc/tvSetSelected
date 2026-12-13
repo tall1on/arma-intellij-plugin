@@ -1,0 +1,5 @@
+<b>tvSetSelected</b><br/>
+<code>control: Control tvSetSelected [path: TreeViewPath, selected: Boolean] -&gt; Nothing</code><br/>
+Sets the selection state of given treeview item in multi-select control.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetSelected">Wiki page</a></p>

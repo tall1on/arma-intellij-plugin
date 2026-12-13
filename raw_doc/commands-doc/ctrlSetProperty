@@ -1,0 +1,6 @@
+<b>ctrlSetProperty</b><br/>
+<code>control: Control ctrlSetProperty property: [String, Anything] -&gt; Nothing</code><br/>
+<code>control: Control ctrlSetProperty properties: HashMapUnknown -&gt; Nothing</code><br/>
+Sets one or multiple given properties of given control.<br/>
+<p><i>Since: Arma 3 2.24 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetProperty">Wiki page</a></p>

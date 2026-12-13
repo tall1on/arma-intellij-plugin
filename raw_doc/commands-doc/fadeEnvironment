@@ -1,0 +1,5 @@
+<b>fadeEnvironment</b><br/>
+<code>time: Number fadeEnvironment volume: Number -&gt; Nothing</code><br/>
+Changes the master environment volume smoothly within the given time and is different from enableEnvironment global mute option. The default volume is 1.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fadeEnvironment">Wiki page</a></p>

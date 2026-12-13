@@ -1,0 +1,6 @@
+<b>configHierarchy</b><br/>
+<code>configHierarchy config: Config -&gt; Array&lt;Config&gt;</code><br/>
+<code>configHierarchy [config: Config, classesOnly: Boolean, includeBases: Boolean, reversedOrder: Boolean, [configNames: Boolean]] -&gt; Array&lt;Config | String&gt;</code><br/>
+Returns hierarchy of the given config class. Just like with inheritsFrom, only complete config classes are supported (before (arma3 2.14)). Since (arma3 2.22), an alt syntax is added, which allows to return parents identical to BIS_fnc_returnParents (see Example 2)<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configHierarchy">Wiki page</a></p>

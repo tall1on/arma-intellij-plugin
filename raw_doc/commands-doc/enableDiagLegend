@@ -1,0 +1,5 @@
+<b>enableDiagLegend</b><br/>
+<code>enableDiagLegend enable: Boolean -&gt; Nothing</code><br/>
+Enable or disable the legend for diagnostics. <b>Internal dev only!</b><br/>
+<p><i>Since: Arma 3 1.12 | Groups: Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableDiagLegend">Wiki page</a></p>

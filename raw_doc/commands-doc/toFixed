@@ -1,0 +1,6 @@
+<b>toFixed</b><br/>
+<code>number: Number toFixed decimals: Number -&gt; String</code><br/>
+<code>toFixed decimals: Number -&gt; Nothing</code><br/>
+Converts a number into a string, keeping the specified number of decimals. If the desired number of decimals is higher than the actual number, nulls are added to create the desired decimal length. This command is almost identical in behaviour to JavaScript <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed">toFixed()</a><br/>
+<p><i>Since: Arma 3 1.66 | Groups: Math, Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toFixed">Wiki page</a></p>

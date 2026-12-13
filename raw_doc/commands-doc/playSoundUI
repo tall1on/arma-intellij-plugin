@@ -1,0 +1,5 @@
+<b>playSoundUI</b><br/>
+<code>playSoundUI [sound: String, [volume: Number], [soundPitch: Number], [isEffect: Boolean], [offset: Number], [loop: Boolean]] -&gt; Number</code><br/>
+Plays given CfgSounds sound or a sound file given by file path through a dedicated UI sound channel unaffected by the global mixer volumes. If the file path is given, the leading slash will be ignored. To stop the sound use stopSound<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playSoundUI">Wiki page</a></p>

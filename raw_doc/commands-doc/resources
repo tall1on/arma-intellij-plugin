@@ -1,0 +1,5 @@
+<b>resources</b><br/>
+<code>resources member: TeamMember -&gt; Array&lt;Anything&gt;</code><br/>
+Returns the resources of a team member. Results are local to the PC on which command was executed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/resources">Wiki page</a></p>

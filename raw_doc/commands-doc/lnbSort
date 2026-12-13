@@ -1,0 +1,7 @@
+<b>lnbSort</b><br/>
+<code>lnbSort [idc: Number, column: Number, [reversed: Boolean]] -&gt; Nothing</code><br/>
+<code>control: Control lnbSort [column: Number, [reversed: Boolean]] -&gt; Nothing</code><br/>
+Sorts given multicolumn listbox by lnbText in given column in ascending or descending order.<br/>
+This command does not support UNICODE, use lnbSortBy if it is needed instead<br/>
+<p><i>Since: Arma 3 1.08 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSort">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>enableDebriefingStats</b><br/>
+<code>enableDebriefingStats [left: Number, top: Number, width: Number, height: Number] -&gt; Nothing</code><br/>
+Enable debriefing score table.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableDebriefingStats">Wiki page</a></p>

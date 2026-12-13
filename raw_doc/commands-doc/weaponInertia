@@ -1,0 +1,5 @@
+<b>weaponInertia</b><br/>
+<code>weaponInertia unit: Object -&gt; [Number, Number]</code><br/>
+Returns current rate of how much the weapon view is distorted because of quick aiming.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponInertia">Wiki page</a></p>

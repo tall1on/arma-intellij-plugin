@@ -1,0 +1,5 @@
+<b>commandTarget</b><br/>
+<code>unit: Object | Array&lt;Object&gt; commandTarget target: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to target the given target (via the radio). Command given to the player, puts a red square with words Target and Distance on player's HUD at target location. If player in vehicle and has radar facilities, it also adds target marker to the radar.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandTarget">Wiki page</a></p>

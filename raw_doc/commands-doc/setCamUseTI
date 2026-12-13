@@ -1,0 +1,5 @@
+<b>setCamUseTI</b><br/>
+<code>state: Boolean setCamUseTI modeIndex: 0 | 1 | 2 | 3 | 4 | 5 -&gt; Nothing</code><br/>
+Sets thermal vision mode for currently used camera. This command only works with camCreate created camera that is currently the main camera for the player (see Example 2).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCamUseTI">Wiki page</a></p>

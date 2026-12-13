@@ -1,0 +1,5 @@
+<b>deleteLocation</b><br/>
+<code>deleteLocation location: Location -&gt; Nothing</code><br/>
+Deletes scripted location.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteLocation">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>setNameSound</b><br/>
+<code>person: Object setNameSound name: String -&gt; Nothing</code><br/>
+Sets the nameSound of a person. By default, when giving orders, the units are addressed by their number.<br/>
+When nameSound is set, it will be used instead to address the unit. For example instead of &quot;Two, hold fire!&quot;, one can have &quot;Miller, hold fire!&quot;.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Unit Identity | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setNameSound">Wiki page</a></p>

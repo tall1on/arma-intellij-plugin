@@ -1,0 +1,9 @@
+<b>BIS_fnc_respect</b><br/>
+<code>BIS_fnc_respect [&quot;SET&quot;: String, [unit: Object]] -&gt; Array&lt;Number&gt;</code><br/>
+<code>BIS_fnc_respect [&quot;ADD&quot;: String, unit: Object, range: Number] -&gt; Array&lt;Number&gt;</code><br/>
+<code>BIS_fnc_respect [&quot;MODIFY&quot;: String, unit: Object, faction: String | Number | Object, formula: String | Number] -&gt; Number</code><br/>
+<code>BIS_fnc_respect [&quot;KILLED&quot;: String, killer: Object, town: Object, [changeNeighbors: Boolean], [coefficient: Number]] -&gt; Array&lt;Number&gt;</code><br/>
+RESpect - The Effective Calculation Process. Manages &quot;respect&quot; values: an Array of Numbers in range -1..1, one per faction in the order returned by BIS_fnc_getFactions, stored in the public &quot;respect&quot; variable of a unit or of a town logic.<br/>
+&quot;ADD&quot; and &quot;KILLED&quot; work with town logics as used by Ambient Civilians (the unit's &quot;ALICE_twn&quot; variable, the town's &quot;neighbors&quot; variable). No Arma 3 script calls this function.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respect">Wiki page</a></p>

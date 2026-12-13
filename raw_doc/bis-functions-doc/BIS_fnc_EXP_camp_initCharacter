@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_initCharacter</b><br/>
+<code>BIS_fnc_EXP_camp_initCharacter [unit: Object, [mode: String]] -&gt; Boolean</code><br/>
+Assigns correct appearance and loadout of story characters based upon their vehicle classnames.<br/>
+<p><i>Since: Arma 3 1.62 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_initCharacter">Wiki page</a></p>

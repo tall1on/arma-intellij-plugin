@@ -1,0 +1,5 @@
+<b>setWaypointForceBehaviour</b><br/>
+<code>waypoint: Waypoint setWaypointForceBehaviour state: Boolean -&gt; Nothing</code><br/>
+Forces the behavior of waypoint, disables AUTOCOMBAT.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointForceBehaviour">Wiki page</a></p>

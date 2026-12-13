@@ -1,0 +1,5 @@
+<b>BIS_fnc_numberText</b><br/>
+<code>BIS_fnc_numberText [number: Number, [modulo: Number]] -&gt; String</code><br/>
+Convert a number into string (avoiding scientific notation).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_numberText">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>lnbAddRow</b><br/>
+<code>lnbAddRow [ctrl: Number | Control, data: Array&lt;String&gt;] -&gt; Number</code><br/>
+<code>ctrl: Control lnbAddRow data: Array&lt;String&gt; -&gt; Number</code><br/>
+Adds a row of strings.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbAddRow">Wiki page</a></p>

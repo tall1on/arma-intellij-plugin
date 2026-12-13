@@ -1,0 +1,12 @@
+<b>BIS_fnc_reviveEhDammaged</b><br/>
+<code>BIS_fnc_reviveEhDammaged [] -&gt; Anything</code><br/>
+/*<br/>
+unit: Object - Object the event handler is assigned to<br/>
+hitSelection: String - Name of the selection where the unit was damaged<br/>
+damage: Number - Resulting level of damage<br/>
+hitPartIndex: Number - hit index of the hit selection<br/>
+hitPoint: String - hit point Cfg name<br/>
+shooter: Object - shooter reference (to get instigator use getShotParents on projectile)<br/>
+projectile: Object - the projectile that caused...<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reviveEhDammaged">Wiki page</a></p>

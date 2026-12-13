@@ -1,0 +1,5 @@
+<b>BIS_fnc_feedbackInit</b><br/>
+<code>BIS_fnc_feedbackInit -&gt; Nothing</code><br/>
+Init function for feedback system. Declaration of variables, eventhandlers, etc. for in-game effects. Engine use only.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_feedbackInit">Wiki page</a></p>

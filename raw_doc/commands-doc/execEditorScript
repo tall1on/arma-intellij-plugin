@@ -1,0 +1,6 @@
+<b>execEditorScript</b><br/>
+<code>map: Control execEditorScript [object,script]: [Anything, Anything] -&gt; Anything</code><br/>
+Execute an editor script for the specified object.<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/execEditorScript">Wiki page</a></p>

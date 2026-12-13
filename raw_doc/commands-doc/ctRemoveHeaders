@@ -1,0 +1,5 @@
+<b>ctRemoveHeaders</b><br/>
+<code>ctrl: Control ctRemoveHeaders indices: Array&lt;Number&gt; -&gt; Nothing</code><br/>
+Takes array of header indices as a parameter and removes headers with those indices. Indices of remaining headers will be recomputed.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctRemoveHeaders">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setPilotLight</b><br/>
+<code>vehicle: Object setPilotLight set: Boolean -&gt; Nothing</code><br/>
+Switches headlights of a vehicle on/off. Note that the vehicle has to be local, for global variant use Arma 3: Actions &quot;LightOn&quot;/&quot;LightOff&quot;<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Lights | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPilotLight">Wiki page</a></p>

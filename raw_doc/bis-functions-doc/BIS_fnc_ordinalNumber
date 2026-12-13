@@ -1,0 +1,5 @@
+<b>BIS_fnc_ordinalNumber</b><br/>
+<code>BIS_fnc_ordinalNumber [number: Number, [language: String], [isFeminine: Boolean]] -&gt; String</code><br/>
+Return number as ordinal number (e.g. 1 become &quot;1st&quot;)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ordinalNumber">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>netObjNull</b><br/>
+<code>netObjNull -&gt; NetObject</code><br/>
+A non-existent NetObject. To compare non-existent objects use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/netObjNull">Wiki page</a></p>

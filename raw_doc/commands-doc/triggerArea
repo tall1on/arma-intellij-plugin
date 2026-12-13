@@ -1,0 +1,6 @@
+<b>triggerArea</b><br/>
+<code>triggerArea trigger: Object -&gt; [Number, Number, Number, Boolean, Number]</code><br/>
+Returns currently monitored trigger area. Since Arma 3 v1.60, the command returns 3rd dimension for the monitored area. If height is not set, the value for it would be -1.<br/>
+local]] or remote but the result returned by this command will be for the trigger area set up locally on the client that executed the command. See createTrigger for more info.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerArea">Wiki page</a></p>

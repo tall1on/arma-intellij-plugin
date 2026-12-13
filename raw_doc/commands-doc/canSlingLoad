@@ -1,0 +1,6 @@
+<b>canSlingLoad</b><br/>
+<code>heli: Object canSlingLoad cargo: Object -&gt; Boolean</code><br/>
+<code>typeOfHeli: String canSlingLoad typeOfCargo: String -&gt; Boolean</code><br/>
+Returns true if setSlingLoad is possible.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canSlingLoad">Wiki page</a></p>

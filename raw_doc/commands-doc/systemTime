@@ -1,0 +1,5 @@
+<b>systemTime</b><br/>
+<code>systemTime -&gt; Array&lt;Number&gt;</code><br/>
+Returns system time.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Time | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/systemTime">Wiki page</a></p>

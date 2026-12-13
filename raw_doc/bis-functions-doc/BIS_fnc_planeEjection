@@ -1,0 +1,9 @@
+<b>BIS_fnc_planeEjection</b><br/>
+<code>BIS_fnc_planeEjection [plane: Object, [delay: Number]] -&gt; Nothing</code><br/>
+/*<br/>
+Author: Bravo Zero One development<br/>
+<ul>
+<li>John_Spartan</li>
+</ul>
+<p><i>Since: Arma 3 1.70 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_planeEjection">Wiki page</a></p>

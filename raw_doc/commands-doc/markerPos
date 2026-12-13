@@ -1,0 +1,6 @@
+<b>markerPos</b><br/>
+<code>markerPos markerName: String -&gt; Position3dAGL</code><br/>
+<code>markerPos [markerName: String, [preserveElevation: Boolean]] -&gt; Position3dAGL</code><br/>
+Returns marker position. See also setMarkerPos.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerPos">Wiki page</a></p>

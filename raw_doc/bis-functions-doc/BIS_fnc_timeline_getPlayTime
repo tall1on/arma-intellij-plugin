@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_getPlayTime</b><br/>
+<code>BIS_fnc_timeline_getPlayTime [timeline: Object] -&gt; Number</code><br/>
+The time at which timeline started playing.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_getPlayTime">Wiki page</a></p>

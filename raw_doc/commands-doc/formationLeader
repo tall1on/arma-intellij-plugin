@@ -1,0 +1,5 @@
+<b>formationLeader</b><br/>
+<code>formationLeader unitName: Object -&gt; Object</code><br/>
+Return leader of the formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formationLeader">Wiki page</a></p>

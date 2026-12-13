@@ -1,0 +1,7 @@
+<b>setFog</b><br/>
+<code>time: Number setFog fog: Number -&gt; Nothing</code><br/>
+<code>time: Number setFog [fogValue: Number, fogDecay: Number, fogBase: Number] -&gt; Nothing</code><br/>
+Smoothly change the fog over given time (in seconds). See also fogParams.<br/>
+This command is MP synchronised, if executed on server, the changes will propagate globally. If executed on client effect is temporary as it will soon change to the server setting.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFog">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>sizeOf</b><br/>
+<code>sizeOf classname: String -&gt; Number</code><br/>
+Returns the diameter of bounding sphere of the object of given classname in meters. If you need to estimate the size of the object more precisely, use boundingBox or boundingBoxReal.<br/>
+At least one object of the given classname has to be present in the current mission otherwise zero will be returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sizeOf">Wiki page</a></p>

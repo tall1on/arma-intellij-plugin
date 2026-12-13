@@ -1,0 +1,5 @@
+<b>setUnconscious</b><br/>
+<code>unit: Object setUnconscious set: Boolean -&gt; Nothing</code><br/>
+In Arma 2 and since Arma 3 v1.64, this command sets unit into incapacitated state.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnconscious">Wiki page</a></p>

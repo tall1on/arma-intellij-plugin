@@ -1,0 +1,6 @@
+<b>weaponAccessories</b><br/>
+<code>unit: Object weaponAccessories weapon: String -&gt; [Anything, Anything, Anything, Anything]</code><br/>
+Get array with all items linked to a given weapon.<br/>
+This command does not return loaded magazines, see weaponsItems<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponAccessories">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>param</b><br/>
+<code>param [index: Number, [defaultValue: Anything], expectedDataTypes: Array&lt;Anything&gt;, [expectedArrayCount: Number | Array&lt;Anything&gt;]] -&gt; Anything</code><br/>
+<code>argument: Anything param [index: Number, [defaultValue: Anything], expectedDataTypes: Array&lt;Anything&gt;, [expectedArrayCount: Number | Array&lt;Anything&gt;]] -&gt; Anything</code><br/>
+Extracts a single value with given index from input argument, similar to BIS_fnc_param.  When used without argument, as shown in main syntax, internal variable _this, which is usually available inside functions and event handlers, is used as argument. If input argument is not an array, it will be converted to 1 element array.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Variables, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/param">Wiki page</a></p>

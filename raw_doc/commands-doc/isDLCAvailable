@@ -1,0 +1,7 @@
+<b>isDLCAvailable</b><br/>
+<code>isDLCAvailable appId: Number -&gt; Boolean</code><br/>
+Returns true if the DLC (CDLC included) is marked as available on Steam.<br/>
+Official and Creator DLC appIds can be found on Arma 3: DLCs &amp; Expansions and Arma 3: CDLCs pages.<br/>
+This command will return true if the DLC is owned, even if it is <b>not</b> installed!<br/>
+<p><i>Since: Arma 3 1.00 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isDLCAvailable">Wiki page</a></p>

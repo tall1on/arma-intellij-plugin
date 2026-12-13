@@ -1,0 +1,5 @@
+<b>BIS_fnc_reviveOnBeingRevived</b><br/>
+<code>BIS_fnc_reviveOnBeingRevived [nil: Nothing, [flagState: Boolean], unit: Object] -&gt; Boolean</code><br/>
+Used to execute specific code locally on every client whenever &quot;being revived&quot; flag changes.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reviveOnBeingRevived">Wiki page</a></p>

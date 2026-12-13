@@ -1,0 +1,6 @@
+<b>underwater</b><br/>
+<code>underwater object: Object -&gt; Boolean</code><br/>
+Returns whether the object is fully underwater.<br/>
+This command works well with Arma 3 mini-submarines, which was most likely the primary design goal.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/underwater">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>tvTooltip</b><br/>
+<code>tvTooltip [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>ctrl: Control tvTooltip path: TreeViewPath -&gt; String</code><br/>
+Gets the tooltip text associated with the specified tree view path.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvTooltip">Wiki page</a></p>

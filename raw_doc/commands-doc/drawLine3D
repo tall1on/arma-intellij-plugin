@@ -1,0 +1,5 @@
+<b>drawLine3D</b><br/>
+<code>drawLine3D [start: Position3dAGL, end: Position3dAGL, color: ArrayColorRgba, [width: Number]] -&gt; Nothing</code><br/>
+Draws a line of a given colour between two 3D positions in the current frame. To be used mostly in a &quot;Draw3D&quot; mission event handler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawLine3D">Wiki page</a></p>

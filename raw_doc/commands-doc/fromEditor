@@ -1,0 +1,6 @@
+<b>fromEditor</b><br/>
+<code>fromEditor teamMember: TeamMember -&gt; Boolean</code><br/>
+Return if given team was inserted directly from mission editor.<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fromEditor">Wiki page</a></p>

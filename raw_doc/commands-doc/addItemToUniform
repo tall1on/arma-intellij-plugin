@@ -1,0 +1,5 @@
+<b>addItemToUniform</b><br/>
+<code>unit: Object addItemToUniform item: String -&gt; Nothing</code><br/>
+Create new item and store it to soldier's uniform. The item can also be a weapon or a magazine.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addItemToUniform">Wiki page</a></p>

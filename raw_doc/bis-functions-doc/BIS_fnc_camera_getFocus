@@ -1,0 +1,5 @@
+<b>BIS_fnc_camera_getFocus</b><br/>
+<code>BIS_fnc_camera_getFocus [camera: Object] -&gt; [Anything, Anything]</code><br/>
+Returns camera focus.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_camera_getFocus">Wiki page</a></p>

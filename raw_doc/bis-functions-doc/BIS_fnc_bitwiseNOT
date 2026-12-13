@@ -1,0 +1,6 @@
+<b>BIS_fnc_bitwiseNOT</b><br/>
+<code>BIS_fnc_bitwiseNOT num: Number -&gt; Number</code><br/>
+Performs bitwise NOT operation on decimal or hexadecimal unsigned 24 bit integer<br/>
+(Hexadecimal number representation is simply auto-converted into decimal by the engine)<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitwiseNOT">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_moduleFuel</b><br/>
+<code>BIS_fnc_moduleFuel [logic: Object, units: Array&lt;Object&gt;, [isActivated: Boolean]] -&gt; Boolean</code><br/>
+Set fuel of linked units' <b>vehicles</b>.<br/>
+Regarding locality: unit's <b>vehicle</b> must be local to the machine, the unit itself can be remote.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleFuel">Wiki page</a></p>

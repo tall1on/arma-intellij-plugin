@@ -1,0 +1,5 @@
+<b>setTriggerType</b><br/>
+<code>trigger: Object setTriggerType action: String -&gt; Nothing</code><br/>
+Sets the type of action processed by the trigger after activation (no action, a waypoints switch or an end of mission):<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTriggerType">Wiki page</a></p>

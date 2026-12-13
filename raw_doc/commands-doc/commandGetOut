@@ -1,0 +1,11 @@
+<b>commandGetOut</b><br/>
+<code>commandGetOut unit(s): Object | Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Orders one or multiple units to get out from the vehicle (via the radio). Same as doGetOut with latter being silent.<br/>
+<ul>
+<li>Works for both AI and player entities</li>
+<li>AI unit gets back in - unless is under player command or combined with other sqf commands (orderGetIn false, allowGetIn false or leaveVehicle)</li>
+<li>Ignores vehicle's lock state - unlike action &quot;Eject&quot; and moveOut</li>
+<li>AI waits for execution until vehicle has...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandGetOut">Wiki page</a></p>

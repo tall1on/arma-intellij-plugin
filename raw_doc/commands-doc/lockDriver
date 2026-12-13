@@ -1,0 +1,5 @@
+<b>lockDriver</b><br/>
+<code>vehicle: Object lockDriver lock: Boolean -&gt; Nothing</code><br/>
+Lock the driver position of the vehicle. This command must be executed where vehicle is local. This command will remove user get in action (not get out) but will also stop player getting into vehicle via script commands unlike lock command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockDriver">Wiki page</a></p>

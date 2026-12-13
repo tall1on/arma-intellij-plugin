@@ -1,0 +1,6 @@
+<b>ctrlSetTooltip</b><br/>
+<code>control: Control ctrlSetTooltip text: String -&gt; Nothing</code><br/>
+Sets tooltip text of given control.<br/>
+If control supports URL property, like RscActiveText for example, and the URL is set, tooltip text displayed on mouse over will be appended with URL text.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTooltip">Wiki page</a></p>

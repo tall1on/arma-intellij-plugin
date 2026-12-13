@@ -1,0 +1,5 @@
+<b>ctrlSetDisabledColor</b><br/>
+<code>ctrl: Control ctrlSetDisabledColor color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets the colorDisabled attribute of a control.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetDisabledColor">Wiki page</a></p>

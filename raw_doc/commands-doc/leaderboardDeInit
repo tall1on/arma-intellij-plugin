@@ -1,0 +1,5 @@
+<b>leaderboardDeInit</b><br/>
+<code>leaderboardDeInit boardName: String -&gt; Boolean</code><br/>
+Deletes internal class for the leaderboard with given name. Returns true if the board has been found and deinitialized.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardDeInit">Wiki page</a></p>

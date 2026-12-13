@@ -1,0 +1,15 @@
+<b>setCaptive</b><br/>
+<code>unitName: Object setCaptive status: Boolean -&gt; Nothing</code><br/>
+<code>unitName: Object setCaptive statusNumber: Number -&gt; Nothing</code><br/>
+Mark a unit as captive. If unit is a vehicle, commander is marked. A captive unit:<br/>
+<ul>
+<li>is seen as belonging to the civilian Side</li>
+<li>will not be fired upon</li>
+<li>will still shoot at its real side's enemies</li>
+<li>will make its killer earn/lose score/rating as usual</li>
+<li>will not get its weapons removed (see removeAllWeapons)</li>
+<li>will not trigger &quot;detected by&quot; conditions for its original Side.</li>
+</ul>
+The number used as status can be...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Sides | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCaptive">Wiki page</a></p>

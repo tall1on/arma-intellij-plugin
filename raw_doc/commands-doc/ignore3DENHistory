@@ -1,0 +1,5 @@
+<b>ignore3DENHistory</b><br/>
+<code>ignore3DENHistory code: Code -&gt; Nothing</code><br/>
+Ignores all history steps created by executing the given code.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ignore3DENHistory">Wiki page</a></p>

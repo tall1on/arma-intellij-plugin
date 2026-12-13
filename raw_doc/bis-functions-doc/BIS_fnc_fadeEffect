@@ -1,0 +1,5 @@
+<b>BIS_fnc_fadeEffect</b><br/>
+<code>BIS_fnc_fadeEffect [[fadeInOrOut: Number], [blackOrWhite: String], [duration: Number], [blur: Number], [music: String], [ending: String], [success: Number]] -&gt; Nothing</code><br/>
+Easily carry out complex fading. Default values will be used if parameters are not defined or set to nil.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fadeEffect">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_inString</b><br/>
+<code>BIS_fnc_inString [searchTerm: String, searchText: String, [caseSensitive: Boolean]] -&gt; Boolean</code><br/>
+See find and in commands's alternative syntaxes that replace this function.<br/>
+Find a string within a string.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_inString">Wiki page</a></p>

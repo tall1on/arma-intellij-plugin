@@ -1,0 +1,5 @@
+<b>getBurningValue</b><br/>
+<code>getBurningValue unit: Object -&gt; Number</code><br/>
+Returns how much the unit is exposed to fire damage.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getBurningValue">Wiki page</a></p>

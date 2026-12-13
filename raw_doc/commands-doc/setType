@@ -1,0 +1,5 @@
+<b>setType</b><br/>
+<code>location: Location setType name: String -&gt; Nothing</code><br/>
+Changes a location to the specified class. Location classes are defined in CfgLocationTypes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setType">Wiki page</a></p>

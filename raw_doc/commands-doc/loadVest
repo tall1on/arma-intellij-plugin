@@ -1,0 +1,5 @@
+<b>loadVest</b><br/>
+<code>loadVest unit: Object -&gt; Number</code><br/>
+Returns current percentage of mass from items stored in a vest relative to the maximum capacity of the vest.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadVest">Wiki page</a></p>

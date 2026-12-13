@@ -1,0 +1,5 @@
+<b>pixelGrid</b><br/>
+<code>pixelGrid -&gt; Number</code><br/>
+Returns grid size based on screen resolution, UI size and configs: uiScaleFactor, uiScaleMaxGrids.<br/>
+<p><i>Since: Arma 3 1.60 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pixelGrid">Wiki page</a></p>

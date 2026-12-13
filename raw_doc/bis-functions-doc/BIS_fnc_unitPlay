@@ -1,0 +1,5 @@
+<b>BIS_fnc_unitPlay</b><br/>
+<code>BIS_fnc_unitPlay [unit: Object, data: Array&lt;Anything&gt;, [varDone: [Object, String]], [stateIgnore: Boolean], obsolete_1: Nothing, obsolete_2: Nothing, [skipTime: Number]] -&gt; Boolean</code><br/>
+Plays back input movement data on input unit.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitPlay">Wiki page</a></p>

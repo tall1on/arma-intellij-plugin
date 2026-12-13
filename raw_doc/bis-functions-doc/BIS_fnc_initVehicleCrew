@@ -1,0 +1,5 @@
+<b>BIS_fnc_initVehicleCrew</b><br/>
+<code>BIS_fnc_initVehicleCrew [object: Object, params: [Object | String, &quot;driver&quot; | &quot;turret&quot; | &quot;cargo&quot;, Number | TurretPath], [deleteCrew: Boolean], [anySeat: Boolean], [agents: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+Moves units into vehicle seats. When units don't exist, it will create them in a group of vehicle's side.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initVehicleCrew">Wiki page</a></p>

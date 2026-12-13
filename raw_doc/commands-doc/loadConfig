@@ -1,0 +1,8 @@
+<b>loadConfig</b><br/>
+<code>loadConfig path: String -&gt; Config</code><br/>
+Loads the given file as a Config, allowing easy processing of the config file contents using commands such as configClasses, configProperties, &gt;&gt;, etc. It can load .rvmat, .bisurf, .cpp, .bin, .sqm, and description.ext files (both binarized and unbinarized configs are supported).<br/>
+<ul>
+<li>Config loading can be very slow; the config should only be loaded once and cached, e.g in a HashMap of File Path &amp;rarr; Config pairs...</li>
+</ul>
+<p><i>Since: Arma 3 2.10 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadConfig">Wiki page</a></p>

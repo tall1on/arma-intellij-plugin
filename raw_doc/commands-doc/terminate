@@ -1,0 +1,8 @@
+<b>terminate</b><br/>
+<code>terminate scriptHandle: ScriptHandle -&gt; Nothing</code><br/>
+<code>terminate FSMHandle: Number -&gt; Nothing</code><br/>
+<code>scriptHandle: ScriptHandle terminate result: Anything -&gt; Nothing</code><br/>
+Terminates (aborts) spawned or execVMed script.<br/>
+scheduler]]<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/terminate">Wiki page</a></p>

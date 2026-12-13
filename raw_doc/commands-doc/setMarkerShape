@@ -1,0 +1,5 @@
+<b>setMarkerShape</b><br/>
+<code>markerName: String setMarkerShape shape: &quot;ICON&quot; | &quot;RECTANGLE&quot; | &quot;ELLIPSE&quot; | &quot;POLYLINE&quot; | &quot;TRIANGLE&quot; | &quot;PENTAGON&quot; | ... -&gt; Nothing</code><br/>
+Selects shape (actual type) of the marker. Non-existing marker shape defaults to &quot;RECTANGLE&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerShape">Wiki page</a></p>

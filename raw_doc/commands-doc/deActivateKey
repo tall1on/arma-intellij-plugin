@@ -1,0 +1,5 @@
+<b>deActivateKey</b><br/>
+<code>deActivateKey keyname: String -&gt; Nothing</code><br/>
+Deactivates the given keyname for the current user profile. The keys are used to unlock missions or campaigns.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deActivateKey">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>hideSelection</b><br/>
+<code>object: Object hideSelection [selection: String, hidden: Boolean] -&gt; Nothing</code><br/>
+Hides or shows the simple object's provided selection.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hideSelection">Wiki page</a></p>

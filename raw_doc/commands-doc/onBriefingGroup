@@ -1,0 +1,5 @@
+<b>onBriefingGroup</b><br/>
+<code>onBriefingGroup soundName: String -&gt; Nothing</code><br/>
+Select a sound declared in the Description.ext of the mission to be played the first time the Group tab is selected in the briefing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Sounds, Groups, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onBriefingGroup">Wiki page</a></p>

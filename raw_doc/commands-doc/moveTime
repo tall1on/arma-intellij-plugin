@@ -1,0 +1,5 @@
+<b>moveTime</b><br/>
+<code>moveTime soldier: Object -&gt; Number</code><br/>
+Returns the current time of the most important RTM animation currently being played on the soldier.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveTime">Wiki page</a></p>

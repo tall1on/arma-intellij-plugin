@@ -1,0 +1,8 @@
+<b>lbSort</b><br/>
+<code>lbSort control: Control -&gt; Nothing</code><br/>
+<code>lbSort [control: Control, sortOrder: String] -&gt; Nothing</code><br/>
+<code>lbSort idc: Number -&gt; Nothing</code><br/>
+<code>lbSort [idc: Number, sortOrder: String] -&gt; Nothing</code><br/>
+Sorts listbox entries alphabetically ascending by their lbText.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSort">Wiki page</a></p>

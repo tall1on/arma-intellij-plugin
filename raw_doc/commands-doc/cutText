@@ -1,0 +1,6 @@
+<b>cutText</b><br/>
+<code>cutText [text: String, type: String, [speed: Number], [showInMap: Boolean], [isStructuredText: Boolean], [drawOverHUD: Boolean]] -&gt; Nothing</code><br/>
+<code>layer: Number | String cutText [text: String, type: String, [speed: Number], [showInMap: Boolean], [isStructuredText: Boolean], [drawOverHUD: Boolean]] -&gt; Nothing | Number</code><br/>
+Displays a text message in the center of the screen. The text can be displayed on multiple lines by using &quot;\n&quot; new line characters: cutText [&quot;line1\nline2\nline3&quot;, &quot;PLAIN&quot;];<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cutText">Wiki page</a></p>

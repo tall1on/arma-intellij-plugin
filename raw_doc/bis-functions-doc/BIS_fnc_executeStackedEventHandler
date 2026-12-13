@@ -1,0 +1,6 @@
+<b>BIS_fnc_executeStackedEventHandler</b><br/>
+<code>BIS_fnc_executeStackedEventHandler [eventHandlerType: String] -&gt; Boolean</code><br/>
+This function executes the stacked items.<br/>
+This function should not be called independently.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_executeStackedEventHandler">Wiki page</a></p>

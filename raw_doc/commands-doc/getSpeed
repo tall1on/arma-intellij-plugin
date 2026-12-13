@@ -1,0 +1,5 @@
+<b>getSpeed</b><br/>
+<code>object: Object getSpeed speedMode: String -&gt; Number</code><br/>
+Get the speed for the given speed mode.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSpeed">Wiki page</a></p>

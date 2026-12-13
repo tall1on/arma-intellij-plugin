@@ -1,0 +1,5 @@
+<b>isEqualTypeAny</b><br/>
+<code>val: Anything isEqualTypeAny types: Array&lt;Anything&gt; -&gt; Boolean</code><br/>
+Compares type of given value to every type in the given array and if match is found, true is returned.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualTypeAny">Wiki page</a></p>

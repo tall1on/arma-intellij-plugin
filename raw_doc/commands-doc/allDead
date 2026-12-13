@@ -1,0 +1,5 @@
+<b>allDead</b><br/>
+<code>allDead -&gt; Array&lt;Object&gt;</code><br/>
+Return a list of all dead units including agents and destroyed vehicles. Dead units may be in vehicles.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allDead">Wiki page</a></p>

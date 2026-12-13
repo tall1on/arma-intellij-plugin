@@ -1,0 +1,6 @@
+<b>onGroupIconOverLeave</b><br/>
+<code>onGroupIconOverLeave command: String | Code -&gt; Nothing</code><br/>
+Defines an action performed when pointer, previously positioned over icon, is moved away from it (3D or in a map). The code is executed once.<br/>
+Since Mission Event Handler]] exists and should be used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onGroupIconOverLeave">Wiki page</a></p>

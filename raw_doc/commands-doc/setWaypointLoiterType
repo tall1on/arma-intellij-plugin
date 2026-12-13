@@ -1,0 +1,5 @@
+<b>setWaypointLoiterType</b><br/>
+<code>waypoint: Waypoint setWaypointLoiterType type: String -&gt; Nothing</code><br/>
+Sets the waypoint loiter type.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointLoiterType">Wiki page</a></p>

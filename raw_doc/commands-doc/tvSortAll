@@ -1,0 +1,5 @@
+<b>tvSortAll</b><br/>
+<code>control: Control tvSortAll [path: TreeViewPath, reversed: Boolean] -&gt; Nothing</code><br/>
+Sorts all children, including trees deriving from given path. Text of Tree View entries is used for sorting.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSortAll">Wiki page</a></p>

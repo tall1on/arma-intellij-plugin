@@ -1,0 +1,5 @@
+<b>allMissionObjects</b><br/>
+<code>allMissionObjects type: String -&gt; Array&lt;Object&gt;</code><br/>
+Returns all objects of the given type that are currently present in the mission. In some cases, the entities and allObjects commands are much faster alternatives to this command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allMissionObjects">Wiki page</a></p>

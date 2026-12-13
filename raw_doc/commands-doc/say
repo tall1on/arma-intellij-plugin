@@ -1,0 +1,6 @@
+<b>say</b><br/>
+<code>from: Object | [Object, Object] say sound: String | [String, Number, Number] -&gt; Nothing</code><br/>
+Make unit say given sound. The sound is defined in CfgSounds.<br/>
+If the unit is a person, it will also perform the corresponding lipsync effect provided an appropriate .lip file has been created for this sound.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/say">Wiki page</a></p>

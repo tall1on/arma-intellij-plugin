@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagAARrecord</b><br/>
+<code>BIS_fnc_diagAARrecord -&gt; Number</code><br/>
+Starts recording units position and events for an <b>AAR</b> (After Action Review).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagAARrecord">Wiki page</a></p>

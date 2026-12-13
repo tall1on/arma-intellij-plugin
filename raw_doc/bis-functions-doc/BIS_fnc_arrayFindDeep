@@ -1,0 +1,5 @@
+<b>BIS_fnc_arrayFindDeep</b><br/>
+<code>BIS_fnc_arrayFindDeep [array: Array&lt;Anything&gt;, value: Anything] -&gt; Array&lt;Anything&gt;</code><br/>
+Searches an array for a specific value and returns its index.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayFindDeep">Wiki page</a></p>

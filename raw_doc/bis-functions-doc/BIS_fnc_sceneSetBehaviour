@@ -1,0 +1,5 @@
+<b>BIS_fnc_sceneSetBehaviour</b><br/>
+<code>BIS_fnc_sceneSetBehaviour [mode: String, units: Array&lt;Object&gt;] -&gt; Nothing</code><br/>
+Enables / disables a specific set of AI units, usable for cutscenes.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneSetBehaviour">Wiki page</a></p>

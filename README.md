@@ -1,6 +1,36 @@
 # Arma Intellij Plugin
 
-### License
+### Development
+
+### Building
+
+This plugin targets **IntelliJ Platform 2026.3 (build 263)** and requires
+**JDK 25** (the platform is compiled for Java 25). The build uses the
+[IntelliJ Platform Gradle Plugin](https://plugins.jetbrains.com/plugin/17786-intellij-platform-gradle-plugin)
+with the Gradle wrapper:
+
+```
+gradlew buildPlugin   # produces build/distributions/arma-intellij-plugin-3.0.0.zip
+gradlew test          # unit + platform tests
+gradlew verifyPlugin  # compatibility check against IntelliJ IDEA 2026.3
+gradlew runIde        # launch a sandbox IDE with the plugin loaded
+```
+
+Open the project root in IntelliJ IDEA / PhpStorm 2026.3 and import it as a
+Gradle project (the old DevKit `.iml` configuration is legacy).
+
+### SQF command data
+
+`syntax/` (type-checking definitions) and `raw_doc/` (bundled wiki docs) are
+generated from the current Arma 3 wiki by `tools/generate_command_data.py`:
+
+```
+python tools/generate_command_data.py
+```
+
+See `syntax/README.md` for details.
+
+## License
 Arma games are created and owned by [Bohemia Interactive](https://www.bistudio.com/) and Intellij is created and owned by [Jetbrains](https://www.jetbrains.com/). Arma Intellij Plugin was created by Kayler Renslow. The plugin and it's creator aren't affiliated with Jetbrains or Bohemia Interactive. This project is licensed under the [MIT License](https://en.wikipedia.org/wiki/MIT_License). You don't need to contact me if you want to create derivatives or publish the project elsewhere.
 
 ### Key Features

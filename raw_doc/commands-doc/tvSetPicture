@@ -1,0 +1,13 @@
+<b>tvSetPicture</b><br/>
+<code>tvSetPicture [idc: Number, path: TreeViewPath, name: String] -&gt; Nothing</code><br/>
+<code>control: Control tvSetPicture [path: TreeViewPath, name: String] -&gt; Nothing</code><br/>
+Sets picture to item selected by path. IDC means id of parent Tree View. Name is picture name. The picture is searched in the mission directory.<br/>
+<ul>
+<li>Adding pictures to lists is very slow. In order to prevent the filling of the list to be slowed down, add the pictures in a <b>scheduled</b> environment - See #Example 3.</li>
+</ul>
+One drawback of this method is that sorting the entries is not easily possible.<br/>
+<ul>
+<li>If not all items have...</li>
+</ul>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetPicture">Wiki page</a></p>

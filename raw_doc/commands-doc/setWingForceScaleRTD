@@ -1,0 +1,5 @@
+<b>setWingForceScaleRTD</b><br/>
+<code>helicopterRTD: Object setWingForceScaleRTD [leftHorizontal: Number, rightHorizontal: Number, vertical: Number] -&gt; Nothing</code><br/>
+Set effectivity of wings. afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWingForceScaleRTD">Wiki page</a></p>

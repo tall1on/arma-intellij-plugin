@@ -1,0 +1,5 @@
+<b>synchronizeObjectsAdd</b><br/>
+<code>unit: Object synchronizeObjectsAdd objects: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Add given objects to the unit's list of synchronized objects.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizeObjectsAdd">Wiki page</a></p>

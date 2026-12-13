@@ -1,0 +1,6 @@
+<b>setEffectCondition</b><br/>
+<code>trigger: Object setEffectCondition statement: String -&gt; Nothing</code><br/>
+<code>waypoint: Waypoint setEffectCondition statement: String -&gt; Nothing</code><br/>
+The statement is executed when the trigger or waypoint is activated and the effects are launched depending on the result.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setEffectCondition">Wiki page</a></p>

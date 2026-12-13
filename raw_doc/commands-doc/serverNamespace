@@ -1,0 +1,6 @@
+<b>serverNamespace</b><br/>
+<code>serverNamespace -&gt; Namespace</code><br/>
+Returns server's namespace.<br/>
+This namespace is only available on the server for the server's uptime duration (same as uiNamespace).<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Namespaces, Variables, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverNamespace">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_kbSkip</b><br/>
+<code>BIS_fnc_kbSkip [topicName: String | Object, [mission: String], wait: Boolean | Array&lt;Anything&gt; | Number] -&gt; Boolean | Number</code><br/>
+Skip a conversation started with BIS_fnc_kbTell. Currently played sentence will be finished.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbSkip">Wiki page</a></p>

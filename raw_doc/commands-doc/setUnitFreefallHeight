@@ -1,0 +1,5 @@
+<b>setUnitFreefallHeight</b><br/>
+<code>unit: Object setUnitFreefallHeight minHeight: Number -&gt; Nothing</code><br/>
+Sets minimum freefall height AGL per unit, at which the unit assumes HALO pose. Engine default is 100m. Use -1 to reset the height to default.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitFreefallHeight">Wiki page</a></p>

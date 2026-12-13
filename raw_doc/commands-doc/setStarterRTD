@@ -1,0 +1,11 @@
+<b>setStarterRTD</b><br/>
+<code>helicopterRTD: Object setStarterRTD [enable: Boolean, engineIndex: Number] -&gt; Nothing</code><br/>
+Toggle the starter for the given helicopter engine(s) on or off.<br/>
+<ul>
+<li>engine index 0: engine #1</li>
+<li>engine index 1: engine #2</li>
+<li>engine index 2: engine #3</li>
+<li>engine index -1: all engines</li>
+</ul>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setStarterRTD">Wiki page</a></p>

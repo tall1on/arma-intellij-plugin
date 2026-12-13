@@ -1,0 +1,5 @@
+<b>radioChannelSetLabel</b><br/>
+<code>customChannelID: Number radioChannelSetLabel label: String -&gt; Nothing</code><br/>
+Set the custom radio channel's label.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelSetLabel">Wiki page</a></p>

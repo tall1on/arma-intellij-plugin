@@ -1,0 +1,5 @@
+<b>firstBackpack</b><br/>
+<code>firstBackpack box: Object -&gt; Object</code><br/>
+Returns the first stored backpack.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/firstBackpack">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>lockedTurret</b><br/>
+<code>vehicle: Object lockedTurret turretPath: TurretPath -&gt; Boolean</code><br/>
+Check whether gunner position of the vehicle turret is locked.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockedTurret">Wiki page</a></p>

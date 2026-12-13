@@ -1,0 +1,5 @@
+<b>setLightDayLight</b><br/>
+<code>light: Object setLightDayLight bool: Boolean -&gt; Nothing</code><br/>
+Sets if light can be used during the day.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightDayLight">Wiki page</a></p>

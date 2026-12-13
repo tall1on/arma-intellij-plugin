@@ -1,0 +1,5 @@
+<b>synchronizedWaypoints</b><br/>
+<code>synchronizedWaypoints obj: Object | Waypoint -&gt; Array&lt;Waypoint&gt;</code><br/>
+Returns the list of waypoints synchronized with a given trigger or waypoint.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints, Triggers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizedWaypoints">Wiki page</a></p>

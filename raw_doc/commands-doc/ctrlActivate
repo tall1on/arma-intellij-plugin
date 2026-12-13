@@ -1,0 +1,6 @@
+<b>ctrlActivate</b><br/>
+<code>ctrlActivate control: Control -&gt; Nothing</code><br/>
+<code>control: Control ctrlActivate full: Boolean -&gt; Nothing</code><br/>
+Launches action attached to given (button based) control. Command ignores control disabled state. (Example 2). Main syntax command only triggers engine-based actions (cancel or ok codes) and will not trigger button related User Interface Event Handlers or buttonAction, use the alternative syntax for this. &quot;ButtonClick&quot; UI event handler will also be triggered with the alternative syntax. Use isUIContext to...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlActivate">Wiki page</a></p>

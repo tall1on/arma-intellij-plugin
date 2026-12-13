@@ -1,0 +1,5 @@
+<b>weightRTD</b><br/>
+<code>weightRTD helicopter: Object -&gt; [Number, Number, Number, Number, Number]</code><br/>
+afmReturns weight of RTD helicopter.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weightRTD">Wiki page</a></p>

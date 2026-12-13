@@ -1,0 +1,5 @@
+<b>BIS_fnc_clampVector</b><br/>
+<code>BIS_fnc_clampVector [[vector: Vector3d], [min: Number], [max: Number]] -&gt; Vector3d</code><br/>
+Clamps vector values between provided min/max boundaries.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_clampVector">Wiki page</a></p>

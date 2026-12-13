@@ -1,0 +1,5 @@
+<b>scriptDone</b><br/>
+<code>scriptDone handle: ScriptHandle -&gt; Boolean</code><br/>
+Check if a script is finished running using the Script Handle returned by execVM or spawn.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/scriptDone">Wiki page</a></p>

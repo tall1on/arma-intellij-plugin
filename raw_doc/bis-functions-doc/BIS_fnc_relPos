@@ -1,0 +1,6 @@
+<b>BIS_fnc_relPos</b><br/>
+<code>BIS_fnc_relPos [origin: Object | Position, distance: Number, direction: Number] -&gt; Position</code><br/>
+Returns a position that is a specified distance and compass direction from the passed position or object.<br/>
+In alternative syntax]] instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_relPos">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>vectorLinearConversion</b><br/>
+<code>vectorLinearConversion [rangeFrom: Number, rangeTo: Number, rangeValue: Number, vectorFrom: Vector3d, vectorTo: Vector3d, [clip: Boolean]] -&gt; Vector3d</code><br/>
+Interpolates vector between the given *vectorFrom* and *vectorTo* value according to the given range value.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorLinearConversion">Wiki page</a></p>

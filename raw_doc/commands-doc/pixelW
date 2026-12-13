@@ -1,0 +1,5 @@
+<b>pixelW</b><br/>
+<code>pixelW -&gt; Number</code><br/>
+Returns width of one pixel for current resolution.<br/>
+<p><i>Since: Arma 3 1.60 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pixelW">Wiki page</a></p>

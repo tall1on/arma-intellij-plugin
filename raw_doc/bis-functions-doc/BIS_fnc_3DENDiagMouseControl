@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENDiagMouseControl</b><br/>
+<code>BIS_fnc_3DENDiagMouseControl -&gt; Nothing</code><br/>
+Creates a display which highlights currently pressed mouse buttons and CTRL, ALT or SHIFT key.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENDiagMouseControl">Wiki page</a></p>

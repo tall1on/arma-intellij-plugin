@@ -1,0 +1,7 @@
+<b>createLocation</b><br/>
+<code>createLocation [className: String, position: Position2d | Position3d | Object, sizeX: Number, sizeY: Number] -&gt; Location</code><br/>
+<code>createLocation [location: Location] -&gt; Location</code><br/>
+Creates a location of the specified class and dimensions at the specified position.<br/>
+Classes are defined in CfgLocationTypes; for possible location types see Location Types.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createLocation">Wiki page</a></p>

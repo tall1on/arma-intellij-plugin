@@ -1,0 +1,5 @@
+<b>BIS_fnc_titlecard</b><br/>
+<code>BIS_fnc_titlecard [path: String, [subtitle: String]] -&gt; Boolean</code><br/>
+Display a mission-specific titlecard before the mission begins. Only works the first time it is called.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_titlecard">Wiki page</a></p>

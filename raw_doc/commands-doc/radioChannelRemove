@@ -1,0 +1,5 @@
+<b>radioChannelRemove</b><br/>
+<code>customChannelID: Number radioChannelRemove units: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Remove the units from the custom radio channel.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelRemove">Wiki page</a></p>

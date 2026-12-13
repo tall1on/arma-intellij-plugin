@@ -1,0 +1,5 @@
+<b>rating</b><br/>
+<code>rating unitName: Object -&gt; Number</code><br/>
+Check unit rating. Rating is increased for killing enemies, decreased for killing friendlies (see Rating Values). Can be changed via addRating by the mission designer.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rating">Wiki page</a></p>

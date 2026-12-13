@@ -1,0 +1,8 @@
+<b>lock</b><br/>
+<code>vehicleName: Object lock locked: Boolean -&gt; Nothing</code><br/>
+<code>vehicleName: Object lock lockstate: Number -&gt; Nothing</code><br/>
+Lock vehicle (disable mounting / dismounting) for player.<br/>
+This command will remove user get in/get out actions but will not stop player getting into or out of vehicle via script commands (e.g moveInCargo).<br/>
+Alternative syntax is similar to setVehicleLock but with numbers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lock">Wiki page</a></p>

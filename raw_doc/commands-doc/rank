@@ -1,0 +1,5 @@
+<b>rank</b><br/>
+<code>rank unit: Object -&gt; &quot;PRIVATE&quot; | &quot;CORPORAL&quot; | &quot;SERGEANT&quot; | &quot;LIEUTENANT&quot; | &quot;CAPTAIN&quot; | &quot;MAJOR&quot; | ...</code><br/>
+Returns the rank of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rank">Wiki page</a></p>

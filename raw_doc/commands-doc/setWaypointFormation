@@ -1,0 +1,5 @@
+<b>setWaypointFormation</b><br/>
+<code>waypoint: Waypoint setWaypointFormation formation: &quot;NO CHANGE&quot; | &quot;COLUMN&quot; | &quot;STAG COLUMN&quot; | &quot;WEDGE&quot; | &quot;ECH LEFT&quot; | &quot;ECH RIGHT&quot; | ... -&gt; Nothing</code><br/>
+Switches the group formation when the waypoint becomes active.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointFormation">Wiki page</a></p>

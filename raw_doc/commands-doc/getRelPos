@@ -1,0 +1,6 @@
+<b>getRelPos</b><br/>
+<code>object: Object getRelPos [distance: Number, direction: Number] -&gt; Position3dAGL</code><br/>
+<code>obj1: Object getRelPos obj2: Object -&gt; Position3dRelative</code><br/>
+Returns position that is given distance and relative direction away from original object. The alternative syntax available from Arma 3 v 2.14, returns the position offset of the attached object. If the animated memory point is used for attachment, the offset is calculated in render scope.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRelPos">Wiki page</a></p>

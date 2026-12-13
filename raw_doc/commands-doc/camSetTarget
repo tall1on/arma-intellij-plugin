@@ -1,0 +1,6 @@
+<b>camSetTarget</b><br/>
+<code>camera: Object camSetTarget target: Object -&gt; Nothing</code><br/>
+<code>camera: Object camSetTarget position: Position -&gt; Nothing</code><br/>
+Set the target object or position where the given camera should point at. Needs the call of camCommit to be conducted. To reset the target use objNull.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetTarget">Wiki page</a></p>

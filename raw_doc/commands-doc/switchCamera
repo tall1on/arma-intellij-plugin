@@ -1,0 +1,13 @@
+<b>switchCamera</b><br/>
+<code>target: Object switchCamera mode: String -&gt; Nothing</code><br/>
+<code>switchCamera target: Object -&gt; Nothing</code><br/>
+Switch camera to given vehicle / camera. Mode is one of:<br/>
+<ul>
+<li><b>&quot;INTERNAL&quot;</b>: 1st person</li>
+<li><b>&quot;GUNNER&quot;</b>: optics / sights</li>
+<li><b>&quot;EXTERNAL&quot;</b>: 3rd person (inaccessible if difficulty settings do not allow for it)</li>
+<li><b>&quot;GROUP&quot;</b>: group</li>
+<li><b>&quot;CARGO&quot;</b>: same as &quot;INTERNAL&quot;</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switchCamera">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isInstructorFigureEnabled</b><br/>
+<code>isInstructorFigureEnabled -&gt; Boolean</code><br/>
+Returns the status of INSTRUCTOR FIGURE setting in UI (OPTIONS &gt;&gt; GAME &gt;&gt; GENERAL &gt;&gt; INSTRUCTOR FIGURE).<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isInstructorFigureEnabled">Wiki page</a></p>

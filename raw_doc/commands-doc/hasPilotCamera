@@ -1,0 +1,5 @@
+<b>hasPilotCamera</b><br/>
+<code>hasPilotCamera object: Object -&gt; Boolean</code><br/>
+Returns true if the object airplane or helicopter has a pilotCamera.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hasPilotCamera">Wiki page</a></p>

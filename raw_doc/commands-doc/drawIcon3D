@@ -1,0 +1,6 @@
+<b>drawIcon3D</b><br/>
+<code>drawIcon3D [texture: String, color: ArrayColorRgba | [ArrayColorRgba, ArrayColorRgba], position: Position3dAGL, width: Number, height: Number, angle: Number, [text: String], [shadow: Number | Boolean], [textSize: Number], [font: String], [textAlign: &quot;left&quot; | &quot;right&quot; | &quot;center&quot;], [drawSideArrows: Boolean], [offsetX: Number], [offsetY: Number]] -&gt; Nothing</code><br/>
+<code>drawIcon3D icon: HashMapUnknown -&gt; Nothing</code><br/>
+Draws an icon at the given position in the game world. This command has to be executed every frame. Use the Draw3D Mission Event Handler (which is executed every frame if the user can see the icon).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawIcon3D">Wiki page</a></p>

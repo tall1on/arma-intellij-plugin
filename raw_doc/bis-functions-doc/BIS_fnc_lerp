@@ -1,0 +1,5 @@
+<b>BIS_fnc_lerp</b><br/>
+<code>BIS_fnc_lerp [currentValue: Number, targetValue: Number, alpha: Number] -&gt; Number</code><br/>
+Linear floating point interpolation (see <a href="https://en.wikipedia.org/wiki/Linear_interpolation">Linear Interpolation</a>).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_lerp">Wiki page</a></p>

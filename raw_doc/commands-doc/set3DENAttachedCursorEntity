@@ -1,0 +1,5 @@
+<b>set3DENAttachedCursorEntity</b><br/>
+<code>set3DENAttachedCursorEntity entityHashMap: HashMapUnknown -&gt; Nothing</code><br/>
+Attach an entity to the Eden Editor cursor.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENAttachedCursorEntity">Wiki page</a></p>

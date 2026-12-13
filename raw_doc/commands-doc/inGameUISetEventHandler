@@ -1,0 +1,13 @@
+<b>inGameUISetEventHandler</b><br/>
+<code>inGameUISetEventHandler [handlerName: String, code: String] -&gt; Nothing</code><br/>
+Sets given event handler of in-game UI. If EH function returns true, performed action is overridden. Event handlers available are:<br/>
+<ul>
+<li>&quot;PrevAction&quot; - mouse scroll up</li>
+<li>&quot;Action&quot; - action key press</li>
+<li>&quot;NextAction&quot; - mouse scroll down</li>
+</ul>
+In order to remove a previously added event handler, set it again with an empty *code* string &quot;&quot;.<br/>
+'''Since (arma3 2.22)<br/>
+This is a &quot;set&quot; command, which means event handlers are not...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers, Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inGameUISetEventHandler">Wiki page</a></p>

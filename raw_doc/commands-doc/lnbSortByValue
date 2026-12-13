@@ -1,0 +1,6 @@
+<b>lnbSortByValue</b><br/>
+<code>lnbSortByValue [idc: Number, column: Number, [reversed: Boolean]] -&gt; Nothing</code><br/>
+<code>control: Control lnbSortByValue [column: Number, [reversed: Boolean]] -&gt; Nothing</code><br/>
+Sorts given multicolumn listbox by lnbValue in given column in ascending or descending order.<br/>
+<p><i>Since: Arma 3 1.08 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSortByValue">Wiki page</a></p>

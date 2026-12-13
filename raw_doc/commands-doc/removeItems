@@ -1,0 +1,5 @@
+<b>removeItems</b><br/>
+<code>unit: Object removeItems item: String -&gt; Nothing</code><br/>
+Removes all items with given class name from the inventory.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeItems">Wiki page</a></p>

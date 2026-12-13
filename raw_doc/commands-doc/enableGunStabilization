@@ -1,0 +1,5 @@
+<b>enableGunStabilization</b><br/>
+<code>vehicle: Object enableGunStabilization [mode: -1 | 0 | 1 | 2 | 3, turretPath: TurretPath] -&gt; Number</code><br/>
+Enables/disables turret gun stabilisation.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Camera Control, Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableGunStabilization">Wiki page</a></p>

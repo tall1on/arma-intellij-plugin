@@ -1,0 +1,5 @@
+<b>teamMember</b><br/>
+<code>teamMember person: Object -&gt; TeamMember</code><br/>
+Return an agent for given person.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teamMember">Wiki page</a></p>

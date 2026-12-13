@@ -1,0 +1,5 @@
+<b>commandWatch</b><br/>
+<code>units: Object | Array&lt;Object&gt; commandWatch target: Position | Object -&gt; Nothing</code><br/>
+Orders the unit(s) to watch the given position or target (via the radio). Use objNull as the target to order a unit to stop watching a position/target.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandWatch">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_createTooltip</b><br/>
+<code>BIS_fnc_createTooltip [input: [Config, Array&lt;Anything&gt;], display: Display, mousePos: [Anything, Anything]] -&gt; Boolean</code><br/>
+Shows group tooltip. Adapted for Tac Ops DLC for use in the animated briefings.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_createTooltip">Wiki page</a></p>

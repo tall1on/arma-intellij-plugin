@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportCfgHints</b><br/>
+<code>BIS_fnc_exportCfgHints [category: String, class: String] -&gt; String</code><br/>
+Exports CfgHints to wiki format (see Arma 3: Field Manual).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportCfgHints">Wiki page</a></p>

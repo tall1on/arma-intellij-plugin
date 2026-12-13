@@ -1,0 +1,6 @@
+<b>collect3DENHistory</b><br/>
+<code>collect3DENHistory code: Code -&gt; Nothing</code><br/>
+<code>[text: String | Nothing, [tooltip: String], [icon: String]] collect3DENHistory code: Code -&gt; Nothing</code><br/>
+Execute a block of code in which all Eden Editor operations will be recorded as one history step. For example creating an entity, setting its attributes and then connections would normally be recorded as three different steps. Calling them all within single <b>collect3DENHistory</b> block will group them together and the user will need to undo only once to revert the changes. Use ignore3DENHistory to ignore history...<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/collect3DENHistory">Wiki page</a></p>

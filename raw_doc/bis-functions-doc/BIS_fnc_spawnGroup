@@ -1,0 +1,6 @@
+<b>BIS_fnc_spawnGroup</b><br/>
+<code>BIS_fnc_spawnGroup [position: Position, side: Side, toSpawn: Array&lt;String&gt; | Number | Config, [relPositions: Array&lt;Position&gt;], [ranks: Array&lt;String | Number&gt;], [skillRange: Array&lt;Number&gt;], [ammoRange: Array&lt;Number&gt;], [randomControls: Array&lt;Number&gt;], [azimuth: Number], [precisePos: Boolean], [maxVehicles: Number]] -&gt; Group</code><br/>
+Function which handles the spawning of a dynamic group of characters. The composition of the group can be passed to the function.<br/>
+Alternatively, a number can be passed and the function will spawn that amount of characters with a random type.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spawnGroup">Wiki page</a></p>

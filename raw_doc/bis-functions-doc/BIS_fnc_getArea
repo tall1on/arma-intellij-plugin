@@ -1,0 +1,5 @@
+<b>BIS_fnc_getArea</b><br/>
+<code>BIS_fnc_getArea param: Object | String | Location | Array&lt;Anything&gt; -&gt; [Position, Number, Number, Number, Boolean, Number]</code><br/>
+Extracts area information from trigger, marker, location or array<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getArea">Wiki page</a></p>

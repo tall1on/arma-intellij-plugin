@@ -1,0 +1,5 @@
+<b>isAppSubscribed</b><br/>
+<code>isAppSubscribed appId: Number -&gt; Boolean</code><br/>
+Find if the provided appId's game/DLC is owned by the currently logged Steam account.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAppSubscribed">Wiki page</a></p>

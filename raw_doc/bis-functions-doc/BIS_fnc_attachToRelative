@@ -1,0 +1,5 @@
+<b>BIS_fnc_attachToRelative</b><br/>
+<code>BIS_fnc_attachToRelative [attachedObject: Object, destinationObject: Object, [visual: Boolean]] -&gt; Nothing</code><br/>
+Attaches an object to another, preserving their relative position and orientation.<br/>
+<p><i>Since: Arma 3 1.64 | Effect: Global | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_attachToRelative">Wiki page</a></p>

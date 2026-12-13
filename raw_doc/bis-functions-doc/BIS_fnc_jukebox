@@ -1,0 +1,6 @@
+<b>BIS_fnc_jukebox</b><br/>
+<code>BIS_fnc_jukebox [[function: &quot;initialize&quot; | &quot;terminate&quot; | &quot;readContainerFromConfig&quot; | &quot;isInitialized&quot; | &quot;forceBehaviour&quot; | &quot;status&quot; | ...], [parameters: Array&lt;Anything&gt;]] -&gt; Array&lt;Anything&gt; | Boolean | String | Nothing</code><br/>
+Plays music, depending on the player group status.<br/>
+If no music classes are given, the function will get them from config automatically.<br/>
+<p><i>Since: Arma 3 1.08 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_jukebox">Wiki page</a></p>

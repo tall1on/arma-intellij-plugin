@@ -1,0 +1,6 @@
+<b>BIS_fnc_getParamValue</b><br/>
+<code>BIS_fnc_getParamValue paramClass: String -&gt; Number</code><br/>
+Returns the value of the named [mission parameter](Mission Parameters).<br/>
+This function is global and will return selected param value on any PC including JIP. For backward compatibility it also supports &quot;param1&quot; and &quot;param2&quot;.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getParamValue">Wiki page</a></p>

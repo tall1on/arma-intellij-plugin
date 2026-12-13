@@ -1,0 +1,5 @@
+<b>steamGameRecordingEvent</b><br/>
+<code>steamGameRecordingEvent parameters: [String, Number, Array&lt;String&gt;, Number] -&gt; String</code><br/>
+Triggers a <a href="https://partner.steamgames.com/doc/features/timeline">Steam Timeline</a> event within the <a href="https://store.steampowered.com/gamerecording">Game Recording</a> feature. Read Arma 3: Steam Game Recording for more information and a list of all available event icons.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/steamGameRecordingEvent">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>namedProperties</b><br/>
+<code>namedProperties object: Object -&gt; Array&lt;Array&lt;String&gt;&gt;</code><br/>
+<code>object: Object namedProperties [LOD: &quot;Memory&quot; | &quot;Geometry&quot; | &quot;FireGeometry&quot; | &quot;LandContact&quot; | &quot;HitPoints&quot; | &quot;ViewGeometry&quot; | Number] -&gt; HashMapUnknown</code><br/>
+Returns a list of named properties on Geometry LOD.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/namedProperties">Wiki page</a></p>

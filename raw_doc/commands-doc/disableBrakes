@@ -1,0 +1,5 @@
+<b>disableBrakes</b><br/>
+<code>transport: Object disableBrakes disable: Boolean -&gt; Nothing</code><br/>
+Disables autobrake, which is engaged when vehicle is stationary and stops wheels from rotating freely when vehicle is pushed.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: PhysX | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableBrakes">Wiki page</a></p>

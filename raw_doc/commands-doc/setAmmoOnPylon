@@ -1,0 +1,5 @@
+<b>setAmmoOnPylon</b><br/>
+<code>vehicle: Object setAmmoOnPylon [pylon: Number | String, ammocount: Number] -&gt; Nothing</code><br/>
+Set count of ammo in magazine on pylon (supports pylon name since Arma 3 v1.94)<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAmmoOnPylon">Wiki page</a></p>

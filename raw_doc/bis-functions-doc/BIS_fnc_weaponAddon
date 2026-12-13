@@ -1,0 +1,6 @@
+<b>BIS_fnc_weaponAddon</b><br/>
+<code>BIS_fnc_weaponAddon classname: String -&gt; String</code><br/>
+Return addon from CfgPatches to which a given weapon class belongs to.<br/>
+This function is quite performance heavy, use only when absolutely necessary!<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_weaponAddon">Wiki page</a></p>

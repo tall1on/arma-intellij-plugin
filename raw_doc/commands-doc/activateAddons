@@ -1,0 +1,5 @@
+<b>activateAddons</b><br/>
+<code>activateAddons addonsList: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Activates the listed addons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/activateAddons">Wiki page</a></p>

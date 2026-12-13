@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskDestination</b><br/>
+<code>BIS_fnc_taskDestination taskName: String -&gt; Object | Position | [Object, Boolean]</code><br/>
+Return a task's destination. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskDestination">Wiki page</a></p>

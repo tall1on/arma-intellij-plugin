@@ -1,0 +1,5 @@
+<b>isAutoTrimOnRTD</b><br/>
+<code>isAutoTrimOnRTD helicopter: Object -&gt; Boolean</code><br/>
+Returns state of auto trim functionality. afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAutoTrimOnRTD">Wiki page</a></p>

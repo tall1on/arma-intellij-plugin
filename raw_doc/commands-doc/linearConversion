@@ -1,0 +1,5 @@
+<b>linearConversion</b><br/>
+<code>linearConversion [minFrom: Number, maxFrom: Number, value: Number, minTo: Number, maxTo: Number, [clip: Boolean]] -&gt; Number</code><br/>
+Converts given value from given &quot;from&quot; range to wanted &quot;to&quot; range. If clipping is set to true, the resulting value is guaranteed to be within &quot;to&quot; range no matter what. Faster alternative to BIS_fnc_linearConversion.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/linearConversion">Wiki page</a></p>

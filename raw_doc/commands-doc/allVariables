@@ -1,0 +1,5 @@
+<b>allVariables</b><br/>
+<code>allVariables namespace: Namespace | Object | Group | Task | Location | TeamMember | Control | Display -&gt; Array&lt;String&gt;</code><br/>
+Returns a list of all variables from the desired namespace.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allVariables">Wiki page</a></p>

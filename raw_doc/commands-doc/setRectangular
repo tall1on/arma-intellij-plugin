@@ -1,0 +1,5 @@
+<b>setRectangular</b><br/>
+<code>location: Location setRectangular set: Boolean -&gt; Nothing</code><br/>
+Set the shape of a location to be either rectangular or elliptical. Locations default shape is elliptical.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setRectangular">Wiki page</a></p>

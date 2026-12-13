@@ -1,0 +1,5 @@
+<b>environmentVolume</b><br/>
+<code>environmentVolume -&gt; Number</code><br/>
+Returns the current environment volume (set by fadeEnvironment)<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/environmentVolume">Wiki page</a></p>

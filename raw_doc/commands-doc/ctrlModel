@@ -1,0 +1,5 @@
+<b>ctrlModel</b><br/>
+<code>ctrlModel control: Control -&gt; String</code><br/>
+Returns model used in 3D-Dialog.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlModel">Wiki page</a></p>

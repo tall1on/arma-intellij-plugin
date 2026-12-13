@@ -1,0 +1,5 @@
+<b>BIS_fnc_fire</b><br/>
+<code>BIS_fnc_fire [entity: Object, muzzle: String, [turret: TurretPath]] -&gt; Boolean</code><br/>
+Makes a unit or a vehicle fire given muzzle. Make sure that there is some ammo to fire, and, in case of a unit, the weapon with given muzzle is already selected. It can be used to fire pretty much any muzzle on unit or vehicle from anywhere. Available weapons could usually be found with weapons, weaponsTurret and allTurrets commands.<br/>
+<p><i>Since: Arma 3 1.74 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fire">Wiki page</a></p>

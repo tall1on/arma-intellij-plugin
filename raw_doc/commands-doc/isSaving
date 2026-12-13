@@ -1,0 +1,5 @@
+<b>isSaving</b><br/>
+<code>isSaving -&gt; Boolean</code><br/>
+Returns the status of autosave request, made when saveGame command is executed. When request is made, the command immediately returns true. The engine then handles the saving and when it is done, the command returns false.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSaving">Wiki page</a></p>

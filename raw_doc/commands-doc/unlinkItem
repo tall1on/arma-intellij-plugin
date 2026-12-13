@@ -1,0 +1,5 @@
+<b>unlinkItem</b><br/>
+<code>unit: Object unlinkItem item: String -&gt; Nothing</code><br/>
+Unassign and delete existing item from its assigned slot. Nothing happens if the item does not exist or is not assigned. See also unassignItem.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unlinkItem">Wiki page</a></p>

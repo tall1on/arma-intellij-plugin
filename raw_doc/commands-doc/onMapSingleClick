@@ -1,0 +1,10 @@
+<b>onMapSingleClick</b><br/>
+<code>onMapSingleClick command: String | Code -&gt; Nothing</code><br/>
+<code>params: Anything onMapSingleClick command: String | Code -&gt; Nothing</code><br/>
+Defines the action performed when user clicks in map by executing command string. The code is executed on every click, until the <b>command</b> is<br/>
+<ul>
+<li>removed via onMapSingleClick &quot;&quot;, or</li>
+<li>replaced by onMapSingleClick &quot;SomeOtherCommand(s)&quot;</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Map, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onMapSingleClick">Wiki page</a></p>

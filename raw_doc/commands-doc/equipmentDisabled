@@ -1,0 +1,5 @@
+<b>equipmentDisabled</b><br/>
+<code>equipmentDisabled vehicle: Object -&gt; [Anything, Anything]</code><br/>
+Returns current state for NVG and TI equipment availability.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/equipmentDisabled">Wiki page</a></p>

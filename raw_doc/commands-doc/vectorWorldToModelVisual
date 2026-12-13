@@ -1,0 +1,6 @@
+<b>vectorWorldToModelVisual</b><br/>
+<code>object: Object vectorWorldToModelVisual worldDir: Vector3d -&gt; Vector3d</code><br/>
+Converts vector direction from world to model space in render time scope.<br/>
+For scaled objects, the resulting vector's magnitude will be divided by the object scale.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Math - Vectors, Render Time Scope | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorWorldToModelVisual">Wiki page</a></p>

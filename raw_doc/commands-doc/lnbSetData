@@ -1,0 +1,6 @@
+<b>lnbSetData</b><br/>
+<code>lnbSetData [idc: Number, [row: Number, column: Number], data: String] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetData [[row: Number, column: Number], data: String] -&gt; Nothing</code><br/>
+Sets the additional text (invisible) on the item with the given position of the 2D listbox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetData">Wiki page</a></p>

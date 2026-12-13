@@ -1,0 +1,6 @@
+<b>setPylonLoadout</b><br/>
+<code>vehicle: Object setPylonLoadout [pylon: Number | String, magazine: String, [forced: Boolean], [turret: TurretPath]] -&gt; Boolean</code><br/>
+Adds/overrides loadout to a vehicle pylon. TransportPylonsComponent in vehicle config and pylonWeapon in the magazine config are required to run.<br/>
+This command also adds the corresponding weapon if the vehicle does not have one, but will not remove one that is no longer used.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Vehicle Loadouts | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPylonLoadout">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>skipTime</b><br/>
+<code>skipTime duration: Number -&gt; Nothing</code><br/>
+Jumps the specified number of hours forward or backward.<br/>
+The time of day and tides are adjusted, but no changes are made to any units. If present, the lower level of clouds instantly jump to the position they would be in if time had passed normally.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/skipTime">Wiki page</a></p>

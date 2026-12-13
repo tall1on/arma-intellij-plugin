@@ -1,0 +1,6 @@
+<b>onCommandModeChanged</b><br/>
+<code>onCommandModeChanged code: Code | String -&gt; Nothing</code><br/>
+Defines code performed when hc command mode changes either because of (Left Ctrl + Space) shortcut or hcShowBar scripting command. Groups hc mode must contain at least one group for this command to work (see High Command). Attached code receives *_isHighCommand* boolean.<br/>
+Since <b>Arma 3</b> *v1.57* a stackable version of this EH is available: CommandModeChanged<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers, High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onCommandModeChanged">Wiki page</a></p>

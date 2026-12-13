@@ -1,0 +1,8 @@
+<b>safeZoneW</b><br/>
+<code>safeZoneW -&gt; Number</code><br/>
+right|600px<br/>
+Returns the width of the screen in screen measurement units.<br/>
+Taken from top left corner of the default viewport (0,0) of the screen and going in the same direction as the X axis, the value will be positive but resulting X will end up beyond the right border.<br/>
+Therefore in order to calculate X of the right screen border, the length of safeZoneX must be subtracted from safeZoneW, but because it is negative,...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/safeZoneW">Wiki page</a></p>

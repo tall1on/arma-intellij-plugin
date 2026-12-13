@@ -1,0 +1,5 @@
+<b>setGroupId</b><br/>
+<code>group: Object | Group setGroupId [nameFormat: String, nameParamN: String, ...] -&gt; Nothing</code><br/>
+Sets the group radio callsign, how it will be displayed in radio chat. Two groups on the same side <b>cannot</b> have the same callsign (possible on different sides) - see #Example 4.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupId">Wiki page</a></p>

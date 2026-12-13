@@ -1,0 +1,5 @@
+<b>nil</b><br/>
+<code>nil -&gt; Nothing</code><br/>
+Nil value. This value can be used to undefine existing variables.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nil">Wiki page</a></p>

@@ -1,0 +1,11 @@
+<b>setUnitLoadout</b><br/>
+<code>unit: Object setUnitLoadout loadout: UnitLoadoutArray -&gt; Nothing</code><br/>
+<code>unit: Object setUnitLoadout [loadout: UnitLoadoutArray, fullMagazines: Boolean] -&gt; Nothing</code><br/>
+<code>unit: Object setUnitLoadout name: String -&gt; Nothing</code><br/>
+<code>unit: Object setUnitLoadout config: Config -&gt; Nothing</code><br/>
+Creates a loadout from given inventory structure and applies it to a unit.<br/>
+When String for class name is supplied, the command will search CfgVehicles for the given class in order to extract the loadout from config.<br/>
+If Config is given, it will search given config (including mission config) for the loadout information.<br/>
+In either case, the config should contain the following entries, which is standard for any unit...<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitLoadout">Wiki page</a></p>

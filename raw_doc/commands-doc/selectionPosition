@@ -1,0 +1,10 @@
+<b>selectionPosition</b><br/>
+<code>object: Object selectionPosition selectionName: String -&gt; Position3dRelative</code><br/>
+<code>object: Object selectionPosition [selectionName: String, LOD: &quot;Memory&quot; | &quot;Geometry&quot; | &quot;FireGeometry&quot; | &quot;LandContact&quot; | &quot;HitPoints&quot; | &quot;ViewGeometry&quot; | Number, [returnMode: &quot;FirstPoint&quot; | &quot;AveragePoint&quot; | &quot;BoundingBox&quot;]] -&gt; Position3dRelative</code><br/>
+<code>selectionPosition [object: Object, selectionName: String, LODIndex: Number, [isVisual: Boolean], [returnMode: &quot;FirstPoint&quot; | &quot;AveragePoint&quot; | &quot;BoundingBox&quot;]] -&gt; Position3dRelative</code><br/>
+Returns selection position in model space pertaining to the current animation in render time scope.<br/>
+When the default syntax is used, command searches first in Memory LOD, then in Geometry LOD, FireGeometry LOD, LandContact LOD, HitPoints LOD and finally in ViewGeometry LOD and returns the first matching find.<br/>
+The second syntax allows to specify which one of these LODs to search in instead.<br/>
+Sometimes internally...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectionPosition">Wiki page</a></p>

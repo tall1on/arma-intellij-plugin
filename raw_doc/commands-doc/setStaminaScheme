@@ -1,0 +1,5 @@
+<b>setStaminaScheme</b><br/>
+<code>setStaminaScheme scheme: String -&gt; Nothing</code><br/>
+Sets the scheme used for the Stamina system.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setStaminaScheme">Wiki page</a></p>

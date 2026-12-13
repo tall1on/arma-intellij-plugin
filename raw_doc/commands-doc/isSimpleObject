@@ -1,0 +1,5 @@
+<b>isSimpleObject</b><br/>
+<code>isSimpleObject object: Object -&gt; Boolean</code><br/>
+Returns true if given object is simple object<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSimpleObject">Wiki page</a></p>

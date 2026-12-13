@@ -1,0 +1,5 @@
+<b>BIS_fnc_isInFrontOf</b><br/>
+<code>BIS_fnc_isInFrontOf [reference: Object, checked: Object, [offset: Number]] -&gt; Boolean</code><br/>
+Check if an object is in front of another object (in the front 180°)<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isInFrontOf">Wiki page</a></p>

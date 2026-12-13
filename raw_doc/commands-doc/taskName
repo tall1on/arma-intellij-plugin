@@ -1,0 +1,5 @@
+<b>taskName</b><br/>
+<code>taskName task: Task -&gt; String</code><br/>
+Returns the name of the given task.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskName">Wiki page</a></p>

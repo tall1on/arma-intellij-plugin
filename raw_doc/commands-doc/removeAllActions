@@ -1,0 +1,7 @@
+<b>removeAllActions</b><br/>
+<code>removeAllActions obj: Object -&gt; Nothing</code><br/>
+Removes all unit's user added actions.<br/>
+This command's syntax was unit removeAllActions number from<br/>
+Usage of this command is usually a bad practice unless justified by the situation; removing all actions in order to remove all actions that *one* added is not a good method as a mod or another script could have added its own actions as well and see them removed. Instead, store the action id returned by addAction...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllActions">Wiki page</a></p>

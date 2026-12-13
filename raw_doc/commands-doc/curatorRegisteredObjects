@@ -1,0 +1,5 @@
+<b>curatorRegisteredObjects</b><br/>
+<code>curatorRegisteredObjects curator: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns array with all objects that has curator registered and their settings.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorRegisteredObjects">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>setOvercast</b><br/>
+<code>time: Number setOvercast overcast: Number -&gt; Nothing</code><br/>
+Set overcast to given value smoothly during given time (in seconds). Zero time means immediate change.<br/>
+An overcast setting of zero means clear (sunny) weather, and one means storms and rain are very likely. Higher overcast values also result in higher wind speeds.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setOvercast">Wiki page</a></p>

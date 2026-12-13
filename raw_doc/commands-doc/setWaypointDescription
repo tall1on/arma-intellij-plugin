@@ -1,0 +1,5 @@
+<b>setWaypointDescription</b><br/>
+<code>waypoint: Waypoint setWaypointDescription text: String -&gt; Nothing</code><br/>
+Sets the description shown in the HUD while the waypoint is active.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointDescription">Wiki page</a></p>

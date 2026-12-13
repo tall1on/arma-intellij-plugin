@@ -1,0 +1,8 @@
+<b>magazinesAmmoFull</b><br/>
+<code>magazinesAmmoFull entity: Object -&gt; Array&lt;[String, Number, Boolean, 0 | 1 | 2 | 4 | 4096 | 65536, String, Number, Number]&gt;</code><br/>
+<code>magazinesAmmoFull [vehicle: Object, [includeEmpty: Boolean]] -&gt; Array&lt;Array&lt;Anything&gt;&gt;</code><br/>
+Returns array of arrays of all unit's or vehicle's magazines with extended information about them.<br/>
+The magazines returned are for primary gunner. If you need magazines for all turrets, see magazinesAllTurrets.<br/>
+This command does not return empty magazines from containers, only from the weapon. Use magazinesAmmoCargo instead.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazinesAmmoFull">Wiki page</a></p>

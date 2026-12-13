@@ -1,0 +1,5 @@
+<b>setParticleFire</b><br/>
+<code>source: Object setParticleFire [coreIntensity: Number, coreDistance: Number, damageTime: Number] -&gt; Nothing</code><br/>
+Set fire parameters to particle effect.<br/>
+<p><i>Since: Arma 3 1.08 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setParticleFire">Wiki page</a></p>

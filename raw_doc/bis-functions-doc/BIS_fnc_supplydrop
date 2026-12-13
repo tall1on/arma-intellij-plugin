@@ -1,0 +1,5 @@
+<b>BIS_fnc_supplydrop</b><br/>
+<code>BIS_fnc_supplydrop [airUnit: Object, class: String] -&gt; Nothing</code><br/>
+Script for para-drop of objects. Spawns waitUntil that handles ground hit (detaching of object from parachute). Used by supplydrop service.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_supplydrop">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_execFSM</b><br/>
+<code>BIS_fnc_execFSM filename: String -&gt; Number</code><br/>
+<code>BIS_fnc_execFSM [params: Array&lt;Anything&gt;, filename: String] -&gt; Number</code><br/>
+Execute the scripted FSM. Shell for execFSM command<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_execFSM">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>animateSource</b><br/>
+<code>object: Object animateSource [source: String, phase: Number, speed: Boolean | Number] -&gt; Nothing</code><br/>
+Process an animation of the object. If animate uses class name from CfgModels *Animations*, animateSource uses name defined by the *source* property. AnimationSources can animate multiple animate Animations. AnimationSource is defined in CfgVehicles' AnimationSources (see Arma 3: createVehicle/vehicles).<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Animations | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animateSource">Wiki page</a></p>

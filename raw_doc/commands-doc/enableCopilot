@@ -1,0 +1,5 @@
+<b>enableCopilot</b><br/>
+<code>vehicle: Object enableCopilot enable: Boolean -&gt; Nothing</code><br/>
+Enables copilot actions, toggles availability of the actions related to copilots, such as taking over controls, suspending controls, etc. This command triggers the &quot;ControlsShifted&quot; event handler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableCopilot">Wiki page</a></p>

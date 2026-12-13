@@ -1,0 +1,5 @@
+<b>formationMembers</b><br/>
+<code>formationMembers person: Object -&gt; Array&lt;Object&gt;</code><br/>
+Return list of units (drivers) in the formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formationMembers">Wiki page</a></p>

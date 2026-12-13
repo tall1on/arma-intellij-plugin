@@ -1,0 +1,5 @@
+<b>ropesAttachedTo</b><br/>
+<code>ropesAttachedTo cargo: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns the owners of all ropes attached to the cargo - the transports to which other entities are attached with ropes.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ropesAttachedTo">Wiki page</a></p>

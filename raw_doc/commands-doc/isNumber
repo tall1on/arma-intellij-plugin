@@ -1,0 +1,5 @@
+<b>isNumber</b><br/>
+<code>isNumber config: Config -&gt; Boolean</code><br/>
+Check if config entry represents number.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isNumber">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>composeText</b><br/>
+<code>composeText arguments: Array&lt;String | StructuredText&gt; -&gt; StructuredText</code><br/>
+Creates a Structured Text by joining the given structured or plain text arguments.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/composeText">Wiki page</a></p>

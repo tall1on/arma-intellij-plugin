@@ -1,0 +1,6 @@
+<b>case</b><br/>
+<code>case b: Anything -&gt; SwitchType</code><br/>
+This command is used as a keyword inside a switch structure to define a value case.<br/>
+This command <b>must</b> be written and used inside a switch construct, never stored in a variable, otherwise its behaviour is not guaranteed - see https://foxhound.international/arma-3-sqf-grammar.html for further explanation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/case">Wiki page</a></p>

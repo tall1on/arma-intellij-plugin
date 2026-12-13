@@ -1,0 +1,6 @@
+<b>menuHover</b><br/>
+<code>menuHover idc: Number -&gt; Array&lt;Anything&gt;</code><br/>
+<code>menuHover control: Control -&gt; Array&lt;Anything&gt;</code><br/>
+Returns path to menu entry mouse is currently hovering over.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuHover">Wiki page</a></p>

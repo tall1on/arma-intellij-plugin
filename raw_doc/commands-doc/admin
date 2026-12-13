@@ -1,0 +1,6 @@
+<b>admin</b><br/>
+<code>admin ownerID: Number -&gt; 0 | 1 | 2</code><br/>
+This is dedicated server command, which queries the admin state of any client on the network by their client (owner) id.<br/>
+To self-check the admin state of a local client, use BIS_fnc_admin.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/admin">Wiki page</a></p>

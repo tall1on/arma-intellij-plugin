@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_init</b><br/>
+<code>BIS_fnc_timeline_init [timeline: Object, [initPosition: Number], [length: Number], [playRate: Number], [loop: Boolean]] -&gt; Nothing</code><br/>
+Initialized a timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_init">Wiki page</a></p>

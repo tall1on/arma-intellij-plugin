@@ -1,0 +1,5 @@
+<b>ambientTemperature</b><br/>
+<code>ambientTemperature -&gt; Array&lt;Number&gt;</code><br/>
+Returns ambient temperature on the current terrain in Celsius in format: [airTemperature, blackSurfaceTemperature, whiteSurfaceTemperature]<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ambientTemperature">Wiki page</a></p>

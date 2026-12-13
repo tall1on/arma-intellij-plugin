@@ -1,0 +1,5 @@
+<b>setAperture</b><br/>
+<code>setAperture aperture: Number -&gt; Nothing</code><br/>
+Sets custom eye accommodation camera aperture.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control, Lights | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAperture">Wiki page</a></p>

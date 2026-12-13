@@ -1,0 +1,5 @@
+<b>isInRemainsCollector</b><br/>
+<code>isInRemainsCollector remain: Object -&gt; Boolean</code><br/>
+Checks if unit or vehicle is queued for disposal after death.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isInRemainsCollector">Wiki page</a></p>

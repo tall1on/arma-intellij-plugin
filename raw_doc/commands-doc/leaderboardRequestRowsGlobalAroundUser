@@ -1,0 +1,5 @@
+<b>leaderboardRequestRowsGlobalAroundUser</b><br/>
+<code>leaderboardRequestRowsGlobalAroundUser [leaderboard: String, offset: Number, rows: Number] -&gt; Boolean</code><br/>
+Requests given leaderboard to download values around the user position in the table.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardRequestRowsGlobalAroundUser">Wiki page</a></p>

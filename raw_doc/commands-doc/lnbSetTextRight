@@ -1,0 +1,6 @@
+<b>lnbSetTextRight</b><br/>
+<code>lnbSetTextRight [idc: Number, [row: Number, column: Number], text: String] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetTextRight [[row: Number, column: Number], text: String] -&gt; Nothing</code><br/>
+Sets cell's right-aligned text. Does not replace cell's text.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetTextRight">Wiki page</a></p>

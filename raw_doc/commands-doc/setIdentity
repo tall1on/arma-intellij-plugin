@@ -1,0 +1,5 @@
+<b>setIdentity</b><br/>
+<code>person: Object setIdentity identity: String -&gt; Nothing</code><br/>
+Sets identity of a person. The identities could be defined in a custom config in Description.ext or in the main config. For a list of available main config values see CfgIdentities.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setIdentity">Wiki page</a></p>

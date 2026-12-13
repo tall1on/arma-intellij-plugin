@@ -1,0 +1,5 @@
+<b>WFSideText</b><br/>
+<code>WFSideText value: Object | Group | Side -&gt; String</code><br/>
+Returns the unlocalized text value of a side or an object's/group's side.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides, Localization | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/WFSideText">Wiki page</a></p>

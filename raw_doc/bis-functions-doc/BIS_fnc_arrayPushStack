@@ -1,0 +1,6 @@
+<b>BIS_fnc_arrayPushStack</b><br/>
+<code>BIS_fnc_arrayPushStack [array1: Array&lt;Anything&gt;, array2: Array&lt;Anything&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+This function is similar to the array push function; however, it pushes the contents of an array onto the stack array.<br/>
+Use append or pushBack instead<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayPushStack">Wiki page</a></p>

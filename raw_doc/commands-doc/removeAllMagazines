@@ -1,0 +1,5 @@
+<b>removeAllMagazines</b><br/>
+<code>removeAllMagazines unit: Object -&gt; Nothing</code><br/>
+Removes all magazines from the unit.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllMagazines">Wiki page</a></p>

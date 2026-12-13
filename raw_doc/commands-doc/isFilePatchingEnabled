@@ -1,0 +1,5 @@
+<b>isFilePatchingEnabled</b><br/>
+<code>isFilePatchingEnabled -&gt; Boolean</code><br/>
+Returns true if file patching is enabled otherwise false<br/>
+<p><i>Since: Arma 3 1.56 | Groups: System, Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isFilePatchingEnabled">Wiki page</a></p>

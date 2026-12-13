@@ -1,0 +1,5 @@
+<b>setWeaponZeroing</b><br/>
+<code>object: Object setWeaponZeroing [weaponClass: String, muzzleClass: String, zeroingIndex: Number] -&gt; Boolean</code><br/>
+Sets zeroing of given weapon and muzzle for given unit or vehicle.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWeaponZeroing">Wiki page</a></p>

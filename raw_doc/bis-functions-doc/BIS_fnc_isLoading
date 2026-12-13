@@ -1,0 +1,5 @@
+<b>BIS_fnc_isLoading</b><br/>
+<code>BIS_fnc_isLoading -&gt; Boolean</code><br/>
+Check if a loading screen is opened.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isLoading">Wiki page</a></p>

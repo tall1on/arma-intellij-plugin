@@ -1,0 +1,5 @@
+<b>enableGunLights</b><br/>
+<code>target: Group | Object enableGunLights mode: &quot;Auto&quot; | &quot;ForceOn&quot; | &quot;ForceOff&quot; -&gt; Nothing</code><br/>
+Toggles the target group's gun lights. disableAI &quot;LIGHTS&quot; will disable the use of gun lights.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights, Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableGunLights">Wiki page</a></p>

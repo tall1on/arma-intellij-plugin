@@ -1,0 +1,5 @@
+<b>magazinesAmmoCargo</b><br/>
+<code>magazinesAmmoCargo vehicle: Object -&gt; Array&lt;[String, Number]&gt;</code><br/>
+Returns an array of subarrays with the type names and ammo left of all the vehicle's cargo or container magazines.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazinesAmmoCargo">Wiki page</a></p>

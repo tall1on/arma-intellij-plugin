@@ -1,0 +1,15 @@
+<b>ctrlScrollValues</b><br/>
+<code>ctrlScrollValues control: Control -&gt; [Number, Number]</code><br/>
+Returns scroll values for current scrollbars in range 0...1 (-1 if not applicable) for the following controls:<br/>
+<ul>
+<li>CT_CONTROLS_TABLE</li>
+<li>CT_CONTROLS_GROUP</li>
+<li>CT_TREE</li>
+<li>CT_LISTBOX</li>
+<li>CT_COMBO</li>
+<li>CT_XCOMBO</li>
+<li>CT_LISTNBOX</li>
+<li>CT_LISTNBOX_CHECKABLE</li>
+</ul>
+<p><i>Since: Arma 3 2.00 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlScrollValues">Wiki page</a></p>

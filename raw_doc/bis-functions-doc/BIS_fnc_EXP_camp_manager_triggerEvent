@@ -1,0 +1,12 @@
+<b>BIS_fnc_EXP_camp_manager_triggerEvent</b><br/>
+<code>BIS_fnc_EXP_camp_manager_triggerEvent [[state: String]] -&gt; Nothing</code><br/>
+Fires the scripted event that belongs to an Apex campaign mission state, on the machine where it is called, with BIS_fnc_callScriptedEventHandler on missionNamespace:<br/>
+<ul>
+<li>&quot;Waiting&quot; - &quot;BIS_coop_campaign_ss_missionWaiting&quot;</li>
+<li>&quot;Intro&quot; - &quot;BIS_coop_campaign_ss_missionIntro&quot;</li>
+<li>&quot;Loadout&quot; - &quot;BIS_coop_campaign_ss_missionLoadout&quot;</li>
+<li>&quot;Started&quot; - &quot;BIS_coop_campaign_ss_missionStarted&quot;</li>
+</ul>
+Any other state shows an error. The function...<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_manager_triggerEvent">Wiki page</a></p>

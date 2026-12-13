@@ -1,0 +1,5 @@
+<b>BIS_fnc_packStaticWeapon</b><br/>
+<code>BIS_fnc_packStaticWeapon [group: Group | Object, [weapon: Object], [leaderPos: Position | String | Object]] -&gt; Nothing</code><br/>
+This function will make weapon team pack a static weapon. The weapon crew will pack carried weapon (or given weapon if different) and follow leader. Requires three personnel in the team: Team Leader, Gunner and Asst. Gunner. This function is MP compatible<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_packStaticWeapon">Wiki page</a></p>

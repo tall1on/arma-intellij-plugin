@@ -1,0 +1,7 @@
+<b>set3DENAttributes</b><br/>
+<code>set3DENAttributes [entitiesN: Array&lt;EdenEntity | EdenID&gt;, classN: String, valueN: Anything, ...] -&gt; Boolean</code><br/>
+Set entity attributes.<br/>
+An attribute is identified by its property (data when it is engine-drive attribute) value in config.<br/>
+For the list of all attributes with their properties, see Setting Attributes.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENAttributes">Wiki page</a></p>

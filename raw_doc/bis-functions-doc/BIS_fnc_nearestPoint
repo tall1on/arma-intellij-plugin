@@ -1,0 +1,5 @@
+<b>BIS_fnc_nearestPoint</b><br/>
+<code>BIS_fnc_nearestPoint [start: Position, end: Position, point: Position, [is2D: Boolean]] -&gt; Position</code><br/>
+Computes nearest point in a line.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_nearestPoint">Wiki page</a></p>

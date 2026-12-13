@@ -1,0 +1,5 @@
+<b>camSetFovRange</b><br/>
+<code>camera: Object camSetFovRange [minFovRange: Number, maxFovRange: Number] -&gt; Nothing</code><br/>
+Set the zoom level (<b>F</b>ield <b>O</b>f <b>V</b>iew) start and end values for automatical zooming.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetFovRange">Wiki page</a></p>

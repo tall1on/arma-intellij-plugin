@@ -1,0 +1,5 @@
+<b>setPlateNumber</b><br/>
+<code>vehicle: Object setPlateNumber string: String -&gt; Nothing</code><br/>
+Change the license plates on any vehicle which has plates configured. Max 15 characters are allowed!<br/>
+<p><i>Since: Arma 3 1.82 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPlateNumber">Wiki page</a></p>

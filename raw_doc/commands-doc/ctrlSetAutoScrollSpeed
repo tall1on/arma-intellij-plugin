@@ -1,0 +1,5 @@
+<b>ctrlSetAutoScrollSpeed</b><br/>
+<code>control: Control ctrlSetAutoScrollSpeed speed: Number -&gt; Nothing</code><br/>
+Sets number of second required to scroll to next line. If speed &lt; 0, auto-scroll is disabled. Setter for ctrlAutoScrollSpeed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetAutoScrollSpeed">Wiki page</a></p>

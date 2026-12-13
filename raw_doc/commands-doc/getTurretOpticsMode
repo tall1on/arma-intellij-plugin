@@ -1,0 +1,6 @@
+<b>getTurretOpticsMode</b><br/>
+<code>getTurretOpticsMode obj: Object -&gt; Number</code><br/>
+<code>obj: Object getTurretOpticsMode turretPath: TurretPath -&gt; Number</code><br/>
+Get the current optics mode of the optics in the turret occupied by the specified unit. The alternative syntax allows a vehicle and turret path to be specified without needing a unit. Optic modes refer to the different fields of view (FOV) or zoom levels of an optic.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Turrets | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTurretOpticsMode">Wiki page</a></p>

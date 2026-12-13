@@ -1,0 +1,5 @@
+<b>BIS_fnc_showRespawnMenuInventoryMetadata</b><br/>
+<code>BIS_fnc_showRespawnMenuInventoryMetadata [&quot;get&quot;: &quot;set&quot; | &quot;get&quot; | &quot;delete&quot;, 0: Number] -&gt; Array&lt;Array&lt;Anything&gt;&gt;</code><br/>
+Gets or sets inventory menu loadout metadata for class CfgRespawnInventory<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showRespawnMenuInventoryMetadata">Wiki page</a></p>

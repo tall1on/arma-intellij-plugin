@@ -1,0 +1,5 @@
+<b>deg</b><br/>
+<code>deg value: Number -&gt; Number</code><br/>
+Converts given value in radians to degrees. 1 degree equals 0.01745 radians or pi / 180.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deg">Wiki page</a></p>

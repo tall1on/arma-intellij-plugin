@@ -1,0 +1,6 @@
+<b>menuSize</b><br/>
+<code>menuSize [idc: Number, path: TreeViewPath] -&gt; Number</code><br/>
+<code>control: Control menuSize path: TreeViewPath -&gt; Number</code><br/>
+Returns how many sub entries is in item on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSize">Wiki page</a></p>

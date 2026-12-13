@@ -1,0 +1,6 @@
+<b>isLaserOn</b><br/>
+<code>isLaserOn entity: Object -&gt; Boolean</code><br/>
+<code>vehicle: Object isLaserOn turret: TurretPath -&gt; Boolean</code><br/>
+Returns true if the vehicle has its laser turned on. Not to be confused with isIRLaserOn which is for units. Main syntax is for primary gunner turret.<br/>
+<p><i>Since: Arma 3 1.78 | Groups: Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isLaserOn">Wiki page</a></p>

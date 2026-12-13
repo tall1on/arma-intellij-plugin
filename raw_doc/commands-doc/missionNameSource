@@ -1,0 +1,5 @@
+<b>missionNameSource</b><br/>
+<code>missionNameSource -&gt; String</code><br/>
+Return workshop-compatible currently loaded mission file (path to mission.pbo, relative to game exe).<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionNameSource">Wiki page</a></p>

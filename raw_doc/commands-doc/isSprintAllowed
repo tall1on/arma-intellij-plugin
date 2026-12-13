@@ -1,0 +1,5 @@
+<b>isSprintAllowed</b><br/>
+<code>isSprintAllowed unit: Object -&gt; Boolean</code><br/>
+Returns true if player is allowed to sprint<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSprintAllowed">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>groupChat</b><br/>
+<code>unit: Object groupChat chatText: String -&gt; Nothing</code><br/>
+Types text to the group radio channel. The text will be visible only on the PC where command was executed. If you need the message to show on all computers, you have to execute it globally (see remoteExec). Use clearRadio to clear chat history<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupChat">Wiki page</a></p>

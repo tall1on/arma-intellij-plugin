@@ -1,0 +1,5 @@
+<b>BIS_fnc_setRank</b><br/>
+<code>BIS_fnc_setRank [target: Object, rank: String | Number] -&gt; Boolean</code><br/>
+Set rank of vehicle crew.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setRank">Wiki page</a></p>

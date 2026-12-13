@@ -1,0 +1,6 @@
+<b>setDropInterval</b><br/>
+<code>particleSource: Object setDropInterval interval: Number -&gt; Nothing</code><br/>
+Set interval of emitting particles from particle source. In Arma 3 hardcoded limit of how many particles can exist at the same time is [text= 18000](link= http://forums.bistudio.com/showthread.php?177797-Ruin-your-copy-of-Arma-and-your-PC#post2691090). Correspondence between CfgCloudlets class param name and command param:<br/>
+particleSource setDropInterval interval;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDropInterval">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctrlMapAnimCommit</b><br/>
+<code>ctrlMapAnimCommit mapControl: Control -&gt; Nothing</code><br/>
+Plays the map animation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapAnimCommit">Wiki page</a></p>

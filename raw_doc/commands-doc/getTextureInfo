@@ -1,0 +1,6 @@
+<b>getTextureInfo</b><br/>
+<code>getTextureInfo texture: String -&gt; [Number, Number, ArrayColorRgba]</code><br/>
+<code>getTextureInfo [texture: String, sizeH: Number] -&gt; [Number, Number]</code><br/>
+Return texture information - resolution in pixels (mipmap level 0) and average colour. Multiply the pixel values by pixelW and pixelH to get screen coordinates.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTextureInfo">Wiki page</a></p>

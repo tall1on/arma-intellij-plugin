@@ -1,0 +1,5 @@
+<b>curatorMouseOver</b><br/>
+<code>curatorMouseOver -&gt; Array&lt;Anything&gt;</code><br/>
+Returns Curator Editable Object under curator mouse pointer.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorMouseOver">Wiki page</a></p>

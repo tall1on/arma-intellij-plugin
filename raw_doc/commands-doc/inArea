@@ -1,0 +1,9 @@
+<b>inArea</b><br/>
+<code>position: Object | Position2d | Position3d inArea area: Object | String | Location -&gt; Boolean</code><br/>
+<code>position: Object | Position inArea [center: Position2d | Position3d | Object | Group, a: Number, b: Number, [angle: Number], [isRectangle: Boolean], [c: Number], [usePosWorld: Boolean]] -&gt; Boolean</code><br/>
+Checks whether given position or object is inside given area. Use inAreaArray to check multiple positions/objects within area.<br/>
+By default all positions given as Array or as objects are treated as PositionAGL. Since (arma3 2.20)<br/>
+This command also supports hexagon area which can be created from ellipse when both a and b are negative.<br/>
+Hexagon ellipses are also supported by both marker creation and drawEllipse.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Triggers, Markers, Locations, Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inArea">Wiki page</a></p>

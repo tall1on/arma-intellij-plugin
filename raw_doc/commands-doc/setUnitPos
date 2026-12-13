@@ -1,0 +1,5 @@
+<b>setUnitPos</b><br/>
+<code>unit: Object setUnitPos mode: &quot;DOWN&quot; | &quot;UP&quot; | &quot;MIDDLE&quot; | &quot;AUTO&quot; -&gt; Nothing</code><br/>
+Set unit position rules. This command will not change the stance of the human player, even though it will change the output of unitPos command. To change player stance use playAction or playActionNow:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitPos">Wiki page</a></p>

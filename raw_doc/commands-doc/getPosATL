@@ -1,0 +1,5 @@
+<b>getPosATL</b><br/>
+<code>getPosATL object: Object -&gt; Position3dATL</code><br/>
+Returns the position of an object relative to the terrain.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosATL">Wiki page</a></p>

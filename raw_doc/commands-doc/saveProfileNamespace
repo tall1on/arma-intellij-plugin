@@ -1,0 +1,9 @@
+<b>saveProfileNamespace</b><br/>
+<code>saveProfileNamespace -&gt; Nothing</code><br/>
+Saves all variables stored in profileNamespace to the active Profile.<br/>
+This command should be used when it is likely that the game will not be closed the usual way (e.g. via F4) or when the data is important and must not be lost due to a game crash.<br/>
+<ul>
+<li>This command triggers a file operation. As file operations are slow (even on SSDs), it is not recommended to use this command too frequently (i.e. several times per...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/saveProfileNamespace">Wiki page</a></p>

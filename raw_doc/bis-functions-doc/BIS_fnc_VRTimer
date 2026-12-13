@@ -1,0 +1,10 @@
+<b>BIS_fnc_VRTimer</b><br/>
+<code>BIS_fnc_VRTimer [[colour: String]] -&gt; Nothing</code><br/>
+Timer for VR and time trials. The following missionNamespace variables can be used:<br/>
+<ul>
+<li>BIS_stopTimer: set to true to stop the timer. Once stopped, the function must be executed again to restart the timer</li>
+<li>RscFiringDrillTime_current: fill with Structured Text to display text instead of timer (when timer is stopped)</li>
+<li>RscFiringDrillTime_done: set to true to close the display. *<b>Stop the timer first</b>*</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_VRTimer">Wiki page</a></p>

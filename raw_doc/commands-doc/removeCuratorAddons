@@ -1,0 +1,5 @@
+<b>removeCuratorAddons</b><br/>
+<code>curatorObj: Object removeCuratorAddons addons: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Restrict curator use of given addons.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeCuratorAddons">Wiki page</a></p>

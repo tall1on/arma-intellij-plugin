@@ -1,0 +1,8 @@
+<b>entities</b><br/>
+<code>entities type: String -&gt; Array&lt;Object&gt;</code><br/>
+<code>entities [typesInclude: Array&lt;String&gt;, typesExclude: Array&lt;String&gt;, [includeCrews: Boolean], [excludeDead: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns a list of all alive and dead entities of the given type or deriving from the given type. Units in vehicles are ignored with the primary syntax.<br/>
+<b>Optimisation tip</b>: Keep number of types in both *includeTypes* and *excludeTypes* arrays to a minimum by possibly using parent/base classes.<br/>
+If you have to use several types, arrange them in order so that the more common types go at the beginning of the array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/entities">Wiki page</a></p>

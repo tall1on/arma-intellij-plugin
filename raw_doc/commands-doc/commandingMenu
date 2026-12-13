@@ -1,0 +1,5 @@
+<b>commandingMenu</b><br/>
+<code>commandingMenu -&gt; String</code><br/>
+Returns the name of the topmost commanding menu or &quot;&quot; if the menu is closed. For action menu visibility check see isActionMenuVisible. See #Notes for Arma 2/Arma 3 structure.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandingMenu">Wiki page</a></p>

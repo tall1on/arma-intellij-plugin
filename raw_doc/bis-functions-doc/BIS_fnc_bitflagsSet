@@ -1,0 +1,5 @@
+<b>BIS_fnc_bitflagsSet</b><br/>
+<code>BIS_fnc_bitflagsSet [flagset: Number, flag: Number] -&gt; Number</code><br/>
+Sets one or more flags in the given flagset, represented with decimal or hexadecimal number<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitflagsSet">Wiki page</a></p>

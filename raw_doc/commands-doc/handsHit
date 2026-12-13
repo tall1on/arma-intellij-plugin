@@ -1,0 +1,5 @@
+<b>handsHit</b><br/>
+<code>handsHit unitName: Object -&gt; Number</code><br/>
+Checks if a soldier's hands are hit, which results in inaccurate aiming.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/handsHit">Wiki page</a></p>

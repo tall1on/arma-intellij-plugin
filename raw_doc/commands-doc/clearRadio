@@ -1,0 +1,5 @@
+<b>clearRadio</b><br/>
+<code>clearRadio -&gt; Nothing</code><br/>
+Clean up the content of radio protocol history.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearRadio">Wiki page</a></p>

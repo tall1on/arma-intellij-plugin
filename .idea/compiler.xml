@@ -3,4 +3,7 @@
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel target="1.8" />
   </component>
+  <component name="TypeScriptCompiler">
+    <option name="memoryLimit" value="12288" />
+  </component>
 </project>

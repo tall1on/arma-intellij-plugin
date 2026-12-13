@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectFromNetId</b><br/>
+<code>BIS_fnc_objectFromNetId netId: String -&gt; Object</code><br/>
+Extends MP-only objectFromNetId functionality to SP<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectFromNetId">Wiki page</a></p>

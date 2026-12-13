@@ -1,0 +1,5 @@
+<b>setSpeech</b><br/>
+<code>location: Location setSpeech speech: String -&gt; Nothing</code><br/>
+Add speech to location.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSpeech">Wiki page</a></p>

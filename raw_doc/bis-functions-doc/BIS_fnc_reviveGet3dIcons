@@ -1,0 +1,5 @@
+<b>BIS_fnc_reviveGet3dIcons</b><br/>
+<code>BIS_fnc_reviveGet3dIcons [unit: Object] -&gt; StructuredText</code><br/>
+Returns structured text that can be displayed in 'Hold Action' tech as animated unconscious state icon.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reviveGet3dIcons">Wiki page</a></p>

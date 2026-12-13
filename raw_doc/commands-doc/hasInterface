@@ -1,0 +1,5 @@
+<b>hasInterface</b><br/>
+<code>hasInterface -&gt; Boolean</code><br/>
+Returns true if the computer has an interface (a real player). False for a dedicated server or for a headless client.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hasInterface">Wiki page</a></p>

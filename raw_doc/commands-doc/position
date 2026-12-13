@@ -1,0 +1,7 @@
+<b>position</b><br/>
+<code>position object: Object -&gt; Position3dAGLS</code><br/>
+<code>position location: Location -&gt; Position3dAGL</code><br/>
+Returns position of an object (alias of getPos) or location (alias of locationPosition).<br/>
+Do <b>not</b> use this command to get an object's position in 3D. See getPos for an explanation and alternatives.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/position">Wiki page</a></p>

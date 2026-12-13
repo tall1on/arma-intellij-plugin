@@ -1,0 +1,6 @@
+<b>worldToModelVisual</b><br/>
+<code>object: Object worldToModelVisual worldPosition: Position3dAGL | Position2d -&gt; Position3dRelative</code><br/>
+Converts position from world space to object model space in render time scope.<br/>
+For scaled objects, the relative position will be divided by the object scale.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Positions, Render Time Scope | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/worldToModelVisual">Wiki page</a></p>

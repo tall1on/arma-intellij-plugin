@@ -1,0 +1,6 @@
+<b>ctrlGetProperty</b><br/>
+<code>control: Control ctrlGetProperty property: String -&gt; Anything</code><br/>
+<code>control: Control ctrlGetProperty properties: Array&lt;String&gt; -&gt; HashMapUnknown</code><br/>
+Returns one or multiple given properties of given control.<br/>
+<p><i>Since: Arma 3 2.24 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlGetProperty">Wiki page</a></p>

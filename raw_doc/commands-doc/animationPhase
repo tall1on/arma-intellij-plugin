@@ -1,0 +1,5 @@
+<b>animationPhase</b><br/>
+<code>object: Object animationPhase animationName: String -&gt; Number</code><br/>
+Returns the phase of the given animation on the given object. Animation can be scripted (animate, animateSource, animateDoor) or engine driven. Animation names for an object could be found out with animationNames command. When animation is rotation, like with &quot;MainTurret&quot; for example, the output is in radians, to convert to degrees use deg command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animationPhase">Wiki page</a></p>

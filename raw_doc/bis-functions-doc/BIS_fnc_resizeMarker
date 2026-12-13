@@ -1,0 +1,5 @@
+<b>BIS_fnc_resizeMarker</b><br/>
+<code>BIS_fnc_resizeMarker [marker: String, [size: [Number, Number]], [duration: Number]] -&gt; Nothing</code><br/>
+Resize marker. Use either absolute values or proportional values.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_resizeMarker">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>get3DENLinesVisible</b><br/>
+<code>get3DENLinesVisible -&gt; [Boolean, Boolean]</code><br/>
+Get visibility state of Eden Editor lines.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENLinesVisible">Wiki page</a></p>

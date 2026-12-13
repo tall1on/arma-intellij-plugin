@@ -1,0 +1,5 @@
+<b>BIS_fnc_localize</b><br/>
+<code>BIS_fnc_localize localizationString: String -&gt; String</code><br/>
+Checks if passed string is localization key and if so, return the localized text. Else, returns the passed string itself.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_localize">Wiki page</a></p>

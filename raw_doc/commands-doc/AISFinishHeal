@@ -1,0 +1,5 @@
+<b>AISFinishHeal</b><br/>
+<code>AISFinishHeal [unit: Object, healer: Object, healerCanHeal: Boolean] -&gt; Nothing</code><br/>
+Alternative Injury Simulation (AIS) end state. Used to tell engine that script side healing is done when using &quot;HandleHeal&quot; event handler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/AISFinishHeal">Wiki page</a></p>

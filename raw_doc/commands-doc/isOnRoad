@@ -1,0 +1,5 @@
+<b>isOnRoad</b><br/>
+<code>isOnRoad position: Object | Position3dAGL -&gt; Boolean</code><br/>
+Checks if given position is inside road segment. Same as roadAt, only return is boolean instead of road object.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Roads and Airports | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isOnRoad">Wiki page</a></p>

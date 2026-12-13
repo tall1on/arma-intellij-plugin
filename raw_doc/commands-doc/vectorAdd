@@ -1,0 +1,5 @@
+<b>vectorAdd</b><br/>
+<code>vector1: Array&lt;Number&gt; vectorAdd vector2: Array&lt;Number&gt; -&gt; Array&lt;Number&gt;</code><br/>
+Adds two arrays of numbers. Replaces BIS_fnc_vectorAdd.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorAdd">Wiki page</a></p>

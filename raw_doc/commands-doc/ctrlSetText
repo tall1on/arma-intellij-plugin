@@ -1,0 +1,7 @@
+<b>ctrlSetText</b><br/>
+<code>ctrlSetText [idc: Number, text: String] -&gt; Nothing</code><br/>
+<code>control: Control ctrlSetText text: String -&gt; Nothing</code><br/>
+Sets the text of a control of the currently active user dialog or display.<br/>
+This command can be used for static texts, buttons, edit lines and active texts as well as for images, where you can use it to set the image path.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetText">Wiki page</a></p>

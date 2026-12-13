@@ -1,0 +1,6 @@
+<b>animationState</b><br/>
+<code>animationState unitName: Object -&gt; String</code><br/>
+Returns the name of a unit's current primary animation. Seems to be forced to lower case in Arma 3.<br/>
+Up until (arma3 2.20 this command only worked for a man unit, and other units such as animals couldn't use this command. As of (arma3 2.22) animals are supported as well.)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animationState">Wiki page</a></p>

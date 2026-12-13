@@ -1,0 +1,5 @@
+<b>BIS_fnc_eventTimeline</b><br/>
+<code>BIS_fnc_eventTimeline [timeline: [[Anything, Anything], [Anything, Anything], [Anything, Anything], [Anything, Anything]], [index: Number], [music: String], [codeInterrupt: Code], [codeEnd: Array&lt;Anything&gt; | Code]] -&gt; Nothing</code><br/>
+Universal system for playing sequential events defined by time. *codeInterrupt* and *codeEnd* are called while the code in the timeline is spawned.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_eventTimeline">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getNumber</b><br/>
+<code>getNumber config: Config -&gt; Number</code><br/>
+Extract number from config entry.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getNumber">Wiki page</a></p>

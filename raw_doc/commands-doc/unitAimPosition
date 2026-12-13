@@ -1,0 +1,5 @@
+<b>unitAimPosition</b><br/>
+<code>unitAimPosition unit: Object -&gt; Position3dAGL</code><br/>
+Returns the position on the unit other units can aim at. Same as aimPos only returns position in PositionAGL format and has render scope alternative unitAimPositionVisual.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Object Manipulation, Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitAimPosition">Wiki page</a></p>

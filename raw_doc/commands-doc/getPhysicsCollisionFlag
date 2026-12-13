@@ -1,0 +1,5 @@
+<b>getPhysicsCollisionFlag</b><br/>
+<code>getPhysicsCollisionFlag object: Object -&gt; Array&lt;Boolean&gt;</code><br/>
+Returns the currently set physics collision flags.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: PhysX | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPhysicsCollisionFlag">Wiki page</a></p>

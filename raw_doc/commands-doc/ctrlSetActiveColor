@@ -1,0 +1,5 @@
+<b>ctrlSetActiveColor</b><br/>
+<code>control: Control ctrlSetActiveColor color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets text color of given control when it is selected.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetActiveColor">Wiki page</a></p>

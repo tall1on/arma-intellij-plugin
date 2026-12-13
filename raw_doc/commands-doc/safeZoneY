@@ -1,0 +1,6 @@
+<b>safeZoneY</b><br/>
+<code>safeZoneY -&gt; Number</code><br/>
+right|600px Returns the Y of the top border of the screen, which is also a distance in screen measurement units from top left corner of the default viewport (0,0) of the screen to the top border of the screen.<br/>
+Since it is going in opposite way of the Y axis, the value is negative. The measurement units depend on the current screen resolution getResolution. See also SafeZone.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/safeZoneY">Wiki page</a></p>

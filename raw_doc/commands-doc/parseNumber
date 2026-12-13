@@ -1,0 +1,6 @@
+<b>parseNumber</b><br/>
+<code>parseNumber value: String | Boolean | Anything -&gt; Number</code><br/>
+Parses the string, interpreting its content as a floating point number.<br/>
+This command does <b>not</b> work with strings representing hexadecimal numbers (e.g &quot;0xCF&quot;).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/parseNumber">Wiki page</a></p>

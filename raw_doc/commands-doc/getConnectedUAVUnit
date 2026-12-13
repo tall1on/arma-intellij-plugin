@@ -1,0 +1,5 @@
+<b>getConnectedUAVUnit</b><br/>
+<code>getConnectedUAVUnit person: Object -&gt; Object</code><br/>
+Returns UAV/UGV AI unit, which player is controlling. To return UAV vehicle, see getConnectedUAV<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Remote Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getConnectedUAVUnit">Wiki page</a></p>

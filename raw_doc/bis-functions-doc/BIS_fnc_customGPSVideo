@@ -1,0 +1,5 @@
+<b>BIS_fnc_customGPSVideo</b><br/>
+<code>BIS_fnc_customGPSVideo [path: String, [sizeCoef: Number]] -&gt; ScriptHandle</code><br/>
+Plays in-game video in GPS frame.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_customGPSVideo">Wiki page</a></p>

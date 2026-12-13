@@ -1,0 +1,6 @@
+<b>tvData</b><br/>
+<code>tvData [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control tvData path: TreeViewPath -&gt; String</code><br/>
+Returns string data from item on given path. IDC means id of parent CT_TREE.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvData">Wiki page</a></p>

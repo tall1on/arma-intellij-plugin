@@ -1,0 +1,6 @@
+<b>BIS_fnc_locations</b><br/>
+<code>BIS_fnc_locations [types: String | Array&lt;String&gt;, area: [Anything, Anything], [debug: Boolean]] -&gt; Array&lt;Location&gt;</code><br/>
+<code>BIS_fnc_locations [objects: Array&lt;Object | Location&gt;] -&gt; Array&lt;Location&gt;</code><br/>
+Creates or registers location logics (used in various modules, like Ambient Civilians, Ambient Civilian Vehicles or Warfare 2).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_locations">Wiki page</a></p>

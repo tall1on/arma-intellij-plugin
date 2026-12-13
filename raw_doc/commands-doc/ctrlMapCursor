@@ -1,0 +1,10 @@
+<b>ctrlMapCursor</b><br/>
+<code>control: Control ctrlMapCursor [defaultCursor: String, newCursor: String] -&gt; Nothing</code><br/>
+Changes the default cursor that appears when interacting with a map control to a custom one. Use an empty string to restore the default cursor.<br/>
+Before<br/>
+The cursor is the name of a config entry from *CfgWrapperUI / Cursors*. This command has the following specifics:<br/>
+<ul>
+<li>When used on the Main Map (findDisplay 12 displayCtrl 51), it is possible to override multiple default cursors. For example, while leaving default...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapCursor">Wiki page</a></p>

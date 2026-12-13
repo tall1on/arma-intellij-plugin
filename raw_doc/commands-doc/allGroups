@@ -1,0 +1,5 @@
+<b>allGroups</b><br/>
+<code>allGroups -&gt; Array&lt;Group&gt;</code><br/>
+Return a list of all groups created on the following sides east, west, resistance/independent and civilian only. Does not contain groups of sideLogic.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allGroups">Wiki page</a></p>

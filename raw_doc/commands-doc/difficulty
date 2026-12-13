@@ -1,0 +1,5 @@
+<b>difficulty</b><br/>
+<code>difficulty -&gt; Number</code><br/>
+Returns high-level selected difficulty mode.<br/>
+<p><i>Since: Arma 3 0.56 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/difficulty">Wiki page</a></p>

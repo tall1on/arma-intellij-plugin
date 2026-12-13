@@ -1,0 +1,5 @@
+<b>vectorMagnitudeSqr</b><br/>
+<code>vectorMagnitudeSqr vector: Array&lt;Number&gt; -&gt; Number</code><br/>
+Squared magnitude of a 3D vector.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorMagnitudeSqr">Wiki page</a></p>

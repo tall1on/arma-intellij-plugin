@@ -1,0 +1,5 @@
+<b>createSoundSourceLocal</b><br/>
+<code>createSoundSourceLocal [type: String, position: Object | Position3dAGL | Position2d, markers: Array&lt;String&gt;, placement: Number] -&gt; Object</code><br/>
+Same as createSoundSource but with local effect - the created sound is not transferred to other clients.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createSoundSourceLocal">Wiki page</a></p>

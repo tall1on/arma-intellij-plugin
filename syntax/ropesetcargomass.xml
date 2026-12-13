@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='ropeSetCargoMass' version='' game='arma3' format='1'>    <syntax>
+      <return><value type='NUMBER' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='rope' optional='f' order='0'></param>
+          <param type='OBJECT' name='cargo' optional='f' order='1'></param>
+          <param type='NUMBER' name='mass' optional='f' order='2'></param>
+        </array>
+    </syntax>
+</command>

@@ -1,0 +1,5 @@
+<b>ctrlVisible</b><br/>
+<code>ctrlVisible idc: Number -&gt; Boolean</code><br/>
+Returns if a control of the currently active user dialog is shown or not. Read Arma: GUI Configuration for more information about user dialogs and controls.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlVisible">Wiki page</a></p>

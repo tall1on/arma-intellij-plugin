@@ -1,0 +1,5 @@
+<b>BIS_fnc_drawAO</b><br/>
+<code>BIS_fnc_drawAO [triggers: Object | Array&lt;Object&gt;, [distance: Number]] -&gt; Nothing</code><br/>
+Draws a dashed line around the outer edges of a trigger.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_drawAO">Wiki page</a></p>

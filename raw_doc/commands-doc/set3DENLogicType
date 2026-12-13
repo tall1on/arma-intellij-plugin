@@ -1,0 +1,5 @@
+<b>set3DENLogicType</b><br/>
+<code>objects: Array&lt;Object&gt; set3DENLogicType classname: String -&gt; Nothing</code><br/>
+Sets the new type of Logic object(s). For other objects use set3DENObjectType.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENLogicType">Wiki page</a></p>

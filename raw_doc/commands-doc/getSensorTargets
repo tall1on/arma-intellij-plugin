@@ -1,0 +1,5 @@
+<b>getSensorTargets</b><br/>
+<code>getSensorTargets vehicle: Object -&gt; Array&lt;[[Anything, Anything, Anything, Anything]]&gt;</code><br/>
+Returns vehicle sensors' potential targets.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Sensors | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSensorTargets">Wiki page</a></p>

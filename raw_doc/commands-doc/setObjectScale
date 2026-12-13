@@ -1,0 +1,5 @@
+<b>setObjectScale</b><br/>
+<code>object: Object setObjectScale scale: Number -&gt; Nothing</code><br/>
+Scales an attached object or a Simple Object's model - see #Example 3 for various configurations' examples.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setObjectScale">Wiki page</a></p>

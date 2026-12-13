@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_playTimelineVideo</b><br/>
+<code>BIS_fnc_EXP_camp_playTimelineVideo [videoPath: String] -&gt; Nothing</code><br/>
+Plays a video with BIS_fnc_EXP_camp_setCinematicMode enabled.<br/>
+<p><i>Since: Arma 3 1.62 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_playTimelineVideo">Wiki page</a></p>

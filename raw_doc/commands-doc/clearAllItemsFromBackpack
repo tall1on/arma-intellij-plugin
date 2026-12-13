@@ -1,0 +1,5 @@
+<b>clearAllItemsFromBackpack</b><br/>
+<code>clearAllItemsFromBackpack unit: Object -&gt; Nothing</code><br/>
+Removes all items from backpack of a unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearAllItemsFromBackpack">Wiki page</a></p>

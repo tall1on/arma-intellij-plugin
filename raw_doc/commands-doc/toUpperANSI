@@ -1,0 +1,7 @@
+<b>toUpperANSI</b><br/>
+<code>toUpperANSI string: String -&gt; String</code><br/>
+thumb|right|ISO-8859-1Converts the supplied string to all upper case characters fast (could be 3x faster than toUpper).<br/>
+<a href="https://stackoverflow.com/questions/701882/what-is-ansi-format/701920">ANSI</a> in this case refers to <a href="https://en.wikipedia.org/wiki/ISO/IEC_8859-1">ISO-8859-1</a> code page.<br/>
+The command is primary designed to convert characters with codes 0...127 however will also convert other characters in 128...255...<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toUpperANSI">Wiki page</a></p>

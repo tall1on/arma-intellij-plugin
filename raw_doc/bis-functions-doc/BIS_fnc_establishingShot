@@ -1,0 +1,6 @@
+<b>BIS_fnc_establishingShot</b><br/>
+<code>BIS_fnc_establishingShot [target: Object | Position, [text: String], [altitude: Number], [radius: Number], [angle: Number], [rotation: Number], [iconOptions: Array&lt;[Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything]&gt;], [mode: Number], [fadeIn: Boolean], [waitTime: Number]] -&gt; Boolean</code><br/>
+Plays a fake UAV observational sequence which serves as an establishing shot.<br/>
+left|400px<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_establishingShot">Wiki page</a></p>

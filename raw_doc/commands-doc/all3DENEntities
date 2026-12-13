@@ -1,0 +1,6 @@
+<b>all3DENEntities</b><br/>
+<code>all3DENEntities -&gt; [Array&lt;Object&gt;, Array&lt;Group&gt;, Array&lt;Object&gt;, Array&lt;Object&gt;, Array&lt;Waypoint&gt;, Array&lt;String&gt;, Array&lt;Number&gt;, Array&lt;Number&gt;]</code><br/>
+Returns an array of all currently placed Eden Editor entities.<br/>
+This information is only available in Eden Editor. If used during mission, it will return [[],[],[],[],[],[],[],[-999]].<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/all3DENEntities">Wiki page</a></p>

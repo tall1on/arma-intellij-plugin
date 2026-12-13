@@ -1,0 +1,5 @@
+<b>BIS_fnc_helicopterSeatMove</b><br/>
+<code>BIS_fnc_helicopterSeatMove [unit: Object, gesture: &quot;greet&quot; | &quot;look&quot; | &quot;point&quot; | &quot;thumbDown&quot; | &quot;thumbUp&quot;] -&gt; String</code><br/>
+Plays cockpit animation. <b> only</b>.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_helicopterSeatMove">Wiki page</a></p>

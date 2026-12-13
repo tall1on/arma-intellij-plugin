@@ -1,0 +1,6 @@
+<b>setObjectViewDistance</b><br/>
+<code>setObjectViewDistance objectDistance: Number -&gt; Nothing</code><br/>
+<code>setObjectViewDistance [objectDistance: Number, shadowDistance: Number] -&gt; Nothing</code><br/>
+Sets the rendering distance of objects and shadows.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setObjectViewDistance">Wiki page</a></p>

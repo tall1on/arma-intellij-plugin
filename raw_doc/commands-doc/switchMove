@@ -1,0 +1,7 @@
+<b>switchMove</b><br/>
+<code>person: Object switchMove moveName: String -&gt; Nothing</code><br/>
+<code>person: Object switchMove [moveName: String, [time: Number], [blendFactor: Number], [resetAim: Boolean]] -&gt; Nothing</code><br/>
+Immediately applies given animation to the unit. For a smooth transition from the current animation (by connecting animations successively, e.g CurrentAnim -&gt; Intermediate1 -&gt; Intermediate2 -&gt; TargetAnim), use playMove or playMoveNow.<br/>
+see Moves for respective games animations.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switchMove">Wiki page</a></p>

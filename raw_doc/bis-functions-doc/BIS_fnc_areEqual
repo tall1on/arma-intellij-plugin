@@ -1,0 +1,5 @@
+<b>BIS_fnc_areEqual</b><br/>
+<code>BIS_fnc_areEqual [anythingN: Anything, ...] -&gt; Boolean</code><br/>
+This function returns true if all of the passed data elements are of the same type and value. One or more elements can be passed.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_areEqual">Wiki page</a></p>

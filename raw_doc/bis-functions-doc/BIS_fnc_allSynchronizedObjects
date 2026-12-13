@@ -1,0 +1,5 @@
+<b>BIS_fnc_allSynchronizedObjects</b><br/>
+<code>BIS_fnc_allSynchronizedObjects [object: Object, [filter: String | Array&lt;String&gt;]] -&gt; Array&lt;Object&gt;</code><br/>
+Return all synchronised objects, including those synced to synced and so on.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_allSynchronizedObjects">Wiki page</a></p>

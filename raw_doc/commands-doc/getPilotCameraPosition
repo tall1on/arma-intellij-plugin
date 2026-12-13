@@ -1,0 +1,5 @@
+<b>getPilotCameraPosition</b><br/>
+<code>getPilotCameraPosition object: Object -&gt; Position3dRelative</code><br/>
+Returns model space coordinates of the object airplane or helicopter pilotCamera.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPilotCameraPosition">Wiki page</a></p>

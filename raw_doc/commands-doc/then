@@ -1,0 +1,5 @@
+<b>then</b><br/>
+<code>ifType: IfType then thenCode: Code | Array&lt;Code&gt; -&gt; Anything</code><br/>
+Links an If Type with Code to be executed if said If Type's condition is true; otherwise, &quot;else&quot; code is executed if provided.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/then">Wiki page</a></p>

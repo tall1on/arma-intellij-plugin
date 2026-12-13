@@ -1,0 +1,6 @@
+<b>lnbValue</b><br/>
+<code>lnbValue [idc: Number, [row: Number, column: Number]] -&gt; Number</code><br/>
+<code>ctrl: Control lnbValue [row: Number, column: Number] -&gt; Number</code><br/>
+Returns the additional integer value in the item with the given position of the 2D listbox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbValue">Wiki page</a></p>

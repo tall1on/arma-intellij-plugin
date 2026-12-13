@@ -1,0 +1,6 @@
+<b>kbAddDatabaseTargets</b><br/>
+<code>person: Object kbAddDatabaseTargets fileName: String -&gt; Boolean</code><br/>
+Register target list knowledge base database to given person. See Conversations for more details.<br/>
+This command is no longer available in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbAddDatabaseTargets">Wiki page</a></p>

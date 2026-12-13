@@ -1,0 +1,5 @@
+<b>hcShowBar</b><br/>
+<code>hcShowBar bool: Boolean -&gt; Nothing</code><br/>
+Shows or hides high command bar. There must be some groups under HC command to show HC bar.Since Arma 3 v1.94 this command returns Nothing as it should<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hcShowBar">Wiki page</a></p>

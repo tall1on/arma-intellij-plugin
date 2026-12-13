@@ -1,0 +1,5 @@
+<b>setFatigue</b><br/>
+<code>unit: Object setFatigue value: Number -&gt; Nothing</code><br/>
+Sets the person's fatigue, from 0 to 1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Stamina System | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFatigue">Wiki page</a></p>

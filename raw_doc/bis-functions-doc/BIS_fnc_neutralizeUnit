@@ -1,0 +1,11 @@
+<b>BIS_fnc_neutralizeUnit</b><br/>
+<code>BIS_fnc_neutralizeUnit object: Object -&gt; Boolean</code><br/>
+Neutralize an object by intrinsic means:<br/>
+<ul>
+<li>soldiers are blown up by mine</li>
+<li>vehicles are shelled by artillery</li>
+<li>air units are hit by AA missile</li>
+<li>underwater units are simply killed.</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_neutralizeUnit">Wiki page</a></p>

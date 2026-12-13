@@ -1,0 +1,5 @@
+<b>BIS_fnc_helicopterDamage</b><br/>
+<code>BIS_fnc_helicopterDamage [helicopter: Object, selection: String, damage: Number] -&gt; Boolean</code><br/>
+Handling EH-based helicopter damage, event handler in question being Da*mm*aged]].<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_helicopterDamage">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>move3DENCamera</b><br/>
+<code>move3DENCamera [position: Position3dASL, useOffset: Boolean] -&gt; Nothing</code><br/>
+Moves the Eden Editor camera.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/move3DENCamera">Wiki page</a></p>

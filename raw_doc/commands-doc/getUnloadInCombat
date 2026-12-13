@@ -1,0 +1,5 @@
+<b>getUnloadInCombat</b><br/>
+<code>getUnloadInCombat vehicle: Object -&gt; [Anything, Anything]</code><br/>
+A getter for setUnloadInCombat. To return global config value see canUnloadInCombat<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnloadInCombat">Wiki page</a></p>

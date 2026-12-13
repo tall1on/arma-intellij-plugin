@@ -1,0 +1,5 @@
+<b>BIS_fnc_GUIbackground</b><br/>
+<code>BIS_fnc_GUIbackground [position: [Number, Number, Number, Number]] -&gt; Display</code><br/>
+Creates GUI background.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_GUIbackground">Wiki page</a></p>

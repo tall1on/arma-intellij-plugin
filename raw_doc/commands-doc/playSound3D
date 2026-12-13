@@ -1,0 +1,5 @@
+<b>playSound3D</b><br/>
+<code>playSound3D [filename: String, soundSource: Object, [isInside: Boolean], [soundPosition: Position3dASL], [volume: Number], [soundPitch: Number], [distance: Number], [offset: Number], [local: Boolean], [loop: Boolean]] -&gt; Number</code><br/>
+Plays positional sound with given *filename* on every computer on network. To stop the sound use stopSound<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playSound3D">Wiki page</a></p>

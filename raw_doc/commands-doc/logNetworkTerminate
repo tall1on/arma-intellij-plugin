@@ -1,0 +1,5 @@
+<b>logNetworkTerminate</b><br/>
+<code>logNetworkTerminate handle: Number -&gt; Nothing</code><br/>
+Terminates a network log file started with logNetwork with the given handle<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Multiplayer, Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/logNetworkTerminate">Wiki page</a></p>

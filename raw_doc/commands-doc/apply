@@ -1,0 +1,6 @@
+<b>apply</b><br/>
+<code>array: Array&lt;Anything&gt; apply code: Code -&gt; Array&lt;Anything&gt;</code><br/>
+<code>hashmap: HashMapUnknown apply code: Code -&gt; Array&lt;Anything&gt;</code><br/>
+Applies the given code to each element of the given data structure and collects the results in an array.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Arrays, HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/apply">Wiki page</a></p>

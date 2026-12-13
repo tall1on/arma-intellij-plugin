@@ -1,0 +1,5 @@
+<b>ctrlURLOverlayMode</b><br/>
+<code>ctrlURLOverlayMode control: Control -&gt; Number</code><br/>
+Returns the URL overlay mode 0, 1, 2 (see ctrlSetURLOverlayMode) or -1 if something went wrong.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlURLOverlayMode">Wiki page</a></p>

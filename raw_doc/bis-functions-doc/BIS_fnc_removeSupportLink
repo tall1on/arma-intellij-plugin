@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeSupportLink</b><br/>
+<code>BIS_fnc_removeSupportLink [requester: Object, provider: Object] -&gt; Nothing</code><br/>
+Removes support types during a mission.<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeSupportLink">Wiki page</a></p>

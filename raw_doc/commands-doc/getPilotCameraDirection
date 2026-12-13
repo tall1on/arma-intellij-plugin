@@ -1,0 +1,5 @@
+<b>getPilotCameraDirection</b><br/>
+<code>getPilotCameraDirection object: Object -&gt; Vector3d</code><br/>
+Returns model space vector of the object airplane or helicopter pilotCamera .<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPilotCameraDirection">Wiki page</a></p>

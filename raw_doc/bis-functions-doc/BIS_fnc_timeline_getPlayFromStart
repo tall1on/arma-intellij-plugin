@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_getPlayFromStart</b><br/>
+<code>BIS_fnc_timeline_getPlayFromStart [timeline: Object] -&gt; Boolean</code><br/>
+Whether timeline is flagged as play from start on scenario begin.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_getPlayFromStart">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>ctrlCommit</b><br/>
+<code>control: Control ctrlCommit time: Number -&gt; Nothing</code><br/>
+Commits control animation to last specified duration.<br/>
+The duration of the animation is not guaranteed to be exactly the same as the given time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlCommit">Wiki page</a></p>

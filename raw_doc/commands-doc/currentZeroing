@@ -1,0 +1,6 @@
+<b>currentZeroing</b><br/>
+<code>currentZeroing object: Object -&gt; Number</code><br/>
+<code>object: Object currentZeroing [weaponClass: String, [muzzleClass: String]] -&gt; [Number, Number]</code><br/>
+Returns current zeroing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentZeroing">Wiki page</a></p>

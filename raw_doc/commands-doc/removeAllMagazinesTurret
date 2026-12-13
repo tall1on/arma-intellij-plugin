@@ -1,0 +1,5 @@
+<b>removeAllMagazinesTurret</b><br/>
+<code>vehicle: Object removeAllMagazinesTurret turretPath: TurretPath -&gt; Nothing</code><br/>
+Removes all magazines from the given turret or from all turrets. Use turret path [-1] for driver's turret or [] for all turrets.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllMagazinesTurret">Wiki page</a></p>

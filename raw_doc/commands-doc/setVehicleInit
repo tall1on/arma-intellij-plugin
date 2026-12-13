@@ -1,0 +1,5 @@
+<b>setVehicleInit</b><br/>
+<code>unitName: Object setVehicleInit statement: String -&gt; Nothing</code><br/>
+Attach a statement to a unit. The statement is propagated over the network in MP games, it can be executed by invoking processInitCommands.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: Object Manipulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleInit">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctAddHeader</b><br/>
+<code>ctAddHeader control: Control -&gt; [Number, Array&lt;Control&gt;]</code><br/>
+Adds a header line of controls according to the HeaderTemplate class. Note that rows and headers are indexed separately.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctAddHeader">Wiki page</a></p>

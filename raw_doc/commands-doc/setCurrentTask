@@ -1,0 +1,5 @@
+<b>setCurrentTask</b><br/>
+<code>object: Object setCurrentTask task: Task -&gt; Nothing</code><br/>
+Set the task as a current task of the person.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCurrentTask">Wiki page</a></p>

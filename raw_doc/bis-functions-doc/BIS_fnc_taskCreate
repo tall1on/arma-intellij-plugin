@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskCreate</b><br/>
+<code>BIS_fnc_taskCreate [owner: Boolean | Object | Group | Side | Array&lt;Object | Group | Side&gt;, taskID: String | [String, String], description: [String | Array&lt;Anything&gt;, String | Array&lt;Anything&gt;, String] | String, destination: Object | Position | [Object, Boolean], state: String | Boolean | Number, [priority: Number], [showNotification: Boolean], [type: String], [visibleIn3D: Boolean]] -&gt; Boolean</code><br/>
+Create a task.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskCreate">Wiki page</a></p>

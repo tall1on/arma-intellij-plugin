@@ -1,0 +1,5 @@
+<b>BIS_fnc_moveToRespawnPosition</b><br/>
+<code>BIS_fnc_moveToRespawnPosition [unit: Object, position: Object | Group | String | Position3dAGL, [canBeDead: Boolean]] -&gt; Boolean</code><br/>
+Move given unit to given respawn position. Units moved to height &gt;= 30m will start on parachute. Position [0,0,0] is blacklisted. This function must be executed where unit to be moved is local.<br/>
+<p><i>Since: Arma 3 1.00 | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moveToRespawnPosition">Wiki page</a></p>

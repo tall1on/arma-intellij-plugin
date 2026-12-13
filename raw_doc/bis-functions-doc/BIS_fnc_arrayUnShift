@@ -1,0 +1,6 @@
+<b>BIS_fnc_arrayUnShift</b><br/>
+<code>BIS_fnc_arrayUnShift [array: Array&lt;Anything&gt;, value: Anything] -&gt; Array&lt;Anything&gt;</code><br/>
+This function adds an element to the beginning of an array and returns the array.<br/>
+The array is passed by reference so changes inside the function will be reflected outside of it.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayUnShift">Wiki page</a></p>

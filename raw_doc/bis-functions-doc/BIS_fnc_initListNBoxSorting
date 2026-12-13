@@ -1,0 +1,6 @@
+<b>BIS_fnc_initListNBoxSorting</b><br/>
+<code>BIS_fnc_initListNBoxSorting [ctrlFilter: Control, ctrlContent: Control, [columnIndexes: Array&lt;Number&gt;], [idc: Number]] -&gt; Boolean</code><br/>
+thumb|right|A GUI using [[BIS_fnc_initListNBoxSorting]]<br/>
+Automatically creates buttons and sets them up so they can be used to sort a CT_LISTNBOX. The buttons will automatically be resized to fit the column width of <b>ctrlFilter</b>.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initListNBoxSorting">Wiki page</a></p>

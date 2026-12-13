@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_setPosition</b><br/>
+<code>BIS_fnc_timeline_setPosition [timeline: Object, [position: Boolean]] -&gt; Nothing</code><br/>
+Sets position of timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_setPosition">Wiki page</a></p>

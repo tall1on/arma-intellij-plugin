@@ -1,0 +1,5 @@
+<b>BIS_fnc_cinemaBorder</b><br/>
+<code>BIS_fnc_cinemaBorder [mode: 0 | 1, [duration: Number], [sound: Boolean], [view: Boolean]] -&gt; Nothing</code><br/>
+Creates cinematic borders. Player cannot move during cutscene.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_cinemaBorder">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>land</b><br/>
+<code>helicopter: Object land mode: &quot;LAND&quot; | &quot;GET IN&quot; | &quot;GET OUT&quot; | &quot;NONE&quot; -&gt; Nothing</code><br/>
+Forces a helicopter landing. If there is a helipad nearby, the helicopter will attempt to land on it. VTOL he other hand will just land somewhere. To make helicopter or VTOL land on a specific helipad use landAt.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/land">Wiki page</a></p>

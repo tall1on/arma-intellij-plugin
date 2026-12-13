@@ -1,0 +1,6 @@
+<b>endl</b><br/>
+<code>endl -&gt; String</code><br/>
+Creates a string containing a line break, similar to lineBreak for text. The name is inspired by c++ std::endl (<b>end</b> <b>l</b>ine).<br/>
+The command returns &quot;\r\n&quot;, which contains control characters rather than printable characters:<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/endl">Wiki page</a></p>

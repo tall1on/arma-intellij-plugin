@@ -1,0 +1,6 @@
+<b>windRTD</b><br/>
+<code>windRTD -&gt; [Number, Number]</code><br/>
+Returns wind strength and direction.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/windRTD">Wiki page</a></p>

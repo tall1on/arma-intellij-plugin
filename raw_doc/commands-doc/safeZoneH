@@ -1,0 +1,8 @@
+<b>safeZoneH</b><br/>
+<code>safeZoneH -&gt; Number</code><br/>
+right|600px<br/>
+Returns the height of the screen in screen measurement units.<br/>
+Taken from top left corner of the default viewport (0,0) of the screen and going in the same direction as the Y axis, the value will be positive but resulting Y will end up beyond the bottom border.<br/>
+Therefore in order to calculate Y of the bottom screen border, the length of safeZoneY must be subtracted from safeZoneH, but because it is...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/safeZoneH">Wiki page</a></p>

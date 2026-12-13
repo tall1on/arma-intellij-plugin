@@ -1,0 +1,5 @@
+<b>BIS_fnc_stringToMarker</b><br/>
+<code>BIS_fnc_stringToMarker data: String -&gt; String</code><br/>
+Converts serialized data from BIS_fnc_markerToString into a global map marker<br/>
+<p><i>Since: Arma 3 1.92 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_stringToMarker">Wiki page</a></p>

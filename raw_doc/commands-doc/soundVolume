@@ -1,0 +1,5 @@
+<b>soundVolume</b><br/>
+<code>soundVolume -&gt; Number</code><br/>
+Returns the current sound volume (set by fadeSound).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/soundVolume">Wiki page</a></p>

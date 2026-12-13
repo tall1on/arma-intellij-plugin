@@ -1,0 +1,5 @@
+<b>enableIRLasers</b><br/>
+<code>unitOrGroup: Object | Group enableIRLasers value: Boolean -&gt; Nothing</code><br/>
+Allows the AI to use IR lasers. Units should be in &quot;Combat&quot; behaviour.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableIRLasers">Wiki page</a></p>

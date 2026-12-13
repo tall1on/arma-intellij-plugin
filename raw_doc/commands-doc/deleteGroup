@@ -1,0 +1,5 @@
+<b>deleteGroup</b><br/>
+<code>deleteGroup group: Group -&gt; Nothing</code><br/>
+Destroys the given group - the group must be empty and local to the machine executing this command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteGroup">Wiki page</a></p>

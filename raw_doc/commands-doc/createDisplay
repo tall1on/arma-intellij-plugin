@@ -1,0 +1,5 @@
+<b>createDisplay</b><br/>
+<code>parent: Display createDisplay resourceName: String -&gt; Display</code><br/>
+Creates child display of given display and loads from &quot;resourceName&quot;. The notable difference between createDisplay and createDialog is that with createDisplay the player would be able to move around while the display is shown.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createDisplay">Wiki page</a></p>

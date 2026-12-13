@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleTracers</b><br/>
+<code>BIS_fnc_moduleTracers [logic: Object, activated: Boolean] -&gt; Nothing</code><br/>
+Function used by the Tracers module.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleTracers">Wiki page</a></p>

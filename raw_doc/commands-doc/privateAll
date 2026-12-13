@@ -1,0 +1,5 @@
+<b>privateAll</b><br/>
+<code>privateAll -&gt; Nothing</code><br/>
+Disables the implicit inheritance of local variables, as defined in the parent scope.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/privateAll">Wiki page</a></p>

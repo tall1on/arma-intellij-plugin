@@ -1,0 +1,5 @@
+<b>assignedCargo</b><br/>
+<code>assignedCargo vehicle: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns the list of soldiers assigned to the given vehicle as a cargo.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedCargo">Wiki page</a></p>

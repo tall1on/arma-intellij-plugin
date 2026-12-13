@@ -1,0 +1,5 @@
+<b>calculatePlayerVisibilityByFriendly</b><br/>
+<code>calculatePlayerVisibilityByFriendly calculate: Boolean -&gt; Nothing</code><br/>
+Sets if friendly units will calculate player's visibility or not. Default value is false.<br/>
+<p><i>Since: Arma 3 1.84 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/calculatePlayerVisibilityByFriendly">Wiki page</a></p>

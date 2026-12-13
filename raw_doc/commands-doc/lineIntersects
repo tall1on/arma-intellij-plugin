@@ -1,0 +1,10 @@
+<b>lineIntersects</b><br/>
+<code>lineIntersects [begPos: Position3dASL, endPos: Position3dASL, [objIgnore1: Object], [objIgnore2: Object]] -&gt; Boolean</code><br/>
+<code>lineIntersects [[elementN: [Position3dASL, Position3dASL, Object, Object], ...]] -&gt; Array&lt;Boolean&gt;</code><br/>
+Checks for object intersection with a virtual line between two positions. Since (arma3 2.20), there is an alternative syntax that does multiple checks in parallel, faster than multiple calls.<br/>
+<ul>
+<li>Does not work under water.</li>
+<li>Max hardcoded distance is 1000m.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lineIntersects">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>assignedCommander</b><br/>
+<code>assignedCommander vehicle: Object -&gt; Object</code><br/>
+Returns the soldier assigned to the given vehicle as a commander.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedCommander">Wiki page</a></p>

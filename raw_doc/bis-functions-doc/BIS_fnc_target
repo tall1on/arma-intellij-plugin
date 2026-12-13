@@ -1,0 +1,6 @@
+<b>BIS_fnc_target</b><br/>
+<code>BIS_fnc_target [action: String, parameters: Array&lt;Anything&gt;] -&gt; Anything</code><br/>
+300px|thumb|right|Target Board display<br/>
+Handles the shooting targets in the Bootcamp DLC, statistics, animation, etc. (targets such as TargetBootcampHuman_f)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_target">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>getObjectFOV</b><br/>
+<code>getObjectFOV object: Object -&gt; Number</code><br/>
+Returns Field of View of the given object in radians. Static objects return default value, which is 1.<br/>
+FOV of objNull is 0.<br/>
+Object FOV is indirectly connected with optics magnification or player view zoom, the narrower the angle the greater the zoom.<br/>
+The FOV returned by this command doesn't change if user has custom FOV set in profile. Use it in combination with getResolution to adjust for the difference if required.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectFOV">Wiki page</a></p>

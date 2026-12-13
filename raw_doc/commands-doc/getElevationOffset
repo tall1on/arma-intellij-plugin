@@ -1,0 +1,5 @@
+<b>getElevationOffset</b><br/>
+<code>getElevationOffset -&gt; Number</code><br/>
+Returns the map elevation offset from [map]/config.cpp.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getElevationOffset">Wiki page</a></p>

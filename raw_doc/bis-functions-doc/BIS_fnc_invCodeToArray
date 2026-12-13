@@ -1,0 +1,5 @@
+<b>BIS_fnc_invCodeToArray</b><br/>
+<code>BIS_fnc_invCodeToArray [configCode: Number] -&gt; Array&lt;Number&gt;</code><br/>
+Converts inventory code (used in configs) to array with numbers for weapons and magazines (and their counts).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_invCodeToArray">Wiki page</a></p>

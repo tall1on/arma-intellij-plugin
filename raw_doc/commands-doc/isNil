@@ -1,0 +1,8 @@
+<b>isNil</b><br/>
+<code>isNil variableName: String -&gt; Boolean</code><br/>
+<code>isNil code: Code -&gt; Boolean</code><br/>
+<code>namespace: Namespace | Object | Group | HashMapUnknown | Control | Display isNil variableName: String -&gt; Boolean</code><br/>
+Tests whether a variable is nil or undefined from its identifier, or whether the given expression evaluates to nil or Nothing.<br/>
+This command does not exist in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isNil">Wiki page</a></p>

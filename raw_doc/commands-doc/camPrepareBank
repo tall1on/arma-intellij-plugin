@@ -1,0 +1,6 @@
+<b>camPrepareBank</b><br/>
+<code>camera: Object camPrepareBank bank: Number -&gt; Nothing</code><br/>
+Prepares the camera bank angle.<br/>
+This command is <b>non-functional</b>!<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camPrepareBank">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getCursorObjectParams</b><br/>
+<code>getCursorObjectParams -&gt; [Object, Array&lt;String&gt;, Number]</code><br/>
+Returns object and named selections under cursor and distance to object's surface (to the point cursor points at). If object surface is further away than 50 meters, selections are always an empty array and distance is 1e10 (10^10).<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCursorObjectParams">Wiki page</a></p>

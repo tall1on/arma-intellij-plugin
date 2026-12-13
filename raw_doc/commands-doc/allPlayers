@@ -1,0 +1,12 @@
+<b>allPlayers</b><br/>
+<code>allPlayers -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of all units controlled by connected clients. This includes:<br/>
+<ul>
+<li>Normal human players (including dead players)</li>
+<li>Virtual Entities (see *Systems* → *Logic Entities* → *Virtual Entities* in the Eden Editor)</li>
+</ul>
+<b> Headless Clients (HeadlessClient_F)<br/>
+</b> Virtual Curators (VirtualCurator_F, *_VirtualCurator_F)<br/>
+** Virtual Spectators (VirtualSpectator_F)<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Multiplayer, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allPlayers">Wiki page</a></p>

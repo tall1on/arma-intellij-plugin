@@ -1,0 +1,5 @@
+<b>damage</b><br/>
+<code>damage object: Object -&gt; Number</code><br/>
+Return the damage value of an object.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/damage">Wiki page</a></p>

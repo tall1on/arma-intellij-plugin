@@ -1,0 +1,8 @@
+<b>htmlLoad</b><br/>
+<code>control: Control htmlLoad filename: String -&gt; Nothing</code><br/>
+Load HTML from file or URI using given control. File path is relative to current mission dir or an absolute path (with drive letter etc.).<br/>
+The command is subject to restrictions, imposed by CfgCommands class.<br/>
+Since (arma3 2.10)<br/>
+For unknown reasons, URL's length is limited to 255 characters.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/htmlLoad">Wiki page</a></p>

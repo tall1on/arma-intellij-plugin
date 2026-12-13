@@ -1,0 +1,9 @@
+<b>deleteWaypoint</b><br/>
+<code>deleteWaypoint [group: Group, index: Number] -&gt; Nothing</code><br/>
+Removes the specified waypoint.<br/>
+<ul>
+<li>When a waypoint is deleted, all other group waypoints are immediately re-indexed. See #Example 2 for a deletion of all group's waypoints.</li>
+<li>Deleting a group's current waypoint will *not* stop the group on its tracks.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteWaypoint">Wiki page</a></p>

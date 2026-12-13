@@ -1,0 +1,10 @@
+<b>spawn</b><br/>
+<code>arguments: Anything spawn code: Code -&gt; ScriptHandle</code><br/>
+<code>spawn code: Code -&gt; ScriptHandle</code><br/>
+<code>spawn name: String -&gt; ScriptHandle</code><br/>
+Adds given set of compiled instructions to the scheduler.<br/>
+Exactly when the code will be executed is unknown, it depends on how busy is the engine and how filled up is the scheduler.<br/>
+Therefore spawn does not wait for the supplied code to finish, instead, spawn returns a Script handle to the scheduler task.<br/>
+scriptDone command can be used to check the code completion. Additional arguments are passed to the code in...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/spawn">Wiki page</a></p>

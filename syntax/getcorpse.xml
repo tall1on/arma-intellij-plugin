@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getCorpse' version='2.12' game='arma3' format='1'>    <syntax>
+      <return><value type='OBJECT' order='0'></value></return>
+        <param type='OBJECT' name='weaponholder' optional='f' order='1'></param>
+    </syntax>
+</command>

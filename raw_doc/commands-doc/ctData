@@ -1,0 +1,5 @@
+<b>ctData</b><br/>
+<code>ctrl: Control ctData row: Number -&gt; String</code><br/>
+Returns metadata associated with a particular row of a CT_CONTROLS_TABLE control.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctData">Wiki page</a></p>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='ctrlWebBrowserAction' version='2.20' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='control' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='Action' optional='f' order='0'></param>
+        </array>
+    </syntax>
+</command>

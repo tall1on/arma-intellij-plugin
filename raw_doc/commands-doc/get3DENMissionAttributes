@@ -1,0 +1,5 @@
+<b>get3DENMissionAttributes</b><br/>
+<code>section: String get3DENMissionAttributes category: String -&gt; Array&lt;Anything&gt;</code><br/>
+Retrieve all attributes and their values from the specified section/category (category is optional).<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENMissionAttributes">Wiki page</a></p>

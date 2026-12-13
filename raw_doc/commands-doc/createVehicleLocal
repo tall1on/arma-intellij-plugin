@@ -1,0 +1,8 @@
+<b>createVehicleLocal</b><br/>
+<code>type: String createVehicleLocal position: Position3dAGL -&gt; Object</code><br/>
+<code>createVehicleLocal [type: String, position: Object | Position2d | Position3dATL, [markers: Array&lt;String&gt;], [placement: Number], [special: &quot;NONE&quot; | &quot;CAN_COLLIDE&quot; | &quot;FLY&quot;]] -&gt; Object</code><br/>
+Creates an object of the given type. The Created object is not transferred through network in MP games.<br/>
+netId of such vehicle in multiplayer will be &quot;0:0&quot;. To disable local vehicle creation, use CfgDisabledCommands to blacklist this command.<br/>
+Alternatively, you can use createSimpleObject with local option enabled where applicable.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createVehicleLocal">Wiki page</a></p>

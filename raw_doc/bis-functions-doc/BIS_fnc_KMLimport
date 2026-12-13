@@ -1,0 +1,6 @@
+<b>BIS_fnc_KMLimport</b><br/>
+<code>BIS_fnc_KMLimport [filePath: String] -&gt; Array&lt;[Anything, Anything, Anything, Anything, Anything]&gt;</code><br/>
+Read positions from a <a href="https://en.wikipedia.org/wiki/Keyhole_Markup_Language">KML file</a>.<br/>
+Recommended to execute in loading screen.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_KMLimport">Wiki page</a></p>

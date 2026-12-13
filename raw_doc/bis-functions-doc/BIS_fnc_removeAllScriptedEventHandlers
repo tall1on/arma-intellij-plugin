@@ -1,0 +1,7 @@
+<b>BIS_fnc_removeAllScriptedEventHandlers</b><br/>
+<code>BIS_fnc_removeAllScriptedEventHandlers [namespace: Namespace | Object | Group | Location | Boolean | Control | Display, name: String] -&gt; Boolean</code><br/>
+Removes all scripted event handler with given name.<br/>
+Additionally &quot;ScriptedEventHandlerRemoved&quot; scripted EH is called for every removed event handler.<br/>
+For a list of available scripted event handlers, see Arma 3: Scripted Event Handlers.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeAllScriptedEventHandlers">Wiki page</a></p>

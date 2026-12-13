@@ -1,0 +1,5 @@
+<b>keyImage</b><br/>
+<code>keyImage dikCode: Number | String -&gt; StructuredText</code><br/>
+Returns a structured text, containing an image or name (if no image is found) of the button, on the keyboard, mouse or joystick, with the given code.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/keyImage">Wiki page</a></p>

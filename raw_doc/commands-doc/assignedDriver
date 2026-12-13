@@ -1,0 +1,5 @@
+<b>assignedDriver</b><br/>
+<code>assignedDriver vehicle: Object -&gt; Object</code><br/>
+Returns the soldier assigned to the given vehicle as a driver.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedDriver">Wiki page</a></p>

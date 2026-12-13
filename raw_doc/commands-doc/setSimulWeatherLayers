@@ -1,0 +1,5 @@
+<b>setSimulWeatherLayers</b><br/>
+<code>setSimulWeatherLayers layers: Number -&gt; Nothing</code><br/>
+Sets number of simul weather layers, affects quality of simul weather clouds.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSimulWeatherLayers">Wiki page</a></p>

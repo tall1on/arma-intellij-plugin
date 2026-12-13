@@ -1,0 +1,5 @@
+<b>BIS_fnc_inverseLerp</b><br/>
+<code>BIS_fnc_inverseLerp [currentValue: Number, targetValue: Number, alpha: Number] -&gt; Number</code><br/>
+Inverse of BIS_fnc_lerp.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_inverseLerp">Wiki page</a></p>

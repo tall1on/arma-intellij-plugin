@@ -1,0 +1,5 @@
+<b>setWaterFillPercentage</b><br/>
+<code>obj: Object setWaterFillPercentage level: Number -&gt; Nothing</code><br/>
+Set an object's water filling.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaterFillPercentage">Wiki page</a></p>

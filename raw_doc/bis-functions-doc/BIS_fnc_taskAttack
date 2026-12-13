@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskAttack</b><br/>
+<code>BIS_fnc_taskAttack [group: Group, position: Position] -&gt; Boolean</code><br/>
+This function adds a Seek and Destroy waypoint on defined position to the group and set its behaviour to &quot;AWARE&quot;. If the group has other waypoints, the waypoint will be added at the end of the list.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskAttack">Wiki page</a></p>

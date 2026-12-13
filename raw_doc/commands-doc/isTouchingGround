@@ -1,0 +1,5 @@
+<b>isTouchingGround</b><br/>
+<code>isTouchingGround object: Object -&gt; Boolean</code><br/>
+Returns true if object is touching the ground.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isTouchingGround">Wiki page</a></p>

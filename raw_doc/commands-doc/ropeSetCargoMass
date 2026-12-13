@@ -1,0 +1,6 @@
+<b>ropeSetCargoMass</b><br/>
+<code>ropeSetCargoMass [rope: Object, cargo: Object, mass: Number] -&gt; Number</code><br/>
+Set the simulated mass of an object attached to a rope.<br/>
+This command is not present in<br/>
+<p><i>Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ropeSetCargoMass">Wiki page</a></p>

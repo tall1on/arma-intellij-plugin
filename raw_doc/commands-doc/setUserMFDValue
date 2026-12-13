@@ -1,0 +1,14 @@
+<b>setUserMFDValue</b><br/>
+<code>vehicle: Object setUserMFDValue [index: Number, value: Number] -&gt; Nothing</code><br/>
+When MFD is using user controllers, this command can set values on them. For example, MFD config for Blackfoot has an entry<br/>
+&lt;syntaxhighlight lang=&quot;cpp&quot;&gt;<br/>
+// ...<br/>
+class Draw<br/>
+{<br/>
+alpha = &quot;user3&quot;;<br/>
+color[] = {&quot;user0&quot;,&quot;user1&quot;,&quot;user2&quot;};<br/>
+// ...<br/>
+&lt;/syntaxhighlight&gt;<br/>
+which could control color of the MFD. See Example 2-3-4 on how to set different colors of the Blackfoot MFD<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUserMFDValue">Wiki page</a></p>

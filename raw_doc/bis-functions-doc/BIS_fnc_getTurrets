@@ -1,0 +1,5 @@
+<b>BIS_fnc_getTurrets</b><br/>
+<code>BIS_fnc_getTurrets [input: Object | String, outputType: Config | Array&lt;Anything&gt;] -&gt; Array&lt;Config | Array&lt;Anything&gt;&gt;</code><br/>
+Returns vehicle turrets.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getTurrets">Wiki page</a></p>

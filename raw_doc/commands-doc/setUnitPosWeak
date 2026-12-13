@@ -1,0 +1,11 @@
+<b>setUnitPosWeak</b><br/>
+<code>unit: Object setUnitPosWeak mode: &quot;DOWN&quot; | &quot;UP&quot; | &quot;MIDDLE&quot; | &quot;AUTO&quot; -&gt; Nothing</code><br/>
+Set unit position rules. This command is the lowest level of priority for setting unit position and to be used in scripted<br/>
+FSM's. Priorities are:<br/>
+<ul>
+<li>Unit pos commanded (from the commanding menu, higher priority).</li>
+<li>Unit pos scripted (from setUnitPos scripting command, medium priority).</li>
+<li>Unit pos FSM / <b>setUnitPosWeak</b> (used in the formation FSM, lowest priority).</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitPosWeak">Wiki page</a></p>

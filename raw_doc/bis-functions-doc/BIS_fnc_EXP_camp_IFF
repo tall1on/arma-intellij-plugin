@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_IFF</b><br/>
+<code>BIS_fnc_EXP_camp_IFF [units: Array&lt;Object&gt;] -&gt; Boolean</code><br/>
+Simple handling of the Support Team's scripted IFF.<br/>
+<p><i>Since: Arma 3 1.62 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_IFF">Wiki page</a></p>

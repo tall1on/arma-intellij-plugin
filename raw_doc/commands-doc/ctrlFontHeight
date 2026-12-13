@@ -1,0 +1,5 @@
+<b>ctrlFontHeight</b><br/>
+<code>ctrlFontHeight control: Control -&gt; Number</code><br/>
+Returns control's font size, usually sizeEx value (see ctrlSetFontHeight).<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlFontHeight">Wiki page</a></p>

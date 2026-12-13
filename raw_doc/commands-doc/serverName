@@ -1,0 +1,5 @@
+<b>serverName</b><br/>
+<code>serverName -&gt; String</code><br/>
+Returns name of the hosting server in MP, &quot;&quot; in SP.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverName">Wiki page</a></p>

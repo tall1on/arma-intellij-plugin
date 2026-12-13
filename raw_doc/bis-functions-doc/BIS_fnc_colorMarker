@@ -1,0 +1,5 @@
+<b>BIS_fnc_colorMarker</b><br/>
+<code>BIS_fnc_colorMarker [marker: String, color: String, [duration: Number]] -&gt; Nothing</code><br/>
+Changes color of a marker with a little effect<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_colorMarker">Wiki page</a></p>

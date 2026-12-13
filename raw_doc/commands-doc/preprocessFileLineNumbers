@@ -1,0 +1,5 @@
+<b>preprocessFileLineNumbers</b><br/>
+<code>preprocessFileLineNumbers fileName: String -&gt; String</code><br/>
+Returns the preprocessed content of the given file. The preprocessor is C-like, it supports comments using /* */ and PreProcessor Commands. The preprocessor also adds a default debug entrypoint for compiler at the begining of script: #line 1 &quot;aFilename&quot;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preprocessFileLineNumbers">Wiki page</a></p>

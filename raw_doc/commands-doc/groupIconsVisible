@@ -1,0 +1,5 @@
+<b>groupIconsVisible</b><br/>
+<code>groupIconsVisible -&gt; [Anything, Anything]</code><br/>
+Returns array with group icons visibility. A getter for setGroupIconsVisible<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupIconsVisible">Wiki page</a></p>

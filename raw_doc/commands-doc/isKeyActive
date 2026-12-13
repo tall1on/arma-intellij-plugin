@@ -1,0 +1,5 @@
+<b>isKeyActive</b><br/>
+<code>isKeyActive keyName: String -&gt; Boolean</code><br/>
+Checks whether the given key is active in the current user profile.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isKeyActive">Wiki page</a></p>

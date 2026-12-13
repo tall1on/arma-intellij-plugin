@@ -1,0 +1,5 @@
+<b>forceCadetDifficulty</b><br/>
+<code>forceCadetDifficulty [showCadetHints: Boolean, showCadetWP: Boolean] -&gt; Array&lt;Boolean&gt;</code><br/>
+Forces showCadetHints and showCadetWP global Cadet Arma 3 difficulty, returns previous settings.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceCadetDifficulty">Wiki page</a></p>

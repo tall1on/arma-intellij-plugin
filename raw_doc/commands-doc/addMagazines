@@ -1,0 +1,6 @@
+<b>addMagazines</b><br/>
+<code>unit: Object addMagazines [magazineName: String, count: Number] -&gt; Nothing</code><br/>
+Adds multiple magazines to the unit. For cargo containers use addMagazineCargoGlobal command.<br/>
+This command is meant to be used on human units. If used on vehicles, this command is 32 32.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazines">Wiki page</a></p>

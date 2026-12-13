@@ -1,0 +1,8 @@
+<b>setBehaviour</b><br/>
+<code>groupOrUnit: Group | Object setBehaviour behaviour: &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; -&gt; Nothing</code><br/>
+Sets individual unit behaviour <b>on every unit in a group</b>.<br/>
+This command doesn't set AI Group behaviour, see setCombatBehaviour or setBehaviourStrong for this.<br/>
+See AI Behaviour for details of the effect of this command on AI units.<br/>
+&lt;spoiler text=&quot;Comparison of Behaviour commands&quot;&gt;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, AI Behaviour | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setBehaviour">Wiki page</a></p>

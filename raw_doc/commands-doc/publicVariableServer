@@ -1,0 +1,6 @@
+<b>publicVariableServer</b><br/>
+<code>publicVariableServer varName: String -&gt; Nothing</code><br/>
+Send the variable value to the server - same limitations regarding variable type as publicVariable.<br/>
+In<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/publicVariableServer">Wiki page</a></p>

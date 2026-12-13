@@ -1,0 +1,5 @@
+<b>setVehicleReportOwnPosition</b><br/>
+<code>vehicle: Object setVehicleReportOwnPosition report: Boolean -&gt; Nothing</code><br/>
+Sets that the vehicle will share its own position via datalink to the Side center.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleReportOwnPosition">Wiki page</a></p>

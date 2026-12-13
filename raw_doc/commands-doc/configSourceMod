@@ -1,0 +1,5 @@
+<b>configSourceMod</b><br/>
+<code>configSourceMod config: Config -&gt; String</code><br/>
+Returns modDir of the mod that given config class was loaded from.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configSourceMod">Wiki page</a></p>

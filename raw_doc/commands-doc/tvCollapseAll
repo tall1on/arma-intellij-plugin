@@ -1,0 +1,6 @@
+<b>tvCollapseAll</b><br/>
+<code>tvCollapseAll idc: Number -&gt; Nothing</code><br/>
+<code>tvCollapseAll control: Control -&gt; Nothing</code><br/>
+Collapses all tree items for the given Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvCollapseAll">Wiki page</a></p>

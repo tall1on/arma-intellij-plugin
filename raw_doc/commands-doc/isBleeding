@@ -1,0 +1,5 @@
+<b>isBleeding</b><br/>
+<code>isBleeding unit: Object -&gt; Boolean</code><br/>
+Returns whether the unit is bleeding.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isBleeding">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>commandArtilleryFire</b><br/>
+<code>unit: Object | Array&lt;Object&gt; commandArtilleryFire [position: Position3dAGL, type: String, rounds: Number] -&gt; Nothing</code><br/>
+Orders an artillery unit to fire a burst on the given position (via the radio).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandArtilleryFire">Wiki page</a></p>

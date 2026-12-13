@@ -1,0 +1,5 @@
+<b>BIS_fnc_commsMenuCreate</b><br/>
+<code>BIS_fnc_commsMenuCreate -&gt; Boolean</code><br/>
+Creates the global communications menu, if it is not already created. All entries are invisible by default. Unhide appropriate sections by using BIS_fnc_commsMenuToggleVisibility.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_commsMenuCreate">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_phoneticalWord</b><br/>
+<code>BIS_fnc_phoneticalWord [integer: Number, [short: Boolean]] -&gt; String</code><br/>
+Convert number to NATO phonetical alphabet word (e.g. 2 becomes &quot;Bravo&quot;) or letter of alphabet.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_phoneticalWord">Wiki page</a></p>

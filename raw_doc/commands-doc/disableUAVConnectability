@@ -1,0 +1,5 @@
+<b>disableUAVConnectability</b><br/>
+<code>object: Object disableUAVConnectability [uav: Object, checkAllItems: Boolean] -&gt; Nothing</code><br/>
+Disables unit's AV terminal(s) connecting to UAV.<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Remote Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableUAVConnectability">Wiki page</a></p>

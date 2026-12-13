@@ -1,0 +1,6 @@
+<b>groupSelectUnit</b><br/>
+<code>player: Object groupSelectUnit [unit: Object, select: Boolean] -&gt; Nothing</code><br/>
+Selects a unit from player's group. If player is the leader, the effect of this command is similar to player pressing F1, F2, F3 etc to highlight units in his squad, after which the unit command menu is shown.<br/>
+If leader is AI, player will get usual communication menu to interact with the leader.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupSelectUnit">Wiki page</a></p>

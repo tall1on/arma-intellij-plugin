@@ -1,0 +1,6 @@
+<b>addTorque</b><br/>
+<code>object: Object addTorque torque: Vector3d -&gt; Nothing</code><br/>
+400px|right<br/>
+Applies torque (rotation momentum) to the center of mass of the given object. Torque force is defined as vector [x, y, z] applied in world space. If you need to define torque in model space, convert the torque vector first by vectorModelToWorld or vectorModelToWorldVisual command. The torque applied as impulse. Diagram below explain which way the object would rotate.  For more information see [NVIDIA...<br/>
+<p><i>Since: Arma 3 1.72 | Groups: PhysX | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addTorque">Wiki page</a></p>

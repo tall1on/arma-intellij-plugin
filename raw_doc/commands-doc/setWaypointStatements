@@ -1,0 +1,5 @@
+<b>setWaypointStatements</b><br/>
+<code>waypoint: Waypoint setWaypointStatements [condition: String, statement: String] -&gt; Nothing</code><br/>
+The waypoint is done only when the condition is fulfilled. When the waypoint is done, the statement expression is executed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointStatements">Wiki page</a></p>

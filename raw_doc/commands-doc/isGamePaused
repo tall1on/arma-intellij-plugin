@@ -1,0 +1,7 @@
+<b>isGamePaused</b><br/>
+<code>isGamePaused -&gt; Boolean</code><br/>
+Returns the state of game simulation. Simulation can get paused by pressing Tab or a system dialog opening (e.g. Esc menu).<br/>
+Simulation will not get paused if -noPause startup parameter is used.<br/>
+onEachFrame event and &quot;EachFrame&quot; event handler continue to execute when the simulation is paused, which could result in undesired backlog. Use isGamePaused to skip loop if needed.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isGamePaused">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>currentWaypoint</b><br/>
+<code>currentWaypoint groupName: Group -&gt; Number</code><br/>
+Returns the *index* of the current waypoint (<b>not</b> the waypoint in Waypoint Array format).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentWaypoint">Wiki page</a></p>

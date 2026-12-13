@@ -1,0 +1,5 @@
+<b>camPreloaded</b><br/>
+<code>camPreloaded camera: Object -&gt; Boolean</code><br/>
+Checks whether the camera has finished preloading.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camPreloaded">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setTriggerTimeout</b><br/>
+<code>trigger: Object setTriggerTimeout [min: Number, mid: Number, max: Number, interruptable: Boolean] -&gt; Nothing</code><br/>
+Defines the time between condition satisfaction and trigger activation (randomly from min to max, with an average value mid). If the last argument is true, the condition must be fullfilled all the time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTriggerTimeout">Wiki page</a></p>

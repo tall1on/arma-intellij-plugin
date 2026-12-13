@@ -1,0 +1,5 @@
+<b>leaderboardGetRows</b><br/>
+<code>leaderboardGetRows boardName: String -&gt; Array&lt;[String, Number, Number]&gt;</code><br/>
+Returns values for the given leaderboard; this can be called after the one of the row request function has been called and successfully finished!<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardGetRows">Wiki page</a></p>

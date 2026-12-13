@@ -1,0 +1,5 @@
+<b>ctrlSetAutoScrollDelay</b><br/>
+<code>control: Control ctrlSetAutoScrollDelay delay: Number -&gt; Nothing</code><br/>
+Sets number of second before auto-scroll starts/rewinds. Setter for ctrlAutoScrollDelay.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetAutoScrollDelay">Wiki page</a></p>

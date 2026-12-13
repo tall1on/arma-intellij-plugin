@@ -1,0 +1,5 @@
+<b>getPlayerUID</b><br/>
+<code>getPlayerUID unit: Object -&gt; String</code><br/>
+Return a UniqueID of the given unit (player).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerUID">Wiki page</a></p>

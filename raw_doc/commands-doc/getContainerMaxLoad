@@ -1,0 +1,5 @@
+<b>getContainerMaxLoad</b><br/>
+<code>getContainerMaxLoad containerClass: String -&gt; Number</code><br/>
+Returns max load value of given uniform, vest or backpack container. For other types of containers, use maxLoad command<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getContainerMaxLoad">Wiki page</a></p>

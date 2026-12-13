@@ -1,0 +1,5 @@
+<b>vestMagazines</b><br/>
+<code>vestMagazines unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Get array with all magazines from vest of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vestMagazines">Wiki page</a></p>

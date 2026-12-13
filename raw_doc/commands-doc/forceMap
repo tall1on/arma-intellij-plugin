@@ -1,0 +1,7 @@
+<b>forceMap</b><br/>
+<code>forceMap show: Boolean -&gt; Nothing</code><br/>
+Opens non-interactive main map in background that overrides user screen. To force open interactive map use openMap command.<br/>
+When the map is forced open with this command, the user is still able to fire but cannot see the world, just the map.<br/>
+The map cannot be closed manually and the user can get stuck requiring a game restart. Make sure you provide scripted mechanics to de-force the map at a later stage.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map, Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceMap">Wiki page</a></p>

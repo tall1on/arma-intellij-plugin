@@ -1,0 +1,5 @@
+<b>removeHeadgear</b><br/>
+<code>removeHeadgear unit: Object -&gt; Nothing</code><br/>
+Removes headgear from a unit. If unit has no headgear command quietly fails.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeHeadgear">Wiki page</a></p>

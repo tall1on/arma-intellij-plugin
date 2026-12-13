@@ -1,0 +1,5 @@
+<b>loadUniform</b><br/>
+<code>loadUniform unit: Object -&gt; Number</code><br/>
+Returns current percentage of mass from items stored in a uniform relative to the maximum capacity of the uniform.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadUniform">Wiki page</a></p>

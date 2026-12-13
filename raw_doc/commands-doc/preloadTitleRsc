@@ -1,0 +1,5 @@
+<b>preloadTitleRsc</b><br/>
+<code>preloadTitleRsc [name: String, type: String, [speed: Number], [showInMap: Boolean]] -&gt; Boolean</code><br/>
+Resource title - preload data. The resource can be defined in the Description.ext file.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preloadTitleRsc">Wiki page</a></p>

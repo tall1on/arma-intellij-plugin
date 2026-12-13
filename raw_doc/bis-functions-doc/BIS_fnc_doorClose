@@ -1,0 +1,5 @@
+<b>BIS_fnc_doorClose</b><br/>
+<code>BIS_fnc_doorClose [[building: Object], [doorAnimation: String], [handleDownAnimation: String], [doorHandleUpAnimation: String], [animationPhase: Number]] -&gt; Nothing</code><br/>
+Close a door with an animated doorhandle.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_doorClose">Wiki page</a></p>

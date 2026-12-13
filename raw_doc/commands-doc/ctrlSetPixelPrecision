@@ -1,0 +1,5 @@
+<b>ctrlSetPixelPrecision</b><br/>
+<code>control: Control ctrlSetPixelPrecision mode: 0 | 1 | 2 | &quot;AUTO&quot; | &quot;True&quot; | &quot;False&quot; -&gt; Nothing</code><br/>
+Switches mode of pixel precision (rounding) in a given control interface.<br/>
+<p><i>Since: Arma 3 1.82 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetPixelPrecision">Wiki page</a></p>

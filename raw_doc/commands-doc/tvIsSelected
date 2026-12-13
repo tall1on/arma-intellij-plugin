@@ -1,0 +1,5 @@
+<b>tvIsSelected</b><br/>
+<code>control: Control tvIsSelected path: TreeViewPath -&gt; Boolean</code><br/>
+Returns true if given treeview item is selected.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvIsSelected">Wiki page</a></p>

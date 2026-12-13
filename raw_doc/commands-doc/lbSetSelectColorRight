@@ -1,0 +1,6 @@
+<b>lbSetSelectColorRight</b><br/>
+<code>lbSetSelectColorRight [idc: Number, index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>control: Control lbSetSelectColorRight [index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the select color of the of the secondary text (right aligned) of the item with the given index of the listbox or combobox with id idc of the topmost user dialog to color.<br/>
+<p><i>Since: Arma 3 1.46 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetSelectColorRight">Wiki page</a></p>

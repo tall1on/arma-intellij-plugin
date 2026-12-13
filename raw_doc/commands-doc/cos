@@ -1,0 +1,5 @@
+<b>cos</b><br/>
+<code>cos x: Number -&gt; Number</code><br/>
+Cosine of a number, argument in degrees.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cos">Wiki page</a></p>

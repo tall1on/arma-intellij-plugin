@@ -1,0 +1,5 @@
+<b>setInfoPanel</b><br/>
+<code>setInfoPanel [infoPanelId: String, componentClassOrType: String] -&gt; Boolean</code><br/>
+Opens given component or first component of given component type on specified info panel.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Custom Panels | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setInfoPanel">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setParticleRandom</b><br/>
+<code>particleSource: Object setParticleRandom [lifeTime: Number, position: Array&lt;Number&gt;, moveVelocity: Array&lt;Number&gt;, rotationVelocity: Number, size: Number, color: ArrayColorRgba, directionPeriod: Number, directionIntensity: Number, [angle: Number], [bounceOnSurface: Number]] -&gt; Nothing</code><br/>
+Sets randomization of particle source parameters. Correspondence between CfgCloudlets class param names and command array of params:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setParticleRandom">Wiki page</a></p>

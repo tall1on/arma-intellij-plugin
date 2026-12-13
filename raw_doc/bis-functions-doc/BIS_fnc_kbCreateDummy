@@ -1,0 +1,5 @@
+<b>BIS_fnc_kbCreateDummy</b><br/>
+<code>BIS_fnc_kbCreateDummy dummyVarName: String -&gt; Object</code><br/>
+Creates a dummy speaker (as a Game Logic). If given dummy variable has already been created, returns this one.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbCreateDummy">Wiki page</a></p>

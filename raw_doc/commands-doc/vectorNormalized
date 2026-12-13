@@ -1,0 +1,8 @@
+<b>vectorNormalized</b><br/>
+<code>vectorNormalized vector: Array&lt;Number&gt; -&gt; Vector3d</code><br/>
+Returns normalised vector (unit vector, vectorMagnitude == 1) of given vector. If given vector is 0 result is a 0 vector as well.<br/>
+<ul>
+<li>(arma3 2.14)</li>
+</ul>
+<p><i>Since: Arma 3 1.26 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorNormalized">Wiki page</a></p>

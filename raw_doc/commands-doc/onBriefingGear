@@ -1,0 +1,5 @@
+<b>onBriefingGear</b><br/>
+<code>onBriefingGear soundName: String -&gt; Nothing</code><br/>
+Select a sound declared in the Description.ext of the mission to be played the first time the Gear tab is selected in the briefing.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: Event Handlers, Sounds, Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onBriefingGear">Wiki page</a></p>

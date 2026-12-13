@@ -1,0 +1,6 @@
+<b>tvCount</b><br/>
+<code>tvCount [idc: Number, path: Array&lt;Number&gt;] -&gt; Number</code><br/>
+<code>ctrl: Control tvCount path: Array&lt;Number&gt; -&gt; Number</code><br/>
+Returns children count on given path. IDC means id of parent Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvCount">Wiki page</a></p>

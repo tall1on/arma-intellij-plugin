@@ -1,0 +1,5 @@
+<b>BIS_fnc_disableRevive</b><br/>
+<code>BIS_fnc_disableRevive [player: Object] -&gt; Nothing</code><br/>
+Disable revive on given unit.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_disableRevive">Wiki page</a></p>

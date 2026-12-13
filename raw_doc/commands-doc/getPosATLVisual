@@ -1,0 +1,5 @@
+<b>getPosATLVisual</b><br/>
+<code>getPosATLVisual object: Object -&gt; Position3dATL</code><br/>
+Returns an object's rendered ATL position (z value above ground) in render time scope.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosATLVisual">Wiki page</a></p>

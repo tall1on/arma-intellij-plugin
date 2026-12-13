@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_finish</b><br/>
+<code>BIS_fnc_timeline_finish [timeline: Object] -&gt; Nothing</code><br/>
+Called when timeline finishes playing (reaches it is end).<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_finish">Wiki page</a></p>

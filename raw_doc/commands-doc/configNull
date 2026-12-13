@@ -1,0 +1,5 @@
+<b>configNull</b><br/>
+<code>configNull -&gt; Config</code><br/>
+A non-existing Config.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Variables, Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configNull">Wiki page</a></p>

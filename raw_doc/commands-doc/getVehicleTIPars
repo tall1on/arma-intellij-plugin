@@ -1,0 +1,5 @@
+<b>getVehicleTIPars</b><br/>
+<code>getVehicleTIPars vehicle: Object -&gt; [Anything, Anything, Anything]</code><br/>
+Returns TI parameters of a vehicle.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getVehicleTIPars">Wiki page</a></p>

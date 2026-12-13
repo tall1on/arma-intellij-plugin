@@ -1,0 +1,5 @@
+<b>date</b><br/>
+<code>date -&gt; ArrayDate</code><br/>
+Return the actual in-mission date and time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/date">Wiki page</a></p>

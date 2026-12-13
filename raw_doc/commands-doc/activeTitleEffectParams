@@ -1,0 +1,5 @@
+<b>activeTitleEffectParams</b><br/>
+<code>activeTitleEffectParams layer: Number -&gt; [String, String, Number, Boolean]</code><br/>
+Returns type, effect, speed and map visibility of the given active title effect (see allActiveTitleEffects)<br/>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/activeTitleEffectParams">Wiki page</a></p>

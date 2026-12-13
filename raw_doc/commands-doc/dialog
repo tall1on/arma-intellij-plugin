@@ -1,0 +1,5 @@
+<b>dialog</b><br/>
+<code>dialog -&gt; Boolean</code><br/>
+Tests whether any user dialog is open.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/dialog">Wiki page</a></p>

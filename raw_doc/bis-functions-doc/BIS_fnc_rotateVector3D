@@ -1,0 +1,5 @@
+<b>BIS_fnc_rotateVector3D</b><br/>
+<code>BIS_fnc_rotateVector3D [vector: Vector3d, angle: Number, axis: 0 | 1 | 2] -&gt; Vector3d</code><br/>
+Rotates the vector around the given axis by the given angle<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_rotateVector3D">Wiki page</a></p>

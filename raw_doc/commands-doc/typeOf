@@ -1,0 +1,5 @@
+<b>typeOf</b><br/>
+<code>typeOf target: Object | Control | Display -&gt; String</code><br/>
+Returns the class name of given target.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/typeOf">Wiki page</a></p>

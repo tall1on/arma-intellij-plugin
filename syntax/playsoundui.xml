@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='playSoundUI' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='NUMBER' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='sound' optional='f' order='0'></param>
+          <param type='NUMBER' name='volume' optional='t' order='1'></param>
+          <param type='NUMBER' name='soundPitch' optional='t' order='2'></param>
+          <param type='BOOLEAN' name='isEffect' optional='t' order='3'></param>
+          <param type='NUMBER' name='offset' optional='t' order='4'></param>
+          <param type='BOOLEAN' name='loop' optional='t' order='5'></param>
+        </array>
+    </syntax>
+</command>

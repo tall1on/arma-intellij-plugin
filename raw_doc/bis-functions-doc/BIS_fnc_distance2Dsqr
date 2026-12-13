@@ -1,0 +1,5 @@
+<b>BIS_fnc_distance2Dsqr</b><br/>
+<code>BIS_fnc_distance2Dsqr [pointA: Object | Position, pointB: Object | Position] -&gt; Number</code><br/>
+Returns the SQUARE of the distance between the two objects or positions &quot;as the crow flies&quot; (ignoring elevation).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_distance2Dsqr">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>deleteIdentity</b><br/>
+<code>deleteIdentity identityName: String -&gt; Boolean</code><br/>
+Deletes an identity created with saveIdentity from the campaign's progress file.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteIdentity">Wiki page</a></p>

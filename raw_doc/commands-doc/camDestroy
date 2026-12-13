@@ -1,0 +1,6 @@
+<b>camDestroy</b><br/>
+<code>camDestroy object: Object -&gt; Nothing</code><br/>
+Destroys camera object created with camCreate. This command doesn't need camCommit.<br/>
+Destroying camera object does not terminate camera effect automatically, use cameraEffect prior to deleting the camera (see Example 2)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camDestroy">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>get3DENGrid</b><br/>
+<code>get3DENGrid type: &quot;r&quot; | &quot;t&quot; | &quot;s&quot; -&gt; Number</code><br/>
+Returns the grid increment for the given transformation type.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENGrid">Wiki page</a></p>

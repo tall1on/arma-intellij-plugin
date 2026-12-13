@@ -1,0 +1,5 @@
+<b>isObjectHidden</b><br/>
+<code>isObjectHidden object: Object -&gt; Boolean</code><br/>
+Checks visibility of a given object on the local machine.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isObjectHidden">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>primaryWeaponItems</b><br/>
+<code>primaryWeaponItems unit: Object -&gt; [String, String, String, String]</code><br/>
+Returns array with all items assigned to the primaryWeapon except magazines. Use primaryWeaponMagazine command for the latter. This command is used for infantry weapons only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/primaryWeaponItems">Wiki page</a></p>

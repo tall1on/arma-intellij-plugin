@@ -1,0 +1,5 @@
+<b>currentTask</b><br/>
+<code>currentTask person: Object -&gt; Task</code><br/>
+Return current task of given person.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentTask">Wiki page</a></p>

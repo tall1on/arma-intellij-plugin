@@ -1,0 +1,6 @@
+<b>BIS_fnc_bitwiseXOR</b><br/>
+<code>BIS_fnc_bitwiseXOR [num1: Number, num2: Number] -&gt; Number</code><br/>
+Performs bitwise XOR operation on two decimal or hexadecimal unsigned 24 bit integers<br/>
+(Hexadecimal number representation is simply auto-converted into decimal by the engine)<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitwiseXOR">Wiki page</a></p>

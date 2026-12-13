@@ -1,0 +1,9 @@
+<b>nearestObject</b><br/>
+<code>nearestObject [position: Object | Position2d | Position3d, type: String] -&gt; Object</code><br/>
+<code>nearestObject position: Position2d | Position3d -&gt; Object</code><br/>
+<code>position: Position3d | Position2d nearestObject typeOrId: String -&gt; Object</code><br/>
+<code>position: Position2d | Position3d nearestObject id: Number -&gt; Object</code><br/>
+Returns the nearest object of given type (or inherited classes) to given position within a sphere. Hardcoded radius is 50 meters.<br/>
+Unlike with nearestObjects, where distance is measured in 2D space, nearestObject will be closest object in 3D space.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestObject">Wiki page</a></p>

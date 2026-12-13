@@ -1,0 +1,5 @@
+<b>markerShadow</b><br/>
+<code>markerShadow marker: String -&gt; Boolean</code><br/>
+Returns if the marker is drawn with shadow enabled.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerShadow">Wiki page</a></p>

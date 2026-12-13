@@ -1,0 +1,6 @@
+<b>lbCurSel</b><br/>
+<code>lbCurSel idc: Number -&gt; Number</code><br/>
+<code>lbCurSel control: Control -&gt; Number</code><br/>
+Returns the index of the selected item of the CT_LISTBOX, CT_LISTNBOX, CT_COMBO or CT_TOOLBOX. For CT_LISTBOX with multi selection enabled use lbSelection.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbCurSel">Wiki page</a></p>

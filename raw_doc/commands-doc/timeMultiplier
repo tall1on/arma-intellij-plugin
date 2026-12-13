@@ -1,0 +1,5 @@
+<b>timeMultiplier</b><br/>
+<code>timeMultiplier -&gt; Number</code><br/>
+Returns the value set with setTimeMultiplier.<br/>
+<p><i>Since: Arma 3 1.26 | Groups: Time, Mission Information, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/timeMultiplier">Wiki page</a></p>

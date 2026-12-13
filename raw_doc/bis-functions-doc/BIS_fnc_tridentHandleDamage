@@ -1,0 +1,7 @@
+<b>BIS_fnc_tridentHandleDamage</b><br/>
+<code>BIS_fnc_tridentHandleDamage object: Object -&gt; Boolean</code><br/>
+Register a unit as Trident unit.<br/>
+When competing sides are still friendly and the unit is killed by the competing side,<br/>
+the killer won't be punsihed by negative score. Instead, Trident relationship will decrease.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_tridentHandleDamage">Wiki page</a></p>

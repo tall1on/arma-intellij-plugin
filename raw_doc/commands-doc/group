@@ -1,0 +1,5 @@
+<b>group</b><br/>
+<code>group object: Object -&gt; Group</code><br/>
+Returns the group a unit is assigned to.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/group">Wiki page</a></p>

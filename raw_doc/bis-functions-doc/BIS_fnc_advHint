@@ -1,0 +1,5 @@
+<b>BIS_fnc_advHint</b><br/>
+<code>BIS_fnc_advHint [classes: [String, String], [duration1: Number], [condition1: String], [duration2: Number], [condition2: String], [showing: Boolean], [onlyFullHint: Boolean], [onlyOnce: Boolean], [useSound: Boolean]] -&gt; Nothing</code><br/>
+Shows advanced hint to player.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_advHint">Wiki page</a></p>

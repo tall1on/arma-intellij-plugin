@@ -1,0 +1,5 @@
+<b>BIS_fnc_deleteInventory</b><br/>
+<code>BIS_fnc_deleteInventory [unit: Object, [target: Namespace | Group | Object, loadout: String]] -&gt; Boolean</code><br/>
+Delete loadout saved using BIS_fnc_saveInventory.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_deleteInventory">Wiki page</a></p>

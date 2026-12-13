@@ -1,0 +1,6 @@
+<b>isRealTime</b><br/>
+<code>isRealTime map: Control -&gt; Boolean</code><br/>
+Returns true if the mission editor is operating in real time mode.<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isRealTime">Wiki page</a></p>

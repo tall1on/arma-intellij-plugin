@@ -1,0 +1,5 @@
+<b>format</b><br/>
+<code>format [formatString: String, varN: Anything, ...] -&gt; String</code><br/>
+Composes a string containing other variables or other variable types. Converts any variable type to a string.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/format">Wiki page</a></p>

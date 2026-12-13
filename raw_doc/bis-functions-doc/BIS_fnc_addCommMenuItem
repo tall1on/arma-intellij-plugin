@@ -1,0 +1,5 @@
+<b>BIS_fnc_addCommMenuItem</b><br/>
+<code>BIS_fnc_addCommMenuItem [owner: Object, itemClass: String, [textArguments: Anything], [expressionArguments: Anything], [notification: String]] -&gt; Number</code><br/>
+Add communication menu to the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addCommMenuItem">Wiki page</a></p>

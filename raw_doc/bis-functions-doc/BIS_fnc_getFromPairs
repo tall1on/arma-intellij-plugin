@@ -1,0 +1,5 @@
+<b>BIS_fnc_getFromPairs</b><br/>
+<code>BIS_fnc_getFromPairs [array: Array&lt;Anything&gt;, key: String, [defaultValue: Anything]] -&gt; Anything</code><br/>
+Searches the associative array for the 1st occurance of the key string and returns the value associated with it. Search is not case sensitiv.<br/>
+<p><i>Since: Arma 3 1.02 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getFromPairs">Wiki page</a></p>

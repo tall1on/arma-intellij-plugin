@@ -1,0 +1,6 @@
+<b>getHit</b><br/>
+<code>vehicle: Object getHit selection: String -&gt; Number</code><br/>
+Returns selection damage. Same as getHitPointDamage, only the argument is selection part instead of hit point.<br/>
+Some part names are in Czech; see the translation table.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getHit">Wiki page</a></p>

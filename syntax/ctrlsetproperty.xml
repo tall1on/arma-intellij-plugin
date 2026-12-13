@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='ctrlSetProperty' version='2.24' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='control' optional='f' order='0'></param>
+        <param type='ARRAY' name='property' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='control' optional='f' order='0'></param>
+        <param type='HASHMAP' name='properties' optional='f' order='1'></param>
+    </syntax>
+</command>

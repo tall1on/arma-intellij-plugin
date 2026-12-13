@@ -1,0 +1,5 @@
+<b>setBatteryRTD</b><br/>
+<code>helicopterRTD: Object setBatteryRTD enable: Boolean -&gt; Nothing</code><br/>
+Toggle a helicopter's electrical systems on and off.<br/>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setBatteryRTD">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setVehicleRadar</b><br/>
+<code>vehicle: Object setVehicleRadar rule: 0 | 1 | 2 -&gt; Nothing</code><br/>
+Sets the AI rule of Radar usage (Emission Control). Automatic means Radar switched on only when in Combat. The command doesn't affect player-controlled vehicles.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleRadar">Wiki page</a></p>

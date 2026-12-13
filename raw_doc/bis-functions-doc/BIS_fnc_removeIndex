@@ -1,0 +1,9 @@
+<b>BIS_fnc_removeIndex</b><br/>
+<code>BIS_fnc_removeIndex [array: Array&lt;Anything&gt;, startIndex: Number, [endIndex: Number]] -&gt; Array&lt;Anything&gt;</code><br/>
+<code>BIS_fnc_removeIndex [array: Array&lt;Anything&gt;, indices: Array&lt;Number&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Takes an array, and returns a new array with the specified index(es) removed.<br/>
+This takes the array passed in the first parameter, and returns an array that has the index number in the second parameter removed.<br/>
+If a third parameter is passed, then a range of indexes will be removed.<br/>
+Alternatively, an array of indices to remove can be passed in the second parameter.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeIndex">Wiki page</a></p>

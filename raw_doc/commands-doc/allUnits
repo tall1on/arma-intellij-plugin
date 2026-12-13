@@ -1,0 +1,6 @@
+<b>allUnits</b><br/>
+<code>allUnits -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of all units, <b>except agents, dead units or units waiting for respawn</b>, outside and inside vehicles that were created on the following sides east, west, independent and civilian.<br/>
+To get all units of given side, use units Side.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allUnits">Wiki page</a></p>

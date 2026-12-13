@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='setTurretLimits' version='2.12' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='vehicle' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='turret' optional='f' order='0'></param>
+          <param type='NUMBER' name='minTurn' optional='f' order='1'></param>
+          <param type='NUMBER' name='maxTurn' optional='f' order='2'></param>
+          <param type='NUMBER' name='minElev' optional='f' order='3'></param>
+          <param type='NUMBER' name='maxElev' optional='f' order='4'></param>
+          <param type='BOOLEAN' name='soft' optional='t' order='5'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='vehicle' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='turret' optional='f' order='0'></param>
+        </array>
+    </syntax>
+</command>

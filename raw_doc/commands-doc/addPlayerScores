@@ -1,0 +1,11 @@
+<b>addPlayerScores</b><br/>
+<code>unit: Object addPlayerScores values: [Number, Number, Number, Number, Number] -&gt; Nothing</code><br/>
+MP server only: Adds player score.<br/>
+{ class=&quot;wikitable align-center&quot;<br/>
+! Kill Type<br/>
+infantry	 soft	 armor	 air	 killed<br/>
+! Score Points<br/>
+1		 2	 3		 5	 -1<br/>
+}<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Object Manipulation, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addPlayerScores">Wiki page</a></p>

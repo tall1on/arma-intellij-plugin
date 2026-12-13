@@ -1,0 +1,5 @@
+<b>camCommitted</b><br/>
+<code>camCommitted camera: Object -&gt; Boolean</code><br/>
+Checks if the conduction of the last camCommit call already finished.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camCommitted">Wiki page</a></p>

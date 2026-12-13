@@ -1,0 +1,5 @@
+<b>BIS_fnc_playerName</b><br/>
+<code>BIS_fnc_playerName -&gt; String</code><br/>
+Return current profile's name. Deprecated since Arma 3, use profileName instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_playerName">Wiki page</a></p>

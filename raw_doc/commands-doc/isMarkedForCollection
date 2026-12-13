@@ -1,0 +1,5 @@
+<b>isMarkedForCollection</b><br/>
+<code>isMarkedForCollection object: Object -&gt; Boolean</code><br/>
+Checks whether the object is marked for weapons collection.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isMarkedForCollection">Wiki page</a></p>

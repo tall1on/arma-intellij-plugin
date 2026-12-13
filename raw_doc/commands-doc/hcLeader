@@ -1,0 +1,5 @@
+<b>hcLeader</b><br/>
+<code>hcLeader group: Group -&gt; Object</code><br/>
+Returns group's high command commander.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hcLeader">Wiki page</a></p>

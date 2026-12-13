@@ -1,0 +1,5 @@
+<b>gameValueToJson</b><br/>
+<code>gameValueToJson data: Array&lt;[[Anything, Anything], [Anything, Anything]]&gt; -&gt; String</code><br/>
+Generate a JSON string from the provided array values.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gameValueToJson">Wiki page</a></p>

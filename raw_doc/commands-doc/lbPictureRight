@@ -1,0 +1,6 @@
+<b>lbPictureRight</b><br/>
+<code>lbPictureRight [idc: Number, index: Number] -&gt; String</code><br/>
+<code>control: Control lbPictureRight index: Number -&gt; String</code><br/>
+Returns the right picture name of the item with the given index of the listbox or combobox with id idc of the topmost user dialog.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbPictureRight">Wiki page</a></p>

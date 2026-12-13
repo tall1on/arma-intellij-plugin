@@ -1,0 +1,6 @@
+<b>BIS_fnc_bitwiseOR</b><br/>
+<code>BIS_fnc_bitwiseOR [num1: Number, num2: Number] -&gt; Number</code><br/>
+Performs bitwise OR operation on two decimal or hexadecimal unsigned 24 bit integers<br/>
+(Hexadecimal number representation is simply auto-converted into decimal by the engine)<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitwiseOR">Wiki page</a></p>

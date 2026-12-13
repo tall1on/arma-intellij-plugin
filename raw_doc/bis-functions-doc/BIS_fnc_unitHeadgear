@@ -1,0 +1,6 @@
+<b>BIS_fnc_unitHeadgear</b><br/>
+<code>BIS_fnc_unitHeadgear [unit: Object, headgear: Boolean | String | Array&lt;String | Number&gt;, facewear: Boolean | String | Array&lt;String | Number&gt;] -&gt; Boolean</code><br/>
+Randomise headgear and facewear of a character.<br/>
+If the randomization is disabled, only strings parameters will be processed, array will be ignored and considered as false.<br/>
+<p><i>Since: Arma 3 1.48 | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitHeadgear">Wiki page</a></p>

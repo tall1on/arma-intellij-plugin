@@ -1,0 +1,5 @@
+<b>disableNVGEquipment</b><br/>
+<code>vehicle: Object disableNVGEquipment state: Boolean -&gt; Nothing</code><br/>
+Enables or disables transport NV (Night Vision). To disable TI (Thermal Imaging) use disableTIEquipment.<br/>
+<p><i>Since: Arma 3 1.52 | Groups: Weapons | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableNVGEquipment">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>playSound</b><br/>
+<code>playSound soundName: String -&gt; Object</code><br/>
+<code>playSound [soundName: String, isSpeech: Boolean | 0 | 1 | 2, [offset: Number]] -&gt; Object</code><br/>
+Plays a sound from CfgSounds. Sound can be defined in missionConfigFile, configFile or campaignConfigFile.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playSound">Wiki page</a></p>

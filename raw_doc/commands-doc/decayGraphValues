@@ -1,0 +1,5 @@
+<b>decayGraphValues</b><br/>
+<code>decayGraphValues [lowerBoundValues: Array&lt;Number&gt;, graphValues: Array&lt;Number&gt;, coef: Number] -&gt; Array&lt;Number&gt;</code><br/>
+Multiplies graph values by the given coefficient. The corresponding lower bound value is used instead if the product is smaller than the bound.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/decayGraphValues">Wiki page</a></p>

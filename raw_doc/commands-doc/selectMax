@@ -1,0 +1,6 @@
+<b>selectMax</b><br/>
+<code>selectMax array: Array&lt;Number&gt; -&gt; Number</code><br/>
+Returns the array element with maximum numerical value. Engine solution to BIS_fnc_greatestNum and BIS_fnc_findExtreme. Therefore it is expected that supplied array consists of Numbers only. Booleans however are also supported and will be evaluated as Numbers: true - 1, false - 0.  nil value treated as 0.<br/>
+Other non Number elements (not recommended) will be evaluated as 0 and <b>Bad conversion: scalar</b> message will...<br/>
+<p><i>Since: Arma 3 1.66 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectMax">Wiki page</a></p>

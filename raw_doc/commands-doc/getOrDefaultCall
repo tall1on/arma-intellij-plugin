@@ -1,0 +1,6 @@
+<b>getOrDefaultCall</b><br/>
+<code>hashMap: HashMapUnknown getOrDefaultCall [key: HashMapKey, [code: Code], [set: Boolean]] -&gt; Anything</code><br/>
+Retrieves a value from the HashMap for the given 'key', executes given 'code' if key was not found and returns result.<br/>
+Additionally sets key to the code result value if *set* is true.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getOrDefaultCall">Wiki page</a></p>

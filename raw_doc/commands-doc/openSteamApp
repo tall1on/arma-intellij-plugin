@@ -1,0 +1,5 @@
+<b>openSteamApp</b><br/>
+<code>openSteamApp appID: Number -&gt; Boolean</code><br/>
+Opens a Steam application, returns false if it was not possible to run the application.<br/>
+<p><i>Since: Arma 3 1.78 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openSteamApp">Wiki page</a></p>

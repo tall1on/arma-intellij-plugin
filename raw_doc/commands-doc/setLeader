@@ -1,0 +1,6 @@
+<b>setLeader</b><br/>
+<code>team: TeamMember setLeader leader: TeamMember -&gt; Nothing</code><br/>
+To set a Group leader, see selectLeader.<br/>
+Set the leader of the given Team. Effect is local, unless both leader unit and team are local to PC on which command is executed, then effect is global.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLeader">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>rad</b><br/>
+<code>rad value: Number -&gt; Number</code><br/>
+Converts given value in degrees to radians. 1 radian equals 180 degrees divided by pi.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rad">Wiki page</a></p>

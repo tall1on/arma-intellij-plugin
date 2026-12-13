@@ -1,0 +1,5 @@
+<b>image</b><br/>
+<code>image filename: String -&gt; StructuredText</code><br/>
+Creates a structured text containing the given image. Use setAttributes to set additional attributes on the image.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, GUI Control, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/image">Wiki page</a></p>

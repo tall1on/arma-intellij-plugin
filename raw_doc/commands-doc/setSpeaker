@@ -1,0 +1,5 @@
+<b>setSpeaker</b><br/>
+<code>person: Object setSpeaker speaker: String -&gt; Nothing</code><br/>
+Sets the speaker of a person.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Unit Identity, Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSpeaker">Wiki page</a></p>

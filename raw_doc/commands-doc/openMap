@@ -1,0 +1,9 @@
+<b>openMap</b><br/>
+<code>openMap show: Boolean -&gt; Boolean</code><br/>
+<code>openMap [show: Boolean, forced: Boolean] -&gt; Boolean</code><br/>
+Opens or closes in-game map.<br/>
+If forced param is set to true and map is set to open, when the map is opened it cannot be closed manually and the user can get stuck requiring the game restart.<br/>
+Make sure you provide scripted mechanics to resolve this, should you need to force the map.<br/>
+Useful when you wish to keep user for example on respawn screen, where they could still interact with the map but cannot enter the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map, Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openMap">Wiki page</a></p>

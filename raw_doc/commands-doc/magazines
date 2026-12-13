@@ -1,0 +1,6 @@
+<b>magazines</b><br/>
+<code>magazines vehicle: Object -&gt; Array&lt;String&gt;</code><br/>
+<code>magazines [vehicle: Object, [includeEmpty: Boolean]] -&gt; Array&lt;String&gt;</code><br/>
+Returns array of type names of all vehicle's magazines. When applied to a unit, the command behaves differently and will omit magazines already loaded into unit's weapons. Use currentMagazine to get this information for a currently loaded magazine.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazines">Wiki page</a></p>

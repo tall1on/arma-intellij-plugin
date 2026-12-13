@@ -1,0 +1,5 @@
+<b>waypointForceBehaviour</b><br/>
+<code>waypointForceBehaviour waypoint: Waypoint -&gt; Boolean</code><br/>
+Returns true if the waypoint behavior is forced.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointForceBehaviour">Wiki page</a></p>

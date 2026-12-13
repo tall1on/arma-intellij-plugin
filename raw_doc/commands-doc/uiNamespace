@@ -1,0 +1,5 @@
+<b>uiNamespace</b><br/>
+<code>uiNamespace -&gt; Namespace</code><br/>
+Returns the global namespace attached to user interface.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, Variables, GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/uiNamespace">Wiki page</a></p>

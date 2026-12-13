@@ -1,0 +1,6 @@
+<b>formLeader</b><br/>
+<code>formLeader unitName: Object -&gt; Object</code><br/>
+Returns the formation leader of a given unit.<br/>
+This is often the same as the group leader, but not always, for example in cases when a unit is ordered to follow another unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formLeader">Wiki page</a></p>

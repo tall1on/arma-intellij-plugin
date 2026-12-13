@@ -1,0 +1,6 @@
+<b>setCustomWeightRTD</b><br/>
+<code>helicopterRTD: Object setCustomWeightRTD weight: Number -&gt; Nothing</code><br/>
+Add virtual custom weight to a helicopter's center of gravity. This can be used to simulate added internal payload for specific scenarios, and affects the flight model.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCustomWeightRTD">Wiki page</a></p>

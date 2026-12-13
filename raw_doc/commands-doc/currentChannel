@@ -1,0 +1,7 @@
+<b>currentChannel</b><br/>
+<code>currentChannel -&gt; Number</code><br/>
+Returns currently selected user chat channel on the UI (selected with &lt; and &gt; in multiplayer).<br/>
+{ class=&quot;wikitable align-center&quot;<br/>
+! colspan=&quot;13&quot;  channel ID number correspondence<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentChannel">Wiki page</a></p>

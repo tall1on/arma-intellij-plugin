@@ -1,0 +1,5 @@
+<b>getCustomAimCoef</b><br/>
+<code>getCustomAimCoef unit: Object -&gt; Number</code><br/>
+Returns aimPrecision from animation state with custom value that will directly affects weapon sway size and speed.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCustomAimCoef">Wiki page</a></p>

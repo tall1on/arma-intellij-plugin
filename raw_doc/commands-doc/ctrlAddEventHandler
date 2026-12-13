@@ -1,0 +1,5 @@
+<b>ctrlAddEventHandler</b><br/>
+<code>control: Control ctrlAddEventHandler [handler: String, function: String | Code] -&gt; Number</code><br/>
+Add an event handler to the given control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAddEventHandler">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_parseNumberSafe</b><br/>
+<code>BIS_fnc_parseNumberSafe [input: Number | String | Side | Config | Array&lt;Anything&gt;] -&gt; Number | Array&lt;Number&gt;</code><br/>
+Converts expression into a number. Can also convert array of expressions into an array of numbers. If expression does not return a number, 0 is returned.<br/>
+<p><i>Since: Arma 3 1.96 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_parseNumberSafe">Wiki page</a></p>

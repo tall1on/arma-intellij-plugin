@@ -1,0 +1,5 @@
+<b>player</b><br/>
+<code>player -&gt; Object</code><br/>
+A person object controlled by user. In Intros and Outros this isn't set by default and must be assigned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/player">Wiki page</a></p>

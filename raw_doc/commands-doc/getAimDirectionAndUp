@@ -1,0 +1,5 @@
+<b>getAimDirectionAndUp</b><br/>
+<code>getAimDirectionAndUp [soldier: Object, [isRenderScope: Boolean]] -&gt; [Anything, Anything]</code><br/>
+Returns the aim direction and up vectors of a soldier in model space. It returns where the weapon aim is wanted from the eyePos, not the actual weapon direction. For actual weapon direction, see weaponDirection.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAimDirectionAndUp">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATAddGroupOverlay</b><br/>
+<code>BIS_fnc_ORBATAddGroupOverlay [target: Config, texture: String, colour: [Anything, Anything, Anything, Anything], widthMulti: Number, heightMulti: Number, angle: Number, text: String, shadow: Boolean] -&gt; Number</code><br/>
+Register texture(s) to be displayed over CfgORBAT group.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATAddGroupOverlay">Wiki page</a></p>

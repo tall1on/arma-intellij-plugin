@@ -1,0 +1,5 @@
+<b>awake</b><br/>
+<code>object: Object awake awake: Boolean -&gt; Nothing</code><br/>
+Wakes up sleeping PhysX object or puts a PhysX object to sleep. In 2.10 this command can be used on corpses of type Man and has no effect on alive units. When unit gets killed it goes into ragdoll state for a short while, then the units get frozen and any simulation and collision is removed to save system resources. As a result, corpses do not react to their surrounding any more. Using this command will...<br/>
+<p><i>Since: Arma 3 2.08 | Groups: PhysX | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/awake">Wiki page</a></p>

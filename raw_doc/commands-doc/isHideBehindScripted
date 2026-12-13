@@ -1,0 +1,5 @@
+<b>isHideBehindScripted</b><br/>
+<code>isHideBehindScripted vehicle: Object -&gt; Boolean</code><br/>
+Return whether the vehicle has set the hideBehindScripted to true or not.<br/>
+<p><i>Since: ARMA1 1.00 | Groups: Broken Commands, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isHideBehindScripted">Wiki page</a></p>

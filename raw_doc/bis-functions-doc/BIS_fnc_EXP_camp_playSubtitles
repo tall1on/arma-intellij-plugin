@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_playSubtitles</b><br/>
+<code>BIS_fnc_EXP_camp_playSubtitles [subtitleDetailN: [String, String, Number], ...] -&gt; Boolean</code><br/>
+Displays the given subtitles at the correctly defined moments. Each array added to the parameters represents one subtitle.<br/>
+Subtitles can be cancelled by setting BIS_fnc_EXP_camp_playSubtitles_terminate to true.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_playSubtitles">Wiki page</a></p>

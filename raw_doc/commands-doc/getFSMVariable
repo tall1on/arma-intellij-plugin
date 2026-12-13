@@ -1,0 +1,6 @@
+<b>getFSMVariable</b><br/>
+<code>FSMhandle: Number getFSMVariable name: String -&gt; Anything</code><br/>
+<code>FSMhandle: Number getFSMVariable [name: String, defaultValue: Anything] -&gt; Anything</code><br/>
+Return the value of variable in the variable space of given FSM. The FSM handle is the number returned by the execFSM command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getFSMVariable">Wiki page</a></p>

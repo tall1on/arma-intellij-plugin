@@ -1,0 +1,5 @@
+<b>setVehicleReportRemoteTargets</b><br/>
+<code>vehicle: Object setVehicleReportRemoteTargets bool: Boolean -&gt; Nothing</code><br/>
+Sets that the vehicle will share targets that were acquired by its own sensors via datalink to the Side center.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleReportRemoteTargets">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>allowGetIn</b><br/>
+<code>unitArray: Array&lt;Object&gt; allowGetIn allow: Boolean -&gt; Nothing</code><br/>
+Set if the units given in the list are allowed to enter vehicles.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowGetIn">Wiki page</a></p>

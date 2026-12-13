@@ -1,0 +1,6 @@
+<b>lockTurret</b><br/>
+<code>vehicle: Object lockTurret [turretPath: TurretPath, lock: Boolean] -&gt; Nothing</code><br/>
+Lock the gunner position of the vehicle turret.<br/>
+This command will remove user &quot;get in&quot; action (not &quot;get out&quot;) but will also stop player getting into vehicle via script commands unlike lock command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockTurret">Wiki page</a></p>

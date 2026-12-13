@@ -1,0 +1,6 @@
+<b>get3DENMissionAttribute</b><br/>
+<code>section: String get3DENMissionAttribute class: String -&gt; Anything</code><br/>
+Return value of scenario attribute. For a list of all available mission attributes see Mission Attributes.<br/>
+Attributes are available only within the Eden Editor workspace. You cannot access them in scenario preview or exported scenario!<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENMissionAttribute">Wiki page</a></p>

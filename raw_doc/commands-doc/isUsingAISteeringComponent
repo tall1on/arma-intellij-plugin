@@ -1,0 +1,5 @@
+<b>isUsingAISteeringComponent</b><br/>
+<code>isUsingAISteeringComponent -&gt; Boolean</code><br/>
+Returns whether the AI steering component setting is enabled globally.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: AI Behaviour | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isUsingAISteeringComponent">Wiki page</a></p>

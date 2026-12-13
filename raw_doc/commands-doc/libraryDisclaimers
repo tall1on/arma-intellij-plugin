@@ -1,0 +1,5 @@
+<b>libraryDisclaimers</b><br/>
+<code>libraryDisclaimers -&gt; [String]</code><br/>
+Returns the library disclaimers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/libraryDisclaimers">Wiki page</a></p>

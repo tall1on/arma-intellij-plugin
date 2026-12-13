@@ -1,0 +1,6 @@
+<b>nearestLocationWithDubbing</b><br/>
+<code>nearestLocationWithDubbing position: Position3dAGL | Position2d -&gt; Location</code><br/>
+Find the nearest location having a non-empty speech.<br/>
+No locations are dubbed in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestLocationWithDubbing">Wiki page</a></p>

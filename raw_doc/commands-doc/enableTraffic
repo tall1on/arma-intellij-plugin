@@ -1,0 +1,5 @@
+<b>enableTraffic</b><br/>
+<code>enableTraffic enable: Boolean -&gt; Nothing</code><br/>
+Enable ambient traffic. This command does nothing in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableTraffic">Wiki page</a></p>

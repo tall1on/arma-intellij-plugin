@@ -1,0 +1,5 @@
+<b>worldSize</b><br/>
+<code>worldSize -&gt; Number</code><br/>
+Returns the engine calculated size (terrain side length) of the current world in meters. In Arma, terrains are always square. (BIS_fnc_mapSize may return the same value, but is just a simple look up in config).<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/worldSize">Wiki page</a></p>

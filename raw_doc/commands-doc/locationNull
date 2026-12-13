@@ -1,0 +1,5 @@
+<b>locationNull</b><br/>
+<code>locationNull -&gt; Location</code><br/>
+A non-existing Location. To compare non-existent locations use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/locationNull">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_controlConfigs</b><br/>
+<code>BIS_fnc_controlConfigs [display: Display, path: Config] -&gt; [[Anything, Anything], [Anything, Anything], Anything, [Anything, Anything]]</code><br/>
+Return config paths to all display controls.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_controlConfigs">Wiki page</a></p>

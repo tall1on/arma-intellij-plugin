@@ -1,0 +1,5 @@
+<b>setLightFlareSize</b><br/>
+<code>light: Object setLightFlareSize size: Number -&gt; Nothing</code><br/>
+Sets relative size of the flare for the light.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightFlareSize">Wiki page</a></p>

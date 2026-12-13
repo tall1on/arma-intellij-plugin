@@ -1,0 +1,6 @@
+<b>surfaceTexture</b><br/>
+<code>surfaceTexture [x: Number, y: Number, useLayerMask: Number | Boolean] -&gt; String</code><br/>
+Same as surfaceType, but returns texture path to ground texture as string.<br/>
+The texture returned is of the ground, even if there is a road at that position. To get road texture use getRoadInfo command.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/surfaceTexture">Wiki page</a></p>

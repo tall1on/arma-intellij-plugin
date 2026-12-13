@@ -1,0 +1,5 @@
+<b>toJSON</b><br/>
+<code>toJSON data: Boolean | Number | String | Array&lt;Anything&gt; | HashMapUnknown | Nothing -&gt; String</code><br/>
+Converts data to <a href="https://en.wikipedia.org/wiki/JSON">JSON</a>.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toJSON">Wiki page</a></p>

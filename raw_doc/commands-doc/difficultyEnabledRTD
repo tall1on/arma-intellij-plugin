@@ -1,0 +1,6 @@
+<b>difficultyEnabledRTD</b><br/>
+<code>difficultyEnabledRTD -&gt; Boolean</code><br/>
+Returns true if Advanced Flight Model is enabled.<br/>
+Forcing of rotorlib simulation could be done with mission param forceRotorLibSimulation.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD, Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/difficultyEnabledRTD">Wiki page</a></p>

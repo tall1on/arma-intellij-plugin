@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_getPlayRate</b><br/>
+<code>BIS_fnc_timeline_getPlayRate [timeline: Object] -&gt; Number</code><br/>
+Returns the play rate of this timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_getPlayRate">Wiki page</a></p>

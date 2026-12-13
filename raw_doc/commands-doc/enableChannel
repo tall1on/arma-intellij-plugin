@@ -1,0 +1,13 @@
+<b>enableChannel</b><br/>
+<code>channelID: Number enableChannel enable: Boolean -&gt; Nothing</code><br/>
+<code>channelID: Number enableChannel [chat: Boolean, VoN: Boolean] -&gt; Nothing</code><br/>
+Enables/disables UI functionality which is responsible for sending text or voice chat to the given chat channel.<br/>
+This command:<br/>
+<ul>
+<li>can override Description.ext or server config's channel setting</li>
+<li>cannot disable Global channel for the admin or server host, because Global channel is always available for the admin</li>
+<li>does not disable *incoming* text or voice</li>
+<li>actively interrupts (since</li>
+</ul>
+<p><i>Since: Arma 3 1.42 | Groups: Radio and Chat | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableChannel">Wiki page</a></p>

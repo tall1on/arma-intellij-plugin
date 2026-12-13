@@ -1,0 +1,5 @@
+<b>didJIPOwner</b><br/>
+<code>didJIPOwner object: Object -&gt; Boolean</code><br/>
+Checks if the current owner of supplied Object Joined In Progress. Returns false on clients.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/didJIPOwner">Wiki page</a></p>

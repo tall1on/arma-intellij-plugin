@@ -1,0 +1,5 @@
+<b>vectorDiff</b><br/>
+<code>vector1: Array&lt;Number&gt; vectorDiff vector2: Array&lt;Number&gt; -&gt; Array&lt;Number&gt;</code><br/>
+Subtracts one 3D vector from another. (vector1 - vector2)<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDiff">Wiki page</a></p>

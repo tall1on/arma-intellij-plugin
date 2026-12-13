@@ -1,0 +1,5 @@
+<b>face</b><br/>
+<code>face person: Object -&gt; String</code><br/>
+Returns the face class of a person as it is written in 'CfgFaces'.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Unit Identity | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/face">Wiki page</a></p>

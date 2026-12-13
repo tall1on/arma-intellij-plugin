@@ -1,0 +1,6 @@
+<b>processInitCommands</b><br/>
+<code>processInitCommands -&gt; Nothing</code><br/>
+Process statements stored using setVehicleInit. The statements will only be executed once even if processInitCommands is called multiple times.<br/>
+For security reasons, the command was disabled in Arma 3.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: System | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/processInitCommands">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>owner</b><br/>
+<code>owner object: Object -&gt; Number</code><br/>
+On server machine, returns the machine network ID of the client to which the object is local. Otherwise returns 0. For use on clients clientOwner command is available. To find out the owner of a Group, use groupOwner.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/owner">Wiki page</a></p>

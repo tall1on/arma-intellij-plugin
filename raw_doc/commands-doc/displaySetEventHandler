@@ -1,0 +1,7 @@
+<b>displaySetEventHandler</b><br/>
+<code>display: Display displaySetEventHandler [handlerName: String, function: String] -&gt; Nothing</code><br/>
+Sets given event handler of given display.<br/>
+The return code of the provided function should indicate whether this event was handled correctly. This implies telling the engine whether it is default code should be executed.<br/>
+See User Interface Event Handlers for the full list of handler names.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displaySetEventHandler">Wiki page</a></p>

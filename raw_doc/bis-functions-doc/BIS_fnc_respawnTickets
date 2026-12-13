@@ -1,0 +1,6 @@
+<b>BIS_fnc_respawnTickets</b><br/>
+<code>BIS_fnc_respawnTickets [target: Namespace | Side | Group | Object, tickets: Number, dynamicTarget: Boolean] -&gt; Number</code><br/>
+<code>BIS_fnc_respawnTickets [] -&gt; Number</code><br/>
+Manage respawn tickets used by Tickets respawn template.<br/>
+<p><i>Since: Arma 3 0.74 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnTickets">Wiki page</a></p>

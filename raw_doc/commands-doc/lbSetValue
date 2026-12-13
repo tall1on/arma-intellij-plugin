@@ -1,0 +1,6 @@
+<b>lbSetValue</b><br/>
+<code>lbSetValue [idc: Number, index: Number, value: Number] -&gt; Nothing</code><br/>
+<code>control: Control lbSetValue [index: Number, value: Number] -&gt; Nothing</code><br/>
+Sets the additional value in the row with the given index of a CT_LISTBOX or CT_COMBO control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetValue">Wiki page</a></p>

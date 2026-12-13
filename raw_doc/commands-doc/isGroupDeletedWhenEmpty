@@ -1,0 +1,7 @@
+<b>isGroupDeletedWhenEmpty</b><br/>
+<code>isGroupDeletedWhenEmpty group: Group -&gt; Boolean</code><br/>
+Checks if the given group marked for auto-deletion when empty. See deleteGroupWhenEmpty.<br/>
+It might take up to a minute for the groups marked for auto-deletion when empty to get deleted when they become empty.<br/>
+This command is only a getter for the deleteWhenEmpty flag in createGroup command or deleteGroupWhenEmpty command. All it does is it shows what the flag was set to during group creation. True does not mean the...<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isGroupDeletedWhenEmpty">Wiki page</a></p>

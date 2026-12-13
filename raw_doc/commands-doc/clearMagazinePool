@@ -1,0 +1,5 @@
+<b>clearMagazinePool</b><br/>
+<code>clearMagazinePool -&gt; Nothing</code><br/>
+Removes all magazines from the magazine pool, of which the player may choose in the following missions. Available in campaigns only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearMagazinePool">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctrlSetFontP</b><br/>
+<code>control: Control ctrlSetFontP fontOrSize: String | Number -&gt; Nothing</code><br/>
+Sets P font of given HTML control or its size.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontP">Wiki page</a></p>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getAimDirectionAndUp' version='2.22' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='soldier' optional='f' order='0'></param>
+          <param type='BOOLEAN' name='isRenderScope' optional='t' order='1'></param>
+        </array>
+    </syntax>
+</command>

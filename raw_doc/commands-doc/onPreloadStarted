@@ -1,0 +1,5 @@
+<b>onPreloadStarted</b><br/>
+<code>onPreloadStarted command: String | Code -&gt; Nothing</code><br/>
+Defines an action performed just before the preload screen started. Preload event occurs after briefing screen on mission start.This event handler also fires on client after user closes the main map.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onPreloadStarted">Wiki page</a></p>

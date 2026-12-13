@@ -1,0 +1,5 @@
+<b>scudState</b><br/>
+<code>scudState scudName: Object -&gt; 0 | 1 | 2 | 3 | 4</code><br/>
+Return the current state of given Scud launcher.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/scudState">Wiki page</a></p>

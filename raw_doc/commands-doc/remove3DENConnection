@@ -1,0 +1,5 @@
+<b>remove3DENConnection</b><br/>
+<code>remove3DENConnection [type: String, from: Array&lt;EdenEntity&gt;, to: EdenEntity] -&gt; Nothing</code><br/>
+Removes connection between entities.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remove3DENConnection">Wiki page</a></p>

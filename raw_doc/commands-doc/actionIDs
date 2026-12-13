@@ -1,0 +1,5 @@
+<b>actionIDs</b><br/>
+<code>actionIDs entity: Object -&gt; Array&lt;Number&gt;</code><br/>
+Lists the user actions currently on an entity, so they can be inspected with actionParams, changed with setUserActionText or removed with removeAction without keeping track of the IDs addAction returned.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Interaction | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionIDs">Wiki page</a></p>

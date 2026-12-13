@@ -1,0 +1,6 @@
+<b>titleCut</b><br/>
+<code>titleCut [text: String, type: String, [speed: Number]] -&gt; Nothing</code><br/>
+Displays text on screen.<br/>
+cutText should be used instead.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/titleCut">Wiki page</a></p>

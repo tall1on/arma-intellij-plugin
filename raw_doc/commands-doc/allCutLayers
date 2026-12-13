@@ -1,0 +1,7 @@
+<b>allCutLayers</b><br/>
+<code>allCutLayers -&gt; Array&lt;String&gt;</code><br/>
+Returns all named layers used by cutRsc, cutText, cutObj or cutFadeOut.<br/>
+The layer normally would be added on the first use of any of the aforementioned commands, however if a layer needs to be reserved it could be done like so:<br/>
+private _layerNum = &quot;TAG_myLayerName&quot; cutFadeOut 0;<br/>
+<p><i>Since: Arma 3 1.58 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allCutLayers">Wiki page</a></p>

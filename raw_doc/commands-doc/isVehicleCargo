@@ -1,0 +1,5 @@
+<b>isVehicleCargo</b><br/>
+<code>isVehicleCargo cargo: Object -&gt; Object</code><br/>
+Despite a misleading name, returns the vehicle that is transporting given vehicle in cargo. If the given vehicle is not in vehicle cargo, objNull is returned.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Vehicle in Vehicle Transport | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isVehicleCargo">Wiki page</a></p>

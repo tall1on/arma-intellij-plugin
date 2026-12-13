@@ -1,0 +1,5 @@
+<b>difficultyEnabled</b><br/>
+<code>difficultyEnabled flagName: String -&gt; Boolean</code><br/>
+Checks specific difficulty settings of the current user. Difficulty flag names can be found in the ArmA profile file under class Difficulties/xxx/Flags (xxx being regular or veteran).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/difficultyEnabled">Wiki page</a></p>

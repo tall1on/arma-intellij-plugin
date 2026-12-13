@@ -1,0 +1,5 @@
+<b>windDir</b><br/>
+<code>windDir -&gt; Number</code><br/>
+Returns the current wind azimuth.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/windDir">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskVar</b><br/>
+<code>BIS_fnc_taskVar taskID: String -&gt; String</code><br/>
+Returns task's variable name. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskVar">Wiki page</a></p>

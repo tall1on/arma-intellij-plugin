@@ -1,0 +1,5 @@
+<b>deleteStatus</b><br/>
+<code>deleteStatus statusName: String -&gt; Boolean</code><br/>
+Deletes a status created with saveStatus from the campaign's progress file.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteStatus">Wiki page</a></p>

@@ -1,0 +1,10 @@
+<b>disableCollisionWith</b><br/>
+<code>vehicle1: Object disableCollisionWith vehicle2: Object -&gt; Nothing</code><br/>
+Disable collision between provided objects. The collision is always disabled for both objects in the arguments.<br/>
+<ul>
+<li>this command does not disable collision between PhysX objects</li>
+<li>this command has to be executed where objects are local, and as long as they do not change locality, the effect of this command will be global:</li>
+</ul>
+** if the two objects are not local to the same computer, then it has to be executed on both...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableCollisionWith">Wiki page</a></p>

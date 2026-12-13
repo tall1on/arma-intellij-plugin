@@ -1,0 +1,5 @@
+<b>BIS_fnc_posDegToWorld</b><br/>
+<code>BIS_fnc_posDegToWorld [longitude: Number, latitude: Number, [world: String]] -&gt; Array&lt;Number&gt;</code><br/>
+Convert latitude/longtitude coordinates into game world position.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_posDegToWorld">Wiki page</a></p>

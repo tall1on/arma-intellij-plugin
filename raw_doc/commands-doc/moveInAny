@@ -1,0 +1,6 @@
+<b>moveInAny</b><br/>
+<code>unit: Object moveInAny vehicle: Object -&gt; Boolean</code><br/>
+<code>unit: Object moveInAny [vehicle: Object, positions: Array&lt;String&gt;, [ignoreLocked: Boolean]] -&gt; Boolean</code><br/>
+Moves unit to the first available seat in the specified vehicle.<br/>
+<p><i>Since: Arma 3 1.18 | Groups: Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveInAny">Wiki page</a></p>

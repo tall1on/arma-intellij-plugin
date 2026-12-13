@@ -1,0 +1,5 @@
+<b>triggerInterval</b><br/>
+<code>triggerInterval trigger: Object -&gt; Number</code><br/>
+Returns trigger condition check frequency in seconds.<br/>
+<p><i>Since: Arma 3 1.98 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerInterval">Wiki page</a></p>

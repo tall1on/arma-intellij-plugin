@@ -1,0 +1,5 @@
+<b>setSpeedMode</b><br/>
+<code>groupName: Object | Group setSpeedMode mode: &quot;UNCHANGED&quot; | &quot;LIMITED&quot; | &quot;NORMAL&quot; | &quot;FULL&quot; -&gt; Nothing</code><br/>
+Sets group speed mode. If unit is passed as param, unit's group is used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSpeedMode">Wiki page</a></p>

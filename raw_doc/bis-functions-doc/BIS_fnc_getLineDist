@@ -1,0 +1,5 @@
+<b>BIS_fnc_getLineDist</b><br/>
+<code>BIS_fnc_getLineDist [start1: Number, length1: Number, start2: Number, length2: Number] -&gt; Number</code><br/>
+Return the distance between two sections of a virtual straight line.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getLineDist">Wiki page</a></p>

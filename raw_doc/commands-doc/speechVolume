@@ -1,0 +1,5 @@
+<b>speechVolume</b><br/>
+<code>speechVolume -&gt; Number</code><br/>
+Returns the current speech volume (set by fadeSpeech)<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/speechVolume">Wiki page</a></p>

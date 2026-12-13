@@ -1,0 +1,5 @@
+<b>BIS_fnc_sideColor</b><br/>
+<code>BIS_fnc_sideColor [side: Side, [returnString: Boolean]] -&gt; String | ArrayColorRgba</code><br/>
+Returns colour of define side either as Array in format RGBA or the name of the colour as String<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sideColor">Wiki page</a></p>

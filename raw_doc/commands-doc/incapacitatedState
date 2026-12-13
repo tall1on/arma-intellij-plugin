@@ -1,0 +1,5 @@
+<b>incapacitatedState</b><br/>
+<code>incapacitatedState person: Object -&gt; &quot;UNCONSCIOUS&quot; | &quot;MOVING&quot; | &quot;SHOOTING&quot; | &quot;&quot;</code><br/>
+Returns the incapacitated sub-state of the given unit, when the lifeState of the unit is &quot;INCAPACITATED&quot;.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/incapacitatedState">Wiki page</a></p>

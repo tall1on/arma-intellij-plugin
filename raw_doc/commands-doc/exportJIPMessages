@@ -1,0 +1,12 @@
+<b>exportJIPMessages</b><br/>
+<code>exportJIPMessages fileName: String -&gt; Nothing</code><br/>
+Creates a log file containing an overview on all JIP (network) messages currently in the JIP queue.<br/>
+The file is created in the same directory as .rpt file.<br/>
+BattlEye's RCON variant of this command is #exportJIPqueue (see also Multiplayer Server Commands).<br/>
+File name examples:<br/>
+<ul>
+<li>jipqueue_12024_2024-10-25_11-31-11.log (using #exportJIPqueue chat command)</li>
+<li>jipqueue-12024-2024-10-25_11-31-11.fileNameParameter.log...</li>
+</ul>
+<p><i>Since: Arma 3 1.56 | Groups: Diagnostic, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/exportJIPMessages">Wiki page</a></p>

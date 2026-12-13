@@ -1,0 +1,6 @@
+<b>lbTooltip</b><br/>
+<code>lbTooltip [idc: Number, index: Number] -&gt; String</code><br/>
+<code>control: Control lbTooltip index: Number -&gt; String</code><br/>
+Returns tooltip for ListBox, ComboBox and Toolbox<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbTooltip">Wiki page</a></p>

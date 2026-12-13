@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportCfgVehiclesAssetDB</b><br/>
+<code>BIS_fnc_exportCfgVehiclesAssetDB [side: &quot;CSAT&quot; | &quot;NATO&quot; | &quot;Guerrilla&quot;, [category: Number]] -&gt; Nothing</code><br/>
+Copies CfgVehicles information to clipboard in wiki format.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportCfgVehiclesAssetDB">Wiki page</a></p>

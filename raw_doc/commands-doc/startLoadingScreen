@@ -1,0 +1,6 @@
+<b>startLoadingScreen</b><br/>
+<code>startLoadingScreen [text: String, [resource: String]] -&gt; Nothing</code><br/>
+Shows loading screen with the given text, using the given resource.<br/>
+While loading screen is shown, simulation and scene drawing is disabled, user control is disabled, mouse cursor is hidden, scripts run at full speed (50ms per frame instead of 3ms per frame for Scheduled Scripts).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/startLoadingScreen">Wiki page</a></p>

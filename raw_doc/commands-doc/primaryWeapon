@@ -1,0 +1,5 @@
+<b>primaryWeapon</b><br/>
+<code>primaryWeapon unit: Object -&gt; String</code><br/>
+Returns name of unit's primary weapon. This command will also return a weapon class name if the weapon is not used by the player, for example, it is on the unit's back. Use currentWeapon to get the weapon the unit is using.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/primaryWeapon">Wiki page</a></p>

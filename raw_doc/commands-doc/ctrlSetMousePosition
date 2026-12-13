@@ -1,0 +1,5 @@
+<b>ctrlSetMousePosition</b><br/>
+<code>control: Control ctrlSetMousePosition [x: Number, y: Number] -&gt; Nothing</code><br/>
+Similar to setMousePosition but relative to the given control.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetMousePosition">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>regexFind</b><br/>
+<code>haystack: String regexFind [pattern: String, [startOffset: Number]] -&gt; Array&lt;Array&lt;[String, Number]&gt;&gt;</code><br/>
+Searches in a string with a regular expression.<br/>
+See Arma 3: Regular Expressions.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Strings - Regular Expression | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/regexFind">Wiki page</a></p>

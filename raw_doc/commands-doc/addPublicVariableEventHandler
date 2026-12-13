@@ -1,0 +1,6 @@
+<b>addPublicVariableEventHandler</b><br/>
+<code>varName: String addPublicVariableEventHandler code: Code -&gt; Nothing</code><br/>
+<code>varName: String addPublicVariableEventHandler [target: Object | Group | TeamMember, code: Code] -&gt; Nothing</code><br/>
+This command is deprecated since (arma3 1.52 and the introduction of remoteExec and remoteExecCall.)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, Event Handlers, Multiplayer, Variables | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addPublicVariableEventHandler">Wiki page</a></p>

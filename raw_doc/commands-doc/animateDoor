@@ -1,0 +1,5 @@
+<b>animateDoor</b><br/>
+<code>object: Object animateDoor [doorname: String, phase: Number, [instant: Boolean]] -&gt; Nothing</code><br/>
+Animates a door on a vehicle. Animation is defined in config file in CfgVehicles -&gt; AnimationSources. Wanted animation phase is set with phase param. This command works only on animation sources with &quot;door&quot; controller. Door_L in the example below can be animated with animateDoor but not CargoRamp_Open: heli animateDoor [&quot;Door_L&quot;, 1];animateDoor phase param will be rounded: anything &gt;0.5 will be rounded to 1 and...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animateDoor">Wiki page</a></p>

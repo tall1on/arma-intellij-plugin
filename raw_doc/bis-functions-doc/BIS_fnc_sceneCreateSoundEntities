@@ -1,0 +1,13 @@
+<b>BIS_fnc_sceneCreateSoundEntities</b><br/>
+/*******************************************************************************<br/>
+*	version: 	1.0<br/>
+*	name:		create sound entities<br/>
+*	description:	creates sound entities(logic objects) and attaches to<br/>
+*			an objects passed as parameter<br/>
+*			After scene end it will detach and delete all created<br/>
+*			sound entities (if scene was executed from scenes<br/>
+*			controller.<br/>
+*<br/>
+*	paramater:	objects - ARRAY of OBJECTS in...<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneCreateSoundEntities">Wiki page</a></p>

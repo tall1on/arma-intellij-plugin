@@ -1,0 +1,5 @@
+<b>ctSetHeaderTemplate</b><br/>
+<code>control: Control ctSetHeaderTemplate config: Config -&gt; Nothing</code><br/>
+Takes config path to the new header template. Clears the whole RscControlsTable and sets the new header template.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctSetHeaderTemplate">Wiki page</a></p>

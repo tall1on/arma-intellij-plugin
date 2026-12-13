@@ -1,0 +1,4 @@
+<b>BIS_fnc_missionHandlers</b><br/>
+#define VAR_RELOADS	(missionname + &quot;_reloads_&quot; + str ismultiplayer)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missionHandlers">Wiki page</a></p>

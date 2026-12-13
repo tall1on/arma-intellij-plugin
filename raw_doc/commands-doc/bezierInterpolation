@@ -1,0 +1,5 @@
+<b>bezierInterpolation</b><br/>
+<code>progress: Number bezierInterpolation positions: Array&lt;Position3d&gt; -&gt; Position3d</code><br/>
+Gets interpolated value based on <a href="https://en.wikipedia.org/wiki/Bézier_curve">Bézier curve</a> with given control points (progress value is 0...1 for a curve that starts at pos0 and finishes at posN)<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/bezierInterpolation">Wiki page</a></p>

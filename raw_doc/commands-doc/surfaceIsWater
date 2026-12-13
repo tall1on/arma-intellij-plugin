@@ -1,0 +1,5 @@
+<b>surfaceIsWater</b><br/>
+<code>surfaceIsWater position: Position2d | Position3d -&gt; Boolean</code><br/>
+Returns whether there is water at given position. In Arma 3, it also detects pond objects, but only if they are loaded in memory (normally only true if the objects are within the object view distance)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/surfaceIsWater">Wiki page</a></p>

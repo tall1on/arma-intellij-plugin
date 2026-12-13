@@ -1,0 +1,9 @@
+<b>lnbSetTooltip</b><br/>
+<code>lnbSetTooltip [idc: Number, [row: Number, column: Number], text: String] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetTooltip [[row: Number, column: Number], text: String] -&gt; Nothing</code><br/>
+Sets tooltip on the item with the given row and column of CT_LISTNBOX.<br/>
+By default, tooltips are added for all columns no matter what column index is provided.<br/>
+This behaviour can be overwritten since (arma3 2.02 by setting the control's property tooltipPerColumn to true.<br/>
+See [[CT_LISTNBOX#tooltipPerColumn)<br/>
+<p><i>Since: Arma 3 1.94 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetTooltip">Wiki page</a></p>

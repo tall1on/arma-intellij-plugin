@@ -1,0 +1,5 @@
+<b>missionNamespace</b><br/>
+<code>missionNamespace -&gt; Namespace</code><br/>
+Returns the global namespace attached to mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionNamespace">Wiki page</a></p>

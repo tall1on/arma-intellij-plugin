@@ -1,0 +1,5 @@
+<b>BIS_fnc_showMarkerArray</b><br/>
+<code>BIS_fnc_showMarkerArray [marker: Array&lt;Anything&gt;, [duration: Number], [hideAfter: Boolean]] -&gt; Nothing</code><br/>
+Unhide the markers sequentially.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showMarkerArray">Wiki page</a></p>

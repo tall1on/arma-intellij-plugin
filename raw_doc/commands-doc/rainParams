@@ -1,0 +1,5 @@
+<b>rainParams</b><br/>
+<code>rainParams -&gt; [String, Number, Number, Number, Number, Number, Number, Number, Number, Number, ArrayColorRgba, Number, Number, Number, Number, Boolean, Boolean]</code><br/>
+Returns currently set RainParticles params, custom or default.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rainParams">Wiki page</a></p>

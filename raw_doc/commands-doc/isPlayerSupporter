@@ -1,0 +1,5 @@
+<b>isPlayerSupporter</b><br/>
+<code>isPlayerSupporter unit: Object -&gt; Boolean</code><br/>
+Get if the provided player has the supporter (VIP) status.<br/>
+<p><i>Groups: Argo | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isPlayerSupporter">Wiki page</a></p>

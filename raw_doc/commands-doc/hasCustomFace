@@ -1,0 +1,6 @@
+<b>hasCustomFace</b><br/>
+<code>hasCustomFace person: Object -&gt; Boolean</code><br/>
+Get whether or not a player has an available custom face file.<br/>
+To check if this custom face is currently being used, use face (returns &quot;Custom&quot; in that case).<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Unit Identity | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hasCustomFace">Wiki page</a></p>

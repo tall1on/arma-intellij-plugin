@@ -1,0 +1,5 @@
+<b>getCargoIndex</b><br/>
+<code>vehicle: Object getCargoIndex unit: Object -&gt; Number</code><br/>
+Returns index of the unit in cargo. -1 if not in cargo.<br/>
+<p><i>Since: Arma 3 1.26 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCargoIndex">Wiki page</a></p>

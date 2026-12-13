@@ -1,0 +1,6 @@
+<b>setParticleClass</b><br/>
+<code>source: Object setParticleClass className: String -&gt; Nothing</code><br/>
+Sets particle source parameters using existing particle config from CfgCloudlets class. Use setParticleParams subsequently if you need to overwrite some values.<br/>
+simple expressions]], they will not be evaluated by this command, which might make the whole class unusable in script.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setParticleClass">Wiki page</a></p>

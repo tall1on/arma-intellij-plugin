@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENExportSQF</b><br/>
+<code>BIS_fnc_3DENExportSQF [[showWindow: Boolean], [exportLayers: Boolean], [center: Position], [checkBlacklist: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Export 3DEN mission to SQF script. When called, the script will dynamically recreate the mission.<br/>
+<p><i>Since: Arma 3 1.86 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENExportSQF">Wiki page</a></p>

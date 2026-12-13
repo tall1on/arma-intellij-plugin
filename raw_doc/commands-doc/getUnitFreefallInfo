@@ -1,0 +1,5 @@
+<b>getUnitFreefallInfo</b><br/>
+<code>getUnitFreefallInfo unit: Object -&gt; [Boolean, Boolean, Number]</code><br/>
+Returns a unit's freefall information.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnitFreefallInfo">Wiki page</a></p>

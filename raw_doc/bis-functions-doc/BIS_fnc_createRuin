@@ -1,0 +1,5 @@
+<b>BIS_fnc_createRuin</b><br/>
+<code>BIS_fnc_createRuin building: Object -&gt; Object</code><br/>
+Create a building ruin and hide the original object.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_createRuin">Wiki page</a></p>

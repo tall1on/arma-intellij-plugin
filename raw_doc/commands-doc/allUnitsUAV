@@ -1,0 +1,5 @@
+<b>allUnitsUAV</b><br/>
+<code>allUnitsUAV -&gt; Array&lt;Object&gt;</code><br/>
+Return a list of all UAV vehicles.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Remote Control, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allUnitsUAV">Wiki page</a></p>

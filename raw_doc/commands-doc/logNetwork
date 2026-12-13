@@ -1,0 +1,6 @@
+<b>logNetwork</b><br/>
+<code>logNetwork [logFile: String, [filter: Array&lt;String&gt;]] -&gt; Number</code><br/>
+Registers new log file recording a network traffic and returns handle of the log. The log file is saved inside the Arma 3 root folder.<br/>
+logNetwork can potentially create a large log file.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Multiplayer, Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/logNetwork">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>hint</b><br/>
+<code>hint message: String | StructuredText -&gt; Nothing</code><br/>
+Outputs a hint message to the right of the screen (left of the screen in OFP) with a sound (except in ).<br/>
+To split message in multiple lines either use Structured Text or \n (in lower case).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction, Structured Text, Strings | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hint">Wiki page</a></p>

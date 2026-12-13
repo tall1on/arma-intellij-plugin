@@ -1,0 +1,6 @@
+<b>BIS_fnc_exportMapToBiTXT</b><br/>
+<code>BIS_fnc_exportMapToBiTXT [[resolution: Number], [size: Number], [zCoeff: Number]] -&gt; String</code><br/>
+Returns terrain height map to BiTXT (Universal Bistudio TXT) format, which can be imported to Object Builder. Output is also copied to clipboard.<br/>
+Be wary that <b>this function is CPU-demanding</b> and may lock your computer for minutes!<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportMapToBiTXT">Wiki page</a></p>

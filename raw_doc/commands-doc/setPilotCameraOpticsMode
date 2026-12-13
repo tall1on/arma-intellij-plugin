@@ -1,0 +1,5 @@
+<b>setPilotCameraOpticsMode</b><br/>
+<code>object: Object setPilotCameraOpticsMode index: Number -&gt; Nothing</code><br/>
+Sets the optics mode index (zoom) for the pilotCamera<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPilotCameraOpticsMode">Wiki page</a></p>

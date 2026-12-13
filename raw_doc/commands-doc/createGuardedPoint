@@ -1,0 +1,8 @@
+<b>createGuardedPoint</b><br/>
+<code>createGuardedPoint [side: Side, position: Object | Group | Position2d | Position3d, objectMapID: Number, vehicle: Object] -&gt; Nothing</code><br/>
+Adds a point guarded by the given side (scripted way of adding equivalent of &quot;GUARDED BY&quot; trigger in Editor). A closest AI group in the given side with assigned &quot;GUARD&quot; waypoint will attempt to secure this guard point. The actual guarded position is determined via the following rules:<br/>
+<ul>
+<li>Given &quot;position&quot; is always considered. It could be Object, Group, Position2D or Position3D. In every case, z coordinate will be...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createGuardedPoint">Wiki page</a></p>

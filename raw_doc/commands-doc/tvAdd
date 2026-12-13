@@ -1,0 +1,6 @@
+<b>tvAdd</b><br/>
+<code>tvAdd [idc: Number, pathParent: TreeViewPath, text: String] -&gt; Number</code><br/>
+<code>control: Control tvAdd [pathParent: TreeViewPath, text: String] -&gt; Number</code><br/>
+Adds an item with given text to Tree View control. The position on Tree View where to add the item and the actual path to this item once added are different. If item is added to existing item, then parent item path is used. If no parent exists, empty array [] is used. See Tree View Path for more information.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvAdd">Wiki page</a></p>

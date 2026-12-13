@@ -1,0 +1,5 @@
+<b>BIS_fnc_paramDaytime</b><br/>
+<code>BIS_fnc_paramDaytime datetime: Number | ArrayDate -&gt; ArrayDate</code><br/>
+Sets time of the day to the hour. Minutes will always be zero.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_paramDaytime">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>setViewDistance</b><br/>
+<code>setViewDistance distance: Number -&gt; Nothing</code><br/>
+Set rendering distance. Setting view distance to &lt;= 0 resets the value to the client's options (set in Options → Video → General → Visibility → Overall).<br/>
+In previous versions, client's max view distance was limited by the server's view distance.<br/>
+View distance also defines the maximum distance between a unit and any other unit they can know about.<br/>
+Higher view distance will involve more AI simulation cycles for...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setViewDistance">Wiki page</a></p>

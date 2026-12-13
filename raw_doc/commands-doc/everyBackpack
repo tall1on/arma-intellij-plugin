@@ -1,0 +1,5 @@
+<b>everyBackpack</b><br/>
+<code>everyBackpack box: Object -&gt; Array&lt;Object&gt;</code><br/>
+Returns array of backpacks stored in given crate or vehicle. Used for accessing backpack content of a backpack on ground.<br/>
+<p><i>Since: Arma 3 1.04 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/everyBackpack">Wiki page</a></p>

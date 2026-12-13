@@ -1,0 +1,5 @@
+<b>getNextId</b><br/>
+<code>getNextId -&gt; String</code><br/>
+Generate a new random-based UUID version 4 string as described in https://tools.ietf.org/html/rfc4122#section-4.4.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getNextId">Wiki page</a></p>

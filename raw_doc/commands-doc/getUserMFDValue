@@ -1,0 +1,5 @@
+<b>getUserMFDValue</b><br/>
+<code>getUserMFDValue vehicle: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns array of user text variables used in MFD.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUserMFDValue">Wiki page</a></p>

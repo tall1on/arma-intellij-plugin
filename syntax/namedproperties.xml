@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='namedProperties' version='2.00' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='OBJECT' name='object' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <param type='OBJECT' name='object' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='LOD' optional='f' order='0'><alt-types><t type='NUMBER'/></alt-types></param>
+        </array>
+    </syntax>
+</command>

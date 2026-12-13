@@ -1,0 +1,5 @@
+<b>ctrlSetModelScale</b><br/>
+<code>control: Control ctrlSetModelScale scale: Number -&gt; Nothing</code><br/>
+Sets 3D control model scale<br/>
+<p><i>Since: Arma 3 1.32 | Groups: GUI Control - Object, GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetModelScale">Wiki page</a></p>

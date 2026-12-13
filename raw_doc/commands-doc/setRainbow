@@ -1,0 +1,5 @@
+<b>setRainbow</b><br/>
+<code>time: Number setRainbow value: Number -&gt; Nothing</code><br/>
+Changes the rainbow value smoothly during the given time (in seconds). A time of zero means there will be an immediate change.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setRainbow">Wiki page</a></p>

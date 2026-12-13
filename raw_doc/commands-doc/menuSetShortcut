@@ -1,0 +1,6 @@
+<b>menuSetShortcut</b><br/>
+<code>menuSetShortcut [idc: Number, path: TreeViewPath, shortcut: Number] -&gt; Nothing</code><br/>
+<code>control: Control menuSetShortcut [path: TreeViewPath, shortcut: Number] -&gt; Nothing</code><br/>
+Sets shortcut of given menu strip entry.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSetShortcut">Wiki page</a></p>

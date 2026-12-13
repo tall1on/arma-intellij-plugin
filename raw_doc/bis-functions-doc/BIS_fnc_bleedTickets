@@ -1,0 +1,5 @@
+<b>BIS_fnc_bleedTickets</b><br/>
+<code>BIS_fnc_bleedTickets [[sides: Array&lt;Side&gt;], [dominanceRatio: Number], [bleedingAmount: Number], [bleedingDelay: Object]] -&gt; Boolean</code><br/>
+Function that handles bleeding ticket system. Tickets are set beforehand using BIS_fnc_respawnTickets.<br/>
+<p><i>Since: Arma 3 1.10 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bleedTickets">Wiki page</a></p>

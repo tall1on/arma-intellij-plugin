@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getDebriefingText' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='STRING' name='end' optional='f' order='1'></param>
+    </syntax>
+</command>

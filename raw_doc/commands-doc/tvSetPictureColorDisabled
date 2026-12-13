@@ -1,0 +1,5 @@
+<b>tvSetPictureColorDisabled</b><br/>
+<code>control: Control tvSetPictureColorDisabled [path: TreeViewPath, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the color of left picture of a tree item defined by path when that item is disabled.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetPictureColorDisabled">Wiki page</a></p>

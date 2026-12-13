@@ -1,0 +1,5 @@
+<b>airDensityCurveRTD</b><br/>
+<code>airDensityCurveRTD -&gt; Array&lt;[Number, Number]&gt;</code><br/>
+Returns array with air density data.afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/airDensityCurveRTD">Wiki page</a></p>

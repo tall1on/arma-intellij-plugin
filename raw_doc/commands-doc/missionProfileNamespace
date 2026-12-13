@@ -1,0 +1,5 @@
+<b>missionProfileNamespace</b><br/>
+<code>missionProfileNamespace -&gt; Namespace</code><br/>
+This namespace has the same lifetime as profileNamespace but is also connected to the mission it is saved from. See saveMissionProfileNamespace for more details.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Namespaces, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionProfileNamespace">Wiki page</a></p>

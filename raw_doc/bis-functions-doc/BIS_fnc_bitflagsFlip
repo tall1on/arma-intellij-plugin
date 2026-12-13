@@ -1,0 +1,5 @@
+<b>BIS_fnc_bitflagsFlip</b><br/>
+<code>BIS_fnc_bitflagsFlip [flagset: Number, flag: Number] -&gt; Number</code><br/>
+Flips one or more flags (set gets unset and vice versa) in the given flagset, represented with decimal or hexadecimal number<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitflagsFlip">Wiki page</a></p>

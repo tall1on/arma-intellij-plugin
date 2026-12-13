@@ -1,0 +1,7 @@
+<b>removeAllAssignedItems</b><br/>
+<code>removeAllAssignedItems unit: Object -&gt; Nothing</code><br/>
+<code>removeAllAssignedItems [unit: Object, allItems: Boolean, includeBinocs: Boolean] -&gt; Nothing</code><br/>
+Unassigns and deletes all linked items from inventory.<br/>
+The commands operates on assignedItems array, which does not include goggles or headgear but includes binoculars, which is a weapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllAssignedItems">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>kbHasTopic</b><br/>
+<code>person: Object kbHasTopic topicName: String -&gt; Boolean</code><br/>
+Check if conversation topic was registered to given person. See Conversations for more details.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbHasTopic">Wiki page</a></p>

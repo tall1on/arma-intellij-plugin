@@ -1,0 +1,5 @@
+<b>BIS_fnc_curatorObjectPlaced</b><br/>
+<code>BIS_fnc_curatorObjectPlaced [module: Object, object: Object] -&gt; Boolean</code><br/>
+Code executed when curator object is placed.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_curatorObjectPlaced">Wiki page</a></p>

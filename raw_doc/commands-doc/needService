@@ -1,0 +1,5 @@
+<b>needService</b><br/>
+<code>needService vehicle: Object -&gt; [Anything, Anything, Anything]</code><br/>
+Returns array with how much vehicle needs repairing, refueling and rearming.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/needService">Wiki page</a></p>

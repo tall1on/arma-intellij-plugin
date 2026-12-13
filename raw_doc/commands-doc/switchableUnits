@@ -1,0 +1,11 @@
+<b>switchableUnits</b><br/>
+<code>switchableUnits -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of playable units available for switching to<br/>
+<ul>
+<li>Command is relative to the client on which it is executed and will only show playable units for the same side as player's group + player himself</li>
+<li>In singleplayer where playable units from all sides will be accessible via this command</li>
+<li>Dead and player-controlled units are automatically removed from the resulting array</li>
+<li>In order to get all *playable*...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Team Switch, Object Detection | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switchableUnits">Wiki page</a></p>

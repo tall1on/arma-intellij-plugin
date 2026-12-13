@@ -1,0 +1,5 @@
+<b>createMPCampaignDisplay</b><br/>
+<code>display: Display createMPCampaignDisplay class: String -&gt; Nothing</code><br/>
+Create a MP campaign display. The class name must be a mission collection declared in the configs; for example, configFile &gt;&gt; &quot;CfgMissions&quot; &gt;&gt; &quot;MPMissions&quot; &gt;&gt; &quot;Apex&quot;<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createMPCampaignDisplay">Wiki page</a></p>

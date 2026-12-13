@@ -1,0 +1,11 @@
+<b>action</b><br/>
+<code>unit: Object action actionArray: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+<code>action actionArray: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+Make a unit perform an action. See Actions for action names and syntaxes.<br/>
+Since<br/>
+<ul>
+<li>in singleplayer, when user Alt-Tabs the simulation is paused and so the action will also halt until user returns to the game. For example, player action [&quot;GetInDriver&quot;, car]; executed while user is Alt-Tabbed will result in the user seeing the action happening when he returns to the game screen. This does not happen in Multiplayer.</li>
+</ul>
+*...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/action">Wiki page</a></p>

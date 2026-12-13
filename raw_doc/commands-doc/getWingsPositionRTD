@@ -1,0 +1,5 @@
+<b>getWingsPositionRTD</b><br/>
+<code>getWingsPositionRTD RTD_helicopter: Object -&gt; Number</code><br/>
+Returns position of stabilizers.afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWingsPositionRTD">Wiki page</a></p>

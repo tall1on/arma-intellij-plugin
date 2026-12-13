@@ -1,0 +1,5 @@
+<b>BIS_fnc_setToPairs</b><br/>
+<code>BIS_fnc_setToPairs [array: Array&lt;Anything&gt;, key: String, [newValue: Anything]] -&gt; Array&lt;Anything&gt;</code><br/>
+Works similar to the BIS_fnc_addToPairs but it doesn't try to add values. It just overwrites the volue if the key already exists.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setToPairs">Wiki page</a></p>

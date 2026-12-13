@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_getSimulatedCurves</b><br/>
+<code>BIS_fnc_timeline_getSimulatedCurves [timeline: Object] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns the simulated curves of a timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_getSimulatedCurves">Wiki page</a></p>

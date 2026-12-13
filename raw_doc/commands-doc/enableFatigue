@@ -1,0 +1,5 @@
+<b>enableFatigue</b><br/>
+<code>unit: Object enableFatigue enable: Boolean -&gt; Nothing</code><br/>
+Enables/Disables the person's fatigue.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Stamina System | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableFatigue">Wiki page</a></p>

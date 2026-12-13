@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportCfgWeapons</b><br/>
+<code>BIS_fnc_exportCfgWeapons [mode: &quot;Equipment&quot; | &quot;Item&quot; | &quot;VehicleWeapon&quot; | &quot;Weapon&quot; | &quot;screenshots&quot; | &quot;screenshotsTest&quot;, [patches: Array&lt;String&gt;], [types: Array&lt;String&gt;]] -&gt; Boolean</code><br/>
+Export list of weapons for Community Wiki Arma 3 Assets Category.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportCfgWeapons">Wiki page</a></p>

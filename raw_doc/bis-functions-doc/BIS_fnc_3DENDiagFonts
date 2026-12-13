@@ -1,0 +1,6 @@
+<b>BIS_fnc_3DENDiagFonts</b><br/>
+<code>BIS_fnc_3DENDiagFonts fontID: Number -&gt; Nothing</code><br/>
+thumb|This display is opened when the function is called in Eden.<br/>
+Displays given font in various different sizes. The fontID is the index of the font in configFile &gt;&gt; &quot;CfgFontFamilies&quot;.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENDiagFonts">Wiki page</a></p>

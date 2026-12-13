@@ -1,0 +1,5 @@
+<b>waypointShow</b><br/>
+<code>waypointShow waypoint: Waypoint -&gt; &quot;NEVER&quot; | &quot;EASY&quot; | &quot;ALWAYS&quot; | &quot;ERROR&quot;</code><br/>
+A getter for showWaypoint command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointShow">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_inventoryExists</b><br/>
+<code>BIS_fnc_inventoryExists [[source: Namespace | Group | Object], [name: String]] -&gt; Boolean</code><br/>
+Check if loadout with given name exists.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_inventoryExists">Wiki page</a></p>

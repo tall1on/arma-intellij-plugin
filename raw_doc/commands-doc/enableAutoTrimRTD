@@ -1,0 +1,6 @@
+<b>enableAutoTrimRTD</b><br/>
+<code>helicopterRTD: Object enableAutoTrimRTD enable: Boolean -&gt; Boolean</code><br/>
+Toggle auto-trim for RTD helicopters.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAutoTrimRTD">Wiki page</a></p>

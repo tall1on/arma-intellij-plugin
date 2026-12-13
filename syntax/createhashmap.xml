@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='createHashMap' version='2.02' game='arma3' format='1'>    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+    </syntax>
+</command>

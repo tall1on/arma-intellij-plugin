@@ -1,0 +1,8 @@
+<b>BIS_fnc_unpackStaticWeapon</b><br/>
+<code>BIS_fnc_unpackStaticWeapon [group: Group | Object, weaponPos: Position | String | Object, targetPos: Position | String | Object, [leaderPos: Position | String | Object]] -&gt; Nothing</code><br/>
+This function will move given support team to the given weapon position.<br/>
+The weapon crew will unpack carried weapon and start watching given target position.<br/>
+Requires three personnel in the team: Team Leader, Gunner and Asst. Gunner.<br/>
+This function is MP compatible.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unpackStaticWeapon">Wiki page</a></p>

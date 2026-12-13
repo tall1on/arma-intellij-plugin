@@ -1,0 +1,5 @@
+<b>vectorMultiply</b><br/>
+<code>numArray: Array&lt;Number&gt; vectorMultiply multiplier: Number | Array&lt;Number&gt; -&gt; Array&lt;Number&gt;</code><br/>
+Multiplies an array of numbers by a scalar or another array of numbers.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorMultiply">Wiki page</a></p>

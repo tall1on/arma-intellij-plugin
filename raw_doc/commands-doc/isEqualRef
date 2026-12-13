@@ -1,0 +1,5 @@
+<b>isEqualRef</b><br/>
+<code>val1: Anything isEqualRef val2: Anything -&gt; Boolean</code><br/>
+Compares two values by reference, returns true if equal.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualRef">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>nearestMines</b><br/>
+<code>nearestMines [position: Object | Position3dAGL | Position2d, types: Array&lt;String&gt;, radius: Number, [sort: Boolean], [2Dmode: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of nearest mines of the given types to the given position or object, within the specified distance.<br/>
+If more than one mine are found they will be ordered by proximity by default, the closest one will be first in the array. The sorting can be turned off.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestMines">Wiki page</a></p>

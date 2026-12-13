@@ -1,0 +1,6 @@
+<b>menuCollapse</b><br/>
+<code>menuCollapse [idc: Number, path: TreeViewPath] -&gt; Nothing</code><br/>
+<code>control: Control menuCollapse path: TreeViewPath -&gt; Nothing</code><br/>
+Collapses item on given path and all its children.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuCollapse">Wiki page</a></p>

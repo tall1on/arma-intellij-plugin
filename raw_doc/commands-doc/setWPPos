@@ -1,0 +1,6 @@
+<b>setWPPos</b><br/>
+<code>waypoint: Waypoint setWPPos pos: Position3dAGL -&gt; Nothing</code><br/>
+Sets waypoint position.<br/>
+This command is identical to setWaypointPosition [pos, -1] (see setWaypointPosition description for more information).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWPPos">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>call</b><br/>
+<code>call code: Code -&gt; Anything</code><br/>
+<code>args: Anything call code: Code -&gt; Anything</code><br/>
+<code>hashMapObj: HashMapUnknown call [methodName: String, [arguments: Anything]] -&gt; Anything</code><br/>
+Adds given set of compiled instructions to the current stack and waits for it to finish and return, provides an option to pass arguments to the executed Code.<br/>
+See Scheduler to learn more about how the code is executed and behaves.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/call">Wiki page</a></p>

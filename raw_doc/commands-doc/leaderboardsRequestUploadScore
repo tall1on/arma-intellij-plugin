@@ -1,0 +1,5 @@
+<b>leaderboardsRequestUploadScore</b><br/>
+<code>leaderboardsRequestUploadScore [boardName: String, score: Number, [details: Array&lt;Anything&gt;]] -&gt; Boolean</code><br/>
+Starts async. operation to upload score to board with given name, value always overwrite the current value in the board. The board has to be initialized before the call.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardsRequestUploadScore">Wiki page</a></p>

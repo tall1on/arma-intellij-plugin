@@ -1,0 +1,5 @@
+<b>addItemCargoGlobal</b><br/>
+<code>box: Object addItemCargoGlobal [item: String, count: Number] -&gt; Nothing</code><br/>
+Global variant of addItemCargo.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Vehicle Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addItemCargoGlobal">Wiki page</a></p>

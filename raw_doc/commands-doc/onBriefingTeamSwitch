@@ -1,0 +1,5 @@
+<b>onBriefingTeamSwitch</b><br/>
+<code>onBriefingTeamSwitch soundName: String -&gt; Nothing</code><br/>
+Select a sound defined in the CfgSounds of the mission to be played the first time the TeamSwitch tab is selected in the briefing.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Sounds, Team Switch, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onBriefingTeamSwitch">Wiki page</a></p>

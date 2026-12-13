@@ -1,0 +1,5 @@
+<b>pitch</b><br/>
+<code>pitch person: Object -&gt; Number</code><br/>
+Returns the pitch of a persons voice.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Unit Identity, Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pitch">Wiki page</a></p>

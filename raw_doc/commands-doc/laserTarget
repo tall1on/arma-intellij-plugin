@@ -1,0 +1,6 @@
+<b>laserTarget</b><br/>
+<code>laserTarget entity: Object -&gt; Object</code><br/>
+<code>vehicle: Object laserTarget turret: TurretPath -&gt; Object</code><br/>
+Returns the laser target object created by given unit (vehicle or soldier) when using a laser targeting device. The main syntax targets the primary gunner turret.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/laserTarget">Wiki page</a></p>

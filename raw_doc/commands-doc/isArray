@@ -1,0 +1,5 @@
+<b>isArray</b><br/>
+<code>isArray config: Config -&gt; Boolean</code><br/>
+Check if config entry represents array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isArray">Wiki page</a></p>

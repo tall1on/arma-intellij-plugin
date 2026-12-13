@@ -1,0 +1,5 @@
+<b>isRemoteExecutedJIP</b><br/>
+<code>isRemoteExecutedJIP -&gt; Boolean</code><br/>
+Returns true if the code context is being remote executed from the JIP queue by remoteExec or remoteExecCall (when JIP param was set). It is a subset of isRemoteExecuted:<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isRemoteExecutedJIP">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>currentPilot</b><br/>
+<code>currentPilot vehicle: Object -&gt; Object</code><br/>
+Returns the person piloting the vehicle. If co-pilot is piloting, co-pilot is returned. If you need current pilot of a UAV or UGV, see UAVControl command.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentPilot">Wiki page</a></p>

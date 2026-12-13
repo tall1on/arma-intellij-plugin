@@ -1,0 +1,6 @@
+<b>BIS_fnc_exportEditorPreviews</b><br/>
+<code>BIS_fnc_exportEditorPreviews [[duration: Number], [type: &quot;vehicles&quot; | &quot;props&quot; | &quot;all&quot;], [sides: Array&lt;Side&gt;], [mods: Array&lt;String&gt;], [addons: Array&lt;String&gt;], [classes: Array&lt;String&gt;]] -&gt; Nothing</code><br/>
+Export screenshots of objects for Eden Editor and Community Wiki to &lt;Arma 3 Profile&gt;\Screenshots\EditorPreviews directory. See Arma 3 assets.<br/>
+The file is saved into *Screenshots* folder in the Profile directory. The folder is by default limited to 250 MB to prevent abuse.<br/>
+<p><i>Since: Arma 3 1.60 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportEditorPreviews">Wiki page</a></p>

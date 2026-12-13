@@ -1,0 +1,6 @@
+<b>modelToWorldWorld</b><br/>
+<code>obj: Object modelToWorldWorld modelPos: Position3dRelative -&gt; Position3dASL</code><br/>
+Converts position from object model space to world space in PositionASL format from the object's centre position.<br/>
+For scaled objects, the relative position will first be multiplied by the object scale.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/modelToWorldWorld">Wiki page</a></p>

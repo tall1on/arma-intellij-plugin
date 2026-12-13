@@ -1,0 +1,8 @@
+<b>ctrlSetPosition</b><br/>
+<code>controlName: Control ctrlSetPosition [x: Number, y: Number] -&gt; Nothing</code><br/>
+<code>controlName: Control ctrlSetPosition [x: Number, y: Number, w: Number, h: Number] -&gt; Nothing</code><br/>
+<code>controlName: Control ctrlSetPosition [x: Number, z: Number, y: Number] -&gt; Nothing</code><br/>
+Sets wanted position and size for 2D control animation. Width and height are optional. ctrlCommit is required to complete the operation.<br/>
+For 3D control, param is relative [x, z, y] and no ctrlCommit is required as it cannot be animated. If target control is inside a CT_CONTROLS_GROUP, the position needs to be relative to it.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetPosition">Wiki page</a></p>

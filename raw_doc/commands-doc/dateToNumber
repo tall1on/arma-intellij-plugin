@@ -1,0 +1,6 @@
+<b>dateToNumber</b><br/>
+<code>dateToNumber date: ArrayDate -&gt; Number</code><br/>
+Convert a date to a float number, based on Jan 1st 00:00:00 = 0 and Dec 31st  23:59:59 = 1.<br/>
+The same day and time in leap year will be different after 28th of February and 23:59 on 31st of December will be 1.00274.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/dateToNumber">Wiki page</a></p>

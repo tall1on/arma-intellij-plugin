@@ -1,0 +1,5 @@
+<b>setCompassDeclination</b><br/>
+<code>setCompassDeclination angleRad: Number -&gt; Nothing</code><br/>
+Sets the <a href="https://en.wikipedia.org/wiki/Magnetic_declination">declination angle</a> of player's compass, which is the difference between magnetic north and true north.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCompassDeclination">Wiki page</a></p>

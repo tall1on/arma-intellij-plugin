@@ -1,0 +1,7 @@
+<b>BIS_fnc_initRespawnBackpack</b><br/>
+<code>BIS_fnc_initRespawnBackpack -&gt; Boolean</code><br/>
+Init respawn backpack.<br/>
+Whover &quot;assembles&quot; it will receive a new respawn position.<br/>
+When backpack object has 'respawnNearbyPlayers' attribute set to 1, nearby player will receive the respawn as well.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initRespawnBackpack">Wiki page</a></p>

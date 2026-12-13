@@ -1,0 +1,6 @@
+<b>compatibleMagazines</b><br/>
+<code>compatibleMagazines weaponOrAmmo: String -&gt; Array&lt;String&gt;</code><br/>
+<code>compatibleMagazines [weapon: String, muzzle: String] -&gt; Array&lt;String&gt;</code><br/>
+Returns all magazines that can be loaded in the given weapon or all magazines containing the provided ammo. No compatible magazines are returned for submunition or missiles.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/compatibleMagazines">Wiki page</a></p>

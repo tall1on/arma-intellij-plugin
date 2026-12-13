@@ -1,0 +1,6 @@
+<b>targets</b><br/>
+<code>unitOrGroup: Object | Group targets [[enemyOnly: Boolean], [maxDistance: Number], [sides: Array&lt;Side&gt;], [maxAge: Number], [alternateCenter: Position2d | Position3d]] -&gt; Array&lt;Object&gt;</code><br/>
+Retrieves list of given unit targets matching specified filter. If the filter is not specified, all targets are returned.<br/>
+If a unit is provided, the unit itself will be excluded from results. If a group is provided, its units will be excluded (even if renegades).<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Object Detection | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/targets">Wiki page</a></p>

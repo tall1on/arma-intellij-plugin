@@ -1,0 +1,5 @@
+<b>getAnimSpeedCoef</b><br/>
+<code>getAnimSpeedCoef unit: Object -&gt; Number</code><br/>
+Get coefficient for animation speed.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Animations, Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAnimSpeedCoef">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>camCreate</b><br/>
+<code>type: String camCreate position: Position3dAGL -&gt; Object</code><br/>
+Create a camera or a seagull object on the given position. The creation happens immediately and doesn't wait for camCommit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camCreate">Wiki page</a></p>

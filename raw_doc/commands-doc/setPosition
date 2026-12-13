@@ -1,0 +1,5 @@
+<b>setPosition</b><br/>
+<code>location: Location setPosition pos: Position -&gt; Nothing</code><br/>
+Sets the position of a location.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPosition">Wiki page</a></p>

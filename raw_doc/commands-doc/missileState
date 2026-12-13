@@ -1,0 +1,5 @@
+<b>missileState</b><br/>
+<code>missileState munition: Object -&gt; [String, String, String]</code><br/>
+Get the provided *guided* missile's engine, target lock and flight profile states.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missileState">Wiki page</a></p>

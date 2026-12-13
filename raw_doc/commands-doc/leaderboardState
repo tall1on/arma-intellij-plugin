@@ -1,0 +1,5 @@
+<b>leaderboardState</b><br/>
+<code>leaderboardState boardname: String -&gt; Number</code><br/>
+Returns the state of the board with the given name.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Leaderboards | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/leaderboardState">Wiki page</a></p>

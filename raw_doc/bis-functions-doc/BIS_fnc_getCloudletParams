@@ -1,0 +1,5 @@
+<b>BIS_fnc_getCloudletParams</b><br/>
+<code>BIS_fnc_getCloudletParams [cfgCloudletClass: String] -&gt; Array&lt;Anything&gt;</code><br/>
+Return particle params of CfgCloudlets class.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getCloudletParams">Wiki page</a></p>

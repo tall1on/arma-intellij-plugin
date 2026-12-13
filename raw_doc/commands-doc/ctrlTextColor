@@ -1,0 +1,5 @@
+<b>ctrlTextColor</b><br/>
+<code>ctrlTextColor control: Control -&gt; ArrayColorRgba</code><br/>
+Returns control's text color<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlTextColor">Wiki page</a></p>

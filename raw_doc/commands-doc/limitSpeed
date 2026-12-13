@@ -1,0 +1,5 @@
+<b>limitSpeed</b><br/>
+<code>objectName: Object limitSpeed speed: Number | Boolean -&gt; Nothing</code><br/>
+Limit the speed of an AI-driven vehicle or AI person to given value. It has continuous effect and AI will not break through the speed limitation until one is contacted, engaged or regrouped.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/limitSpeed">Wiki page</a></p>

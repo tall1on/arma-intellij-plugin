@@ -1,0 +1,6 @@
+<b>menuSort</b><br/>
+<code>menuSort [idc: Number, path: TreeViewPath, sortOrder: Boolean] -&gt; Nothing</code><br/>
+<code>control: Control menuSort [path: TreeViewPath, sortOrder: Boolean] -&gt; Nothing</code><br/>
+Sorts subentries of item on given path by their text.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSort">Wiki page</a></p>

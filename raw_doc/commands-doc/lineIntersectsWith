@@ -1,0 +1,11 @@
+<b>lineIntersectsWith</b><br/>
+<code>lineIntersectsWith [begPos: Position3dASL, endPos: Position3dASL, [objIgnore1: Object], [objIgnore2: Object], [sortByDistance: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+<code>lineIntersectsWith [[elementN: [Position3dASL, Position3dASL, Object, Object, Boolean], ...]] -&gt; Array&lt;Array&lt;Object&gt;&gt;</code><br/>
+Returns objects intersecting with the virtual line from *begPos* to *endPos*. By default, the resulting array of intersecting objects is unsorted (see *sortByDistance*).<br/>
+<ul>
+<li>Does not work under water.</li>
+<li>Max hardcoded distance is 1000m.</li>
+</ul>
+Since (arma3 2.20), there is an alternative syntax that does multiple checks in parallel, faster than multiple calls.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lineIntersectsWith">Wiki page</a></p>

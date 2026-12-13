@@ -1,0 +1,5 @@
+<b>local</b><br/>
+<code>local object: Object | Group -&gt; Boolean</code><br/>
+Check if given unit is local on the computer in multiplayer games - see Multiplayer Scripting#Locality.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/local">Wiki page</a></p>

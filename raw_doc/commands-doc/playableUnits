@@ -1,0 +1,8 @@
+<b>playableUnits</b><br/>
+<code>playableUnits -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of playable units in a multiplayer game (occupied by both AI or players), created on the following sides east/opfor, west/blufor, resistance/independent and civilian only.<br/>
+Does not contain units of sideLogic.<br/>
+This command returns an empty array in Singleplayer; use switchableUnits instead.<br/>
+This command does not include dead players awaiting for respawn.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playableUnits">Wiki page</a></p>

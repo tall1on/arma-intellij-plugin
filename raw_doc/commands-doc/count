@@ -1,0 +1,12 @@
+<b>count</b><br/>
+<code>count value: String | Config | HashMapUnknown | Array&lt;Anything&gt; -&gt; Number</code><br/>
+<code>condition: Code count array: Array&lt;Anything&gt; -&gt; Number</code><br/>
+Can be used to count:<br/>
+<ul>
+<li>The number of elements in an array (returns the already internally known array size)</li>
+<li>The number of elements in an array matching the condition</li>
+<li>The number of sub-entries in a config entry</li>
+<li>(arma3 1.28) The number of characters in an ANSI string If Unicode support is desired, see forceUnicode.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Arrays, Strings, Config, HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/count">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>requiredVersion</b><br/>
+<code>requiredVersion version: String -&gt; Boolean</code><br/>
+Check if version of application is available. If the current version is older than the required one, a warning message is shown and false is returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/requiredVersion">Wiki page</a></p>

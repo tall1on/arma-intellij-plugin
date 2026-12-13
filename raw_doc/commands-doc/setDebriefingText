@@ -1,0 +1,8 @@
+<b>setDebriefingText</b><br/>
+<code>endType: String setDebriefingText [title: String, description: String] -&gt; Nothing</code><br/>
+<code>endType: String setDebriefingText [title: String, description: String, subtitle: String, [picture: String], [background: String]] -&gt; Nothing</code><br/>
+Sets debriefing title, text, subtitle, picture and background for a mission ending.<br/>
+The end type could be the engine-defined (&quot;CONTINUE&quot;, &quot;KILLED&quot;, &quot;LOSER&quot;, &quot;END1&quot;, &quot;END2&quot;, &quot;END3&quot;, &quot;END4&quot;, &quot;END5&quot;, &quot;END6&quot;), config-defined (see CfgDebriefing) or, with an alternative syntax of this command, any String.<br/>
+Given texts will be used to replace the corresponding texts on the debriefing screen.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDebriefingText">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isAutoHoverOn</b><br/>
+<code>isAutoHoverOn vehicle: Object -&gt; Boolean</code><br/>
+Return true if vehicle has enabled auto hover. (always returns false if the vehicle can't set auto hover)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAutoHoverOn">Wiki page</a></p>

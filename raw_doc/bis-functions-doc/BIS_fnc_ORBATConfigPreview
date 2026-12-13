@@ -1,0 +1,6 @@
+<b>BIS_fnc_ORBATConfigPreview</b><br/>
+<code>BIS_fnc_ORBATConfigPreview [class: Config] -&gt; String | Nothing</code><br/>
+Opens config viewer and shows CfgORBAT. Used to retrieve CfgOrbat data<br/>
+This function seems to be broken (arma3 1.82)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATConfigPreview">Wiki page</a></p>

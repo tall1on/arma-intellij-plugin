@@ -1,0 +1,6 @@
+<b>BIS_fnc_displayColorGet</b><br/>
+<code>BIS_fnc_displayColorGet [tag: String, variable: String] -&gt; ArrayColorRgba</code><br/>
+<code>BIS_fnc_displayColorGet init: Boolean -&gt; Nothing</code><br/>
+Loads custom color settings from CfgUIDefault.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_displayColorGet">Wiki page</a></p>

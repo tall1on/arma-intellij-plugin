@@ -1,0 +1,5 @@
+<b>eyeDirection</b><br/>
+<code>eyeDirection unit: Object -&gt; Vector3d</code><br/>
+Returns the direction object is watching (eyes, or a vehicle's primary observer).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/eyeDirection">Wiki page</a></p>

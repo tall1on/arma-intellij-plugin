@@ -1,0 +1,6 @@
+<b>setMaxLoad</b><br/>
+<code>container: Object setMaxLoad maxLoadValue: Number -&gt; Nothing</code><br/>
+Sets maximum load limit for a uniform/vest/backpack containers, vehicle cargo, supply boxes and weapon holders. In MP this command should be executed on the server and will persist on given container for JIP.<br/>
+Cannot be set on a unit, as unit max load value is static config type<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMaxLoad">Wiki page</a></p>

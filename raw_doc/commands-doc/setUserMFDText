@@ -1,0 +1,5 @@
+<b>setUserMFDText</b><br/>
+<code>vehicle: Object setUserMFDText [index: Number, value: String] -&gt; Nothing</code><br/>
+Stored user text value in MFD, limit is 50, user0...user49<br/>
+<p><i>Since: Arma 3 1.78 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUserMFDText">Wiki page</a></p>

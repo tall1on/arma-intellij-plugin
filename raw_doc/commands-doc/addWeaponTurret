@@ -1,0 +1,5 @@
+<b>addWeaponTurret</b><br/>
+<code>vehicle: Object addWeaponTurret [weaponName: String, turretPath: TurretPath] -&gt; Nothing</code><br/>
+Adds a weapon to the turret. Use turret path [-1] for driver's turret.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWeaponTurret">Wiki page</a></p>

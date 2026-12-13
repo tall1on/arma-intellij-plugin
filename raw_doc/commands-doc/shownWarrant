@@ -1,0 +1,5 @@
+<b>shownWarrant</b><br/>
+<code>shownWarrant -&gt; Boolean</code><br/>
+Check if player has ID card enabled. Obsolete command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownWarrant">Wiki page</a></p>

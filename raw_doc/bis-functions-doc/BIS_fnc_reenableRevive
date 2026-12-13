@@ -1,0 +1,5 @@
+<b>BIS_fnc_reenableRevive</b><br/>
+<code>BIS_fnc_reenableRevive [player: Object] -&gt; Nothing</code><br/>
+Enable revive on given unit. Revive system needs to be initialized and running.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reenableRevive">Wiki page</a></p>

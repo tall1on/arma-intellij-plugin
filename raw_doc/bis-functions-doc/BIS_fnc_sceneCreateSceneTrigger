@@ -1,0 +1,5 @@
+<b>BIS_fnc_sceneCreateSceneTrigger</b><br/>
+<code>BIS_fnc_sceneCreateSceneTrigger [sceneName: String, side: Side, timeout: Number, triggerSize: Number, triggerPosition: Position] -&gt; Nothing</code><br/>
+Create trigger for scene which can interrupt scene with name passed during creating the trigger. Scene name is saved in format <b>BIS_SceneIntDetector%1</b> where %1 is sceneName.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneCreateSceneTrigger">Wiki page</a></p>

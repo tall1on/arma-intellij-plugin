@@ -1,0 +1,9 @@
+<b>connectToServer</b><br/>
+<code>connectToServer [ip: String, port: Number, password: String] -&gt; Nothing</code><br/>
+Connects the client to the provided server.<br/>
+<ul>
+<li>only works on the Main Menu.</li>
+<li>must be executed from UI context, such as *onButtonDown* or similar events (see User Interface Event Handlers).</li>
+</ul>
+<p><i>Since: Arma 3 2.00 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/connectToServer">Wiki page</a></p>

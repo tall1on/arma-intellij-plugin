@@ -1,0 +1,5 @@
+<b>teamName</b><br/>
+<code>teamName team: TeamMember -&gt; String</code><br/>
+Return a name of given team.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teamName">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getResolution</b><br/>
+<code>getResolution -&gt; [Number, Number, Number, Number, Number, Number, Number, Number, Boolean, Number]</code><br/>
+Returns an array containing all information about current client screen resolution.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getResolution">Wiki page</a></p>

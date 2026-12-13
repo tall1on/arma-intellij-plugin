@@ -1,0 +1,5 @@
+<b>setTrafficSpeed</b><br/>
+<code>setTrafficSpeed [speed: Number, xMin: Number, xMax: Number, zMin: Number, zMax: Number] -&gt; Nothing</code><br/>
+Set ambient traffic speed in a rectangle (in kilometers per hour). This command does nothing in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTrafficSpeed">Wiki page</a></p>

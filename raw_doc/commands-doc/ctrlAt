@@ -1,0 +1,5 @@
+<b>ctrlAt</b><br/>
+<code>display: Display ctrlAt [x: Number, y: Number] -&gt; Control</code><br/>
+Returns the control at the specified coordinates.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlAt">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_nearestRoad</b><br/>
+<code>BIS_fnc_nearestRoad [centre: Position, [radius: Number], [blacklist: Array&lt;Object&gt;]] -&gt; Object</code><br/>
+Find the nearest road segment to certain position, within given radius.<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_nearestRoad">Wiki page</a></p>

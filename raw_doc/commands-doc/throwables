@@ -1,0 +1,6 @@
+<b>throwables</b><br/>
+<code>throwables unit: Object -&gt; Array&lt;[String, String, [Number, Number], Number]&gt;</code><br/>
+<code>throwables [unit: Object, [includeEmpty: Boolean]] -&gt; Array&lt;[String, String, [Number, Number], Number]&gt;</code><br/>
+Returns all throwables in unit inventory in currentThrowable format.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Weapons, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/throwables">Wiki page</a></p>

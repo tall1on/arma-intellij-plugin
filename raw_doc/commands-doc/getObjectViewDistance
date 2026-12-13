@@ -1,0 +1,5 @@
+<b>getObjectViewDistance</b><br/>
+<code>getObjectViewDistance -&gt; [Anything, Anything]</code><br/>
+Gets the values of rendering distances of objects and shadows.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: System, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectViewDistance">Wiki page</a></p>

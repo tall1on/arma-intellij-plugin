@@ -1,0 +1,5 @@
+<b>headgear</b><br/>
+<code>headgear unit: Object -&gt; String</code><br/>
+Returns headgear of unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/headgear">Wiki page</a></p>

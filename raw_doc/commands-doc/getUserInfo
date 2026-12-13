@@ -1,0 +1,6 @@
+<b>getUserInfo</b><br/>
+<code>getUserInfo playerID: String -&gt; [String, Number, String, String, String, String, String, Boolean, Number, Array&lt;Number&gt;, Object]</code><br/>
+<code>playerID: String getUserInfo infoIndex: Number -&gt; Anything</code><br/>
+Returns extended information about given server user.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Multiplayer, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUserInfo">Wiki page</a></p>

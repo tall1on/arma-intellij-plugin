@@ -1,0 +1,5 @@
+<b>getWPPos</b><br/>
+<code>getWPPos [groupOrUnit: Group | Object, index: Number] -&gt; Position3d</code><br/>
+Returns the position of a selected waypoint of a given group. Waypoints include only those which were placed in the mission editor.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWPPos">Wiki page</a></p>

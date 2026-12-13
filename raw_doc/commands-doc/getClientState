@@ -1,0 +1,5 @@
+<b>getClientState</b><br/>
+<code>getClientState -&gt; &quot;NONE&quot; | &quot;CREATED&quot; | &quot;CONNECTED&quot; | &quot;LOGGED IN&quot; | &quot;MISSION SELECTED&quot; | &quot;MISSION ASKED&quot; | ...</code><br/>
+Returns client state in network game. Works on both, client and dedicated server. The following states are possible:<br/>
+<p><i>Since: Arma 3 1.08 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getClientState">Wiki page</a></p>

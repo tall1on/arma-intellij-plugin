@@ -1,0 +1,6 @@
+<b>userInputDisabled</b><br/>
+<code>userInputDisabled -&gt; Boolean</code><br/>
+Returns whether or not user input is disabled.<br/>
+The disabled input system internally *counts* how many times disableUserInput true has been called - see #Example 2.<br/>
+<p><i>Since: Arma 3 1.60 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/userInputDisabled">Wiki page</a></p>

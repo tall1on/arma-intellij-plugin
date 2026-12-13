@@ -1,0 +1,5 @@
+<b>BIS_fnc_cargoTurretIndex</b><br/>
+<code>BIS_fnc_cargoTurretIndex [vehicle: Object, personOrTurretPath: Object | Array&lt;Number&gt;] -&gt; TurretPath | Number</code><br/>
+Return cargo index of a person turret and the other way around.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_cargoTurretIndex">Wiki page</a></p>

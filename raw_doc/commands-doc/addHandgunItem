@@ -1,0 +1,5 @@
+<b>addHandgunItem</b><br/>
+<code>unit: Object addHandgunItem item: String -&gt; Nothing</code><br/>
+Adds weapon item, including magazine, directly to the handgunWeapon. This is used for infantry weapons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addHandgunItem">Wiki page</a></p>

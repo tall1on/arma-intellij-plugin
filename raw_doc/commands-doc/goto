@@ -1,0 +1,7 @@
+<b>goto</b><br/>
+<code>goto label: String -&gt; Nothing</code><br/>
+Break script flow and go to given label (defined by <b>#</b> - <b>NOT</b> to be confused with SQF's hash sign!)<br/>
+This command only works in SQS Syntax.<br/>
+Note that labels are not case sensitive and are searched for from the top of the script, so multiple occurrences of a label will only result in the topmost one ever being found.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/goto">Wiki page</a></p>

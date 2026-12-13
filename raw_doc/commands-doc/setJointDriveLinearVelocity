@@ -1,0 +1,8 @@
+<b>setJointDriveLinearVelocity</b><br/>
+<code>joint: Object | NetObject setJointDriveLinearVelocity velocity: Vector3d -&gt; Nothing</code><br/>
+WIP Requires that a linear &quot;drive&quot; has been configured in attachChild.<br/>
+Sets the joints target velocity (orientation relative to the joint's own orientation).<br/>
+The drive will then behave like a spring (springParameters are configured in the drive), trying to accelerate the child object to the desired velocity.<br/>
+Similar to setVelocityModelSpace<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setJointDriveLinearVelocity">Wiki page</a></p>

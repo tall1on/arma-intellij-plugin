@@ -1,0 +1,5 @@
+<b>vehicleCargoEnabled</b><br/>
+<code>vehicleCargoEnabled vehicle: Object -&gt; Boolean</code><br/>
+Check if the vehicle has enabled transporting other vehicles or not.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Vehicle in Vehicle Transport | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vehicleCargoEnabled">Wiki page</a></p>

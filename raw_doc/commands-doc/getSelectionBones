@@ -1,0 +1,6 @@
+<b>getSelectionBones</b><br/>
+<code>object: Object getSelectionBones [selectionName: String, LOD: &quot;Memory&quot; | &quot;Geometry&quot; | &quot;FireGeometry&quot; | &quot;LandContact&quot; | &quot;HitPoints&quot; | &quot;ViewGeometry&quot; | Number] -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of bone names to which the specified selection is attached.<br/>
+This command is relatively slow because it searches in all vertices of every bone.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSelectionBones">Wiki page</a></p>

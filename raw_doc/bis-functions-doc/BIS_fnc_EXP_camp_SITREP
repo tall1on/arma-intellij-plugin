@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_SITREP</b><br/>
+<code>BIS_fnc_EXP_camp_SITREP [lineN: [String, Number, Number, Number], ...] -&gt; Boolean</code><br/>
+Displays multiple lines of text in given order.<br/>
+<p><i>Since: Arma 3 1.62 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_SITREP">Wiki page</a></p>

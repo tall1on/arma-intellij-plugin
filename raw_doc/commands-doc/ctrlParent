@@ -1,0 +1,5 @@
+<b>ctrlParent</b><br/>
+<code>ctrlParent control: Control -&gt; Display</code><br/>
+Returns the parent Display of the given control. For parent Controls group see ctrlParentControlsGroup.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlParent">Wiki page</a></p>

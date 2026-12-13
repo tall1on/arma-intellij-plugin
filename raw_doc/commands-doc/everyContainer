@@ -1,0 +1,5 @@
+<b>everyContainer</b><br/>
+<code>everyContainer object: Object -&gt; Array&lt;[String, Object]&gt;</code><br/>
+Returns array of all containers (uniforms, vests, backpacks) stored in given crate or vehicle. Used for accessing containers content stored in ammo box or ground holder.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/everyContainer">Wiki page</a></p>

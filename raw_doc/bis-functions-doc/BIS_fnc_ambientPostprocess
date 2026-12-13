@@ -1,0 +1,5 @@
+<b>BIS_fnc_ambientPostprocess</b><br/>
+<code>BIS_fnc_ambientPostprocess [[terrain: String], [activation: String | Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Initialize terrain-related postprocess effects.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientPostprocess">Wiki page</a></p>

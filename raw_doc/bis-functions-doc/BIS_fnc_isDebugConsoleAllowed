@@ -1,0 +1,4 @@
+<b>BIS_fnc_isDebugConsoleAllowed</b><br/>
+Returns true if debug console is allowed in current context<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isDebugConsoleAllowed">Wiki page</a></p>

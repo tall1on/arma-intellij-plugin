@@ -1,0 +1,6 @@
+<b>menuURL</b><br/>
+<code>menuURL [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control menuURL path: TreeViewPath -&gt; String</code><br/>
+Returns current URL set in entry on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuURL">Wiki page</a></p>

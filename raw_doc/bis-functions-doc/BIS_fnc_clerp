@@ -1,0 +1,7 @@
+<b>BIS_fnc_clerp</b><br/>
+<code>BIS_fnc_clerp [currentValue: Number, targetValue: Number, alpha: Number] -&gt; Number</code><br/>
+CLerp - Circular Lerp - is like lerp but handles the wraparound from 0 to 360<br/>
+This is useful when interpolating eulerAngles and the object crosses the 0/360 boundary<br/>
+The standard Lerp function causes the object to rotate in the wrong direction, clerp fixes that<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_clerp">Wiki page</a></p>

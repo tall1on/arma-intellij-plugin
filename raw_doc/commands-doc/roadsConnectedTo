@@ -1,0 +1,10 @@
+<b>roadsConnectedTo</b><br/>
+<code>roadsConnectedTo roadSegment: Object -&gt; Array&lt;Object&gt;</code><br/>
+<code>roadsConnectedTo [roadSegment: Object, [extended: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+Find the road segments connected to the given road segment.<br/>
+<ul>
+<li>Pedestrian roads such as &quot;TRAIL&quot;s are missing connection information by design, therefore the primary syntax will return empty array for those - use the alternative syntax to return pedestrian roads.</li>
+<li>Road connection is not bidirectional; e.g road segment Y can be connected to road segment Z, but road segment Z can lack a connection with road segment Y.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Roads and Airports | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/roadsConnectedTo">Wiki page</a></p>

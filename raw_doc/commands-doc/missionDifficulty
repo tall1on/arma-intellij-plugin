@@ -1,0 +1,5 @@
+<b>missionDifficulty</b><br/>
+<code>missionDifficulty -&gt; Number</code><br/>
+Return difficulty that has been forced for this mission, returns -1 if difficulty is not forced and it is used one from player's options.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Difficulty, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionDifficulty">Wiki page</a></p>

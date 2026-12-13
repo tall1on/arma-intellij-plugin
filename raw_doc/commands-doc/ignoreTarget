@@ -1,0 +1,6 @@
+<b>ignoreTarget</b><br/>
+<code>group: Object | Group ignoreTarget target: Object -&gt; Nothing</code><br/>
+<code>group: Object | Group ignoreTarget [target: Object, isIgnored: Boolean] -&gt; Nothing</code><br/>
+Sets a target to be ignored by this Group. It will not appear in nearTargets and the group will not notice its presence. targetKnowledge can be used to check if a target is currently ignored. While a unit is ignored, reveal has no effect.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Detection | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ignoreTarget">Wiki page</a></p>

@@ -1,0 +1,9 @@
+<b>while</b><br/>
+<code>while condition: Code -&gt; WhileType</code><br/>
+Repeats Code while the given condition is true. A part of while-do construct.<br/>
+<ul>
+<li>A while loop does not have any suspension, meaning that if used in scheduled environment without any suspension (sleep or uiSleep) the code will run multiple times per frame and consumes the 3 ms per frame scheduler execution limit. This should be avoided if not intended (see #Example 3).</li>
+<li>In non-scheduled environment, while do loop is...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/while">Wiki page</a></p>

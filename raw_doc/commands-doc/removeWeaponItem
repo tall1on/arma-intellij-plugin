@@ -1,0 +1,7 @@
+<b>removeWeaponItem</b><br/>
+<code>unit: Object removeWeaponItem [muzzle: String, magazine: String] -&gt; Nothing</code><br/>
+Removes magazine from the specified muzzle.<br/>
+It is possible to remove magazine directly from 'Throw' muzzle provided it is configured with &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;keepInInventory = 0;&lt;/syntaxhighlight&gt;.<br/>
+To add such magazine, see addWeaponItem.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeWeaponItem">Wiki page</a></p>

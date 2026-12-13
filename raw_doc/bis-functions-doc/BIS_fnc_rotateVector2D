@@ -1,0 +1,5 @@
+<b>BIS_fnc_rotateVector2D</b><br/>
+<code>BIS_fnc_rotateVector2D [vector2D: Array&lt;Anything&gt;, angle: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+This function returns a 2D vector rotated a specified number of degrees around the origin.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_rotateVector2D">Wiki page</a></p>

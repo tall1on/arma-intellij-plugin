@@ -1,0 +1,5 @@
+<b>BIS_fnc_findInPairs</b><br/>
+<code>BIS_fnc_findInPairs [array: Array&lt;Anything&gt;, key: String] -&gt; Number</code><br/>
+Searches the associative array for the first occurance of the key string and returns its index. Seach is not case-sensitive.<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findInPairs">Wiki page</a></p>

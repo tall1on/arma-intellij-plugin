@@ -1,0 +1,10 @@
+<b>setFeatureType</b><br/>
+<code>object: Object setFeatureType type: Number -&gt; Boolean</code><br/>
+Enable/disable object as a feature/landmark. Possible feature types:<br/>
+<ul>
+<li>0 - Feature disabled</li>
+<li>1 - Object is always visible within object view distance</li>
+<li>2 - Object is always visible within terrain view distance</li>
+</ul>
+<p><i>Since: Arma 3 1.68 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFeatureType">Wiki page</a></p>

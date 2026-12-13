@@ -1,0 +1,5 @@
+<b>BIS_fnc_randomPos</b><br/>
+<code>BIS_fnc_randomPos [whitelist: Array&lt;Object | String | Array&lt;Anything&gt; | Location&gt;, [blacklist: Array&lt;Object | String | Array&lt;Anything&gt; | Location&gt;], [code: Code]] -&gt; Position3d | Position2d</code><br/>
+Selects random position according to given params within given area<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_randomPos">Wiki page</a></p>

@@ -1,0 +1,11 @@
+<b>missionConfigFile</b><br/>
+<code>missionConfigFile -&gt; Config</code><br/>
+Return root of mission Description.ext entries hierarchy.<br/>
+Since the introduction of the Eden Editor, scenario attributes can be configured in the editor itself, not only in the external Description.ext file.<br/>
+To access desired value independently on where it is stored, use the following commands:<br/>
+<ul>
+<li>getMissionConfigValue</li>
+<li>getMissionConfig</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionConfigFile">Wiki page</a></p>

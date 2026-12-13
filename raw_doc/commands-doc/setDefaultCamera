@@ -1,0 +1,5 @@
+<b>setDefaultCamera</b><br/>
+<code>setDefaultCamera [position: Position3dASL, direction: Vector3d] -&gt; Nothing</code><br/>
+Sets the position and direction for the camera used after camera is set on no object (log out view when leaving MP game for example)<br/>
+<p><i>Since: Arma 3 1.10 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDefaultCamera">Wiki page</a></p>

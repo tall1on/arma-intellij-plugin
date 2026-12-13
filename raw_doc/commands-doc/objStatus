@@ -1,0 +1,5 @@
+<b>objStatus</b><br/>
+<code>objectivenumber: String objStatus status: String -&gt; Nothing</code><br/>
+Sets the status of an objective that was defined in briefing.html.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/objStatus">Wiki page</a></p>

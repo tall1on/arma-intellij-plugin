@@ -1,0 +1,11 @@
+<b>BIS_fnc_importImageLinks</b><br/>
+<code>BIS_fnc_importImageLinks -&gt; Boolean</code><br/>
+Imports CfgVehicles image links from the Community Wiki (<a href="https://community.bistudio.com/">https://community.bistudio.com/</a>).<br/>
+<ul>
+<li>Run the script. It will copy a text into clipboard</li>
+<li>Open your Sandbox and paste the text into edit field</li>
+<li><b>Preview</b> the page (do not save it)</li>
+<li>Copy the resulting text and use it in your scripts</li>
+</ul>
+<p><i>Since: Arma 3 1.08 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_importImageLinks">Wiki page</a></p>

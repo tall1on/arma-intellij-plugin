@@ -1,0 +1,5 @@
+<b>waypointVisible</b><br/>
+<code>waypointVisible waypoint: Waypoint -&gt; Boolean</code><br/>
+A getter for setWaypointVisible command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointVisible">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>exec</b><br/>
+<code>argument: Anything exec script: String -&gt; Nothing</code><br/>
+Execute a script using (the deprecated but still available) SQS Syntax. SQF Syntax (and execVM) is the most recent scripting language.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/exec">Wiki page</a></p>

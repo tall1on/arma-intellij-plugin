@@ -1,0 +1,6 @@
+<b>disableDebriefingStats</b><br/>
+<code>disableDebriefingStats -&gt; Nothing</code><br/>
+Disable debriefing score table.<br/>
+This command is broken.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Broken Commands, Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableDebriefingStats">Wiki page</a></p>

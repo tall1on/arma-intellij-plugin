@@ -1,0 +1,5 @@
+<b>get3DENConnections</b><br/>
+<code>get3DENConnections entity: EdenEntity | EdenID -&gt; Array&lt;[String, EdenEntity]&gt;</code><br/>
+Returns all connections currently present on an entity.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENConnections">Wiki page</a></p>

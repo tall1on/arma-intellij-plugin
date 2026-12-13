@@ -1,0 +1,6 @@
+<b>params</b><br/>
+<code>params [elementN: String | [String, Anything, Array&lt;Anything&gt;, Number | Array&lt;Anything&gt;], ...] -&gt; Boolean</code><br/>
+<code>argument: Anything params [elementN: String | [String, Anything, Array&lt;Anything&gt;, Number | Array&lt;Anything&gt;], ...] -&gt; Boolean</code><br/>
+Parses input argument into array of private variables. When used without argument, as shown in main syntax, internal variable _this, which is usually available inside functions and event handlers, is used as argument.<br/>
+<p><i>Since: Arma 3 1.48 | Groups: Variables, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/params">Wiki page</a></p>

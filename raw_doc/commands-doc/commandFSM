@@ -1,0 +1,5 @@
+<b>commandFSM</b><br/>
+<code>unitName: Object | Array&lt;Object&gt; commandFSM [fsmFile: String, position: Position, target: Object] -&gt; Nothing</code><br/>
+Orders a unit to process command defined by FSM file (via the radio).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandFSM">Wiki page</a></p>

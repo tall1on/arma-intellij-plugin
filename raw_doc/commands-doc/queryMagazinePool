@@ -1,0 +1,5 @@
+<b>queryMagazinePool</b><br/>
+<code>queryMagazinePool name: String -&gt; Number</code><br/>
+Return number of magazines of type name in magazine pool (used in campaign to transfer magazines into next mission).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/queryMagazinePool">Wiki page</a></p>

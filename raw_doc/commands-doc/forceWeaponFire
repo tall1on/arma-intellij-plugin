@@ -1,0 +1,5 @@
+<b>forceWeaponFire</b><br/>
+<code>unit: Object forceWeaponFire [muzzle: String, firemode: String] -&gt; Nothing</code><br/>
+The unit will be forced to fire weapon from the given muzzle. The weapon will not fire if firemode passed as parameter is not supported by the given muzzle. The muzzle could belong to a vehicle weapon and unit in this case will be the unit operating this weapon. Doesnt't seem to work for units in FFV positions. Works on player. See also: BIS_fnc_fire<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceWeaponFire">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>menuAction</b><br/>
+<code>menuAction [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control menuAction path: TreeViewPath -&gt; String</code><br/>
+Returns action stored in item on given path in CT_MENU_STRIP control.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuAction">Wiki page</a></p>

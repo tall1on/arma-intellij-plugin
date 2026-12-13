@@ -1,0 +1,5 @@
+<b>lightnings</b><br/>
+<code>lightnings -&gt; Number</code><br/>
+Return the current lightnings value.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lightnings">Wiki page</a></p>

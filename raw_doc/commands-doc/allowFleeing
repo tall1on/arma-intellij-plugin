@@ -1,0 +1,5 @@
+<b>allowFleeing</b><br/>
+<code>unitOrGroup: Object | Group allowFleeing cowardice: Number -&gt; Nothing</code><br/>
+Sets the cowardice level (the lack of courage or bravery) of a group or unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowFleeing">Wiki page</a></p>

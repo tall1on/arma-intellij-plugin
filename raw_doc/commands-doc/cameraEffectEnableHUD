@@ -1,0 +1,5 @@
+<b>cameraEffectEnableHUD</b><br/>
+<code>cameraEffectEnableHUD enable: Boolean -&gt; Nothing</code><br/>
+Enable / disable showing of in-game UI during currently active camera effect. By default the HUD is off, which will make results of drawIcon3D invisible, for example.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cameraEffectEnableHUD">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>disableUserInput</b><br/>
+<code>disableUserInput state: Boolean -&gt; Nothing</code><br/>
+Disables or enables the keyboard and mouse input. Usually used during cutscenes.Be careful and responsible with the usage of this command. Once the user input is disabled, the only option left is to restart the game. Make sure you provide scripted mechanics to resolve this, should you need to disable user input for any reason.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/disableUserInput">Wiki page</a></p>

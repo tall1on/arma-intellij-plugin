@@ -1,0 +1,6 @@
+<b>menuPicture</b><br/>
+<code>menuPicture [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control menuPicture path: TreeViewPath -&gt; String</code><br/>
+Returns picture set into item on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuPicture">Wiki page</a></p>

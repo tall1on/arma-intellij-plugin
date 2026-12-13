@@ -1,0 +1,7 @@
+<b>configProperties</b><br/>
+<code>configProperties [config: Config, [condition: String], [inherit: Boolean]] -&gt; Array&lt;Config&gt;</code><br/>
+Returns an array of config entries that meet the criteria in the condition code. The command iterates through available classes and config properties for given config entry.<br/>
+Current looked at config is stored in _x variable (similar to alternative count command implementation).<br/>
+The condition has to return true in order for the looked at property to be added to the resulting array. This command is a bit slower than...<br/>
+<p><i>Since: Arma 3 1.36 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configProperties">Wiki page</a></p>

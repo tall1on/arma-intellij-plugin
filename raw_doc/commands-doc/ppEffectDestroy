@@ -1,0 +1,6 @@
+<b>ppEffectDestroy</b><br/>
+<code>ppEffectDestroy effect: Number -&gt; Nothing</code><br/>
+<code>ppEffectDestroy effects: Array&lt;Number&gt; -&gt; Nothing</code><br/>
+Destroy Post Process Effects given by handle or array of handles.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectDestroy">Wiki page</a></p>

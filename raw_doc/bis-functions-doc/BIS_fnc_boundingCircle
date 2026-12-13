@@ -1,0 +1,5 @@
+<b>BIS_fnc_boundingCircle</b><br/>
+<code>BIS_fnc_boundingCircle object: Object -&gt; Number</code><br/>
+Returns size of bounding circle (calculated from X and Y coordinates). This is actually the 2D horizontal diagonal length of the boundingBox.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_boundingCircle">Wiki page</a></p>

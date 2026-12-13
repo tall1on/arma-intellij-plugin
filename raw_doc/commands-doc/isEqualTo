@@ -1,0 +1,5 @@
+<b>isEqualTo</b><br/>
+<code>val1: Anything isEqualTo val2: Anything -&gt; Boolean</code><br/>
+Performs strict comparison between var1 and var2 and returns true if equal, otherwise false. Strict means that it would check that both arguments are of the same data type and then compare the values.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualTo">Wiki page</a></p>

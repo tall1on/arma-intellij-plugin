@@ -1,0 +1,5 @@
+<b>BIS_fnc_tridentGetRelationship</b><br/>
+<code>BIS_fnc_tridentGetRelationship [sideA: Side, sideB: Side] -&gt; Number</code><br/>
+Gets the relationship of competing Trident sides. The value slowly decreases towards 0.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_tridentGetRelationship">Wiki page</a></p>

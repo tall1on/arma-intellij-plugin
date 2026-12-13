@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskCurrent</b><br/>
+<code>BIS_fnc_taskCurrent unit: Object -&gt; String</code><br/>
+Returns unit's current task. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskCurrent">Wiki page</a></p>

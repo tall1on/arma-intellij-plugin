@@ -1,0 +1,5 @@
+<b>getPiPViewDistance</b><br/>
+<code>getPiPViewDistance -&gt; Number</code><br/>
+Get the set PiP (Picture-in-Picture) view distance (that can be set by setPiPViewDistance).<br/>
+<p><i>Since: Arma 3 2.08 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPiPViewDistance">Wiki page</a></p>

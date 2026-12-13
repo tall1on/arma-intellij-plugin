@@ -1,0 +1,5 @@
+<b>magazineTurretAmmo</b><br/>
+<code>vehicle: Object magazineTurretAmmo [magazineClass: String, turretPath: TurretPath] -&gt; Number</code><br/>
+Returns ammo count of given magazine from given turret (see setMagazineTurretAmmo for more info)<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/magazineTurretAmmo">Wiki page</a></p>

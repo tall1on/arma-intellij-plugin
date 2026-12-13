@@ -1,0 +1,5 @@
+<b>BIS_fnc_weaponComponents</b><br/>
+<code>BIS_fnc_weaponComponents [classname: String] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns array with classname of the parent weapon (without attachments), followed by classnames of all its attachments.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_weaponComponents">Wiki page</a></p>

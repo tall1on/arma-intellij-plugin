@@ -1,0 +1,5 @@
+<b>actionParams</b><br/>
+<code>entity: Object actionParams id: Number -&gt; [String, String, Anything | Nothing, Number, Boolean, Boolean, String, String, Number, Boolean, String, String, String, String]</code><br/>
+Returns Array with params for given user action id (similar to addAction param array).<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionParams">Wiki page</a></p>

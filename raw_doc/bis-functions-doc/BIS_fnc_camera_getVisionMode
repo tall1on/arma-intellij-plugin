@@ -1,0 +1,5 @@
+<b>BIS_fnc_camera_getVisionMode</b><br/>
+<code>BIS_fnc_camera_getVisionMode [camera: Object] -&gt; 0 | 1 | 2</code><br/>
+Returns camera vision mode.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_camera_getVisionMode">Wiki page</a></p>

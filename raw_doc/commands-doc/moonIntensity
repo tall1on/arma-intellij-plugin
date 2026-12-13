@@ -1,0 +1,5 @@
+<b>moonIntensity</b><br/>
+<code>moonIntensity -&gt; Number</code><br/>
+Returns the intensity of the moon's brightness in range 0..1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moonIntensity">Wiki page</a></p>

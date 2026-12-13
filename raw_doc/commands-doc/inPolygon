@@ -1,0 +1,5 @@
+<b>inPolygon</b><br/>
+<code>position: Position3d | Object inPolygon polygon: Array&lt;Position3d&gt; -&gt; Boolean</code><br/>
+Checks whether position is inside given polygon. The polygon is only checked in 2 dimensions, i.e. the value of Z is ignored.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inPolygon">Wiki page</a></p>

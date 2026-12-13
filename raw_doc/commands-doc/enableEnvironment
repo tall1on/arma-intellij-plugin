@@ -1,0 +1,6 @@
+<b>enableEnvironment</b><br/>
+<code>enableEnvironment enable: Boolean -&gt; Nothing</code><br/>
+<code>enableEnvironment [ambientLife: Boolean, ambientSound: Boolean, [windyCoef: Number]] -&gt; Nothing</code><br/>
+Enable/disable environmental effects: ambient life and/or ambient sound.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment, Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableEnvironment">Wiki page</a></p>

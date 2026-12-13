@@ -1,0 +1,9 @@
+<b>setObjectTextureGlobal</b><br/>
+<code>object: Object setObjectTextureGlobal [selection: Number | String, texture: String] -&gt; Nothing</code><br/>
+Set the texture of the given selection on all computers in a network session.<br/>
+<ul>
+<li>Not all objects can be textured this way. To find out, run getObjectTextures command on an object. Empty array [] usually indicates it cannot be textured.</li>
+<li>All textures must have a resolution of 2a &amp;times; 2b (e.g. 16&amp;times;16, 16&amp;times;32, 64&amp;times;256, 512&amp;times;512, ...). The largest texture size supported by the RV engine is...</li>
+</ul>
+<p><i>Since: Arma 3 1.06 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setObjectTextureGlobal">Wiki page</a></p>

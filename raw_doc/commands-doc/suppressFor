@@ -1,0 +1,5 @@
+<b>suppressFor</b><br/>
+<code>unit: Object suppressFor duration: Number -&gt; Nothing</code><br/>
+Force suppressive fire from the unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/suppressFor">Wiki page</a></p>

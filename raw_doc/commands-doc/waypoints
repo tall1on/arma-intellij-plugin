@@ -1,0 +1,5 @@
+<b>waypoints</b><br/>
+<code>waypoints groupName: Group | Object -&gt; Array&lt;Waypoint&gt;</code><br/>
+Returns an array of waypoints for the specified unit/group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypoints">Wiki page</a></p>

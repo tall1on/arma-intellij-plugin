@@ -1,0 +1,5 @@
+<b>selectThrowable</b><br/>
+<code>unit: Object selectThrowable throwable: String -&gt; Boolean</code><br/>
+Selects current throwable, which will be launched if the user presses G.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Weapons, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectThrowable">Wiki page</a></p>

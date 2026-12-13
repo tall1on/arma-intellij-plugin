@@ -1,0 +1,5 @@
+<b>ctrlSetFontHeightH4</b><br/>
+<code>controlName: Control ctrlSetFontHeightH4 height: Number -&gt; Nothing</code><br/>
+Sets H4 font size of given HTML control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontHeightH4">Wiki page</a></p>

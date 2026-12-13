@@ -1,0 +1,5 @@
+<b>BIS_fnc_GUInewsfeed</b><br/>
+<code>BIS_fnc_GUInewsfeed [display: Display] -&gt; Boolean</code><br/>
+Load newsfeed.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_GUInewsfeed">Wiki page</a></p>

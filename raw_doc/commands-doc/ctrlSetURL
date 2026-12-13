@@ -1,0 +1,10 @@
+<b>ctrlSetURL</b><br/>
+<code>control: Control ctrlSetURL URL: String -&gt; Nothing</code><br/>
+Sets URL property of the given control subject to allowedHTMLLoadURIs[] whitelisting in CfgCommands config. Supported controls are:<br/>
+<ul>
+<li>CT_BUTTON</li>
+<li>CT_SHORTCUTBUTTON</li>
+<li>CT_ACTIVETEXT</li>
+</ul>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetURL">Wiki page</a></p>

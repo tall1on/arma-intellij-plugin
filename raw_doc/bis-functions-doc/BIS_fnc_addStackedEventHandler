@@ -1,0 +1,6 @@
+<b>BIS_fnc_addStackedEventHandler</b><br/>
+<code>BIS_fnc_addStackedEventHandler [id: String, event: String, code: Code | String, arguments: Array&lt;Anything&gt;] -&gt; String</code><br/>
+Arma 3: Mission Event Handlers should be used instead.|arma3|1.58<br/>
+Stacks an event handler.  All event handlers accept user arguments, which are passed to the EH code in _this variable. If the EH has own params returned in _this variable as well, user arguments are appended to the end of _this array. Note that if you try to add an empty EH, i.e. with empty code, it will simply be ignored.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addStackedEventHandler">Wiki page</a></p>

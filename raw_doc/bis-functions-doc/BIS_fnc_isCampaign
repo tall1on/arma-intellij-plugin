@@ -1,0 +1,5 @@
+<b>BIS_fnc_isCampaign</b><br/>
+<code>BIS_fnc_isCampaign [] -&gt; Boolean</code><br/>
+Checks to see if a mission is being run in a campaign.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isCampaign">Wiki page</a></p>

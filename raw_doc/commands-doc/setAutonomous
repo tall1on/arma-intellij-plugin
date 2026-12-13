@@ -1,0 +1,5 @@
+<b>setAutonomous</b><br/>
+<code>uav: Object setAutonomous bool: Boolean -&gt; Boolean</code><br/>
+Sets UAV autonomous mode.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Remote Control | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAutonomous">Wiki page</a></p>

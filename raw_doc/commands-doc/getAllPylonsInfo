@@ -1,0 +1,5 @@
+<b>getAllPylonsInfo</b><br/>
+<code>getAllPylonsInfo vehicle: Object -&gt; Array&lt;[Number, String, TurretPath, String, Number, String, [Vector3d, Vector3d, Vector3d], Object]&gt;</code><br/>
+Return an array with the vehicle's all pylons info.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAllPylonsInfo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>unitCombatMode</b><br/>
+<code>unitCombatMode unit: Object -&gt; String</code><br/>
+Gets individual unit's combat mode. For more information see setUnitCombatMode.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: AI Behaviour | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitCombatMode">Wiki page</a></p>

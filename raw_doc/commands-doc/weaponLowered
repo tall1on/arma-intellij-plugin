@@ -1,0 +1,5 @@
+<b>weaponLowered</b><br/>
+<code>weaponLowered unit: Object -&gt; Boolean</code><br/>
+Returns true if given soldier's weapon is lowered. This command will <b>always</b> return false if player is sprinting, even without a weapon. Alternatively, the weapon raised state could be obtained via animationState command ...slow... vs ...sras...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponLowered">Wiki page</a></p>

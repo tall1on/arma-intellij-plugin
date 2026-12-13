@@ -1,0 +1,6 @@
+<b>sendSimpleCommand</b><br/>
+<code>vehicleName: Object sendSimpleCommand command: String -&gt; Nothing</code><br/>
+Sends a simple command to the vehicle's driver / gunner (air vehicles ignore it). See also vehicleMoveInfo.Doesn't seem to work if AI driver is alone, needs another unit in the vehicle (could be another AI or player) that is set as setEffectiveCommander. If driver is effectiveCommander it will refuse any drive commands.<br/>
+Due to some sort of a bug when vehicle is ordered turning (&quot;LEFT&quot; or &quot;RIGHT&quot;), it locks the...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendSimpleCommand">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getCenterOfMass</b><br/>
+<code>getCenterOfMass object: Object -&gt; Position3dRelative</code><br/>
+Returns center of mass of an object.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: PhysX | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCenterOfMass">Wiki page</a></p>

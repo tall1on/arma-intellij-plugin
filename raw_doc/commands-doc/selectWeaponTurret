@@ -1,0 +1,5 @@
+<b>selectWeaponTurret</b><br/>
+<code>vehicle: Object selectWeaponTurret [weapon: String, turretPath: TurretPath, [muzzle: String], [firemode: String]] -&gt; Nothing</code><br/>
+Selects the given weapon on the specified turret. Use turret path [-1] for the driver's turret.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectWeaponTurret">Wiki page</a></p>

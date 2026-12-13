@@ -1,0 +1,5 @@
+<b>BIS_fnc_infoText</b><br/>
+<code>BIS_fnc_infoText [textN: String, ...] -&gt; Nothing</code><br/>
+thumb|right|Example (Click to enlarge) Display a text in the &quot;mission&quot; GUI area with some effects. Good for the beginning of a mission.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_infoText">Wiki page</a></p>

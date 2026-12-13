@@ -1,0 +1,5 @@
+<b>getAimingCoef</b><br/>
+<code>getAimingCoef unit: Object -&gt; Number</code><br/>
+Get current aiming coefficient (higher ~ less precise, default is 1)<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAimingCoef">Wiki page</a></p>

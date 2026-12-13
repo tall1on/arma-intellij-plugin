@@ -1,0 +1,6 @@
+<b>menuText</b><br/>
+<code>menuText [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>control: Control menuText path: TreeViewPath -&gt; String</code><br/>
+Returns current text set in menu entry on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuText">Wiki page</a></p>

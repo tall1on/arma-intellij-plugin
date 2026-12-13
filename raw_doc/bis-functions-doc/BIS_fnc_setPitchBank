@@ -1,0 +1,5 @@
+<b>BIS_fnc_setPitchBank</b><br/>
+<code>BIS_fnc_setPitchBank [object: Object, pitch: Number, bank: Number] -&gt; Nothing</code><br/>
+Rotate an object, giving it the specified pitch and bank, in degrees.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setPitchBank">Wiki page</a></p>

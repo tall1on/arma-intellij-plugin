@@ -1,0 +1,5 @@
+<b>BIS_fnc_maxDiffArray</b><br/>
+<code>BIS_fnc_maxDiffArray [arrayOfNumbers: Array&lt;Number&gt;] -&gt; Number</code><br/>
+Function to return the maximum difference between all values in an array.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_maxDiffArray">Wiki page</a></p>

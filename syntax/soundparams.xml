@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='soundParams' version='2.12' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='NUMBER' name='sound' optional='f' order='1'><alt-types><t type='OBJECT'/><t type='NET_OBJECT'/></alt-types></param>
+    </syntax>
+</command>

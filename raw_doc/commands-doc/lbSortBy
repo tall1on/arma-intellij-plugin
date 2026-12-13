@@ -1,0 +1,6 @@
+<b>lbSortBy</b><br/>
+<code>controlOrIDC: Control | Number lbSortBy [[sortByType: &quot;TEXT&quot; | &quot;VALUE&quot; | &quot;DATA&quot;], [reversedOrder: Boolean], [caseSensitive: Boolean], [useTextRight: Boolean], [unicodeOff: Boolean]] -&gt; Nothing</code><br/>
+Sorts given ListBox by either lbText, lbValue or lbData in normal or reversed order, using case-sensitive or case-insensitive comparison. This command supports UNICODE characters.<br/>
+When sorting by &quot;VALUE&quot;, the rows with the same lbValue will additionally be sorted by lbText in the order specified by reversedOrder flag, text specified by useTextRight flag and case-sensitivity specified by caseSensitive flag.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSortBy">Wiki page</a></p>

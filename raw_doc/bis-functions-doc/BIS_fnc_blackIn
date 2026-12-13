@@ -1,0 +1,5 @@
+<b>BIS_fnc_blackIn</b><br/>
+<code>BIS_fnc_blackIn [id: String, [smoothing: Boolean], [fadeSpeed: Number]] -&gt; Nothing</code><br/>
+Unregister a black screen. When none other black screen is registered, fade it out.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_blackIn">Wiki page</a></p>

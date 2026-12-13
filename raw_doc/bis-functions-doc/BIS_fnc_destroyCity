@@ -1,0 +1,5 @@
+<b>BIS_fnc_destroyCity</b><br/>
+<code>BIS_fnc_destroyCity [position: Object | String | Position, [areaSize: Number], [seed: Number], [blacklist: Array&lt;Object&gt;]] -&gt; Boolean</code><br/>
+Destroys building in given area based on input seed.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyCity">Wiki page</a></p>

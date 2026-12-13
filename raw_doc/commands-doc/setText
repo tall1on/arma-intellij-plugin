@@ -1,0 +1,5 @@
+<b>setText</b><br/>
+<code>location: Location setText text: String -&gt; Nothing</code><br/>
+Sets the text associated with a location. This text will be displayed on the game map at the location's position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setText">Wiki page</a></p>

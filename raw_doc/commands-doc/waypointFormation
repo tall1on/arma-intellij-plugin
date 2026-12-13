@@ -1,0 +1,5 @@
+<b>waypointFormation</b><br/>
+<code>waypointFormation waypoint: Waypoint -&gt; &quot;NO CHANGE&quot; | &quot;COLUMN&quot; | &quot;STAG COLUMN&quot; | &quot;WEDGE&quot; | &quot;ECH LEFT&quot; | &quot;ECH RIGHT&quot; | ...</code><br/>
+Gets the waypoint formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointFormation">Wiki page</a></p>

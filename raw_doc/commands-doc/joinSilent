@@ -1,0 +1,5 @@
+<b>joinSilent</b><br/>
+<code>unitArray: Array&lt;Object&gt; joinSilent group: Object | Group -&gt; Nothing</code><br/>
+Join all units in the array to given group silently (without radio message). To have a group member leave a group, join him with the grpNull group (e.g. [guy1] joinSilent grpNull), but <b>beware</b>, as brand new group is created for the leaving unit and this could result in the number of groups in a mission growing out of control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/joinSilent">Wiki page</a></p>

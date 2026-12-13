@@ -1,0 +1,5 @@
+<b>rotorsRpmRTD</b><br/>
+<code>rotorsRpmRTD RTD_helicopter: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns rotors RPM. afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/rotorsRpmRTD">Wiki page</a></p>

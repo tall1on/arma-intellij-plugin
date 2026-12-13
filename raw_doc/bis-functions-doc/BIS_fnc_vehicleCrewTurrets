@@ -1,0 +1,5 @@
+<b>BIS_fnc_vehicleCrewTurrets</b><br/>
+<code>BIS_fnc_vehicleCrewTurrets vehicle: Object | String -&gt; Array&lt;TurretPath&gt;</code><br/>
+Returns vehicle crew turrets, which will be filled with crew if createVehicleCrew command is executed on the vehicle. If vehicle class is passed as param, all vehicle crew turrets are returned.<br/>
+<p><i>Since: Arma 3 1.94 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vehicleCrewTurrets">Wiki page</a></p>

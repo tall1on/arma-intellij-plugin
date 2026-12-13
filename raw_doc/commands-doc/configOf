@@ -1,0 +1,5 @@
+<b>configOf</b><br/>
+<code>configOf object: Object -&gt; Config</code><br/>
+Returns config path of the provided object.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Config | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configOf">Wiki page</a></p>

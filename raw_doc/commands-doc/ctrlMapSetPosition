@@ -1,0 +1,6 @@
+<b>ctrlMapSetPosition</b><br/>
+<code>map: Control ctrlMapSetPosition [[x: Number], [y: Number], [w: Number], [h: Number]] -&gt; Nothing</code><br/>
+Sets position and size of the given map control and recalculates control center. The effect is immediate and no ctrlCommit is necessary, unlike with ctrlSetPosition command.<br/>
+The Map control is different from other controls and normally does not behave well inside Controls Groups. When this command is used on the Map control inside a Controls Group, The *x* and *y* will be treated as relative position to the top left...<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapSetPosition">Wiki page</a></p>

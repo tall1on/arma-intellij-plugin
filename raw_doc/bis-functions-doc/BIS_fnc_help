@@ -1,0 +1,10 @@
+<b>BIS_fnc_help</b><br/>
+<code>BIS_fnc_help [parentDisplay: Display] -&gt; Nothing</code><br/>
+Opens the Functions Viewer which lists all functions defined in:<br/>
+<ul>
+<li>Arma 2: Functions Library (Also Arma 2: OA)</li>
+<li>Arma 3: Functions Library</li>
+<li>Take On Helicopters: Functions Library</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_help">Wiki page</a></p>

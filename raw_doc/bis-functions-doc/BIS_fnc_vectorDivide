@@ -1,0 +1,10 @@
+<b>BIS_fnc_vectorDivide</b><br/>
+<code>BIS_fnc_vectorDivide [[vector: Array&lt;Number&gt;], [divider: Number]] -&gt; Array&lt;Number&gt;</code><br/>
+Divides vector by scalar, by dividing all vector elements.<br/>
+vectorMultiply can be used instead as vector vectorMultiply 1/scale, but:<br/>
+<ul>
+<li>*scale* cannot be 0</li>
+<li>in some rare cases, the result is not *exactly* the same as BIS_fnc_vectorDivide - this is due to Floating Point Number precision and rounding.</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorDivide">Wiki page</a></p>

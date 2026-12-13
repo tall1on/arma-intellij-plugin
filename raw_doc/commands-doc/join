@@ -1,0 +1,11 @@
+<b>join</b><br/>
+<code>unitArray: Array&lt;Object&gt; join group: Group | Object -&gt; Nothing</code><br/>
+{ class=&quot;wikitable&quot; style=&quot;float: right; font-size: 0.9em; margin: 0 0 0.5em 1.5em&quot;<br/>
+! colspan=&quot;2&quot;  Maximum number of<br/>
+units per group<br/>
+OFP  12<br/>
+Later titles  10000+<br/>
+}<br/>
+Joins units into a given Group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/join">Wiki page</a></p>

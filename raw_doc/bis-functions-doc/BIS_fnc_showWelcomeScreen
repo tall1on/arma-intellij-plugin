@@ -1,0 +1,5 @@
+<b>BIS_fnc_showWelcomeScreen</b><br/>
+<code>BIS_fnc_showWelcomeScreen [display: Display, [forceLatest: Boolean]] -&gt; Boolean</code><br/>
+Show welcome screen. Used in the main menu (works fine in Eden Editor).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showWelcomeScreen">Wiki page</a></p>

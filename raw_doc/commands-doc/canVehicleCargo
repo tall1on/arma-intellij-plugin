@@ -1,0 +1,5 @@
+<b>canVehicleCargo</b><br/>
+<code>vehicle: Object canVehicleCargo cargo: Object -&gt; Array&lt;Boolean&gt;</code><br/>
+Returns bool array if it is possible to load cargo inside vehicle and if possible to load cargo into empty vehicle<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Vehicle in Vehicle Transport | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canVehicleCargo">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_endMissionServer</b><br/>
+<code>BIS_fnc_endMissionServer endType: String -&gt; Boolean</code><br/>
+Ends the mission properly for all players in a multiplayer environment.<br/>
+This function is somewhat deprecated for custom endings since (arma3 1.50 as [[remoteExec)<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_endMissionServer">Wiki page</a></p>

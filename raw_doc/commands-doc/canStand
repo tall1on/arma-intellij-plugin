@@ -1,0 +1,6 @@
+<b>canStand</b><br/>
+<code>canStand unit: Object -&gt; Boolean</code><br/>
+Returns if the given soldier is able to stand up. It only checks for the unit's legs and not its alive/dead status - it can return true for a dead unit.<br/>
+Since<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canStand">Wiki page</a></p>

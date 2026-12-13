@@ -1,0 +1,6 @@
+<b>menuEnabled</b><br/>
+<code>menuEnabled [idc: Number, path: TreeViewPath] -&gt; Boolean</code><br/>
+<code>control: Control menuEnabled path: TreeViewPath -&gt; Boolean</code><br/>
+Returns if menu entry on given path is enabled or not.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuEnabled">Wiki page</a></p>

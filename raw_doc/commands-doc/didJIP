@@ -1,0 +1,5 @@
+<b>didJIP</b><br/>
+<code>didJIP -&gt; Boolean</code><br/>
+Checks if the current client [Joined In Progress](Multiplayer Scripting#Join In Progress).<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/didJIP">Wiki page</a></p>

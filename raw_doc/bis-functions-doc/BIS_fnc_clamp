@@ -1,0 +1,6 @@
+<b>BIS_fnc_clamp</b><br/>
+<code>BIS_fnc_clamp [value: Number, [min: Number], [max: Number]] -&gt; Number</code><br/>
+Clamps provided value within min..max range.<br/>
+This function is for readability; for performance, directly use min and max.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_clamp">Wiki page</a></p>

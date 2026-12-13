@@ -1,0 +1,5 @@
+<b>BIS_fnc_displayName</b><br/>
+<code>BIS_fnc_displayName [config: Config] -&gt; String</code><br/>
+Return given class displayName value. Return base class name if displayName not defined.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_displayName">Wiki page</a></p>

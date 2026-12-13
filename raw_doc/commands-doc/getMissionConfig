@@ -1,0 +1,10 @@
+<b>getMissionConfig</b><br/>
+<code>getMissionConfig attribute: String -&gt; Config</code><br/>
+Returns Config entry for the given scenario attribute from the 1st tier. The attribute can be config class or config property. If it is defined in multiple places, the command checks them in the following order:<br/>
+<ul>
+<li>External *Description.ext* file</li>
+<li>Eden Editor scenario attribute</li>
+</ul>
+So if attribute exists in both places, attribute from description.ext is used. Previously, scenario attributes were extracted from...<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Config, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionConfig">Wiki page</a></p>

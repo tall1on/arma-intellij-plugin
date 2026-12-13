@@ -1,0 +1,5 @@
+<b>BIS_fnc_getUnitInsignia</b><br/>
+<code>BIS_fnc_getUnitInsignia [target: Object] -&gt; String</code><br/>
+Get a unit's uniform insignia class set with BIS_fnc_setUnitInsignia.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getUnitInsignia">Wiki page</a></p>

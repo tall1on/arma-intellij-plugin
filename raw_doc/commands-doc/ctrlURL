@@ -1,0 +1,5 @@
+<b>ctrlURL</b><br/>
+<code>ctrlURL control: Control -&gt; String</code><br/>
+Returns the URL property of a button control. Getter for ctrlSetURL.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlURL">Wiki page</a></p>

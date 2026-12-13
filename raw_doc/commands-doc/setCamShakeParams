@@ -1,0 +1,5 @@
+<b>setCamShakeParams</b><br/>
+<code>setCamShakeParams [posCoef: Number, vertCoef: Number, horzCoef: Number, bankCoef: Number, interpolation: Boolean] -&gt; Nothing</code><br/>
+Sets camera shake parameters. Will not have any effect until shake is started via addCamShake.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCamShakeParams">Wiki page</a></p>

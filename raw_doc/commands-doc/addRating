@@ -1,0 +1,5 @@
+<b>addRating</b><br/>
+<code>unitName: Object addRating rating: Number -&gt; Nothing</code><br/>
+Add a number to the rating of a unit - negative values can be used to reduce the rating.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addRating">Wiki page</a></p>

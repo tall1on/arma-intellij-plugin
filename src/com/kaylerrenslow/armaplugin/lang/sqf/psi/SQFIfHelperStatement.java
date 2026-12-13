@@ -2,7 +2,7 @@ package com.kaylerrenslow.armaplugin.lang.sqf.psi;
 
 import org.jetbrains.annotations.NotNull;
 
-import javax.annotation.Nullable;
+import org.jetbrains.annotations.Nullable;
 
 /**
  * @author Kayler

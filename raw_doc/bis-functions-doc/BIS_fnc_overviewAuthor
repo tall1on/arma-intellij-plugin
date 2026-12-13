@@ -1,0 +1,5 @@
+<b>BIS_fnc_overviewAuthor</b><br/>
+<code>BIS_fnc_overviewAuthor [[config: Config], [control: Control]] -&gt; String</code><br/>
+Returns the mission author's name preceded by &quot;by&quot;, e.g &quot;by Username&quot;. See Description.ext#author.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_overviewAuthor">Wiki page</a></p>

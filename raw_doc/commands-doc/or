@@ -1,0 +1,6 @@
+<b>or</b><br/>
+<code>a: Boolean or b: Boolean -&gt; Boolean</code><br/>
+<code>a: Boolean or b: Code -&gt; Boolean</code><br/>
+Returns true if one or both conditions are true. In case of the alternative syntax, <a href="https://en.wikipedia.org/wiki/Lazy_evaluation#Control_structures">lazy evaluation</a> is used. That means that if left operand is true, evaluation of the right side is skipped completely.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/or">Wiki page</a></p>

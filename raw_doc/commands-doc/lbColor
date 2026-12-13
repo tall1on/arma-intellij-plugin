@@ -1,0 +1,6 @@
+<b>lbColor</b><br/>
+<code>lbColor [idc: Number, index: Number] -&gt; ArrayColorRgba</code><br/>
+<code>control: Control lbColor index: Number -&gt; ArrayColorRgba</code><br/>
+Returns the text color of the item with the given index of the CT_LISTBOX or CT_COMBO with IDC of the topmost user dialog.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbColor">Wiki page</a></p>

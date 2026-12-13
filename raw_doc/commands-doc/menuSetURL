@@ -1,0 +1,6 @@
+<b>menuSetURL</b><br/>
+<code>menuSetURL [idc: Number, path: TreeViewPath, link: String] -&gt; Nothing</code><br/>
+<code>control: Control menuSetURL [path: TreeViewPath, link: String] -&gt; Nothing</code><br/>
+Sets weblink (URL) of given menu strip entry, subject to allowedHTMLLoadURIs[] whitelisting in CfgCommands config.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSetURL">Wiki page</a></p>

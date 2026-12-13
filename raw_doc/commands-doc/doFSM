@@ -1,0 +1,5 @@
+<b>doFSM</b><br/>
+<code>unit: Object | Array&lt;Object&gt; doFSM [fsmName: String, position: Position, target: Object] -&gt; Nothing</code><br/>
+Orders a unit to process command defined by FSM file (silently).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doFSM">Wiki page</a></p>

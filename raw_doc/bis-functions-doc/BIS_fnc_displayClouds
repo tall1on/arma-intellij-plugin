@@ -1,0 +1,7 @@
+<b>BIS_fnc_displayClouds</b><br/>
+<code>BIS_fnc_displayClouds [[display: Display], [mode: Number]] -&gt; Nothing</code><br/>
+Shows or removes the moving clouds background used by  menus: the RscClouds title resource on layer 759.<br/>
+With mode 1 the function adds MouseMoving and MouseHolding event handlers to the given display; they create the layer on the first mouse movement.<br/>
+This is a<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_displayClouds">Wiki page</a></p>

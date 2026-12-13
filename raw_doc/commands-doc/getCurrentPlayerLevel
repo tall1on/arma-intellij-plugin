@@ -1,0 +1,5 @@
+<b>getCurrentPlayerLevel</b><br/>
+<code>getCurrentPlayerLevel -&gt; Number</code><br/>
+Get the level of the currently logged client.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCurrentPlayerLevel">Wiki page</a></p>

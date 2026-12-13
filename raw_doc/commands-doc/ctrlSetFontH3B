@@ -1,0 +1,5 @@
+<b>ctrlSetFontH3B</b><br/>
+<code>controlName: Control ctrlSetFontH3B fontName: String -&gt; Nothing</code><br/>
+Sets H3 bold font of given HTML control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontH3B">Wiki page</a></p>

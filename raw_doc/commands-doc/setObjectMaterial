@@ -1,0 +1,5 @@
+<b>setObjectMaterial</b><br/>
+<code>obj: Object setObjectMaterial [selectionNumber: Number | String, material: String] -&gt; Nothing</code><br/>
+Sets material of object selection. The selection number is defined through the hiddenselection[] = {} array in the vehicle's config (starting with 0).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setObjectMaterial">Wiki page</a></p>

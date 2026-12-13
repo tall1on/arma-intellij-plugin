@@ -1,0 +1,5 @@
+<b>BIS_fnc_baseVehicle</b><br/>
+<code>BIS_fnc_baseVehicle class: String -&gt; String</code><br/>
+Returns base vehicle (i.e., vehicle which is not just derivative of other with different textures / animations).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_baseVehicle">Wiki page</a></p>

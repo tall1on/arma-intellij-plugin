@@ -1,0 +1,5 @@
+<b>estimatedEndServerTime</b><br/>
+<code>estimatedEndServerTime -&gt; Number</code><br/>
+Estimated end of MP game in seconds converted to serverTime.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time, Mission Information, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/estimatedEndServerTime">Wiki page</a></p>

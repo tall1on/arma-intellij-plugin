@@ -1,0 +1,6 @@
+<b>BIS_fnc_dirtEffect</b><br/>
+<code>BIS_fnc_dirtEffect [unit: Object, damage: Number] -&gt; Nothing</code><br/>
+Screen dirt (texture) postprocess.<br/>
+Displays dust PP according to damage obtained from near explosion; takes array from &quot;Explosion&quot; event handler.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dirtEffect">Wiki page</a></p>

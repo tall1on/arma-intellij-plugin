@@ -1,0 +1,5 @@
+<b>isCollisionLightOn</b><br/>
+<code>isCollisionLightOn vehicle: Object -&gt; Boolean</code><br/>
+Returns true if vehicle collision lights are on otherwise false.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Lights | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isCollisionLightOn">Wiki page</a></p>

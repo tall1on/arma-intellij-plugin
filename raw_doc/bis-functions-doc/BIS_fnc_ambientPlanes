@@ -1,0 +1,5 @@
+<b>BIS_fnc_ambientPlanes</b><br/>
+<code>BIS_fnc_ambientPlanes [[quantity: Number], [areaRadius: Number], [dirStep: Number]] -&gt; Nothing</code><br/>
+Creates ambient airplanes fly-by near airports around the player. It will automatically get classes from configFile &gt;&gt; &quot;CfgVehicles&quot; on all planes that have &quot;ambientType&quot; attribute &gt; 0.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ambientPlanes">Wiki page</a></p>

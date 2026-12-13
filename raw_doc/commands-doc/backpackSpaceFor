@@ -1,0 +1,5 @@
+<b>backpackSpaceFor</b><br/>
+<code>backpack: Object backpackSpaceFor weaponName: String -&gt; [Number, Number]</code><br/>
+Returns how much space is in backpack for given weapon or magazine<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/backpackSpaceFor">Wiki page</a></p>

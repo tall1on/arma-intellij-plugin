@@ -1,0 +1,5 @@
+<b>vectorMagnitude</b><br/>
+<code>vectorMagnitude vector: Array&lt;Number&gt; -&gt; Number</code><br/>
+Magnitude of a 3D vector.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorMagnitude">Wiki page</a></p>

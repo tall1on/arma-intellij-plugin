@@ -1,0 +1,5 @@
+<b>stance</b><br/>
+<code>stance unit: Object -&gt; &quot;STAND&quot; | &quot;CROUCH&quot; | &quot;PRONE&quot; | &quot;UNDEFINED&quot; | &quot;&quot;</code><br/>
+Returns the stance of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/stance">Wiki page</a></p>

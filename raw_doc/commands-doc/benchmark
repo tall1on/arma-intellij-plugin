@@ -1,0 +1,5 @@
+<b>benchmark</b><br/>
+<code>benchmark -&gt; Number</code><br/>
+Returns the value of &quot;3D Performance&quot; in OFP Preferences (flashpoint.cfg). This can be used to estimate the computer performance to adapt CPU and GPU demanding settings like view distance dynamically in missions.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/benchmark">Wiki page</a></p>

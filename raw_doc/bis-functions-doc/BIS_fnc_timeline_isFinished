@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_isFinished</b><br/>
+<code>BIS_fnc_timeline_isFinished [timeline: Object] -&gt; Boolean</code><br/>
+Returns whether given timeline has finished.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_isFinished">Wiki page</a></p>

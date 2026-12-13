@@ -1,0 +1,5 @@
+<b>tvSelection</b><br/>
+<code>tvSelection control: Control -&gt; TreeViewPath</code><br/>
+Returns array of paths to selected items.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSelection">Wiki page</a></p>

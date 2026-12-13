@@ -1,0 +1,5 @@
+<b>BIS_fnc_halt</b><br/>
+<code>BIS_fnc_halt [message: String, [paramN: Anything], ...] -&gt; Boolean</code><br/>
+Halts current function and all its parents and logs an error message.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_halt">Wiki page</a></p>

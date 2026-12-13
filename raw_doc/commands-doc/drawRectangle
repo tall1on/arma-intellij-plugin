@@ -1,0 +1,6 @@
+<b>drawRectangle</b><br/>
+<code>map: Control drawRectangle [centre: Object | Position2d | Position3d, halfWidth: Number, halfHeight: Number, angle: Number, color: ArrayColorRgba, fill: String, [alignWithMap: Boolean]] -&gt; Nothing</code><br/>
+Draws a rectangle on the map.<br/>
+250px<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawRectangle">Wiki page</a></p>

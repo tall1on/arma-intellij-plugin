@@ -1,0 +1,6 @@
+<b>lbSetPictureRightColor</b><br/>
+<code>control: Control lbSetPictureRightColor [index: Number, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the color of the second (right aligned) picture of the item with the given index of the listbox to the given color.<br/>
+Color which consists from only zeros means disable this override.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetPictureRightColor">Wiki page</a></p>

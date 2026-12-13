@@ -1,0 +1,5 @@
+<b>BIS_fnc_absSpeed</b><br/>
+<code>BIS_fnc_absSpeed [[Object]: Object] -&gt; Number</code><br/>
+Returns absolute speed of a vehicle in kilometres per hour (km/h).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_absSpeed">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_music</b><br/>
+<code>BIS_fnc_music [[tracklist: Array&lt;String&gt;], [delay: Number]] -&gt; Nothing</code><br/>
+Randomly play provided tracks defined in CfgMusic and does a 3 seconds fade out. This function takes accTime into account. See also BIS_fnc_jukebox.<br/>
+The function stores the script handle in the BIS_fnc_music_spawn variable that can be used to stop the function; see #Example 3 for its usage example.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_music">Wiki page</a></p>

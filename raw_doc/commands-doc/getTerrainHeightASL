@@ -1,0 +1,5 @@
+<b>getTerrainHeightASL</b><br/>
+<code>getTerrainHeightASL position: Position2d | Position3d -&gt; Number</code><br/>
+Returns the terrain height above the sea for the given position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTerrainHeightASL">Wiki page</a></p>

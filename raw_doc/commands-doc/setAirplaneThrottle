@@ -1,0 +1,5 @@
+<b>setAirplaneThrottle</b><br/>
+<code>airplane: Object setAirplaneThrottle value: Number -&gt; Nothing</code><br/>
+Sets a wanted throttle position - works only on player's vehicle.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAirplaneThrottle">Wiki page</a></p>

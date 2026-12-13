@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectType</b><br/>
+<code>BIS_fnc_objectType anObject: String | Object -&gt; [Anything, Anything]</code><br/>
+Return object category and type.<br/>
+<p><i>Since: Arma 3 1.08 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectType">Wiki page</a></p>

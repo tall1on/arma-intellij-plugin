@@ -1,0 +1,6 @@
+<b>setMarkerDrawPriority</b><br/>
+<code>markerName: String setMarkerDrawPriority priority: Number -&gt; Nothing</code><br/>
+Sets marker draw priority. Higher priority markers are drawn on top. Default priority is 0.<br/>
+Be aware that this command has <b>local</b> effect despite the command name missing the word <b>local</b>!<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerDrawPriority">Wiki page</a></p>

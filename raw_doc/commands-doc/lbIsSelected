@@ -1,0 +1,5 @@
+<b>lbIsSelected</b><br/>
+<code>control: Control lbIsSelected index: Number -&gt; Boolean</code><br/>
+Checks whether or not given row of the given listbox is selected.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbIsSelected">Wiki page</a></p>

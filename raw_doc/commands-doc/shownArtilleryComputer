@@ -1,0 +1,5 @@
+<b>shownArtilleryComputer</b><br/>
+<code>shownArtilleryComputer -&gt; Boolean</code><br/>
+Checks whether the player has the artillery computer currently open.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Artillery | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownArtilleryComputer">Wiki page</a></p>

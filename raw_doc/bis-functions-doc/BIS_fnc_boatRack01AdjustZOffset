@@ -1,0 +1,10 @@
+<b>BIS_fnc_boatRack01AdjustZOffset</b><br/>
+<code>BIS_fnc_boatRack01AdjustZOffset [boatRack: Object, boat: Object] -&gt; Nothing</code><br/>
+Part of the boat recovery system: raises or lowers the boat rack's cargo bay to suit the loaded boat, so that different boats do not clip into the rack.<br/>
+It reads two entries of the rack's CfgVehicles &gt;&gt; *class* &gt;&gt; BoatRecoverySystem config class:<br/>
+<ul>
+<li>cargoBayAnimationSelection - name of the animation that moves the cargo bay, e.g. &quot;CargoBay_Move_Z&quot;</li>
+<li>supportedVehicleOffsetsZ[] - list of &lt;syntaxhighlight...</li>
+</ul>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_boatRack01AdjustZOffset">Wiki page</a></p>

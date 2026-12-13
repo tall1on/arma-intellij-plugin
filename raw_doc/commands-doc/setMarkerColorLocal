@@ -1,0 +1,5 @@
+<b>setMarkerColorLocal</b><br/>
+<code>markerName: String setMarkerColorLocal colour: String -&gt; Nothing</code><br/>
+Set marker's colour. Arma 3's marker colour names and their corresponding RGBA values can be found here: Arma 3: CfgMarkerColors.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerColorLocal">Wiki page</a></p>

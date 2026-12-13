@@ -1,0 +1,5 @@
+<b>brakesDisabled</b><br/>
+<code>brakesDisabled transport: Object -&gt; Boolean</code><br/>
+Returns the status of autobrake (see disableBrakes).<br/>
+<p><i>Since: Arma 3 2.08 | Groups: PhysX | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/brakesDisabled">Wiki page</a></p>

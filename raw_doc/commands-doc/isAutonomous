@@ -1,0 +1,5 @@
+<b>isAutonomous</b><br/>
+<code>isAutonomous uav: Object -&gt; Boolean</code><br/>
+Returns whether the UAV is in autonomous mode or not.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Remote Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAutonomous">Wiki page</a></p>

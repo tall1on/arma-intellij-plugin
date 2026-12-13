@@ -1,0 +1,6 @@
+<b>checkAIFeature</b><br/>
+<code>checkAIFeature feature: String -&gt; Boolean</code><br/>
+<code>unit: Object checkAIFeature feature: String -&gt; Boolean</code><br/>
+Checks if the given AI feature is currently enabled.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: AI Behaviour | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/checkAIFeature">Wiki page</a></p>

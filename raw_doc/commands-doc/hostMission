@@ -1,0 +1,5 @@
+<b>hostMission</b><br/>
+<code>hostMission [configEntry: Config, activeDisplay: Display] -&gt; Nothing</code><br/>
+Host the multiplayer mission defined in the config class and opens the lobby with the scenario loaded. Must be called in UI action from a dialog.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hostMission">Wiki page</a></p>

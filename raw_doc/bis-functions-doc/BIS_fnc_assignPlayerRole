@@ -1,0 +1,5 @@
+<b>BIS_fnc_assignPlayerRole</b><br/>
+<code>BIS_fnc_assignPlayerRole [vehicle: Object, role: &quot;driver&quot; | &quot;gunner&quot; | &quot;commander&quot; | &quot;cargo&quot; | &quot;turret&quot;, path: TurretPath] -&gt; Boolean</code><br/>
+Ensures the player can only get in the specific vehicle role.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_assignPlayerRole">Wiki page</a></p>

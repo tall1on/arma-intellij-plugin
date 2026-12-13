@@ -1,0 +1,6 @@
+<b>BIS_fnc_moduleCoverMap</b><br/>
+<code>BIS_fnc_moduleCoverMap [centerUnit: Object, units: Array&lt;Anything&gt;, init: Boolean] -&gt; Nothing</code><br/>
+right|500px<br/>
+Covers the map except for a defined area. This function was designed to be used by the Modules framework, but it can also be used without the module. The effect does not move with the centerObject.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleCoverMap">Wiki page</a></p>

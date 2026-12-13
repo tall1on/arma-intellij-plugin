@@ -1,0 +1,5 @@
+<b>BIS_fnc_berpVector</b><br/>
+<code>BIS_fnc_berpVector [[a: Vector3d], [b: Vector3d], [delta: Number]] -&gt; Vector3d</code><br/>
+Wrapper for BIS_fnc_berp applying to each respective element of current and target vectors.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_berpVector">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_drawRespawnPositions</b><br/>
+<code>BIS_fnc_drawRespawnPositions [state: Boolean] -&gt; Nothing</code><br/>
+Draws respawn positions on the map which were added by BIS_fnc_addRespawnPosition.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_drawRespawnPositions">Wiki page</a></p>

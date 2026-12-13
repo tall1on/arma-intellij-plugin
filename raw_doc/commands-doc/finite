@@ -1,0 +1,9 @@
+<b>finite</b><br/>
+<code>finite number: Number -&gt; Boolean</code><br/>
+Returns true if the provided number is finite (not infinite and a valid number).<br/>
+<ul>
+<li>Maximum finite Number : 3.40282e+38</li>
+<li>Minimum finite Number : -3.40282e+38</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/finite">Wiki page</a></p>

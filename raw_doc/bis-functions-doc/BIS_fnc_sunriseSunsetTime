@@ -1,0 +1,5 @@
+<b>BIS_fnc_sunriseSunsetTime</b><br/>
+<code>BIS_fnc_sunriseSunsetTime date: ArrayDate -&gt; Array&lt;Number&gt;</code><br/>
+Calculate sunrise and sunset time.<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sunriseSunsetTime">Wiki page</a></p>

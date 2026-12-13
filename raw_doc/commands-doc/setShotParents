@@ -1,0 +1,5 @@
+<b>setShotParents</b><br/>
+<code>projectile: Object setShotParents [vehicle: Object, instigator: Object] -&gt; Nothing</code><br/>
+Sets vehicle and instigator pair for the given projectile.<br/>
+<p><i>Since: Arma 3 1.66 | Groups: Weapons | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setShotParents">Wiki page</a></p>

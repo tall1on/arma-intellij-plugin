@@ -1,0 +1,5 @@
+<b>mapGridPosition</b><br/>
+<code>mapGridPosition param: Object | Position -&gt; String</code><br/>
+Returns the map grid position of an object or position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions, Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mapGridPosition">Wiki page</a></p>

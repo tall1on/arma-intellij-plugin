@@ -1,0 +1,5 @@
+<b>ctFindRowHeader</b><br/>
+<code>ctrl: Control ctFindRowHeader rowIndex: Number -&gt; Number</code><br/>
+Gets index of the closest header above this row.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctFindRowHeader">Wiki page</a></p>

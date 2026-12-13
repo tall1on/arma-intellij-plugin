@@ -1,0 +1,6 @@
+<b>playScriptedMission</b><br/>
+<code>playScriptedMission [world: String, expression: Code, [config: Config], [ignoreChildWindow: Boolean]] -&gt; Nothing</code><br/>
+Load the given world, launch an empty mission, and execute the given expression.<br/>
+If provided, *config* can reference to the config entry, replacing Description.ext for this mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playScriptedMission">Wiki page</a></p>

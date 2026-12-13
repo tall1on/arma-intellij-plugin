@@ -1,0 +1,5 @@
+<b>safeZoneXAbs</b><br/>
+<code>safeZoneXAbs -&gt; Number</code><br/>
+Returns absolute safeZoneX including all monitors.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/safeZoneXAbs">Wiki page</a></p>

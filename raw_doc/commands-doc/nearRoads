@@ -1,0 +1,5 @@
+<b>nearRoads</b><br/>
+<code>pos: Object | Position3dAGL | Position2d nearRoads radius: Number -&gt; Array&lt;Object&gt;</code><br/>
+Find the road segments within the circle of given radius.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Roads and Airports, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearRoads">Wiki page</a></p>

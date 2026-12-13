@@ -1,0 +1,6 @@
+<b>BIS_fnc_countdown</b><br/>
+<code>BIS_fnc_countdown [timeInSeconds: Number | Boolean, [global: Boolean]] -&gt; Number | Boolean</code><br/>
+Triggers a countdown.<br/>
+The <b>initial</b> countdown can be accessed via missionNamespace's variable <b>BIS_fnc_countdown_time</b>.<br/>
+<p><i>Since: Arma 3 1.02 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_countdown">Wiki page</a></p>

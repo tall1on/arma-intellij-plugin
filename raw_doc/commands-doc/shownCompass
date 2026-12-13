@@ -1,0 +1,5 @@
+<b>shownCompass</b><br/>
+<code>shownCompass -&gt; Boolean</code><br/>
+Checks if client has Compass enabled in description.ext (*showCompass* param) or force enabled with showCompass command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownCompass">Wiki page</a></p>

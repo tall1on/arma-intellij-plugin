@@ -1,0 +1,5 @@
+<b>unitPos</b><br/>
+<code>unitPos unit: Object -&gt; &quot;Auto&quot; | &quot;Up&quot; | &quot;Middle&quot; | &quot;Down&quot;</code><br/>
+Return the unit position rules.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitPos">Wiki page</a></p>

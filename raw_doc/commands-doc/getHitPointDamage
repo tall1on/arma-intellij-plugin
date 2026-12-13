@@ -1,0 +1,6 @@
+<b>getHitPointDamage</b><br/>
+<code>vehicle: Object getHitPointDamage hitPointName: String -&gt; Number</code><br/>
+Return current level of damage in range 0..1 for a specific Hit Point (specified by its config class).<br/>
+If you need to get damage of a selection instead of hit point, use getHit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getHitPointDamage">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_splitString</b><br/>
+<code>BIS_fnc_splitString [stringToSplit: String, [separators: String], [byWord: Boolean]] -&gt; Array&lt;String&gt;</code><br/>
+Splits given string according to given separator(s).<br/>
+See splitString.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_splitString">Wiki page</a></p>

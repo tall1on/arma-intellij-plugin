@@ -1,0 +1,8 @@
+<b>forceFlagTexture</b><br/>
+<code>object: Object forceFlagTexture texture: String -&gt; Nothing</code><br/>
+Forces a flag texture onto a flag carrier (unit, vehicle or flag pole).<br/>
+No flag holder is required. If &quot;&quot; is used as texture, the texture is removed.<br/>
+This will override regularly owned flags.<br/>
+This type of flag texture cannot be retrieved using flagTexture, but getForcedFlagTexture.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Flags | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceFlagTexture">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isEngineOn</b><br/>
+<code>isEngineOn vehicle: Object -&gt; Boolean</code><br/>
+Returns true if engine is on, false if it is off.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEngineOn">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getAssignedCuratorLogic</b><br/>
+<code>getAssignedCuratorLogic player: Object -&gt; Object</code><br/>
+Returns curator logic to which given player has access.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAssignedCuratorLogic">Wiki page</a></p>

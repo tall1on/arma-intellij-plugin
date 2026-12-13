@@ -1,0 +1,5 @@
+<b>BIS_fnc_animType</b><br/>
+<code>BIS_fnc_animType param: String -&gt; Array&lt;Anything&gt;</code><br/>
+Function that returns a categorized array using a single string with the animation name.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_animType">Wiki page</a></p>

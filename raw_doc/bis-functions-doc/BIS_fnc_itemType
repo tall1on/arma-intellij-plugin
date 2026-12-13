@@ -1,0 +1,16 @@
+<b>BIS_fnc_itemType</b><br/>
+<code>BIS_fnc_itemType weaponClass: String -&gt; Array&lt;String&gt;</code><br/>
+Be very careful with this function as certain mods modify the categories making this function unreliable!<br/>
+Returns item category and type.<br/>
+{ class=&quot;wikitable&quot;<br/>
+! Weapon / VehicleWeapon<br/>
+! VehicleWeapon<br/>
+! Item<br/>
+! Equipment<br/>
+! Magazine<br/>
+! Mine<br/>
+<ul>
+<li>style=&quot;vertical-align: top&quot;</li>
+</ul>
+<p><i>Since: Arma 3 1.08 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_itemType">Wiki page</a></p>

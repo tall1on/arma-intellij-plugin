@@ -1,0 +1,6 @@
+<b>squadParams</b><br/>
+<code>squadParams unit: Object -&gt; [[String, String, String, String, String, String], [String, String, String, String, String, String], String, String]</code><br/>
+Returns data about squad of given unit loaded from squad.xml as well as the unit itself.<br/>
+This command returns an empty array in single player.<br/>
+<p><i>Since: Arma 3 1.18 | Groups: Object Manipulation, System | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/squadParams">Wiki page</a></p>

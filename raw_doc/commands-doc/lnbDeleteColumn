@@ -1,0 +1,6 @@
+<b>lnbDeleteColumn</b><br/>
+<code>lnbDeleteColumn [idc: Number, index: Number] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbDeleteColumn index: Number -&gt; Nothing</code><br/>
+Removes column with given index from ListNBox control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbDeleteColumn">Wiki page</a></p>

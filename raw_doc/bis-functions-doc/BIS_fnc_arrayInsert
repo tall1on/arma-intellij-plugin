@@ -1,0 +1,5 @@
+<b>BIS_fnc_arrayInsert</b><br/>
+<code>BIS_fnc_arrayInsert [array1: Array&lt;Anything&gt;, array2: Array&lt;Anything&gt;, index: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+Inserts the elements of one array into another, at a specified index. Neither arrays are touched by reference, a new array is returned.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayInsert">Wiki page</a></p>

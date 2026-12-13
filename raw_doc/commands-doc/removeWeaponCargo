@@ -1,0 +1,6 @@
+<b>removeWeaponCargo</b><br/>
+<code>object: Object removeWeaponCargo [weaponID: Number, creatorID: Number] -&gt; Nothing</code><br/>
+Remove weapon from the vehicle cargo space.<br/>
+This is unofficial documentation. All Information here is as it exists in the Engine. It might not reflect the reality.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeWeaponCargo">Wiki page</a></p>

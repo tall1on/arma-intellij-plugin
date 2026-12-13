@@ -1,0 +1,5 @@
+<b>ctrlSetStructuredText</b><br/>
+<code>control: Control ctrlSetStructuredText structuredText: StructuredText -&gt; Nothing</code><br/>
+Set the Structured Text which will be displayed in structured text control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetStructuredText">Wiki page</a></p>

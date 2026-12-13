@@ -1,0 +1,5 @@
+<b>addResources</b><br/>
+<code>teamMember: TeamMember addResources [resourceN: String, ...] -&gt; Nothing</code><br/>
+Adds resources to a team member.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addResources">Wiki page</a></p>

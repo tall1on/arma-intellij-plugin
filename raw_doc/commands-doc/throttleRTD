@@ -1,0 +1,5 @@
+<b>throttleRTD</b><br/>
+<code>throttleRTD helicopterRTD: Object -&gt; Array&lt;Anything&gt;</code><br/>
+Return the current throttle level for all engines of a helicopter.<br/>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/throttleRTD">Wiki page</a></p>

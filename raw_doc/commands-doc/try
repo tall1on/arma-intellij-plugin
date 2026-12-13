@@ -1,0 +1,6 @@
+<b>try</b><br/>
+<code>try code: Code -&gt; ExceptionHandle</code><br/>
+<code>args: Anything try code: Code -&gt; ExceptionHandle</code><br/>
+Defines a try-catch structure. This sets up an exception handling block. Any thrown exception in a try block is caught in a catch block. The structured exception block has the following form:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/try">Wiki page</a></p>

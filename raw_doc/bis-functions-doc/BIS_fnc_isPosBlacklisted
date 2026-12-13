@@ -1,0 +1,5 @@
+<b>BIS_fnc_isPosBlacklisted</b><br/>
+<code>BIS_fnc_isPosBlacklisted [position: Position, blacklistArea: Array&lt;Position&gt; | Object] -&gt; Boolean</code><br/>
+Function checks a blacklist and sees if the given position is in it or not.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isPosBlacklisted">Wiki page</a></p>

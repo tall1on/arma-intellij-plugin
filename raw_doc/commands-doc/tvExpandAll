@@ -1,0 +1,6 @@
+<b>tvExpandAll</b><br/>
+<code>tvExpandAll idc: Number -&gt; Nothing</code><br/>
+<code>tvExpandAll control: Control -&gt; Nothing</code><br/>
+Expands all tree items for the given Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvExpandAll">Wiki page</a></p>

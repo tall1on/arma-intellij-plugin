@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectVar</b><br/>
+<code>BIS_fnc_objectVar [object: Object, [varNameRoot: String]] -&gt; String</code><br/>
+Return a unique object variable. The variable is preserved after unit respawn.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectVar">Wiki page</a></p>

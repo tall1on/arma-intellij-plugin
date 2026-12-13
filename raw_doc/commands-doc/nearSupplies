@@ -1,0 +1,6 @@
+<b>nearSupplies</b><br/>
+<code>origin: Object | Position3dAGL | Position2d nearSupplies radius: Number -&gt; Array&lt;Object&gt;</code><br/>
+<code>origin: Object | Position3dAGL | Position2d nearSupplies [typeName: String, radius: Number] -&gt; Array&lt;Object&gt;</code><br/>
+Find supplies (weapon holders, ammo crates, fuel feeds, other units) in the sphere with given radius.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearSupplies">Wiki page</a></p>

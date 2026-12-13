@@ -1,0 +1,6 @@
+<b>BIS_fnc_sceneIntruderDetector</b><br/>
+<code>BIS_fnc_sceneIntruderDetector [[sceneCenter: Position], [triggerSize: [Number, Number]]] -&gt; Nothing</code><br/>
+Checks if there are intruders during scene. All intruders during scene will be disabled if they<br/>
+will get into the detector trigger. Checking is deactivated by passing BIS_sceneIntruderDetectorLogic setVariable [&quot;_detectInProgress&quot;, false];<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneIntruderDetector">Wiki page</a></p>

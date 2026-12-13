@@ -1,0 +1,5 @@
+<b>getGroupIcons</b><br/>
+<code>getGroupIcons group: Group -&gt; Array&lt;Anything&gt;</code><br/>
+Returns all group icons. Since Arma 3 v2.22 command also returns 3d offsets.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getGroupIcons">Wiki page</a></p>

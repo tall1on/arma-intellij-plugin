@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagLoop</b><br/>
+<code>BIS_fnc_diagLoop [code: Code, [delay: Number]] -&gt; ScriptHandle</code><br/>
+Runs scripted loop. Repeated call terminates previous loops.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagLoop">Wiki page</a></p>

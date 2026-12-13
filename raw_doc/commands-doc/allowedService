@@ -1,0 +1,6 @@
+<b>allowedService</b><br/>
+<code>allowedService vehicle: Object -&gt; Number</code><br/>
+Returns which types of repair/refuel/rearm service are allowed. The two available types are manual, where the action is displayed to the user, and auto, where the service happens within distance.<br/>
+The engine default is both (manual and auto) for historic reasons.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowedService">Wiki page</a></p>

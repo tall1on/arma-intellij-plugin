@@ -1,0 +1,5 @@
+<b>BIS_fnc_spawnEnemy</b><br/>
+<code>BIS_fnc_spawnEnemy [aPlayer: Object, target: Object, side: Side, classes: Array&lt;String&gt;, [maxEnemies: Number], [delay: Number], [code: Code]] -&gt; Nothing</code><br/>
+Constantly spawns enemies around a player according to array of enemy classes. The units will try to hunt down the player.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spawnEnemy">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>keyName</b><br/>
+<code>keyName dikCode: Number | String -&gt; String</code><br/>
+Returns the name of a button with extra quotation marks (on the keyboard, mouse or joystick) with the given code.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/keyName">Wiki page</a></p>

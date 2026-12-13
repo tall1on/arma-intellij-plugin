@@ -1,0 +1,6 @@
+<b>BIS_fnc_compatibleMagazines</b><br/>
+<code>BIS_fnc_compatibleMagazines [weapon: String, [returnHidden: Boolean]] -&gt; Array&lt;String&gt;</code><br/>
+Use compatibleMagazines instead.|arma3|2.10<br/>
+Gets all compatible magazines for selected weapons. Function looks both for magazines listed in magazines array and compatible magazineWells.<br/>
+<p><i>Since: Arma 3 1.96 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_compatibleMagazines">Wiki page</a></p>

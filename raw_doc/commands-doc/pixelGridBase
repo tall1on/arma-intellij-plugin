@@ -1,0 +1,5 @@
+<b>pixelGridBase</b><br/>
+<code>pixelGridBase -&gt; Number</code><br/>
+Returns grid size based on screen resolution.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pixelGridBase">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_fixDate</b><br/>
+<code>BIS_fnc_fixDate date: ArrayDate -&gt; ArrayDate</code><br/>
+Checks the array with date data and makes sure the values are within the boundries.<br/>
+<p><i>Since: Arma 3 1.10 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fixDate">Wiki page</a></p>

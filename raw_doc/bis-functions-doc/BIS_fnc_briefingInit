@@ -1,0 +1,5 @@
+<b>BIS_fnc_briefingInit</b><br/>
+<code>BIS_fnc_briefingInit marker: String -&gt; Nothing</code><br/>
+Initialize animated briefing markers.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_briefingInit">Wiki page</a></p>

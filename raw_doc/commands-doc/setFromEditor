@@ -1,0 +1,5 @@
+<b>setFromEditor</b><br/>
+<code>teamMember: TeamMember setFromEditor fromEditor: Boolean -&gt; Nothing</code><br/>
+Set if given team member was inserted directly from editor.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFromEditor">Wiki page</a></p>

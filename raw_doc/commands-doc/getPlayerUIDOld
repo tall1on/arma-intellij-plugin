@@ -1,0 +1,5 @@
+<b>getPlayerUIDOld</b><br/>
+<code>getPlayerUIDOld unit: Object -&gt; String</code><br/>
+Returns the old UniqueID of Arma 2 OA of the given unit as string if it is player and empty value if it is AI. The uniqueID may be up to 100 characters long and may contain numbers, uppercase letters and underscores (the value can be used to construct a valid variable name by appending to another valid variable name).<br/>
+<p><i>Since: ARMA2OA 1.63 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlayerUIDOld">Wiki page</a></p>

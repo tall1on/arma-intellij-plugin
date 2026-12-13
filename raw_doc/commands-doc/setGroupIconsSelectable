@@ -1,0 +1,5 @@
+<b>setGroupIconsSelectable</b><br/>
+<code>setGroupIconsSelectable selectable: Boolean -&gt; Nothing</code><br/>
+Sets if group icons raise onGroupIconClick, onGroupIconOverEnter and onGroupIconOverLeave events.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupIconsSelectable">Wiki page</a></p>

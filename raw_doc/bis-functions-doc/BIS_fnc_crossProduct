@@ -1,0 +1,6 @@
+<b>BIS_fnc_crossProduct</b><br/>
+<code>BIS_fnc_crossProduct [vector1: Array&lt;Anything&gt;, vector2: Array&lt;Anything&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Return the cross product of two 3D vectors.<br/>
+Use vectorCrossProduct instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_crossProduct">Wiki page</a></p>

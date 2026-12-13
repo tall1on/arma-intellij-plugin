@@ -1,0 +1,5 @@
+<b>removeItem</b><br/>
+<code>unit: Object removeItem item: String -&gt; Nothing</code><br/>
+Removes item from the inventory. The removal order by containers is uniform &amp;rarr; vest &amp;rarr; backpack.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeItem">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_weaponDirectionRelative</b><br/>
+<code>BIS_fnc_weaponDirectionRelative [vehicle: Object, weapon: String, [visual: Boolean]] -&gt; Vector3d</code><br/>
+Returns relative direction vector of given weapon for the given vehicle<br/>
+<p><i>Since: Arma 3 1.64 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_weaponDirectionRelative">Wiki page</a></p>

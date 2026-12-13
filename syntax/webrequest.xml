@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='webRequest' version='2.24' game='arma3' format='1'>    <syntax>
+      <return><value type='SCRIPT_HANDLE' order='0'></value></return>
+        <param type='HASHMAP' name='request' optional='f' order='1'></param>
+    </syntax>
+</command>

@@ -1,0 +1,21 @@
+<b>setPiPEffect</b><br/>
+<code>name: String setPiPEffect [effect: Number, [optionalParamN: Number], ...] -&gt; Nothing</code><br/>
+Sets Render Target's visual effect (Picture-in-Picture).<br/>
+{ class=&quot;wikitable align-center-col-1&quot; style=&quot;font-size: .95em&quot;<br/>
+! Mode<br/>
+! Description<br/>
+! Parameters<br/>
+0<br/>
+Normal<br/>
+[0]<br/>
+1<br/>
+Night Vision<br/>
+[1]<br/>
+2<br/>
+Thermal Imaging<br/>
+[2]<br/>
+3<br/>
+Color Correction<br/>
+[3, enabled, brightness, contrast, offset, blend [r,g,b,a], lerp [r,g,b,a], rgb [r,g,b,a]]<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPiPEffect">Wiki page</a></p>

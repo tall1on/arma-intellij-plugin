@@ -1,0 +1,6 @@
+<b>BIS_fnc_setHeight</b><br/>
+<code>BIS_fnc_setHeight [target: Object, [height: Number], [position: Position], [mode: &quot;ROADWAY&quot; | &quot;ASL&quot; | &quot;ATL&quot;]] -&gt; Boolean</code><br/>
+<code>BIS_fnc_setHeight [[height: Number], [mode: &quot;ROADWAY&quot; | &quot;ASL&quot; | &quot;ATL&quot;]] -&gt; Boolean</code><br/>
+Set an object's altitude.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setHeight">Wiki page</a></p>

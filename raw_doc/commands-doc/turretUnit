@@ -1,0 +1,5 @@
+<b>turretUnit</b><br/>
+<code>vehicle: Object turretUnit turretPath: TurretPath -&gt; Object</code><br/>
+Returns the unit in the vehicle turret. To find turret path of known unit, see unitTurret.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/turretUnit">Wiki page</a></p>

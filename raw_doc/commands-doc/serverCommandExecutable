@@ -1,0 +1,5 @@
+<b>serverCommandExecutable</b><br/>
+<code>serverCommandExecutable command: String -&gt; Boolean</code><br/>
+Returns true if the serverCommand can be performed on the machine and in this exact environment, otherwise false. serverCommand can be executed only from User Interface Event Handlers, and this command also checks if that's the case.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverCommandExecutable">Wiki page</a></p>

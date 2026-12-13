@@ -1,0 +1,5 @@
+<b>setGroupOwner</b><br/>
+<code>group: Group setGroupOwner clientID: Number -&gt; Boolean</code><br/>
+Changes the ownership of a group (and all its units) to a given client. The group leader must not be a player. This command only works when called from the server. Returns true if locality was changed. For agents use setOwner command.<br/>
+<p><i>Since: Arma 3 1.40 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupOwner">Wiki page</a></p>

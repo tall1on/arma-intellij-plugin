@@ -1,0 +1,5 @@
+<b>BIS_fnc_typeText</b><br/>
+<code>BIS_fnc_typeText [stringLines: Array&lt;String&gt; | Array&lt;[Anything, Anything, Anything]&gt;, [posX: Number], [posY: Number], [rootFormat: String]] -&gt; Nothing</code><br/>
+Types a structured text on the screen, letter by letter, cursor blinking.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_typeText">Wiki page</a></p>

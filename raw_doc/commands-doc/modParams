@@ -1,0 +1,5 @@
+<b>modParams</b><br/>
+<code>modParams [modClass: String, options: Array&lt;String&gt;] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns list of mod parameters according to given options, values are in same order as the given options.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/modParams">Wiki page</a></p>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='nearestMines' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='position' optional='f' order='0'><alt-types><t type='ARRAY'/></alt-types></param>
+          <param type='ARRAY' name='types' optional='f' order='1'></param>
+          <param type='NUMBER' name='radius' optional='f' order='2'></param>
+          <param type='BOOLEAN' name='sort' optional='t' order='3'></param>
+          <param type='BOOLEAN' name='Dmode' optional='t' order='4'></param>
+        </array>
+    </syntax>
+</command>

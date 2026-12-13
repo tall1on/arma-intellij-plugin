@@ -1,0 +1,5 @@
+<b>BIS_fnc_adjustSimpleObject</b><br/>
+<code>BIS_fnc_adjustSimpleObject [object: Object, [[class: String], [model: String], [reversed: Number], [verticalOffset: Array&lt;Anything&gt;], [animationAdjustments: Array&lt;[String, Number]&gt;], [selectionsToHide: Array&lt;String&gt;]]] -&gt; Nothing</code><br/>
+Adjust simple object vertical position, animations and selection according to provided data.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_adjustSimpleObject">Wiki page</a></p>

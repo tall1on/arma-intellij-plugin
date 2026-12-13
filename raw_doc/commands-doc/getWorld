@@ -1,0 +1,6 @@
+<b>getWorld</b><br/>
+<code>getWorld -&gt; String</code><br/>
+Returns the name of the current map. Name is actually class as defined in config (eg Intro).<br/>
+This command does not exist outside of<br/>
+<p><i>Since: OFP 1.99 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWorld">Wiki page</a></p>

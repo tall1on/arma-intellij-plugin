@@ -1,0 +1,8 @@
+<b>groupRadio</b><br/>
+<code>unit: Object groupRadio radioName: String -&gt; Nothing</code><br/>
+Sends the audio message to the group radio channel. The message is defined in CfgRadio in the description.ext file or config radio protocol.<br/>
+The unit must have an assigned radio item (such as *<b>&quot;ItemRadio&quot;</b>*) to see or transmit the messages.<br/>
+A radio item must have the property &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;simulation = &quot;ItemRadio&quot;;&lt;/syntaxhighlight&gt; in its CfgWeapons config.<br/>
+When the transmitting unit gets...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupRadio">Wiki page</a></p>

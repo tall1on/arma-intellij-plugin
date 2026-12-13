@@ -1,0 +1,5 @@
+<b>BIS_fnc_monthDays</b><br/>
+<code>BIS_fnc_monthDays [year: Number, month: Number] -&gt; Number</code><br/>
+Returns number of days in given month. Takes in account for leap year.<br/>
+<p><i>Since: Arma 3 1.10 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_monthDays">Wiki page</a></p>

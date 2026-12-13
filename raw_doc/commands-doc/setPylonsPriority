@@ -1,0 +1,5 @@
+<b>setPylonsPriority</b><br/>
+<code>vehicle: Object setPylonsPriority priorities: Array&lt;Number&gt; -&gt; Nothing</code><br/>
+Overrides default pylons priorities.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPylonsPriority">Wiki page</a></p>

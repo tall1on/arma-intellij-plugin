@@ -1,0 +1,5 @@
+<b>isFinal</b><br/>
+<code>isFinal variable: Code | String | Array&lt;Anything&gt; | HashMapUnknown -&gt; Boolean</code><br/>
+Checks if Code or a variable was compiled final with compileFinal.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isFinal">Wiki page</a></p>

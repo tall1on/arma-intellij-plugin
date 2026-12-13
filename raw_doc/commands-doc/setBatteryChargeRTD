@@ -1,0 +1,9 @@
+<b>setBatteryChargeRTD</b><br/>
+<code>helicopterRTD: Object setBatteryChargeRTD charge: Number -&gt; Nothing</code><br/>
+Set the actual battery charge of a helicopter.<br/>
+<ul>
+<li>0: no charge</li>
+<li>1: fully charged</li>
+</ul>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setBatteryChargeRTD">Wiki page</a></p>

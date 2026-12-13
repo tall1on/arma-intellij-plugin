@@ -1,0 +1,5 @@
+<b>getBleedingRemaining</b><br/>
+<code>getBleedingRemaining unit: Object -&gt; Number</code><br/>
+Returns how many seconds injured unit will continue leaving blood trail. If unit damage is &lt; 0.1, the return value is 0 and unit doesn't leave any blood trail. Use setBleedingRemaining to set different remaining time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getBleedingRemaining">Wiki page</a></p>

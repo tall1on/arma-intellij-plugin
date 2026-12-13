@@ -1,0 +1,5 @@
+<b>BIS_fnc_objectHeight</b><br/>
+<code>BIS_fnc_objectHeight object: Object -&gt; Number</code><br/>
+Return object height defined by its bounding box and eventual offset fix. For the following classes an offset is used.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_objectHeight">Wiki page</a></p>

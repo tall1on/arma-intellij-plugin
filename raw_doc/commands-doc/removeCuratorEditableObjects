@@ -1,0 +1,5 @@
+<b>removeCuratorEditableObjects</b><br/>
+<code>curatorObj: Object removeCuratorEditableObjects [objects: Array&lt;Object&gt;, [removeCrew: Boolean]] -&gt; Nothing</code><br/>
+Unregister objects which can be edited by a curator.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeCuratorEditableObjects">Wiki page</a></p>

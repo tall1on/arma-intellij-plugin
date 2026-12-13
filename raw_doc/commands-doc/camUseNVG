@@ -1,0 +1,5 @@
+<b>camUseNVG</b><br/>
+<code>camUseNVG set: Boolean -&gt; Nothing</code><br/>
+Set / clear using of night vision during cutscenes. This command only works with camCreate created camera that is currently the main camera for the player (see #Examples).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camUseNVG">Wiki page</a></p>

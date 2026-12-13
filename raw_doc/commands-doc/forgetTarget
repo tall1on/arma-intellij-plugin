@@ -1,0 +1,5 @@
+<b>forgetTarget</b><br/>
+<code>group: Group | Object forgetTarget target: Object -&gt; Nothing</code><br/>
+Resets the info a group has about a target, forcing knowsAbout value to 0.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Unit Control, Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forgetTarget">Wiki page</a></p>

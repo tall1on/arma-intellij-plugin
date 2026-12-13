@@ -1,0 +1,6 @@
+<b>ppEffectCreate</b><br/>
+<code>ppEffectCreate [name: String, priority: Number] -&gt; Number</code><br/>
+<code>ppEffectCreate [nameN: String, priorityN: Number, ...] -&gt; Array&lt;Number | Nothing&gt;</code><br/>
+Creates Post Process Effects specified by effect name and priority.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectCreate">Wiki page</a></p>

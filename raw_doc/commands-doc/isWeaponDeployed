@@ -1,0 +1,6 @@
+<b>isWeaponDeployed</b><br/>
+<code>isWeaponDeployed unit: Object -&gt; Boolean</code><br/>
+<code>isWeaponDeployed [unit: Object, [onGround: Boolean]] -&gt; Boolean</code><br/>
+Returns true if weapon is currently deployed.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isWeaponDeployed">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>addCuratorSelected</b><br/>
+<code>addCuratorSelected items: Array&lt;Object | Group | Waypoint | String&gt; -&gt; Nothing</code><br/>
+Add items to the selected curator items.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addCuratorSelected">Wiki page</a></p>

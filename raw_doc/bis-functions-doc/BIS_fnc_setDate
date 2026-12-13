@@ -1,0 +1,5 @@
+<b>BIS_fnc_setDate</b><br/>
+<code>BIS_fnc_setDate [value: Number | ArrayDate, [global: Boolean], [transition: Boolean]] -&gt; ArrayDate</code><br/>
+Instantly set date and share it across network with optional transition effect. right|300px<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setDate">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_kbTellLocal</b><br/>
+<code>BIS_fnc_kbTellLocal [mode: String, parameters: Array&lt;Anything&gt;] -&gt; Nothing</code><br/>
+Play given sentence, disable radio and/or lower sounds. Will use BIS_fnc_showSubtitle for better effects if channel is DIRECT or VEHICLE. The function calls &quot;BIS_fnc_kbTellLocal_played&quot; scripted Event Handler, if it returns [true], the radio item check in inventory will be overridden.<br/>
+This function is intended to be used by BIS_fnc_kbTell only.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_kbTellLocal">Wiki page</a></p>

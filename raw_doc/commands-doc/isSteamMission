@@ -1,0 +1,5 @@
+<b>isSteamMission</b><br/>
+<code>isSteamMission -&gt; Boolean</code><br/>
+Returns true if the current mission is a Steam Workshop mission.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSteamMission">Wiki page</a></p>

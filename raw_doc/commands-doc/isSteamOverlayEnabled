@@ -1,0 +1,5 @@
+<b>isSteamOverlayEnabled</b><br/>
+<code>isSteamOverlayEnabled -&gt; Boolean</code><br/>
+Returns true if Steam overlay is enabled, otherwise false.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isSteamOverlayEnabled">Wiki page</a></p>

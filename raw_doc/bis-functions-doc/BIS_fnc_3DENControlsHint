@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENControlsHint</b><br/>
+<code>BIS_fnc_3DENControlsHint [mode: &quot;show&quot; | &quot;hide&quot; | &quot;toggle&quot;] -&gt; Nothing</code><br/>
+Used by Eden to display control hints for the current Eden operation as seen in the bottom right corner of the Editor display.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENControlsHint">Wiki page</a></p>

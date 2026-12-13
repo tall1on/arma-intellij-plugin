@@ -1,0 +1,5 @@
+<b>scoreSide</b><br/>
+<code>scoreSide side: Side -&gt; Number</code><br/>
+Returns score for the given side. MP Only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/scoreSide">Wiki page</a></p>

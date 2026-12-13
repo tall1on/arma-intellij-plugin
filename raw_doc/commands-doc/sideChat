@@ -1,0 +1,7 @@
+<b>sideChat</b><br/>
+<code>unit: Object sideChat chatText: String -&gt; Nothing</code><br/>
+<code>[side: Side, identity: String] sideChat chatText: String -&gt; Nothing</code><br/>
+Types text to the side radio channel by the specified unit. Use clearRadio to clear chat history<br/>
+The unit must have an assigned radio item (such as *<b>&quot;ItemRadio&quot;</b>*) to see or transmit the messages. A radio item must have the property &lt;syntaxhighlight lang=&quot;cpp&quot; inline&quot;&gt;simulation = &quot;ItemRadio&quot;;&lt;/syntaxhighlight&gt; in its CfgWeapons config.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sideChat">Wiki page</a></p>

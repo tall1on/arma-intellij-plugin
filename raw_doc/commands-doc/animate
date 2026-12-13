@@ -1,0 +1,5 @@
+<b>animate</b><br/>
+<code>object: Object animate [animationName: String, phase: Number, [speed: Boolean | Number]] -&gt; Nothing</code><br/>
+Activates given object animation. Animation is defined in CfgModels animations class. Class names listed in CfgVehicles AnimationSources bound to &quot;Proxy&quot; controller can also be animated with animate command (see Arma 3: createVehicle/vehicles).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animate">Wiki page</a></p>

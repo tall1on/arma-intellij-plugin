@@ -1,0 +1,5 @@
+<b>setWaypointName</b><br/>
+<code>waypoint: Waypoint setWaypointName name: String -&gt; Nothing</code><br/>
+Changes the waypoint name.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointName">Wiki page</a></p>

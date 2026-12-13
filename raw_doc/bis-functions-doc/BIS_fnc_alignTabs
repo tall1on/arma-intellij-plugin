@@ -1,0 +1,5 @@
+<b>BIS_fnc_alignTabs</b><br/>
+<code>BIS_fnc_alignTabs array: Array&lt;Anything&gt; -&gt; String</code><br/>
+Align two columns divided by tabs. A tab counts for 8 characters.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_alignTabs">Wiki page</a></p>

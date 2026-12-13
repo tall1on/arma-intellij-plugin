@@ -1,0 +1,6 @@
+<b>playGesture</b><br/>
+<code>soldier: Object playGesture moveName: String -&gt; Nothing</code><br/>
+When used on a person,a smooth transition to the given move will be initiated. <b>Command doesn't seem to be functional</b><br/>
+Use switchGesture instead (the alternative syntax, since(arma3 2.18))<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playGesture">Wiki page</a></p>

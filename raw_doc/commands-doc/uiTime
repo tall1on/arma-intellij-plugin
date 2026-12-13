@@ -1,0 +1,5 @@
+<b>uiTime</b><br/>
+<code>uiTime -&gt; Number</code><br/>
+Returns UI time elapsed since mission started (in seconds). Unlike time the uiTime does not stop when game is paused.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: Time, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/uiTime">Wiki page</a></p>

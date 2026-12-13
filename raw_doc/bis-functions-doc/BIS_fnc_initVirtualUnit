@@ -1,0 +1,5 @@
+<b>BIS_fnc_initVirtualUnit</b><br/>
+<code>BIS_fnc_initVirtualUnit [object: Object] -&gt; Boolean</code><br/>
+Initialize virtual unit. Disable it, turn the camera upwards and save its correct side.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initVirtualUnit">Wiki page</a></p>

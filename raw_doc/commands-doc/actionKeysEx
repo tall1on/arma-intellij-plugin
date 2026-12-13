@@ -1,0 +1,5 @@
+<b>actionKeysEx</b><br/>
+<code>actionKeysEx userAction: String -&gt; Array&lt;[Anything, Anything, Anything]&gt;</code><br/>
+Gives a broken down version of actionKeys return. Returns an Array containing the breakdowns of the dikCodes of keys, buttons and combos assigned to the given user action.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionKeysEx">Wiki page</a></p>

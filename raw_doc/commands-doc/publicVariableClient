@@ -1,0 +1,5 @@
+<b>publicVariableClient</b><br/>
+<code>clientID: Number publicVariableClient varName: String -&gt; Nothing</code><br/>
+Send the variable value to the client computer - same limitations regarding variable type as publicVariable.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/publicVariableClient">Wiki page</a></p>

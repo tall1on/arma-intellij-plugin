@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbClassSet</b><br/>
+<code>BIS_fnc_dbClassSet [database: Array&lt;Anything&gt;, path: Array&lt;Anything&gt;, [value: Array&lt;Anything&gt;]] -&gt; Boolean</code><br/>
+Add class to Scripted Database. The function modifies the passed array and returns a success flag.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbClassSet">Wiki page</a></p>

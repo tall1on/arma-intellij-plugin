@@ -1,0 +1,5 @@
+<b>triggerAttachVehicle</b><br/>
+<code>triggerName: Object triggerAttachVehicle objects: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Specifies the entity which will activate the selected trigger.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerAttachVehicle">Wiki page</a></p>

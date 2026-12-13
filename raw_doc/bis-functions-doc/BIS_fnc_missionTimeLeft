@@ -1,0 +1,5 @@
+<b>BIS_fnc_missionTimeLeft</b><br/>
+<code>BIS_fnc_missionTimeLeft -&gt; Number</code><br/>
+Returns time in seconds until the mission end. Remaining time can be set using estimatedTimeLeft command or using BIS_fnc_countdown.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_missionTimeLeft">Wiki page</a></p>

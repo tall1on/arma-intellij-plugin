@@ -1,0 +1,5 @@
+<b>getBoneNames</b><br/>
+<code>getBoneNames object: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of bone names and their parents.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getBoneNames">Wiki page</a></p>

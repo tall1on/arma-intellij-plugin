@@ -1,0 +1,5 @@
+<b>uniform</b><br/>
+<code>uniform unit: Object -&gt; String</code><br/>
+Returns name of uniform.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers, Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/uniform">Wiki page</a></p>

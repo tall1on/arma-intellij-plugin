@@ -1,0 +1,6 @@
+<b>moveOut</b><br/>
+<code>moveOut soldier: Object -&gt; Nothing</code><br/>
+<code>soldier: Object moveOut vehicle: Object -&gt; Nothing</code><br/>
+Moves the soldier out of the vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveOut">Wiki page</a></p>

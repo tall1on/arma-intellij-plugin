@@ -1,0 +1,5 @@
+<b>selectNoPlayer</b><br/>
+<code>selectNoPlayer -&gt; Nothing</code><br/>
+Switches player to no unit, makes player return objNull.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectNoPlayer">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>vectorDistanceSqr</b><br/>
+<code>vector1: Vector3d | Vector2d vectorDistanceSqr vector2: Vector3d | Vector2d -&gt; Number</code><br/>
+Squared distance between two 3D vectors.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDistanceSqr">Wiki page</a></p>

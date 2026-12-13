@@ -1,0 +1,5 @@
+<b>missileTarget</b><br/>
+<code>missileTarget munition: Object -&gt; Object</code><br/>
+Returns a guided missile's target.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missileTarget">Wiki page</a></p>

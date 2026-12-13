@@ -1,0 +1,5 @@
+<b>setMarkerPolylineLocal</b><br/>
+<code>marker: String setMarkerPolylineLocal path: Array&lt;Number&gt; -&gt; Nothing</code><br/>
+Sets a polyline marker's path. Works only on the computer that executes this command.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerPolylineLocal">Wiki page</a></p>

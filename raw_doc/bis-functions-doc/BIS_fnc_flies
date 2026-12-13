@@ -1,0 +1,5 @@
+<b>BIS_fnc_flies</b><br/>
+<code>BIS_fnc_flies [position: Position, [interval: Number], [areaSize: Number]] -&gt; Array&lt;Object&gt;</code><br/>
+Spawns flies around position.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_flies">Wiki page</a></p>

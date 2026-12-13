@@ -1,0 +1,6 @@
+<b>setTIParameter</b><br/>
+<code>setTIParameter [paramName: String, newValue: Number] -&gt; Nothing</code><br/>
+Sets the provided Thermal Imaging parameter's value.<br/>
+The settings are <b>not</b> saved in savegame and must be reapplied after loading.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTIParameter">Wiki page</a></p>

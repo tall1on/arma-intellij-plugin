@@ -1,0 +1,6 @@
+<b>weaponAccessoriesCargo</b><br/>
+<code>container: Object weaponAccessoriesCargo [weaponId: Number, creatorId: Number] -&gt; [Anything, Anything, Anything, Anything]</code><br/>
+Returns array with all items assigned to the given weapon in given cargo container.<br/>
+This is unofficial documentation. All Information here is as it exists in the Engine. It might not reflect the reality.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Vehicle Inventory, Containers, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponAccessoriesCargo">Wiki page</a></p>

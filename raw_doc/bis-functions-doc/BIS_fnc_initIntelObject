@@ -1,0 +1,5 @@
+<b>BIS_fnc_initIntelObject</b><br/>
+<code>BIS_fnc_initIntelObject [object: Object] -&gt; Boolean</code><br/>
+This function sets up an object as intel retrievable by the players by adding a &quot;Take Intel&quot; addAction to it.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initIntelObject">Wiki page</a></p>

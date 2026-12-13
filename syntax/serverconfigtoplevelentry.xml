@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='serverConfigTopLevelEntry' version='' game='arma3' format='1'>    <syntax>
+      <return><value type='CONFIG' order='0'></value></return>
+        <param type='STRING' name='configEntry' optional='f' order='1'></param>
+    </syntax>
+</command>

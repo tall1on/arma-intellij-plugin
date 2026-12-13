@@ -1,0 +1,5 @@
+<b>taskCustomData</b><br/>
+<code>taskCustomData task: Task -&gt; Array&lt;String&gt;</code><br/>
+Returns custom data attached to the local task or an empty array if there are no custom data attached.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskCustomData">Wiki page</a></p>

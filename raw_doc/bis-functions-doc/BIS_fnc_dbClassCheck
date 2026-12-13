@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbClassCheck</b><br/>
+<code>BIS_fnc_dbClassCheck [databaseArray: Array&lt;Anything&gt;, path: Array&lt;Anything&gt;] -&gt; Boolean</code><br/>
+Check if class exists in Scripted Database.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbClassCheck">Wiki page</a></p>

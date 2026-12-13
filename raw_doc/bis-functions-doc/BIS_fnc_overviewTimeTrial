@@ -1,0 +1,5 @@
+<b>BIS_fnc_overviewTimeTrial</b><br/>
+<code>BIS_fnc_overviewTimeTrial class: String -&gt; String</code><br/>
+Returns the dynamically composed overview text for Time Trial scenarios.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_overviewTimeTrial">Wiki page</a></p>

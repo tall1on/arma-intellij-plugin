@@ -1,0 +1,5 @@
+<b>currentMuzzle</b><br/>
+<code>currentMuzzle unit: Object -&gt; String</code><br/>
+Returns a unit's current weapon muzzle. Does not work on vehicles.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentMuzzle">Wiki page</a></p>

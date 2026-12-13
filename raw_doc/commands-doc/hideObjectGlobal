@@ -1,0 +1,6 @@
+<b>hideObjectGlobal</b><br/>
+<code>hideObjectGlobal object: Object -&gt; Nothing</code><br/>
+<code>object: Object hideObjectGlobal hidden: Boolean -&gt; Nothing</code><br/>
+This command is designed for MP. Hides object on all connected clients as well as JIP. Can be used on static objects. In singleplayer this command behaves just like hideObject.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hideObjectGlobal">Wiki page</a></p>

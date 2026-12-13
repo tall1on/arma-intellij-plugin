@@ -1,0 +1,5 @@
+<b>setVectorDir</b><br/>
+<code>object: Object setVectorDir vectorDir: Vector3d -&gt; Nothing</code><br/>
+Set object's direction vector. Up vector will remain unchanged.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Vectors | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVectorDir">Wiki page</a></p>

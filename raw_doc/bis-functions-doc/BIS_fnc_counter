@@ -1,0 +1,6 @@
+<b>BIS_fnc_counter</b><br/>
+<code>BIS_fnc_counter [varName: String | [Anything, Anything], [add: Number], [modulo: Number]] -&gt; Number</code><br/>
+Modify the given counter, create it if does not exist.<br/>
+It is <b>not</b> possible to broadcast the counter (like setVariable does) with this function.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_counter">Wiki page</a></p>

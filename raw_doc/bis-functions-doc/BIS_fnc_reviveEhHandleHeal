@@ -1,0 +1,5 @@
+<b>BIS_fnc_reviveEhHandleHeal</b><br/>
+<code>BIS_fnc_reviveEhHandleHeal [unit: Object] -&gt; Boolean</code><br/>
+Handles healing of unit. Unit gets fully healed after 10 seconds if current damage is smaller than initial damage, e.g. a medic healed the unit.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reviveEhHandleHeal">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>keys</b><br/>
+<code>keys hashMap: HashMapUnknown -&gt; Array&lt;Anything&gt;</code><br/>
+Retrieves a list of all keys in a HashMap.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/keys">Wiki page</a></p>

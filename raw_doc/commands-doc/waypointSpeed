@@ -1,0 +1,5 @@
+<b>waypointSpeed</b><br/>
+<code>waypointSpeed waypoint: Waypoint -&gt; &quot;UNCHANGED&quot; | &quot;LIMITED&quot; | &quot;NORMAL&quot; | &quot;FULL&quot;</code><br/>
+Gets the waypoint speed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointSpeed">Wiki page</a></p>

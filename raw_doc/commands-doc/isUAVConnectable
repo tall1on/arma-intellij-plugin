@@ -1,0 +1,5 @@
+<b>isUAVConnectable</b><br/>
+<code>object: Object isUAVConnectable [uav: Object | Array&lt;Anything&gt;, checkAllItems: Boolean] -&gt; Boolean</code><br/>
+Returns true if UAV is connectable by AV terminal(s).<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isUAVConnectable">Wiki page</a></p>

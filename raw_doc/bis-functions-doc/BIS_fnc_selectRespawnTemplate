@@ -1,0 +1,5 @@
+<b>BIS_fnc_selectRespawnTemplate</b><br/>
+<code>BIS_fnc_selectRespawnTemplate [mode: &quot;playerKilledScript&quot; | &quot;playerRespawnScript&quot; | &quot;playerRespawnSeagullScript&quot; | &quot;playerResurrectScript&quot; | &quot;playerRespawnOtherUnitScript&quot; | &quot;initRespawn&quot; | ..., arguments: Array&lt;Anything&gt;] -&gt; Array&lt;ScriptHandle&gt;</code><br/>
+Select respawn template from CfgRespawnTemplates and execute its script / function. Internal use.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_selectRespawnTemplate">Wiki page</a></p>

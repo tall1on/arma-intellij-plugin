@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='lnbSortBy' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='ARRAY' name='controlOrIDC' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='column' optional='t' order='0'></param>
+          <param type='BOOLEAN' name='sortByType' optional='t' order='1'></param>
+          <param type='BOOLEAN' name='reversedOrder' optional='t' order='2'></param>
+          <param type='BOOLEAN' name='caseSensitive' optional='t' order='3'></param>
+          <param type='BOOLEAN' name='useTextRight' optional='t' order='4'></param>
+        </array>
+    </syntax>
+</command>

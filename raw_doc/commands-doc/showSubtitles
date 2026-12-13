@@ -1,0 +1,5 @@
+<b>showSubtitles</b><br/>
+<code>showSubtitles enable: Boolean -&gt; Boolean</code><br/>
+Enables / disables showing of subtitles in a chat. Only scripted/engine chatter is affected, player manual chat is unaffected. Returns the previous state.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showSubtitles">Wiki page</a></p>

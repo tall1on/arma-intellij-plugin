@@ -1,0 +1,32 @@
+<b>shownAction</b><br/>
+<code>shownAction -&gt; Number</code><br/>
+Get the internal enum of the displayed action (or 0 if none are displayed). Action enums:<br/>
+<ul>
+<li>GetInCommander</li>
+<li>GetInDriver</li>
+<li>GetInPilot</li>
+<li>GetInGunner</li>
+<li>GetInCargo</li>
+<li>GetInTurret</li>
+<li>Heal</li>
+<li>Repair</li>
+<li>Refuel</li>
+<li>Rearm</li>
+<li>GetOut</li>
+<li>LightOn</li>
+<li>LightOff</li>
+<li>EngineOn</li>
+<li>EngineOff</li>
+<li>SwitchWeapon</li>
+<li>HideWeapon</li>
+<li>SwitchMagazine</li>
+<li>UseWeapon</li>
+<li>LoadMagazine</li>
+<li>LoadOtherMagazine</li>
+<li>LoadEmptyMagazine</li>
+<li>TakeWeapon</li>
+<li>MountWeaponFromInv</li>
+</ul>
+-...<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownAction">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>deleteAt</b><br/>
+<code>array: Array&lt;Anything&gt; deleteAt index: Number -&gt; Anything | Nothing</code><br/>
+<code>hashMap: HashMapUnknown deleteAt key: HashMapKey -&gt; Anything</code><br/>
+<code>array: Array&lt;Anything&gt; deleteAt indexes: Array&lt;Number&gt; -&gt; Array&lt;Anything&gt;</code><br/>
+Removes array element at the given index and returns removed element (modifies the original array, just like resize or set).<br/>
+For the main Array variant, if the index is a negative Number, no error will appear, making it ideal for using with find (see #Example 2) or findIf (see #Example 3).<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Arrays, HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteAt">Wiki page</a></p>

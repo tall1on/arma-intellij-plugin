@@ -1,0 +1,5 @@
+<b>toLower</b><br/>
+<code>toLower string: String -&gt; String</code><br/>
+Converts the supplied Unicode string to all lowercase characters. If the string doesn't have characters with codes &gt; 255, use toLowerANSI.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toLower">Wiki page</a></p>

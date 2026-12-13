@@ -1,0 +1,5 @@
+<b>getTotalDLCUsageTime</b><br/>
+<code>getTotalDLCUsageTime -&gt; Number</code><br/>
+Returns total DLC usage time in this game session<br/>
+<p><i>Since: Arma 3 1.16 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTotalDLCUsageTime">Wiki page</a></p>

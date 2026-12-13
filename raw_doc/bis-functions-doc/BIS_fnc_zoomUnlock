@@ -1,0 +1,5 @@
+<b>BIS_fnc_zoomUnlock</b><br/>
+<code>BIS_fnc_zoomUnlock -&gt; Nothing</code><br/>
+Function that unlocks the camera in which has been previously locked with BIS_fnc_zoomLock.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_zoomUnlock">Wiki page</a></p>

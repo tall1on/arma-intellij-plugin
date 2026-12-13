@@ -1,0 +1,5 @@
+<b>morale</b><br/>
+<code>morale unit: Object -&gt; Number</code><br/>
+Get the provided unit's current morale level.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/morale">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>radioChannelSetCallSign</b><br/>
+<code>customChannelID: Number radioChannelSetCallSign callSign: String | Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+Set the custom radio chat channel's callsign / VoN callsign.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelSetCallSign">Wiki page</a></p>

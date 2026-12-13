@@ -1,0 +1,6 @@
+<b>setRadioMsg</b><br/>
+<code>index: 1 | 2 | 3 | 4 | 5 | 6 setRadioMsg text: String -&gt; Nothing</code><br/>
+Sets radio trigger menu title text (0 -&gt; 0 -&gt; map radio). Use &quot;NULL&quot; to disable radio slot. Use &quot;&quot; to restore default title.<br/>
+The same effect could be achieved by using setTriggerText (see Example 2)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers, Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setRadioMsg">Wiki page</a></p>

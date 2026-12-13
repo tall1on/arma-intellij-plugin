@@ -1,0 +1,5 @@
+<b>time</b><br/>
+<code>time -&gt; Number</code><br/>
+Returns time elapsed since mission started (in seconds). The value is different on each client. If you need unified time, use serverTime. Unlike uiTime the time stops when game is paused.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/time">Wiki page</a></p>

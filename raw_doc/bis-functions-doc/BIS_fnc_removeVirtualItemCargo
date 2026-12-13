@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeVirtualItemCargo</b><br/>
+<code>BIS_fnc_removeVirtualItemCargo [object: Object, itemClasses: Boolean | String | Array&lt;String&gt;, [removeGlobally: Boolean]] -&gt; Array&lt;Array&lt;Anything&gt;&gt;</code><br/>
+Remove virtual items from an object (e.g., ammo box). Virtual items can be selected in the Arsenal.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeVirtualItemCargo">Wiki page</a></p>

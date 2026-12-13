@@ -1,0 +1,5 @@
+<b>diarySubjectExists</b><br/>
+<code>player: Object diarySubjectExists name: String -&gt; Boolean</code><br/>
+Checks whether given subject is present in the Diary of given player.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/diarySubjectExists">Wiki page</a></p>

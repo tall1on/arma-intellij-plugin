@@ -1,0 +1,5 @@
+<b>setFlagOwner</b><br/>
+<code>flag: Object setFlagOwner owner: Object -&gt; Nothing</code><br/>
+Sets flag owner. When owner is set to objNull or any object other than a unit of class man or logic, flag is returned to the flagpole. A flag owned by a logic has no visual representation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Flags, Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFlagOwner">Wiki page</a></p>

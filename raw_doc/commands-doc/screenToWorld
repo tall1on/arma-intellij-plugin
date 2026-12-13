@@ -1,0 +1,7 @@
+<b>screenToWorld</b><br/>
+<code>screenToWorld screen: [Number, Number] -&gt; Position3dAGL</code><br/>
+<code>camera: Object screenToWorld position: [Number, Number] -&gt; Position3dAGL</code><br/>
+Returns the position on landscape (PositionAGL) corresponding to the given point on screen (in UI coordinates).<br/>
+This command performs an intersection with the ground/water surface, from the camera position along the screenToWorldDirection vector up to viewDistance for terrain intersection and 2 * viewDistance for water intersection. In other words, it is similar to doing:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/screenToWorld">Wiki page</a></p>

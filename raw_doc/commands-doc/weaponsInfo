@@ -1,0 +1,5 @@
+<b>weaponsInfo</b><br/>
+<code>unit: Object weaponsInfo [weaponOrMuzzle: String, [onlyLoaded: Boolean]] -&gt; Array&lt;[Number, Boolean, String, String, String, String, Number, Boolean]&gt;</code><br/>
+Returns entity's weapons information including weapon index and firemode.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponsInfo">Wiki page</a></p>

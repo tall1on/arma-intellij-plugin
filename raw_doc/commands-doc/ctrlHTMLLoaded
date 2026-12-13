@@ -1,0 +1,5 @@
+<b>ctrlHTMLLoaded</b><br/>
+<code>ctrlHTMLLoaded control: Control -&gt; Boolean</code><br/>
+Returns true when HTML content was successfully loaded.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlHTMLLoaded">Wiki page</a></p>

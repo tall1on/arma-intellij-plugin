@@ -1,0 +1,6 @@
+<b>stopEngineRTD</b><br/>
+<code>stopEngineRTD heli: Object -&gt; Nothing</code><br/>
+Instant engines stop.<br/>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/stopEngineRTD">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_crows</b><br/>
+<code>BIS_fnc_crows [position: Position | Object | String, [areaSize: Number], number: Number, [height: Number]] -&gt; Array&lt;Object&gt;</code><br/>
+Spawns flock of crows circling the area.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_crows">Wiki page</a></p>

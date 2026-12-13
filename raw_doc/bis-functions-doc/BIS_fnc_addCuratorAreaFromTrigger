@@ -1,0 +1,5 @@
+<b>BIS_fnc_addCuratorAreaFromTrigger</b><br/>
+<code>BIS_fnc_addCuratorAreaFromTrigger [curatorLogic: Object, triggers: Array&lt;Object&gt;, checkedPosition: Anything, triggerType: Boolean, editingArea: Boolean, cameraArea: Boolean] -&gt; Boolean</code><br/>
+Add curator editing / camera area based on triggers.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addCuratorAreaFromTrigger">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isNotEqualTo</b><br/>
+<code>val1: Anything isNotEqualTo val2: Anything -&gt; Boolean</code><br/>
+Performs strict comparison between var1 and var2 and returns false if equal, otherwise true.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isNotEqualTo">Wiki page</a></p>

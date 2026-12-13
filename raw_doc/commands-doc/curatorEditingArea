@@ -1,0 +1,5 @@
+<b>curatorEditingArea</b><br/>
+<code>curatorEditingArea curator: Object -&gt; Array&lt;[Number, Position3dAGL, Number]&gt;</code><br/>
+Returns all curator editing areas.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorEditingArea">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setWaypointSpeed</b><br/>
+<code>waypoint: Waypoint setWaypointSpeed mode: &quot;UNCHANGED&quot; | &quot;LIMITED&quot; | &quot;NORMAL&quot; | &quot;FULL&quot; -&gt; Nothing</code><br/>
+Switches the group speed mode when the waypoint becomes active.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointSpeed">Wiki page</a></p>

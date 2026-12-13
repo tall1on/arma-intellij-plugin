@@ -2,7 +2,6 @@ package com.kaylerrenslow.armaplugin.module;
 
 import com.intellij.ide.util.projectWizard.ModuleBuilder;
 import com.intellij.ide.util.projectWizard.ModuleWizardStep;
-import com.intellij.ide.util.projectWizard.SourcePathsBuilder;
 import com.intellij.ide.util.projectWizard.WizardContext;
 import com.intellij.openapi.Disposable;
 import com.intellij.openapi.module.ModuleType;
@@ -28,7 +27,7 @@ import java.util.List;
  * @author Kayler
  * @since 01/01/2016
  */
-public class ArmaModuleBuilder extends ModuleBuilder implements SourcePathsBuilder {
+public class ArmaModuleBuilder extends ModuleBuilder {
 
 	private List<Pair<String, String>> sourcePaths;
 
@@ -63,19 +62,16 @@ public class ArmaModuleBuilder extends ModuleBuilder implements SourcePathsBuild
 		return ArmaModuleType.getInstance();
 	}
 
-	@Override
 	public List<Pair<String, String>> getSourcePaths() throws ConfigurationException {
 		return this.sourcePaths;
 	}
 
-	@Override
 	public void setSourcePaths(List<Pair<String, String>> sourcePaths) {
 		if (sourcePaths != null) {
 			this.sourcePaths = new ArrayList<>(sourcePaths);
 		}
 	}
 
-	@Override
 	public void addSourcePath(Pair<String, String> sourcePathInfo) {
 		if (this.sourcePaths == null) {
 			this.sourcePaths = new ArrayList<>();

@@ -1,0 +1,5 @@
+<b>BIS_fnc_zoomOnArea</b><br/>
+<code>BIS_fnc_zoomOnArea [area: Array&lt;Anything&gt;, center: Position, [time: Number], [handler: Control], [forceCam: Boolean]] -&gt; Number</code><br/>
+Map will zoom on the given area. Function always takes the longer side of the area to zoom on.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_zoomOnArea">Wiki page</a></p>

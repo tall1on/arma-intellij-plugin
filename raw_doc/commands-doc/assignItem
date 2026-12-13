@@ -1,0 +1,5 @@
+<b>assignItem</b><br/>
+<code>unit: Object assignItem item: String -&gt; Nothing</code><br/>
+Assigns existing item from inventory (uniform, vest, backpack) to a correct slot. If the slot is occupied by another item, it gets replaced. See also linkItem.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignItem">Wiki page</a></p>

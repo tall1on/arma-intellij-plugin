@@ -1,0 +1,5 @@
+<b>BIS_fnc_zoomLock</b><br/>
+<code>BIS_fnc_zoomLock [[cameraCenter: Position2d]] -&gt; Nothing</code><br/>
+Locks the camera in place when the map is open.<br/>
+<p><i>Since: Arma 3 1.78 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_zoomLock">Wiki page</a></p>

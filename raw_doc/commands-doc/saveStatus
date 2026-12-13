@@ -1,0 +1,5 @@
+<b>saveStatus</b><br/>
+<code>object: Object saveStatus name: String -&gt; Boolean</code><br/>
+Saves object's properties to Objects.sav file in campaign directory as entry name.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/saveStatus">Wiki page</a></p>

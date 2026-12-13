@@ -1,0 +1,5 @@
+<b>getOrDefault</b><br/>
+<code>hashMap: HashMapUnknown getOrDefault [key: HashMapKey, [defaultValue: Anything], [setDefault: Boolean]] -&gt; Anything</code><br/>
+Retrieves a value out of a HashMap after looking it up by its key. When the HashMap doesn't contain the key, the default value is returned<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getOrDefault">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_subSelect</b><br/>
+<code>BIS_fnc_subSelect [array: Array&lt;Anything&gt;, start: Number, endOrLength: Number] -&gt; Array&lt;Anything&gt;</code><br/>
+Returns a sub-selection of the passed array.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_subSelect">Wiki page</a></p>

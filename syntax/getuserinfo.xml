@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getUserInfo' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='STRING' name='playerID' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='ANYTHING' order='0'></value></return>
+        <param type='STRING' name='playerID' optional='f' order='0'></param>
+        <param type='NUMBER' name='infoIndex' optional='f' order='1'></param>
+    </syntax>
+</command>

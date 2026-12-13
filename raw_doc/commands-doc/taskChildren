@@ -1,0 +1,5 @@
+<b>taskChildren</b><br/>
+<code>taskChildren task: Task -&gt; Array&lt;Task&gt;</code><br/>
+Return the child tasks of the specified task.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskChildren">Wiki page</a></p>

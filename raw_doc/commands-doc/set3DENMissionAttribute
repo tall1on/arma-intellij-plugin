@@ -1,0 +1,6 @@
+<b>set3DENMissionAttribute</b><br/>
+<code>section: String set3DENMissionAttribute [class: String, value: Anything] -&gt; Nothing</code><br/>
+Set scenario attribute.<br/>
+An attribute is identified by its property (data when it is engine-drive attribute) value in config. For the list of all attributes with their properties, see Setting Attributes.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENMissionAttribute">Wiki page</a></p>

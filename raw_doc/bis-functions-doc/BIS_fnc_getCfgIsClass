@@ -1,0 +1,10 @@
+<b>BIS_fnc_getCfgIsClass</b><br/>
+<code>BIS_fnc_getCfgIsClass configEntry: Config -&gt; Boolean</code><br/>
+<code>BIS_fnc_getCfgIsClass classNames: Array&lt;String&gt; -&gt; Boolean</code><br/>
+Return true if it is a class. Can by called in two ways:<br/>
+<ul>
+<li>first way (general) works for any config</li>
+<li>second way is for comfortable working with mission description.ext</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getCfgIsClass">Wiki page</a></p>

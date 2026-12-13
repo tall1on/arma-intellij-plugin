@@ -1,0 +1,5 @@
+<b>mineActive</b><br/>
+<code>mineActive obj: Object -&gt; Boolean</code><br/>
+Checks if the given mine is active.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mines | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mineActive">Wiki page</a></p>

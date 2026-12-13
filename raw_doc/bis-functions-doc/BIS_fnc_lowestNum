@@ -1,0 +1,5 @@
+<b>BIS_fnc_lowestNum</b><br/>
+<code>BIS_fnc_lowestNum numbers: Array&lt;Number&gt; -&gt; Number</code><br/>
+Returns the lowest number out of the passed set.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_lowestNum">Wiki page</a></p>

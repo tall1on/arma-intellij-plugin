@@ -1,0 +1,5 @@
+<b>taskType</b><br/>
+<code>taskType task: Task -&gt; String</code><br/>
+Returns the type of the given task. A new task returns &quot;Default&quot; for the type.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskType">Wiki page</a></p>

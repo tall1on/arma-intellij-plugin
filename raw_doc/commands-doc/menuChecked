@@ -1,0 +1,6 @@
+<b>menuChecked</b><br/>
+<code>menuChecked [idc: Number, path: TreeViewPath] -&gt; Boolean</code><br/>
+<code>control: Control menuChecked path: TreeViewPath -&gt; Boolean</code><br/>
+Returns if item on given path is checked or not.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuChecked">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_vectorAdd</b><br/>
+<code>BIS_fnc_vectorAdd [vector1: Array&lt;Number&gt;, vector2: Array&lt;Number&gt;] -&gt; Array&lt;Number&gt;</code><br/>
+Returns the sum of two vectors.<br/>
+If the vector is either 2D or 3D use vectorAdd instead.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorAdd">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getAllUnitTraits</b><br/>
+<code>getAllUnitTraits unit: Object | String -&gt; Array&lt;[String, String | Boolean]&gt;</code><br/>
+Returns unit traits (native or set by setUnitTrait).<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAllUnitTraits">Wiki page</a></p>

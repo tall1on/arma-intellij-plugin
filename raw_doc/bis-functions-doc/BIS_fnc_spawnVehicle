@@ -1,0 +1,5 @@
+<b>BIS_fnc_spawnVehicle</b><br/>
+<code>BIS_fnc_spawnVehicle [position: Position, direction: Number, type: String, sideOrGroup: Side | Group] -&gt; [Object, Array&lt;Object&gt;, Group]</code><br/>
+Function to spawn a certain vehicle type with all crew (including turrets). The vehicle can either become part of an existing group or create a new group.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spawnVehicle">Wiki page</a></p>

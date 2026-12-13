@@ -1,0 +1,5 @@
+<b>BIS_fnc_findOverwatch</b><br/>
+<code>BIS_fnc_findOverwatch [target: Position3d, [maxDistance: Number], [minDistance: Number], [minHeightAbove: Number], [searchCentre: Position3d]] -&gt; Position</code><br/>
+Selects a position that provides overwatch onto another position.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findOverwatch">Wiki page</a></p>

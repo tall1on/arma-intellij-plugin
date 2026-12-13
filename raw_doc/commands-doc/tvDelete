@@ -1,0 +1,7 @@
+<b>tvDelete</b><br/>
+<code>tvDelete [idc: Number, path: TreeViewPath] -&gt; Nothing</code><br/>
+<code>control: Control tvDelete path: TreeViewPath -&gt; Nothing</code><br/>
+Removes an item with given Tree View Path from Tree View.<br/>
+The paths of other items on the same branch after delete operation are updated accordingly; therefore, when deleting multiple entries, start with the one with the highest index and proceed in reverse order.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvDelete">Wiki page</a></p>

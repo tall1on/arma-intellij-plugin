@@ -1,0 +1,5 @@
+<b>taskResult</b><br/>
+<code>taskResult task: Task -&gt; [Anything, Anything]</code><br/>
+Send a result of the task to the task sender.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskResult">Wiki page</a></p>

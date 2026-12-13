@@ -1,0 +1,5 @@
+<b>BIS_fnc_radioChannelIDToChannelNum</b><br/>
+<code>BIS_fnc_radioChannelIDToChannelNum radioChannelID: Number -&gt; Number</code><br/>
+Converts radio channel id, used in radioChannelAdd, radioChannelSetLabel, etc to chat channel number, used in currentChannel, enableChannel, etc.<br/>
+<p><i>Since: Arma 3 2.22 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_radioChannelIDToChannelNum">Wiki page</a></p>

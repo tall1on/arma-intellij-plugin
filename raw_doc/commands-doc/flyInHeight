@@ -1,0 +1,7 @@
+<b>flyInHeight</b><br/>
+<code>aircraft: Object flyInHeight altitude: Number -&gt; Nothing</code><br/>
+<code>aircraft: Object flyInHeight [altitude: Number, forced: Boolean] -&gt; Nothing</code><br/>
+Sets the flying altitude for aircraft relatively to the ground surface. Avoid too low altitudes, as helicopters and planes won't evade trees and obstacles on the ground. The default flying altitude is 100 meters. The minimum height is 20 meters.<br/>
+Height measurement is relative to the pilot and can be approximated with ASLToAGL eyePos driver _aircraft;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flyInHeight">Wiki page</a></p>

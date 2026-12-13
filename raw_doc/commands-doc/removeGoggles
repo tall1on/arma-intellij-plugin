@@ -1,0 +1,5 @@
+<b>removeGoggles</b><br/>
+<code>removeGoggles unit: Object -&gt; Nothing</code><br/>
+Removes goggles from unit (diver goggles for example). This command does not remove NVGoggles. Use unassignItem and removeItem or just unlinkItem for latter.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeGoggles">Wiki page</a></p>

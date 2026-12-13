@@ -1,0 +1,5 @@
+<b>countSide</b><br/>
+<code>side: Side countSide array: Array&lt;Object | Group&gt; -&gt; Number</code><br/>
+Returns how many units in the given array belong to given side.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides, Object Detection | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/countSide">Wiki page</a></p>

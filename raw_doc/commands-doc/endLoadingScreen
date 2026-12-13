@@ -1,0 +1,5 @@
+<b>endLoadingScreen</b><br/>
+<code>endLoadingScreen -&gt; Nothing</code><br/>
+Finishes loading screen started by startLoadingScreen.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/endLoadingScreen">Wiki page</a></p>

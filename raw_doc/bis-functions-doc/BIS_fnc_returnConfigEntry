@@ -1,0 +1,5 @@
+<b>BIS_fnc_returnConfigEntry</b><br/>
+<code>BIS_fnc_returnConfigEntry [config: Config, attribute: String, [defaultValue: Anything]] -&gt; Array&lt;Anything&gt; | String | Number</code><br/>
+Explores parent classes in the run-time config for the value of a config entry.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_returnConfigEntry">Wiki page</a></p>

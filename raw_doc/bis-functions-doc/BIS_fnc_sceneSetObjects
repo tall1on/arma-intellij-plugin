@@ -1,0 +1,6 @@
+<b>BIS_fnc_sceneSetObjects</b><br/>
+<code>BIS_fnc_sceneSetObjects [centre: Object | String, objectsArray: Array&lt;Anything&gt;, applyOffset: Boolean, stopped: Anything] -&gt; Boolean</code><br/>
+This function sets objects positions and direction relative to the chosen object.<br/>
+Same as its GET counterpart (at least in<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneSetObjects">Wiki page</a></p>

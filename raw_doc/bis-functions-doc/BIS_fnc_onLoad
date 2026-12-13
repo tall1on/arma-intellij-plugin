@@ -1,0 +1,6 @@
+<b>BIS_fnc_onLoad</b><br/>
+<code>BIS_fnc_onLoad parameter: Code | Number -&gt; Number</code><br/>
+Register code to be executed after a mission load (from a save, for example).<br/>
+Replaced by &quot;loaded&quot; mission event handler.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_onLoad">Wiki page</a></p>

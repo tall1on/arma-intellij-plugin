@@ -1,0 +1,5 @@
+<b>getAllSoundControllers</b><br/>
+<code>getAllSoundControllers vehicle: Object -&gt; Array&lt;[String, Number]&gt;</code><br/>
+Returns an array containing names and values of the sound controllers that can be used in simple expressions when configuring sounds.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAllSoundControllers">Wiki page</a></p>

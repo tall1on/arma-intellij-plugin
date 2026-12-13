@@ -1,0 +1,6 @@
+<b>setSimpleTaskTarget</b><br/>
+<code>task: Task setSimpleTaskTarget [target: Object, precisePosition: Boolean] -&gt; Nothing</code><br/>
+Attach a target to the simple task.<br/>
+Overrides setSimpleTaskDestination.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSimpleTaskTarget">Wiki page</a></p>

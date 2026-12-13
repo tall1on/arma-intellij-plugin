@@ -1,0 +1,5 @@
+<b>dissolveTeam</b><br/>
+<code>dissolveTeam teamColor: &quot;RED&quot; | &quot;GREEN&quot; | &quot;BLUE&quot; | &quot;YELLOW&quot; -&gt; Nothing</code><br/>
+Dissolves the given team. All members become members of the main team.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/dissolveTeam">Wiki page</a></p>

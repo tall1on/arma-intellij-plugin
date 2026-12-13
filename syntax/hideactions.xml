@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='hideActions' version='2.22' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='mode' optional='f' order='0'><alt-types><t type='STRING'/><t type='BOOLEAN'/></alt-types></param>
+          <param type='ARRAY' name='actions' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

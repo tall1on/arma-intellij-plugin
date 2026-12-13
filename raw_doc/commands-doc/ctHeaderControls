@@ -1,0 +1,5 @@
+<b>ctHeaderControls</b><br/>
+<code>ctrl: Control ctHeaderControls index: Number -&gt; Array&lt;Control&gt;</code><br/>
+Returns array of controls on the header with the given index.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctHeaderControls">Wiki page</a></p>

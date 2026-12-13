@@ -1,0 +1,5 @@
+<b>setFriend</b><br/>
+<code>side1: Side setFriend [side2: Side, value: Number] -&gt; Nothing</code><br/>
+Sets how friendly a side is with another. The friendliness is set for one side, not for the other.  See also Side Relations.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFriend">Wiki page</a></p>

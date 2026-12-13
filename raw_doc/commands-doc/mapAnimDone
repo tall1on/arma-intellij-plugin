@@ -1,0 +1,5 @@
+<b>mapAnimDone</b><br/>
+<code>mapAnimDone -&gt; Boolean</code><br/>
+Check if map animation is finished.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mapAnimDone">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>screenToWorldDirection</b><br/>
+<code>screenToWorldDirection screen: [Number, Number] -&gt; Vector3d</code><br/>
+<code>camera: Object screenToWorldDirection position: [Number, Number] -&gt; Vector3d</code><br/>
+Returns the 3D vector in world corresponding to the given point on the screen (in UI coordinates), as if the vector was aiming from the camera to the screen position.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/screenToWorldDirection">Wiki page</a></p>

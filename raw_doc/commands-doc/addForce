@@ -1,0 +1,6 @@
+<b>addForce</b><br/>
+<code>object: Object addForce [force: Vector3d, position: Position3dRelative, [setUnconscious: Boolean]] -&gt; Nothing</code><br/>
+Applies given force for one frame (essentially an impulse) to unit or given PhysX object at given position.<br/>
+For more information see <a href="http://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/apireference/files/classPxRigidBody.html">NVIDIA docs</a>.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: PhysX | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addForce">Wiki page</a></p>

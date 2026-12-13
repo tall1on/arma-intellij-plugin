@@ -1,0 +1,5 @@
+<b>BIS_fnc_vectorDirAndUpRelative</b><br/>
+<code>BIS_fnc_vectorDirAndUpRelative [object1: Object, object2: Object, [visual: Boolean]] -&gt; [Vector3d, Vector3d]</code><br/>
+Returns vectorDirAndUp of object 1 relative to object 2<br/>
+<p><i>Since: Arma 3 1.64 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_vectorDirAndUpRelative">Wiki page</a></p>

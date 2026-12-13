@@ -1,0 +1,5 @@
+<b>enableTeamSwitch</b><br/>
+<code>enableTeamSwitch enable: Boolean -&gt; Nothing</code><br/>
+Enable / disable Team Switch. The default setting is enabled.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Team Switch | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableTeamSwitch">Wiki page</a></p>

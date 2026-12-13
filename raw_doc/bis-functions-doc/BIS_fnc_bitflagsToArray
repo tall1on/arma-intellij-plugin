@@ -1,0 +1,5 @@
+<b>BIS_fnc_bitflagsToArray</b><br/>
+<code>BIS_fnc_bitflagsToArray flagset: Number -&gt; Array&lt;Number&gt;</code><br/>
+Returns array with all bit flags which are set in the given flagset<br/>
+<p><i>Since: Arma 3 1.66 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bitflagsToArray">Wiki page</a></p>

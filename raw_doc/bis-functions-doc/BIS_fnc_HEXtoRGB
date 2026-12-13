@@ -1,0 +1,5 @@
+<b>BIS_fnc_HEXtoRGB</b><br/>
+<code>BIS_fnc_HEXtoRGB [hexString: String] -&gt; ArrayColorRgba</code><br/>
+Convert RGBA hexcode color into RGBA array format.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_HEXtoRGB">Wiki page</a></p>

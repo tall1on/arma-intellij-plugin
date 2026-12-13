@@ -1,0 +1,5 @@
+<b>BIS_fnc_initExpo</b><br/>
+<code>BIS_fnc_initExpo -&gt; Nothing</code><br/>
+Disable parts of the main menu during public presentation. Press U to toggle the lock.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initExpo">Wiki page</a></p>

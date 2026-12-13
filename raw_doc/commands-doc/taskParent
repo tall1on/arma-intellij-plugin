@@ -1,0 +1,5 @@
+<b>taskParent</b><br/>
+<code>taskParent task: Task -&gt; Task</code><br/>
+Returns the parent task of the specified task.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskParent">Wiki page</a></p>

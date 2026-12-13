@@ -1,0 +1,9 @@
+<b>allSimpleObjects</b><br/>
+<code>allSimpleObjects classes: Array&lt;String&gt; -&gt; Array&lt;Object&gt;</code><br/>
+Returns array of all simple objects that belong to the listed class names. If the array of types is empty [], all simple objects are returned including those without class name.<br/>
+<ul>
+<li>There is no inheritance in simple objects, so only exact class match is allowed.</li>
+<li>*className* is not case sensitive.</li>
+</ul>
+<p><i>Since: Arma 3 1.68 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allSimpleObjects">Wiki page</a></p>

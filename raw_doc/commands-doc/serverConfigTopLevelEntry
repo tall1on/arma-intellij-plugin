@@ -1,0 +1,5 @@
+<b>serverConfigTopLevelEntry</b><br/>
+<code>serverConfigTopLevelEntry configEntry: String -&gt; Config</code><br/>
+Get top-level entry (i.e. entry directly below config root) of the desired name from the [server config](Arma 3: Server Config File), making it some kind of secured *<b>serverConfigFile</b>* command.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverConfigTopLevelEntry">Wiki page</a></p>

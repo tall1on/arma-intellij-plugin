@@ -1,0 +1,5 @@
+<b>set3DENSelected</b><br/>
+<code>set3DENSelected entities: Array&lt;EdenEntity | EdenID&gt; -&gt; Nothing</code><br/>
+Changes selection in Eden Editor to what is inside entities array. This command will trigger the 3DEN event handler <b>&quot;OnSelectionChange&quot;</b>. Do not use it inside this event handler!<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENSelected">Wiki page</a></p>

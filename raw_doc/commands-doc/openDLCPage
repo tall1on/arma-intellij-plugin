@@ -1,0 +1,5 @@
+<b>openDLCPage</b><br/>
+<code>openDLCPage dlcID: Number -&gt; Boolean</code><br/>
+Opens a Steam page of the app with given appId. Only works for known appId (game + linked DLCs)<br/>
+<p><i>Since: Arma 3 1.62 | Groups: DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openDLCPage">Wiki page</a></p>

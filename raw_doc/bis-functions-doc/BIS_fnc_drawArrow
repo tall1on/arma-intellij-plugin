@@ -1,0 +1,6 @@
+<b>BIS_fnc_drawArrow</b><br/>
+<code>BIS_fnc_drawArrow [from: Array&lt;Anything&gt;, to: Array&lt;Anything&gt;, [color: ArrayColorRgba], [pars: [Number, Number, Number]], [fill: Boolean], [map: Control]] -&gt; [Anything, Anything, Anything]</code><br/>
+Draws a static arrow (outline or color filled) on map. See #Example 4 for arrow removal.<br/>
+Note that the order in which arrows are added to map is reversed, the last added arrow will appear under the first added arrow<br/>
+<p><i>Since: Arma 3 1.74 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_drawArrow">Wiki page</a></p>

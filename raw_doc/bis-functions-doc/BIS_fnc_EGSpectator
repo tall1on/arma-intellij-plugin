@@ -1,0 +1,5 @@
+<b>BIS_fnc_EGSpectator</b><br/>
+<code>BIS_fnc_EGSpectator [mode: String, [spectator: Object, [whitelistedSides: Array&lt;Side&gt;], [allowAi: Boolean], [allowFreeCamera: Boolean], [allow3PPCamera: Boolean], [showFocusInfo: Boolean], [showCameraButtons: Boolean], [showControlsHelper: Boolean], [showHeader: Boolean], [showLists: Boolean]]] -&gt; Boolean</code><br/>
+Spectator instance.<br/>
+<p><i>Since: Arma 3 1.54 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EGSpectator">Wiki page</a></p>

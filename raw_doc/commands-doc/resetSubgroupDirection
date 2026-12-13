@@ -1,0 +1,5 @@
+<b>resetSubgroupDirection</b><br/>
+<code>resetSubgroupDirection unit: Object -&gt; Nothing</code><br/>
+Sets formation direction of a group relative to current direction of the group leader. The group units will change their positions to form new formation if new formation direction is different (approx +/- 15 degrees). Does the same as:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/resetSubgroupDirection">Wiki page</a></p>

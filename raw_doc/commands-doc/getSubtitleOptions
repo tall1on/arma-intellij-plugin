@@ -1,0 +1,5 @@
+<b>getSubtitleOptions</b><br/>
+<code>getSubtitleOptions -&gt; Array&lt;Boolean&gt;</code><br/>
+Returns subtitles settings.<br/>
+<p><i>Since: Arma 3 1.94 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSubtitleOptions">Wiki page</a></p>

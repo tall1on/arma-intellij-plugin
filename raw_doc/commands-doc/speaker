@@ -1,0 +1,5 @@
+<b>speaker</b><br/>
+<code>speaker unit: Object -&gt; String</code><br/>
+Returns the speaker class name of a unit.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: Unit Identity, Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/speaker">Wiki page</a></p>

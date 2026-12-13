@@ -1,0 +1,6 @@
+<b>BIS_fnc_onEnd</b><br/>
+<code>BIS_fnc_onEnd argument: Code | [Anything, Anything] | Number -&gt; Number</code><br/>
+Register code to be executed after mission end.<br/>
+Replaced by &quot;Ended&quot; mission event handler.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_onEnd">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>isUIContext</b><br/>
+<code>isUIContext -&gt; Boolean</code><br/>
+Returns true if the script originated from some UI control event, for example from &quot;onButtonDown&quot; EH. Exists within parent scope and immediate child scopes.<br/>
+<p><i>Since: Arma 3 1.76 | Groups: GUI Control, Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isUIContext">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>removeMagazines</b><br/>
+<code>unitName: Object removeMagazines magazineName: String -&gt; Nothing</code><br/>
+Removes all magazines of given type from the unit. If magazine class does not exist, nothing happens, not even .rpt message, unlike with addMagazine command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeMagazines">Wiki page</a></p>

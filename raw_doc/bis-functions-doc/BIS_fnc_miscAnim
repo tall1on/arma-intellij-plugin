@@ -1,0 +1,5 @@
+<b>BIS_fnc_miscAnim</b><br/>
+<code>BIS_fnc_miscAnim [anim: &quot;BagFenceSittingOn1&quot; | &quot;fixingHumwee1&quot; | &quot;fixingTowingTractor&quot; | &quot;heliChecking1&quot; | &quot;heliChecking2&quot; | &quot;heliCleaning1&quot; | ..., person1: Object, vehicle: String, [person2: Object], [isOnBoard: Boolean], [altitude: Number], [doMove: Anything]] -&gt; Nothing</code><br/>
+Setting up the animations with correct positions for object - choose correct performance. For ex. fixingTowingTractor (read the description). This function most likely doesn't work outside of<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_miscAnim">Wiki page</a></p>

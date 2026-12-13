@@ -1,0 +1,5 @@
+<b>toUpper</b><br/>
+<code>toUpper string: String -&gt; String</code><br/>
+Converts the supplied Unicode string to all uppercase characters. If the string doesn't have characters with codes &gt; 255, use toUpperANSI.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toUpper">Wiki page</a></p>

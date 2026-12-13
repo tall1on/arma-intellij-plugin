@@ -1,0 +1,5 @@
+<b>briefingName</b><br/>
+<code>briefingName -&gt; String</code><br/>
+Returns the name of the current briefing/scenario name.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/briefingName">Wiki page</a></p>

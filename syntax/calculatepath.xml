@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='calculatePath' version='1.94' game='arma3' format='1'>    <syntax>
+      <return><value type='OBJECT' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='type' optional='f' order='0'></param>
+          <param type='STRING' name='behaviour' optional='f' order='1'></param>
+          <param type='ARRAY' name='from' optional='f' order='2'></param>
+          <param type='ARRAY' name='to' optional='f' order='3'></param>
+        </array>
+    </syntax>
+</command>

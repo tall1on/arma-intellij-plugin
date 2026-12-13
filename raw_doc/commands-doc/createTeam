@@ -1,0 +1,5 @@
+<b>createTeam</b><br/>
+<code>createTeam [type: String, name: String] -&gt; TeamMember</code><br/>
+Creates a Team and names it.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createTeam">Wiki page</a></p>

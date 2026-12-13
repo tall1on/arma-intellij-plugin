@@ -1,0 +1,5 @@
+<b>get3DENMouseOver</b><br/>
+<code>get3DENMouseOver -&gt; [&quot;Object&quot; | &quot;Group&quot; | &quot;Trigger&quot; | &quot;Logic&quot; | &quot;Waypoint&quot; | &quot;Marker&quot;, EdenEntity]</code><br/>
+Returns the Eden Entity the mouse is hovering over in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENMouseOver">Wiki page</a></p>

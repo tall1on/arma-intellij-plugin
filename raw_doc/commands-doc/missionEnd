@@ -1,0 +1,5 @@
+<b>missionEnd</b><br/>
+<code>missionEnd -&gt; [String, Boolean, Boolean]</code><br/>
+Returns mission end type and how it was ended or an empty array [] is mission was not ended.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionEnd">Wiki page</a></p>

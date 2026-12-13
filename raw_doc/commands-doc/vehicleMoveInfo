@@ -1,0 +1,5 @@
+<b>vehicleMoveInfo</b><br/>
+<code>vehicleMoveInfo vehicle: Object -&gt; [String, String]</code><br/>
+Returns current vehicle move/turn info (a getter for sendSimpleCommand) in format [moveInfo, turnInfo]. Possible values:<br/>
+<p><i>Since: Arma 3 1.98 | Groups: Object Manipulation, Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vehicleMoveInfo">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>getMarkerColor</b><br/>
+<code>getMarkerColor markerName: String -&gt; String</code><br/>
+Returns marker color for given marker.<br/>
+This command is identical to markerColor.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMarkerColor">Wiki page</a></p>

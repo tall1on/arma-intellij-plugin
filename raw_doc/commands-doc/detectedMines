@@ -1,0 +1,5 @@
+<b>detectedMines</b><br/>
+<code>detectedMines side: Side -&gt; Array&lt;Object&gt;</code><br/>
+Returns an array of all mines detected by a given side<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/detectedMines">Wiki page</a></p>

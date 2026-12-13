@@ -1,0 +1,8 @@
+<b>showHUD</b><br/>
+<code>showHUD enable: Boolean -&gt; Nothing</code><br/>
+<code>showHUD [scriptedHUD: Boolean, [info: Boolean], [radar: Boolean], [compass: Boolean], [direction: Boolean], [menu: Boolean], [group: Boolean], [cursors: Boolean], [panels: Boolean], [kills: Boolean], [showIcon3D: Boolean]] -&gt; Nothing</code><br/>
+Enable / disable showing of HUD. Defines visibility of weapon crosshair and any informational tags that appear when pointing the weapon at an object as well as availability of the default action menu. Unfortunately, it also hides icons drawn with drawIcon3D.<br/>
+'''Since created]] and the view is switched to it via switchCamera or cameraEffect provided cameraEffectEnableHUD is enabled.<br/>
+For more information see...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showHUD">Wiki page</a></p>

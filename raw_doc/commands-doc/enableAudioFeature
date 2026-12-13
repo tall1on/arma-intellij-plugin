@@ -1,0 +1,10 @@
+<b>enableAudioFeature</b><br/>
+<code>enableAudioFeature [feature: String, [enable: Boolean]] -&gt; Boolean</code><br/>
+<code>object: Object enableAudioFeature [feature: String, [enable: Boolean]] -&gt; Boolean</code><br/>
+Get the state of <b>or</b> enable/disable an audio feature. Available features are &quot;lowpass&quot; and &quot;building_interior&quot;.<br/>
+<ul>
+<li>(arma3 2.14) it is possible to enable &quot;building_interior&quot; on an object placed in a building.</li>
+<li>(arma3 2.14) if 'enable' argument is omitted, the command returns the current state of the feature.</li>
+</ul>
+<p><i>Since: Arma 3 1.64 | Groups: Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableAudioFeature">Wiki page</a></p>

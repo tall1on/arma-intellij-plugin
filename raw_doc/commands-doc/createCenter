@@ -1,0 +1,5 @@
+<b>createCenter</b><br/>
+<code>createCenter side: Side -&gt; Side</code><br/>
+Instanciate a Side center. A Side center is required to be able to create groups of this side.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createCenter">Wiki page</a></p>

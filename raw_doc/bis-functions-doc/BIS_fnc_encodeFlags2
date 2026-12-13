@@ -1,0 +1,6 @@
+<b>BIS_fnc_encodeFlags2</b><br/>
+<code>BIS_fnc_encodeFlags2 arrayOfNumbers: Array&lt;Number&gt; -&gt; Number</code><br/>
+Encodes array of unique binary flags (zeroes or ones) into a single scalar.<br/>
+Note that the input array is in <a href="https://en.wikipedia.org/wiki/Endianness#Definition">Big Endian</a>, meaning that the smallest value is <b>to the left</b>.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_encodeFlags2">Wiki page</a></p>

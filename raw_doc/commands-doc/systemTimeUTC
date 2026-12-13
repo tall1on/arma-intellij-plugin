@@ -1,0 +1,5 @@
+<b>systemTimeUTC</b><br/>
+<code>systemTimeUTC -&gt; [Number, Number, Number, Number, Number, Number, Number]</code><br/>
+Returns systemTime according to <b>U</b>niversal <b>T</b>ime <b>C</b>oordinated time scale.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Time | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/systemTimeUTC">Wiki page</a></p>

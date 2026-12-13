@@ -1,0 +1,5 @@
+<b>mineDetectedBy</b><br/>
+<code>mine: Object mineDetectedBy side: Side -&gt; Boolean</code><br/>
+Returns true if mine has been detected by a given side<br/>
+<p><i>Since: Arma 3 1.24 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mineDetectedBy">Wiki page</a></p>

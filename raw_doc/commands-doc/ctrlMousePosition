@@ -1,0 +1,5 @@
+<b>ctrlMousePosition</b><br/>
+<code>ctrlMousePosition control: Control -&gt; Position2d</code><br/>
+Returns position of the mouse on the screen relative to UI Control in UI coordinates. Also works within CT_CONTROLS_GROUPs. In that case, returned position is relative to the position of the group.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMousePosition">Wiki page</a></p>

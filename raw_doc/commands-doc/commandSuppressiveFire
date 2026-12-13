@@ -1,0 +1,9 @@
+<b>commandSuppressiveFire</b><br/>
+<code>unit: Object | Array&lt;Object&gt; commandSuppressiveFire target: Object | Position3dASL -&gt; Nothing</code><br/>
+Orders the given unit or a group of units to suppress the given position or target (with radio messages, see doSuppressiveFire if you do not want messages).<br/>
+<ul>
+<li>When an Array of units is passed as param, only units from the same Group as the first unit in array are considered.</li>
+<li>The unit (units) starts firing at the given target or position random amount of shots (exact formula unknown, but seems to depend on amount...</li>
+</ul>
+<p><i>Since: Arma 3 1.60 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandSuppressiveFire">Wiki page</a></p>

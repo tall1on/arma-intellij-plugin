@@ -1,0 +1,5 @@
+<b>BIS_fnc_carrier01AnimateDeflectors</b><br/>
+<code>BIS_fnc_carrier01AnimateDeflectors [carrierPart: Object, animations: Array&lt;Anything&gt;, animationState: Number] -&gt; Nothing</code><br/>
+Plays a set of animations to animate the carriers' catapult jet blast deflectors. See Arma 3: Aircraft Systems for information about needed config changes.<br/>
+<p><i>Since: Arma 3 1.68 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_carrier01AnimateDeflectors">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>surfaceNormal</b><br/>
+<code>surfaceNormal position: Position2d | Position3d -&gt; Vector3d</code><br/>
+Returns terrain's <a href="https://en.wikipedia.org/wiki/Normal_(geometry">surface normal</a>) on given position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/surfaceNormal">Wiki page</a></p>

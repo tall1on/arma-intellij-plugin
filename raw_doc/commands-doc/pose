@@ -1,0 +1,5 @@
+<b>pose</b><br/>
+<code>pose unit: Object -&gt; &quot;Dead&quot; | &quot;Weapon&quot; | &quot;BinocLying&quot; | &quot;LyingNoWeapon&quot; | &quot;Lying&quot; | &quot;HandGunLying&quot; | ...</code><br/>
+Returns the pose of the given unit.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pose">Wiki page</a></p>

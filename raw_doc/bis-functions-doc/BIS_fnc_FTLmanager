@@ -1,0 +1,5 @@
+<b>BIS_fnc_FTLmanager</b><br/>
+<code>BIS_fnc_FTLmanager [functionCalled: &quot;Init&quot; | &quot;Destroy&quot; | &quot;GetFTLState&quot; | &quot;SetFTLState&quot; | &quot;GetNearestTownRespect&quot;, type: &quot;sysUpdate&quot; | &quot;NONE&quot; | &quot;CivKilled&quot; | &quot;VIPCivKilled&quot; | &quot;RebelKilled&quot; | &quot;TaskSmallRefused&quot; | ...] -&gt; Boolean</code><br/>
+<b>FTL</b> (<b>F</b>riendly <b>T</b>o <b>L</b>ocal) manager tracks relationship between player and civilian side.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_FTLmanager">Wiki page</a></p>

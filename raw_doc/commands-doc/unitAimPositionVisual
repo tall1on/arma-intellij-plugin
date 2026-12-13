@@ -1,0 +1,5 @@
+<b>unitAimPositionVisual</b><br/>
+<code>unitAimPositionVisual unit: Object -&gt; Position3dAGL</code><br/>
+Returns the position on the unit other units can aim at in render scope. See also aimPos, unitAimPosition.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Object Manipulation, Render Time Scope | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unitAimPositionVisual">Wiki page</a></p>

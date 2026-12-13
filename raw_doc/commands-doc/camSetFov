@@ -1,0 +1,5 @@
+<b>camSetFov</b><br/>
+<code>camera: Object camSetFov level: Number -&gt; Nothing</code><br/>
+Set the zoom level (<b>F</b>ield <b>O</b>f <b>V</b>iew) of the given camera.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetFov">Wiki page</a></p>

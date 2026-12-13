@@ -1,0 +1,13 @@
+<b>buttonSetAction</b><br/>
+<code>buttonSetAction [idc: Number, action: String] -&gt; Nothing</code><br/>
+<code>control: Control buttonSetAction action: String -&gt; Nothing</code><br/>
+Use ctrlAddEventHandler instead.<br/>
+Set the action of a control of the currently active user dialog. The script statement is executed on button release and _this is available, but contains &quot;&quot;; See Arma: GUI Configuration for more information about user dialogs. Works with:<br/>
+<ul>
+<li>CT_BUTTON</li>
+<li>CT_XBUTTON</li>
+<li>CT_ACTIVETEXT</li>
+<li>CT_SHORTCUTBUTTON</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/buttonSetAction">Wiki page</a></p>

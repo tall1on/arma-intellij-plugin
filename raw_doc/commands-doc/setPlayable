@@ -1,0 +1,5 @@
+<b>setPlayable</b><br/>
+<code>setPlayable unitName: Object -&gt; Nothing</code><br/>
+Create a multiplayer role for the unit. The roles created this way are used for Join In Progress and Team Switch.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPlayable">Wiki page</a></p>

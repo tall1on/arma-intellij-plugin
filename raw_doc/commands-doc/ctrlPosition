@@ -1,0 +1,5 @@
+<b>ctrlPosition</b><br/>
+<code>ctrlPosition controlName: Control -&gt; Array&lt;Number&gt;</code><br/>
+Returns the current position of 2D control as [x, y, w, h] array. For 3D control it returns relative [x, z, y].<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlPosition">Wiki page</a></p>

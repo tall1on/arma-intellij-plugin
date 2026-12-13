@@ -1,0 +1,6 @@
+<b>setTurretLimits</b><br/>
+<code>vehicle: Object setTurretLimits [turret: TurretPath, minTurn: Number, maxTurn: Number, minElev: Number, maxElev: Number, [soft: Boolean]] -&gt; Nothing</code><br/>
+<code>vehicle: Object setTurretLimits [turret: TurretPath] -&gt; Nothing</code><br/>
+Sets the rotation and elevation limits for the given turret. The limits are relative to model orientation of the turret. For example to allow 360 degree turning it is enough to set turn limits to (-180, 180). The limits can only be set within the limits defined in config and cannot exceed them. To reset to config defaults pass the turret argument only (Example 2).<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTurretLimits">Wiki page</a></p>

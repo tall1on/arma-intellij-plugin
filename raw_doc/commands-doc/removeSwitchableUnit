@@ -1,0 +1,5 @@
+<b>removeSwitchableUnit</b><br/>
+<code>removeSwitchableUnit unitName: Object -&gt; Nothing</code><br/>
+Remove a unit from the list of units available for Team Switch.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Team Switch, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeSwitchableUnit">Wiki page</a></p>

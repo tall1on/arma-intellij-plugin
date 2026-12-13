@@ -1,0 +1,5 @@
+<b>gusts</b><br/>
+<code>gusts -&gt; Number</code><br/>
+Return the current gusts value.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gusts">Wiki page</a></p>

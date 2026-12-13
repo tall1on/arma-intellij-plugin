@@ -1,0 +1,5 @@
+<b>ctFindHeaderRows</b><br/>
+<code>ctrl: Control ctFindHeaderRows index: Number -&gt; Array&lt;Number&gt;</code><br/>
+Gets array of indices of rows under this header.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctFindHeaderRows">Wiki page</a></p>

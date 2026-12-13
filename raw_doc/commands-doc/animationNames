@@ -1,0 +1,5 @@
+<b>animationNames</b><br/>
+<code>animationNames object: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns Array of Strings where elements are the names of model animations, which should theoretically be available for use with animate command. However in practice this depends on whether animation is also made available for use in scripts via config.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/animationNames">Wiki page</a></p>

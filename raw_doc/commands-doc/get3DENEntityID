@@ -1,0 +1,5 @@
+<b>get3DENEntityID</b><br/>
+<code>get3DENEntityID entity: EdenEntity | EdenID -&gt; Number</code><br/>
+Returns unique index of an Eden Entity. This number remains the same even after saving and loading the scenario. ´<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENEntityID">Wiki page</a></p>

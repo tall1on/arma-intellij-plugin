@@ -1,0 +1,5 @@
+<b>lnbAddArray</b><br/>
+<code>lnbAddArray [ctrl: Number | Control, arrayOfTextAndValues: Array&lt;[[Anything], [Anything], [Anything]]&gt;] -&gt; Number</code><br/>
+Adds list of rows of strings.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbAddArray">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>tan</b><br/>
+<code>tan x: Number -&gt; Number</code><br/>
+Tangent of x, argument in Degrees.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tan">Wiki page</a></p>

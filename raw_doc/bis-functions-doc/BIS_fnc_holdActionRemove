@@ -1,0 +1,5 @@
+<b>BIS_fnc_holdActionRemove</b><br/>
+<code>BIS_fnc_holdActionRemove [target: Object, ID: Number] -&gt; Nothing</code><br/>
+Removes a hold action. This does exactly the same as removeAction.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_holdActionRemove">Wiki page</a></p>

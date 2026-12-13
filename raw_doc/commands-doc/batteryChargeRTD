@@ -1,0 +1,9 @@
+<b>batteryChargeRTD</b><br/>
+<code>batteryChargeRTD helicopterRTD: Object -&gt; Number</code><br/>
+Returns the current charge of a helicopter's batteries.<br/>
+<ul>
+<li>0: empty</li>
+<li>1: fully charged</li>
+</ul>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/batteryChargeRTD">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>BIS_fnc_openFieldManual</b><br/>
+<code>BIS_fnc_openFieldManual [topic: String, hint: String, [display: Display], [filter: String]] -&gt; Nothing</code><br/>
+Opens Field Manual in briefing (SP, MP Server, MP Client) and players's map or journal.<br/>
+Selects the topic and hint passed as parameters.<br/>
+Can apply a (search) filter if desired.<br/>
+<p><i>Since: Arma 3 1.36 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_openFieldManual">Wiki page</a></p>

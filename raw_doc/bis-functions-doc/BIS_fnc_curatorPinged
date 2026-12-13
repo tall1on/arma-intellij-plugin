@@ -1,0 +1,5 @@
+<b>BIS_fnc_curatorPinged</b><br/>
+<code>BIS_fnc_curatorPinged [module: Object, player: Object] -&gt; Boolean</code><br/>
+Show effects when player pings curator. Icon and entity list highlighting is handled by engine<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_curatorPinged">Wiki page</a></p>

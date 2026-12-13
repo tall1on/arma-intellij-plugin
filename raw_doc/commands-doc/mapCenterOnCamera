@@ -1,0 +1,6 @@
+<b>mapCenterOnCamera</b><br/>
+<code>mainmap: Control mapCenterOnCamera enable: Boolean -&gt; Nothing</code><br/>
+<code>mapCenterOnCamera minimap: Control -&gt; Position3dASL</code><br/>
+The main syntax enables/disables continuous centering of the main map type control on the camera position. Needs to be executed once.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/mapCenterOnCamera">Wiki page</a></p>

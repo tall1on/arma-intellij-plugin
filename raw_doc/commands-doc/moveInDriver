@@ -1,0 +1,7 @@
+<b>moveInDriver</b><br/>
+<code>unit: Object moveInDriver vehicle: Object -&gt; Nothing</code><br/>
+Moves soldier into vehicle driver position (immediate, no animation).<br/>
+See AI Group Vehicle Management for more information.<br/>
+If the unit is already in a vehicle, nothing will happen unless moveOut (since<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveInDriver">Wiki page</a></p>

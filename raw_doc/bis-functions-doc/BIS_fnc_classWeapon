@@ -1,0 +1,5 @@
+<b>BIS_fnc_classWeapon</b><br/>
+<code>BIS_fnc_classWeapon weaponClass: String -&gt; Config</code><br/>
+Returns class of weapon given by string.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_classWeapon">Wiki page</a></p>

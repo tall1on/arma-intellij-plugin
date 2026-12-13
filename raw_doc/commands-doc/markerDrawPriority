@@ -1,0 +1,5 @@
+<b>markerDrawPriority</b><br/>
+<code>markerDrawPriority markerName: String -&gt; Number</code><br/>
+Returns marker draw priority.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerDrawPriority">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_camera_setVisionMode</b><br/>
+<code>BIS_fnc_camera_setVisionMode [camera: Object, mode: 0 | 1 | 2] -&gt; Nothing</code><br/>
+Sets camera vision mode.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_camera_setVisionMode">Wiki page</a></p>

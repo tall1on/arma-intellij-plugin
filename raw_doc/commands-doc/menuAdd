@@ -1,0 +1,6 @@
+<b>menuAdd</b><br/>
+<code>menuAdd [idc: Number, path: TreeViewPath, text: String] -&gt; Number</code><br/>
+<code>control: Control menuAdd [path: TreeViewPath, text: String] -&gt; Number</code><br/>
+Adds new submenu entry into item on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuAdd">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>distance2D</b><br/>
+<code>from: Object | Position2d | Position3d distance2D to: Object | Position2d | Position3d -&gt; Number</code><br/>
+Returns a 2D distance (distance projected to X,Y plane) in meters between Objects and/or Positions.<br/>
+250px|right<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/distance2D">Wiki page</a></p>

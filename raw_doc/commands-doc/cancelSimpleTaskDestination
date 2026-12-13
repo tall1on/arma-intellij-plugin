@@ -1,0 +1,5 @@
+<b>cancelSimpleTaskDestination</b><br/>
+<code>cancelSimpleTaskDestination task: Task -&gt; Nothing</code><br/>
+Cancels a simple task destination.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cancelSimpleTaskDestination">Wiki page</a></p>

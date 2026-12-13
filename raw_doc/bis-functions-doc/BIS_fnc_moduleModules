@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleModules</b><br/>
+<code>BIS_fnc_moduleModules [module: Anything] -&gt; Array&lt;Object&gt;</code><br/>
+Scans synchronized objects and returns synchronized modules<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleModules">Wiki page</a></p>

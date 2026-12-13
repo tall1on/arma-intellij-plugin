@@ -1,0 +1,5 @@
+<b>BIS_fnc_EXP_camp_dynamicAISkill</b><br/>
+<code>BIS_fnc_EXP_camp_dynamicAISkill [[mode: Boolean], affectedSides: Array&lt;Anything&gt;] -&gt; Nothing</code><br/>
+Changes AI skill based on player count, responding to player connected / player disconnected events. This function does exactly the same as BIS_fnc_EXP_camp_setSkill execept that it automatically executes when a player joins or disconnects.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_dynamicAISkill">Wiki page</a></p>

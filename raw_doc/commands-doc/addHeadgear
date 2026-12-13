@@ -1,0 +1,5 @@
+<b>addHeadgear</b><br/>
+<code>unit: Object addHeadgear item: String -&gt; Nothing</code><br/>
+Creates a headgear item and tries to link it to headgear slot. If slot is occupied with another item, the item in the slot will be replaced.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addHeadgear">Wiki page</a></p>

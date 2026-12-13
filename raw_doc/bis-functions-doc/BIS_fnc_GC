@@ -1,0 +1,5 @@
+<b>BIS_fnc_GC</b><br/>
+<code>BIS_fnc_GC entity: Object | Group | String -&gt; Boolean</code><br/>
+Sends an entity to the garbage collection queue. Replaces Arma 2 Garbage Collector.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_GC">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setFormation</b><br/>
+<code>group: Object | Group | TeamMember setFormation formation: &quot;COLUMN&quot; | &quot;STAG COLUMN&quot; | &quot;WEDGE&quot; | &quot;ECH LEFT&quot; | &quot;ECH RIGHT&quot; | &quot;VEE&quot; | ... -&gt; Nothing</code><br/>
+Set group formation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFormation">Wiki page</a></p>

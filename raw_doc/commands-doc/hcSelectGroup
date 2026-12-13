@@ -1,0 +1,5 @@
+<b>hcSelectGroup</b><br/>
+<code>unit: Object hcSelectGroup array: Array&lt;Group&gt; -&gt; Nothing</code><br/>
+Select given group in high command bar.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hcSelectGroup">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>kbTell</b><br/>
+<code>person: Object kbTell [receiver: Object, topicName: String, sentenceClass: String, [argumentArrayN: [String, Code, String, Array&lt;String&gt;] | Boolean | Number | String], ...] -&gt; Nothing</code><br/>
+Make the person tell to the receiver the sentence. See Conversations for more details.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbTell">Wiki page</a></p>

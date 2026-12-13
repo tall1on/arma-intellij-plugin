@@ -1,0 +1,5 @@
+<b>BIS_fnc_3den_onKeyUp</b><br/>
+<code>BIS_fnc_3den_onKeyUp [display: Display, button: Number, shift: Boolean, ctrl: Boolean, alt: Boolean] -&gt; Boolean</code><br/>
+Used internally by the Key Frame Animation system. Called when a button is released.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3den_onKeyUp">Wiki page</a></p>

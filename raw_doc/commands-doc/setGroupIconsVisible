@@ -1,0 +1,5 @@
+<b>setGroupIconsVisible</b><br/>
+<code>setGroupIconsVisible [showOnMap: Boolean, showOnHUD: Boolean] -&gt; Nothing</code><br/>
+Sets if group icons added with addGroupIcon are visible on map and in the HUD.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupIconsVisible">Wiki page</a></p>

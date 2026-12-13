@@ -1,0 +1,5 @@
+<b>playMove</b><br/>
+<code>unitName: Object playMove moveName: String -&gt; Nothing</code><br/>
+When used on a person, smooth transition to given move will be done.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playMove">Wiki page</a></p>

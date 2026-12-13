@@ -1,0 +1,8 @@
+<b>selectWeapon</b><br/>
+<code>unitName: Object selectWeapon muzzleName: String -&gt; Nothing</code><br/>
+<code>unit: Object selectWeapon [weapon: String, muzzle: String, firemode: String] -&gt; Boolean | Nothing</code><br/>
+Selects the given weapon.<br/>
+Passing empty string will not deselect current weapon. Use 'SwitchWeapon' action instead:<br/>
+player action [&quot;SwitchWeapon&quot;, player, player, -1]<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectWeapon">Wiki page</a></p>

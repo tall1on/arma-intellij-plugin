@@ -1,0 +1,5 @@
+<b>addCuratorCameraArea</b><br/>
+<code>curatorObj: Object addCuratorCameraArea [cameraAreaID: Number, position: Position, radius: Number] -&gt; Nothing</code><br/>
+Adds or changes curator camera area (depends on if ID is already used).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addCuratorCameraArea">Wiki page</a></p>

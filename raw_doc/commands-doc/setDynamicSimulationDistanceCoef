@@ -1,0 +1,5 @@
+<b>setDynamicSimulationDistanceCoef</b><br/>
+<code>class: String setDynamicSimulationDistanceCoef multiplier: Number -&gt; Nothing</code><br/>
+Sets activation distance multiplier of Arma 3: Dynamic Simulation for the given class<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDynamicSimulationDistanceCoef">Wiki page</a></p>

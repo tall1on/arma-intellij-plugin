@@ -1,0 +1,6 @@
+<b>BIS_fnc_mapGridSize</b><br/>
+<code>BIS_fnc_mapGridSize [[map: Control]] -&gt; Number</code><br/>
+Returns the size of map grid square at current zoom level.<br/>
+This function caches config lookup result on the first use and for the duration of the mission, making subsequent access 2-3 times faster.<br/>
+<p><i>Since: Arma 3 1.92 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_mapGridSize">Wiki page</a></p>

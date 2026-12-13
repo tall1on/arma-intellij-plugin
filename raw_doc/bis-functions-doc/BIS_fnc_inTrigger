@@ -1,0 +1,6 @@
+<b>BIS_fnc_inTrigger</b><br/>
+<code>BIS_fnc_inTrigger [area: Object | String | Location | [Anything, Anything], position: Object | Position, [returnDistance: Boolean], [includeFloorCeiling: Boolean]] -&gt; Boolean | Number</code><br/>
+Detects whether position is within area <b>or</b> calculates distance to the nearest edge of trigger area by using optional params.<br/>
+Since<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_inTrigger">Wiki page</a></p>

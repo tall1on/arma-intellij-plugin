@@ -1,0 +1,5 @@
+<b>eyePos</b><br/>
+<code>eyePos object: Object -&gt; Position3dASL</code><br/>
+Returns the object's eyes / main turret position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/eyePos">Wiki page</a></p>

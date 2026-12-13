@@ -1,0 +1,5 @@
+<b>isForcedWalk</b><br/>
+<code>isForcedWalk unitName: Object -&gt; Boolean</code><br/>
+Returns true if player is forced to walk with forceWalk.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isForcedWalk">Wiki page</a></p>

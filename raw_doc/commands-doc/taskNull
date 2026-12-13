@@ -1,0 +1,5 @@
+<b>taskNull</b><br/>
+<code>taskNull -&gt; Task</code><br/>
+A non-existing Task. To compare non-existent tasks use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskNull">Wiki page</a></p>

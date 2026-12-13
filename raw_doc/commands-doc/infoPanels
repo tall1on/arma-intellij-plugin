@@ -1,0 +1,6 @@
+<b>infoPanels</b><br/>
+<code>infoPanels unit: Object -&gt; Array&lt;[Anything, Anything]&gt;</code><br/>
+<code>infoPanels [unit: Object, turretPath: TurretPath] -&gt; Array&lt;[Anything, Anything]&gt;</code><br/>
+Returns array all info panels configured for given object or object and turret path.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Custom Panels | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/infoPanels">Wiki page</a></p>

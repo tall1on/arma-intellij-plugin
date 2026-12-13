@@ -1,0 +1,5 @@
+<b>items</b><br/>
+<code>items unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of names of all unit's stored items, including weapons but excluding magazines (see itemsWithMagazines) and assignedItems.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/items">Wiki page</a></p>

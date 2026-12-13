@@ -1,0 +1,6 @@
+<b>reveal</b><br/>
+<code>toWhom: Object | Group reveal target: Object -&gt; Nothing</code><br/>
+<code>toWhom: Object | Group reveal [target: Object, accuracy: Number] -&gt; Nothing</code><br/>
+Reveals a target to a group. If *toWhom* is a unit, unit's group is considered. If *toWhom* is a vehicle, vehicle commander's group is considered.  The knowledge value will be set to the highest level any unit of the revealing side has about the revealed target. If the revealing side has *no* knowledge about the revealed target, the value will be set to 1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/reveal">Wiki page</a></p>

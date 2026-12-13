@@ -1,0 +1,5 @@
+<b>shownHUD</b><br/>
+<code>shownHUD -&gt; [Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean]</code><br/>
+Returns array of Booleans corresponding to the visibility of various HUD elements (see extended showHUD).<br/>
+<p><i>Since: Arma 3 1.52 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownHUD">Wiki page</a></p>

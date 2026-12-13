@@ -1,0 +1,5 @@
+<b>getVehicleCargo</b><br/>
+<code>getVehicleCargo storingVehicle: Object -&gt; Array&lt;Object&gt;</code><br/>
+Get a list of vehicles loaded as cargo inside this vehicle. The returned array is in the order the cargo vehicles were added to containing vehicle.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Vehicle in Vehicle Transport | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getVehicleCargo">Wiki page</a></p>

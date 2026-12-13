@@ -1,0 +1,5 @@
+<b>enableReload</b><br/>
+<code>object: Object enableReload enable: Boolean -&gt; Nothing</code><br/>
+Enable / disable auto-reload (including AI) when magazine is empty. Default - enabled.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableReload">Wiki page</a></p>

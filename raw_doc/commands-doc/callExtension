@@ -1,0 +1,6 @@
+<b>callExtension</b><br/>
+<code>extension: String callExtension function: String -&gt; String</code><br/>
+<code>extension: String callExtension [function: String, arguments: Array&lt;Anything&gt;] -&gt; [String, Number, Number]</code><br/>
+Calls custom .dll also known as Extension. The name of the extension is the name of the extension .dll without &quot;.dll&quot; part (or without &quot;_x64.dll&quot; part on 64-bit Arma). For example if the file is 'myExtension.dll' the name of the extension will be &quot;myExtension&quot;. For 64-bit extensions, the name of the extension doesn't need to change and is still &quot;myExtension&quot;. The game will automatically look for...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/callExtension">Wiki page</a></p>

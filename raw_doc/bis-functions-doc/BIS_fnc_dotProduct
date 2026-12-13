@@ -1,0 +1,5 @@
+<b>BIS_fnc_dotProduct</b><br/>
+<code>BIS_fnc_dotProduct [vector1: Array&lt;Anything&gt;, vector2: Array&lt;Anything&gt;] -&gt; Number</code><br/>
+Dot product of two vectors. In<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dotProduct">Wiki page</a></p>

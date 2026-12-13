@@ -1,0 +1,5 @@
+<b>canDeployWeapon</b><br/>
+<code>canDeployWeapon unit: Object -&gt; Boolean</code><br/>
+Returns true if a unit's weapon can be deployed.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Weapons | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canDeployWeapon">Wiki page</a></p>

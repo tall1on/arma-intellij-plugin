@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='compileScript' version='2.02' game='arma3' format='1'>    <syntax>
+      <return><value type='CODE' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='path' optional='f' order='0'></param>
+          <param type='BOOLEAN' name='final' optional='t' order='1'></param>
+          <param type='STRING' name='prefixHeader' optional='t' order='2'></param>
+        </array>
+    </syntax>
+</command>

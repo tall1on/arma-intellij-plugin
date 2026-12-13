@@ -1,0 +1,9 @@
+<b>nearEntities</b><br/>
+<code>position: Object | Position3dAGL | Position2d nearEntities radius: Number -&gt; Array&lt;Object&gt;</code><br/>
+<code>position: Object | Position3dAGL | Position2d nearEntities [type: String | Array&lt;String&gt;, radius: Number] -&gt; Array&lt;Object&gt;</code><br/>
+<code>area: String | Object | [Anything, Anything, Anything, Anything, Anything, Anything] nearEntities [types: Array&lt;String&gt;, [matchExactType: Boolean], [aliveOnly: Boolean], [includeCrew: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+right|200px<br/>
+Finds entities inside a sphere with the given radius. If the alternative syntax is used, only entities of given types or subtypes are listed.<br/>
+Entities returned are not sorted by distance.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearEntities">Wiki page</a></p>

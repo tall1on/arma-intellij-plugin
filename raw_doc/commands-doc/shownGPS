@@ -1,0 +1,5 @@
+<b>shownGPS</b><br/>
+<code>shownGPS -&gt; Boolean</code><br/>
+Checks if client has GPS receiver enabled in description.ext (*showGPS* param) or force enabled with showGPS command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownGPS">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_holdActionAdd</b><br/>
+<code>BIS_fnc_holdActionAdd [target: Object, title: String, [idleIcon: String], [progressIcon: String], [conditionShow: String], [conditionProgress: String], [codeStart: Code], [codeProgress: Code], [codeCompleted: Code], [codeInterrupted: Code], [arguments: Array&lt;Anything&gt;], [duration: Number], [priority: Number], [removeCompleted: Boolean], [showUnconscious: Boolean], [showWindow: Boolean], [radius: Number], [selection: String], [memoryPoint: String]] -&gt; Number</code><br/>
+thumb|Note: This image does not contain all available icons.|300px<br/>
+Adds an action to an object which requires the user to hold a key to perform the action.<br/>
+<p><i>Since: Arma 3 1.62 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_holdActionAdd">Wiki page</a></p>

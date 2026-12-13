@@ -1,6 +1,6 @@
 package com.kaylerrenslow.armaplugin.lang.header;
 
-import javax.annotation.Nullable;
+import org.jetbrains.annotations.Nullable;
 
 /**
  * Base exception class for any type of exception that occurs while reading a config

@@ -1,0 +1,6 @@
+<b>ctrlSetEventHandler</b><br/>
+<code>controlName: Control ctrlSetEventHandler [handlerName: String, function: String] -&gt; Nothing</code><br/>
+Use ctrlAddEventHandler instead as it can stack event handlers.|arma2|1.00<br/>
+Sets given event handler of given control: any previously added event handler is removed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetEventHandler">Wiki page</a></p>

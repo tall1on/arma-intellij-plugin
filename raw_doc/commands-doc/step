@@ -1,0 +1,5 @@
+<b>step</b><br/>
+<code>for: ForType step stepSize: Number -&gt; ForType</code><br/>
+Optional step value. A countdown can be made with a negative value. If not set, the default step is 1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/step">Wiki page</a></p>

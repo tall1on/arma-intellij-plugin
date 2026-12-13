@@ -1,0 +1,6 @@
+<b>BIS_fnc_findNestedElement</b><br/>
+<code>BIS_fnc_findNestedElement [array: Array&lt;Anything&gt;, query: Anything] -&gt; Array&lt;Number&gt;</code><br/>
+Function to find item in nested arrays and return a path to the first match.<br/>
+In some cases findIf might be the better way of finding a nested element. It is a lot faster!<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findNestedElement">Wiki page</a></p>

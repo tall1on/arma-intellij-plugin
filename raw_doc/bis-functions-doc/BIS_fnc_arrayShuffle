@@ -1,0 +1,5 @@
+<b>BIS_fnc_arrayShuffle</b><br/>
+<code>BIS_fnc_arrayShuffle array: Array&lt;Anything&gt; -&gt; Array&lt;Anything&gt;</code><br/>
+Return a new array with randomized order of elements from input array.<br/>
+<p><i>Since: Arma 3 0.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayShuffle">Wiki page</a></p>

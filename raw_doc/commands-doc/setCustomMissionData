@@ -1,0 +1,5 @@
+<b>setCustomMissionData</b><br/>
+<code>setCustomMissionData data: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Defines custom mission text that is sent to Arma 3: Analytics.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Diagnostic | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCustomMissionData">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>lnbSetPictureColor</b><br/>
+<code>lnbSetPictureColor [idc: Number, [row: Number, column: Number], colour: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetPictureColor [[row: Number, column: Number], colour: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the cell picture's colour.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetPictureColor">Wiki page</a></p>

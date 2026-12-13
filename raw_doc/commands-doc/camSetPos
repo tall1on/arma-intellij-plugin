@@ -1,0 +1,7 @@
+<b>camSetPos</b><br/>
+<code>camera: Object camSetPos position: Position3dAGL -&gt; Nothing</code><br/>
+Sets the position of the given camera or seagull (see camCreate).<br/>
+It is worth mentioning that camera position can also be set with setPos, in which case it would be instant.<br/>
+With camSetPos it is possible to make smooth position transition in time, defined with camCommit, which is required in this case.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetPos">Wiki page</a></p>

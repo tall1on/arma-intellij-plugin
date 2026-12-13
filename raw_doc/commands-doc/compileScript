@@ -1,0 +1,5 @@
+<b>compileScript</b><br/>
+<code>compileScript [path: String, [final: Boolean], [prefixHeader: String]] -&gt; Code</code><br/>
+This command is an alias for compile(Final) (prefixHeader + preprocessFileLineNumbers path). See description of preprocessFileLineNumbers for more details.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/compileScript">Wiki page</a></p>

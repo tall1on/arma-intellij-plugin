@@ -1,0 +1,5 @@
+<b>findIf</b><br/>
+<code>array: Array&lt;Anything&gt; findIf code: Code -&gt; Number</code><br/>
+Searches for an element within array for which the code evaluates to true. Returns the zero-based index on success or -1 if not found.<br/>
+<p><i>Since: Arma 3 1.82 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/findIf">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>kbAddDatabase</b><br/>
+<code>person: Object kbAddDatabase fileName: String -&gt; Boolean</code><br/>
+Register knowledge base database to given person. See Conversations for more details.<br/>
+This command is no longer available in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbAddDatabase">Wiki page</a></p>

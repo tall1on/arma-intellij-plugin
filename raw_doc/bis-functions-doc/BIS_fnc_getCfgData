@@ -1,0 +1,10 @@
+<b>BIS_fnc_getCfgData</b><br/>
+<code>BIS_fnc_getCfgData config: Config -&gt; Array&lt;Anything&gt; | String | Number | Nothing</code><br/>
+<code>BIS_fnc_getCfgData array: Array&lt;String&gt; -&gt; Array&lt;Anything&gt; | String | Number | Nothing</code><br/>
+Smart-return number, text or array value from config.<br/>
+<ul>
+<li>Default syntax works for any config.</li>
+<li>Alternative syntax is for working comfortably with Description.ext.</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getCfgData">Wiki page</a></p>

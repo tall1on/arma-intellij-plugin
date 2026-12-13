@@ -1,0 +1,6 @@
+<b>sliderPosition</b><br/>
+<code>sliderPosition idc: Number -&gt; Number</code><br/>
+<code>sliderPosition control: Control -&gt; Number</code><br/>
+Returns current thumb position of CT_SLIDER or CT_XSLIDER with given idc of topmost user dialog.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sliderPosition">Wiki page</a></p>

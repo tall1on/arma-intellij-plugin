@@ -1,0 +1,5 @@
+<b>markerAlpha</b><br/>
+<code>markerAlpha markerName: String -&gt; Number</code><br/>
+Gets the marker alpha. See setMarkerAlpha.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerAlpha">Wiki page</a></p>

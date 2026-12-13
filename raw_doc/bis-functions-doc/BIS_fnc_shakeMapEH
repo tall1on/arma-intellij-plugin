@@ -1,0 +1,6 @@
+<b>BIS_fnc_shakeMapEH</b><br/>
+<code>BIS_fnc_shakeMapEH [[duration: Number], [magnitude: Number], [center: Position], [startTime: Number]] -&gt; Nothing</code><br/>
+Event handler function of BIS_fnc_shakeMap. BIS_fnc_shakeMap adds it as a &quot;Draw&quot; event handler to the main map control (display 12, control 51), so it runs every frame the map is drawn.<br/>
+While the shake lasts, it moves the map view to a random point within *magnitude* metres of the shake center on both axes; the movement fades out during the last quarter of the duration. When the duration has elapsed, it removes the...<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_shakeMapEH">Wiki page</a></p>

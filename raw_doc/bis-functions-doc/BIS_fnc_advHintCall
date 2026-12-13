@@ -1,0 +1,5 @@
+<b>BIS_fnc_advHintCall</b><br/>
+<code>BIS_fnc_advHintCall fullText: Boolean -&gt; Nothing</code><br/>
+Advanced hint call, creates hint itself.<br/>
+<p><i>Since: Arma 3 1.20 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_advHintCall">Wiki page</a></p>

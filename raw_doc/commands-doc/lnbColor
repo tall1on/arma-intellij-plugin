@@ -1,0 +1,6 @@
+<b>lnbColor</b><br/>
+<code>lnbColor [idc: Number, [row: Number, column: Number]] -&gt; ArrayColorRgba</code><br/>
+<code>control: Control lnbColor [row: Number, column: Number] -&gt; ArrayColorRgba</code><br/>
+Returns the text color of the item with the given position of the 2D listbox. The color is returned in format Color (RGBA).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbColor">Wiki page</a></p>

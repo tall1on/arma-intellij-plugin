@@ -1,0 +1,6 @@
+<b>BIS_fnc_strategicMapOpen</b><br/>
+<code>BIS_fnc_strategicMapOpen [display: Display, pos: Position, missions: Array&lt;[Position, Code, String, String, String, String, Number, Array&lt;Anything&gt;]&gt;, ORBATs: Array&lt;[Position, Config, Config, Array&lt;String&gt;, String, Number]&gt;, markers: Array&lt;String&gt;, images: Array&lt;[String, ArrayColorRgba, Position, Number, Number, Number, String, Boolean]&gt;, weather: Number, night: Boolean, scale: Number, simulation: Boolean, [label: String], [missionName: Boolean], [missionIcon: String]] -&gt; Display</code><br/>
+Creates a strategic map.<br/>
+center|600px<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_strategicMapOpen">Wiki page</a></p>

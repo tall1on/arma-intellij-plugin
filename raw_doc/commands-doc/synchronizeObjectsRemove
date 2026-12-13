@@ -1,0 +1,5 @@
+<b>synchronizeObjectsRemove</b><br/>
+<code>unit: Object synchronizeObjectsRemove objects: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Removes given objects from the unit's list of synchronized objects.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/synchronizeObjectsRemove">Wiki page</a></p>

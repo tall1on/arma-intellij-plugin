@@ -1,0 +1,5 @@
+<b>radioChannelAdd</b><br/>
+<code>customChannelID: Number radioChannelAdd units: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Add the units to the custom channel.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelAdd">Wiki page</a></p>

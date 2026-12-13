@@ -1,0 +1,5 @@
+<b>language</b><br/>
+<code>language -&gt; String</code><br/>
+Returns current game language.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/language">Wiki page</a></p>

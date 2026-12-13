@@ -1,0 +1,8 @@
+<b>createAgent</b><br/>
+<code>createAgent [type: String, position: Object | Position3dAGL | Position2d, markers: Array&lt;String&gt;, placement: Number, special: &quot;NONE&quot; | &quot;CAN_COLLIDE&quot;] -&gt; Object</code><br/>
+Creates an agent of the given type. An agent does not have a group or leader or the standard soldier FSM associated with it - for instance, an enemy soldier spawned as an agent has limited AI and will do nothing when fired upon - which can be useful to limit the amount of AI processing being done in a mission with very large numbers of &quot;AI&quot;. Animals are also commonly created as agents.<br/>
+<ul>
+<li>Players assigned to an agent...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createAgent">Wiki page</a></p>

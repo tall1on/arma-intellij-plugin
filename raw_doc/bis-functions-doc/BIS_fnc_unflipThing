@@ -1,0 +1,5 @@
+<b>BIS_fnc_unflipThing</b><br/>
+<code>BIS_fnc_unflipThing [caller: Object, thing: Object] -&gt; Boolean</code><br/>
+Called by unflip thing action. Can be used to unflip vehicle without transition. The caller is made invincible during flipping and the original isDamageAllowed state is set afterward.<br/>
+<p><i>Since: Arma 3 2.18 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unflipThing">Wiki page</a></p>

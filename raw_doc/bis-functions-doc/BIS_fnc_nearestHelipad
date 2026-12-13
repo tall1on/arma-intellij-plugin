@@ -1,0 +1,5 @@
+<b>BIS_fnc_nearestHelipad</b><br/>
+<code>BIS_fnc_nearestHelipad [[position: Position], [radius: Number], [random: Boolean], [types: Array&lt;String&gt;]] -&gt; [Position, Object, Position]</code><br/>
+Finds the nearest helipad of given type.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_nearestHelipad">Wiki page</a></p>

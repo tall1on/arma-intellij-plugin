@@ -1,0 +1,9 @@
+<b>closeDialog</b><br/>
+<code>closeDialog exitcode: Number -&gt; Nothing</code><br/>
+Closes the currently active dialog with exit code. It does not instantly close the dialog but does it on next simulation cycle. Most common exit codes are:<br/>
+&lt;syntaxhighlight lang=&quot;cpp&quot;&gt;<br/>
+#define IDC_OK		1 // emulate &quot;OK&quot; button<br/>
+#define IDC_CANCEL	2 // emulate &quot;Cancel&quot; button<br/>
+&lt;/syntaxhighlight&gt;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/closeDialog">Wiki page</a></p>

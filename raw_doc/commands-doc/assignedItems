@@ -1,0 +1,8 @@
+<b>assignedItems</b><br/>
+<code>assignedItems unit: Object -&gt; Array&lt;String&gt;</code><br/>
+<code>assignedItems [unit: Object, allItems: Boolean, includeBinocs: Boolean] -&gt; Array&lt;String&gt;</code><br/>
+Get array with assigned items. The resulting Array order is not guaranteed.<br/>
+To check availability of a particular slot item use getSlotItemName.<br/>
+To return stored items see items and itemsWithMagazines.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedItems">Wiki page</a></p>

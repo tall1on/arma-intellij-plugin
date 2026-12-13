@@ -1,0 +1,5 @@
+<b>playMoveNow</b><br/>
+<code>soldier: Object playMoveNow moveName: String -&gt; Nothing</code><br/>
+When used on a person,a smooth transition to the given move will be initiated, but all previous playMove are discarded.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playMoveNow">Wiki page</a></p>

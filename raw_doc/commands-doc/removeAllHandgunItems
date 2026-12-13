@@ -1,0 +1,5 @@
+<b>removeAllHandgunItems</b><br/>
+<code>removeAllHandgunItems unit: Object -&gt; Nothing</code><br/>
+Removes all items from handgunWeapon, except magazine.<br/>
+<p><i>Since: Arma 3 0.70 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllHandgunItems">Wiki page</a></p>

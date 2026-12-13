@@ -1,0 +1,6 @@
+<b>ropeAttachTo</b><br/>
+<code>[entity: Object, [toPoint: String | Array&lt;Anything&gt;], [ropeEndDownVector: String | Array&lt;Anything&gt;]] ropeAttachTo rope: Object -&gt; Nothing</code><br/>
+<code>entity: Object ropeAttachTo rope: Object -&gt; Nothing</code><br/>
+Attaches entity to the rope end with optional offset. For detach operation use ropeDetach.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ropeAttachTo">Wiki page</a></p>

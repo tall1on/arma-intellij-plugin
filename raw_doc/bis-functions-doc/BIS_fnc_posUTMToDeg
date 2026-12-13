@@ -1,0 +1,6 @@
+<b>BIS_fnc_posUTMToDeg</b><br/>
+<code>BIS_fnc_posUTMToDeg [easting: Number, northing: Number, zone: Number, [hemisphere: String]] -&gt; Array&lt;Number&gt;</code><br/>
+Generate Lat and Long fields from <a href="https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#UTM_zone">UTM Zone</a>, Easting and Northing.<br/>
+It uses <a href="https://en.wikipedia.org/wiki/North_American_Datum">NAD83 constants</a>.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_posUTMToDeg">Wiki page</a></p>

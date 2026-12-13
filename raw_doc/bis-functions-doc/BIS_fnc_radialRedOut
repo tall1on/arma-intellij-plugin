@@ -1,0 +1,5 @@
+<b>BIS_fnc_radialRedOut</b><br/>
+<code>BIS_fnc_radialRedOut -&gt; Nothing</code><br/>
+Removes red radial postprocess (fire damage) created by BIS_fnc_radialRed.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_radialRedOut">Wiki page</a></p>

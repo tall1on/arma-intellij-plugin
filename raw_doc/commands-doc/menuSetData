@@ -1,0 +1,6 @@
+<b>menuSetData</b><br/>
+<code>menuSetData [idc: Number, path: TreeViewPath, data: String] -&gt; Nothing</code><br/>
+<code>control: Control menuSetData [path: TreeViewPath, data: String] -&gt; Nothing</code><br/>
+Sets data into menu entry on given path.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Menu | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/menuSetData">Wiki page</a></p>

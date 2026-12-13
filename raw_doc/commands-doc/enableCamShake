@@ -1,0 +1,6 @@
+<b>enableCamShake</b><br/>
+<code>enableCamShake value: Boolean -&gt; Nothing</code><br/>
+Allows camera shake effects via addCamShake. If set to false, then a currently active shake effect will stop immediately.<br/>
+By default, shake effects are enabled, but once they have been disabled by this command, they will have to be enabled first, in order to be visible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableCamShake">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ammoOnPylon</b><br/>
+<code>vehicle: Object ammoOnPylon pylon: String | Number -&gt; Number | Boolean</code><br/>
+Returns ammo count on given pylon (or false on failure).<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Vehicle Loadouts | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ammoOnPylon">Wiki page</a></p>

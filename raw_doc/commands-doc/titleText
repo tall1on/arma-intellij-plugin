@@ -1,0 +1,6 @@
+<b>titleText</b><br/>
+<code>titleText [text: String, type: String, [speed: Number], [showInMap: Boolean], [isStructuredText: Boolean]] -&gt; Nothing</code><br/>
+Displays text across the screen. If used along with cutText two different texts (in different type styles) can be shown at once.<br/>
+The text can be displayed on multiple lines by using &quot;\n&quot; new line characters (see #Example 3).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/titleText">Wiki page</a></p>

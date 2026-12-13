@@ -1,0 +1,5 @@
+<b>BIS_fnc_storeParamsValues</b><br/>
+<code>BIS_fnc_storeParamsValues -&gt; Nothing</code><br/>
+Parses mission params and stores them into public variable <b>&quot;BIS_fnc_storeParamsValues_data&quot;</b>. Use BIS_fnc_getParamValue to retrieve params values from the variable.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_storeParamsValues">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_curatorObjectRegisteredTable</b><br/>
+<code>BIS_fnc_curatorObjectRegisteredTable [curatorLogic: Object, [className: String, cost: Number, className: String, cost: Number]] -&gt; Boolean</code><br/>
+Register curator object costs from a table.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_curatorObjectRegisteredTable">Wiki page</a></p>

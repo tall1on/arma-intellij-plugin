@@ -1,0 +1,5 @@
+<b>ctCurSel</b><br/>
+<code>ctCurSel ctrl: Control -&gt; Number</code><br/>
+Returns index of the selected row. Will take only rows, but not headers into account.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctCurSel">Wiki page</a></p>

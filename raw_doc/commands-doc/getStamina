@@ -1,0 +1,5 @@
+<b>getStamina</b><br/>
+<code>getStamina unit: Object -&gt; Number</code><br/>
+Get current stamina (~ seconds until depletion)<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getStamina">Wiki page</a></p>

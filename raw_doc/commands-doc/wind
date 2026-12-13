@@ -1,0 +1,5 @@
+<b>wind</b><br/>
+<code>wind -&gt; Vector3d</code><br/>
+Returns the current wind vector (in m/s).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/wind">Wiki page</a></p>

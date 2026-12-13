@@ -1,0 +1,6 @@
+<b>groupId</b><br/>
+<code>groupId group: Group -&gt; String</code><br/>
+<code>groupId unit: Object -&gt; Number</code><br/>
+Returns a group's name or a unit's group ID number.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groupId">Wiki page</a></p>

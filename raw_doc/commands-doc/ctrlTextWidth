@@ -1,0 +1,16 @@
+<b>ctrlTextWidth</b><br/>
+<code>ctrlTextWidth control: Control -&gt; Number</code><br/>
+Returns the width of the control text including left and right margins (0.008 each). Supported control types are:<br/>
+<ul>
+<li>CT_STATIC 0</li>
+<li>CT_EDIT 2</li>
+<li>CT_STRUCTURED_TEXT 13</li>
+<li>(arma3 2.06) CT_XKEYDESC 40</li>
+<li>(arma3 2.06) CT_XBUTTON 41</li>
+<li>(arma3 2.06) CT_SHORTCUTBUTTON 16</li>
+<li>(arma3 2.06) CT_BUTTON 1</li>
+<li>(arma3 2.06) CT_ACTIVETEXT 11</li>
+</ul>
+For control-independent text width estimate see getTextWidth.<br/>
+<p><i>Since: Arma 3 1.78 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlTextWidth">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctValue</b><br/>
+<code>control: Control ctValue index: Number -&gt; Number</code><br/>
+Returns metadata (number) associated with a particular row of RscControlsTable.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: GUI Control - Controls Table | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctValue">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>BIS_fnc_codePerformance</b><br/>
+<code>BIS_fnc_codePerformance [expression: String, [arguments: Anything], [cycles: Number], [display: Display]] -&gt; Number</code><br/>
+300px|right<br/>
+Measures how much time it takes to execute given expression.<br/>
+Results may vary based on overall performance; use this function to compare alternative scripting approaches rather than to measure specific values.<br/>
+Upon function execution, window with results is opened. The user then has a choice to copy the result into clipboard or not.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_codePerformance">Wiki page</a></p>

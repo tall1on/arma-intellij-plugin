@@ -1,0 +1,6 @@
+<b>vehicle</b><br/>
+<code>vehicle unitName: Object -&gt; Object</code><br/>
+Vehicle in which given unit is mounted. If none, unit is returned. Alternatively, use objectParent<br/>
+While vehicle may return the vehicle the unit is in for <b>alive</b> units, for dead units which are groupless, this command returns the unit itself - use objectParent instead.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vehicle">Wiki page</a></p>

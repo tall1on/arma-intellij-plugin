@@ -1,0 +1,5 @@
+<b>behaviour</b><br/>
+<code>behaviour unit: Object -&gt; &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; | &quot;ERROR&quot;</code><br/>
+Returns the behaviour of the individual unit, this is why it only accepts Object as the argument. For Arma 3 behaviour explanation see Arma_3_AI_Behavior<br/>
+<p><i>Since: Arma 3 0.50 | Groups: AI Behaviour | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/behaviour">Wiki page</a></p>

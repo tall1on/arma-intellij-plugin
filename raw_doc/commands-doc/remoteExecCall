@@ -1,0 +1,7 @@
+<b>remoteExecCall</b><br/>
+<code>params: Anything remoteExecCall [order: String, [targets: Number | Object | String | Side | Group | Array&lt;Number | Object | String | Side | Group&gt;], [JIP: Boolean | String | Object]] -&gt; Nothing | String</code><br/>
+<code>remoteExecCall [functionName: String, [targets: Number | Object | String | Side | Group | Array&lt;Anything&gt;], [JIP: Boolean | String | Object | Group]] -&gt; Nothing | String</code><br/>
+Unscheduled version of remoteExec. The only difference between remoteExec and remoteExecCall is that remoteExecCall will run <b>functions</b> in unscheduled environment.<br/>
+The &quot;Call&quot; in remoteExecCall only means that the remote execution will take place in unscheduled environment and does <b>not</b> mean it will happen right away (see #Example 3).<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remoteExecCall">Wiki page</a></p>

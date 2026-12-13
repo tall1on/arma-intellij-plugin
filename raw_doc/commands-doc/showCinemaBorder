@@ -1,0 +1,5 @@
+<b>showCinemaBorder</b><br/>
+<code>showCinemaBorder show: Boolean -&gt; Nothing</code><br/>
+Forces drawing of cinema borders when using custom camera camCreate. This is normally used in cutscenes to indicate player has no control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showCinemaBorder">Wiki page</a></p>

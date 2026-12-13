@@ -1,0 +1,5 @@
+<b>infoPanel</b><br/>
+<code>infoPanel infoPanelId: String -&gt; [String, String]</code><br/>
+Returns information about what is currently displayed on given player's info panel.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Custom Panels | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/infoPanel">Wiki page</a></p>

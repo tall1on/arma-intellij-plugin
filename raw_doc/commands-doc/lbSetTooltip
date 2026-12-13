@@ -1,0 +1,6 @@
+<b>lbSetTooltip</b><br/>
+<code>lbSetTooltip [idc: Number, index: Number, tooltip: String] -&gt; Nothing</code><br/>
+<code>control: Control lbSetTooltip [index: Number, tooltip: String] -&gt; Nothing</code><br/>
+Sets tooltip for item with given index of the listbox or combobox with id idc of the topmost user dialog to the given data.<br/>
+<p><i>Since: Arma 3 0.58 | Groups: GUI Control - ListBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetTooltip">Wiki page</a></p>

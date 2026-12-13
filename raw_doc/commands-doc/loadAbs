@@ -1,0 +1,5 @@
+<b>loadAbs</b><br/>
+<code>loadAbs unit: Object -&gt; Number</code><br/>
+Returns current sum of mass from items stored in all unit's containers, linked items and weapons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadAbs">Wiki page</a></p>

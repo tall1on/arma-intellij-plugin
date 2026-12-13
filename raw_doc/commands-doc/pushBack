@@ -1,0 +1,5 @@
+<b>pushBack</b><br/>
+<code>array: Array&lt;Anything&gt; pushBack element: Anything -&gt; Number</code><br/>
+Insert an element to the back of the given array. This command modifies the original array. (see also: pushBackUnique)<br/>
+<p><i>Since: Arma 3 1.26 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pushBack">Wiki page</a></p>

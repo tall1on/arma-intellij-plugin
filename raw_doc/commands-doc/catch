@@ -1,0 +1,5 @@
+<b>catch</b><br/>
+<code>tryBlock: ExceptionHandle catch code: Code -&gt; Anything</code><br/>
+Processes code when an exception is thrown in a try block. The exception caught can be found in the *_exception* variable.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/catch">Wiki page</a></p>

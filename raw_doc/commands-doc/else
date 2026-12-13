@@ -1,0 +1,5 @@
+<b>else</b><br/>
+<code>thenCode: Code else elseCode: Code -&gt; [Code, Code]</code><br/>
+Executes else code when if condition returns false.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/else">Wiki page</a></p>

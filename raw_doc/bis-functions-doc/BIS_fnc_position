@@ -1,0 +1,5 @@
+<b>BIS_fnc_position</b><br/>
+<code>BIS_fnc_position argument: Position2d | Position3d | Object | Group | Location | String -&gt; Position2d | Position3d</code><br/>
+Returns PositionAGL, unless passed argument is Array, then the same array is returned. When position is Object and alternative position is stored in &quot;BIS_fnc_position_forced&quot; variable on this object, the stored position is used rather than actual object position. This function is a pretty safe way to get the position of an entity.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_position">Wiki page</a></p>

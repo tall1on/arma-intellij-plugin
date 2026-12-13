@@ -1,0 +1,5 @@
+<b>kbWasSaid</b><br/>
+<code>person: Object kbWasSaid [receiver: Object, topic: String, sentenceID: String, maxAge: Number] -&gt; Boolean</code><br/>
+Check if given item was said by person to someone. See Conversations for more details.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Conversations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/kbWasSaid">Wiki page</a></p>

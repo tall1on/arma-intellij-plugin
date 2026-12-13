@@ -1,0 +1,5 @@
+<b>getOpticsMode</b><br/>
+<code>unit: Object getOpticsMode slot: 0 | 1 | 2 | 3 -&gt; String</code><br/>
+Returns the class name of the current optic mode of the current weapon.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getOpticsMode">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getPosASL</b><br/>
+<code>getPosASL object: Object -&gt; Position3dASL</code><br/>
+Returns the object position height above sea level.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosASL">Wiki page</a></p>

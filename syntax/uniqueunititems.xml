@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='uniqueUnitItems' version='2.06' game='arma3' format='1'>    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <param type='OBJECT' name='unit' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='OBJECT' name='unit' optional='f' order='0'></param>
+          <param type='NUMBER' name='weaponsItems' optional='t' order='1'></param>
+          <param type='NUMBER' name='uniformItems' optional='t' order='2'></param>
+          <param type='NUMBER' name='vestItems' optional='t' order='3'></param>
+          <param type='NUMBER' name='backpackItems' optional='t' order='4'></param>
+          <param type='BOOLEAN' name='assignedItems' optional='t' order='5'></param>
+        </array>
+    </syntax>
+</command>

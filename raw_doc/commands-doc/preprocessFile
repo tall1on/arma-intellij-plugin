@@ -1,0 +1,7 @@
+<b>preprocessFile</b><br/>
+<code>preprocessFile fileName: String -&gt; String</code><br/>
+Reads and processes the content of the specified file. Preprocessor is C-like, supports comments using // or /* and */ and PreProcessor Commands.<br/>
+Due to the hard-drive access this command executes and the lack of caching this command should not be used in time-critical script loops.<br/>
+If the file you are loading is not prepared using UTF-8 encoding and contains some characters with codes &gt; 127, they might...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preprocessFile">Wiki page</a></p>

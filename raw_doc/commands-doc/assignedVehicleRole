@@ -1,0 +1,6 @@
+<b>assignedVehicleRole</b><br/>
+<code>assignedVehicleRole unitName: Object -&gt; Array&lt;Anything&gt;</code><br/>
+Returns the role a unit is assigned to within its assigned vehicle.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedVehicleRole">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>deleteVehicle</b><br/>
+<code>deleteVehicle object: Object -&gt; Nothing</code><br/>
+<code>deleteVehicle objects: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Deletes an object. Only objects inserted in the mission editor and objects created during the game's progress can be deleted by this command. Terrain objects and players cannot be deleted.<br/>
+The actual object deletion, when the object becomes objNull, happens on the next frame after command execution, but there are some object modifications that happen immediately. For example if the object is a unit in a group, it...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteVehicle">Wiki page</a></p>

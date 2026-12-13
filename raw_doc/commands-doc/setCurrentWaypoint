@@ -1,0 +1,5 @@
+<b>setCurrentWaypoint</b><br/>
+<code>groupName: Group setCurrentWaypoint waypoint: Waypoint -&gt; Nothing</code><br/>
+Sets the currently active waypoint for a group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCurrentWaypoint">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>assignedVehicle</b><br/>
+<code>assignedVehicle unit: Object -&gt; Object</code><br/>
+Returns the vehicle to which a unit is assigned, usually with *assignAsXXX* command. If no vehicle is assigned objNull is returned.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedVehicle">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>deleteMarkerLocal</b><br/>
+<code>deleteMarkerLocal markerName: String -&gt; Nothing</code><br/>
+Destroys the given marker.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteMarkerLocal">Wiki page</a></p>

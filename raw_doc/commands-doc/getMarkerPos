@@ -1,0 +1,6 @@
+<b>getMarkerPos</b><br/>
+<code>getMarkerPos markerName: String -&gt; Position3dAGL</code><br/>
+<code>getMarkerPos [markerName: String, [preserveElevation: Boolean]] -&gt; Position3dAGL</code><br/>
+Returns marker position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMarkerPos">Wiki page</a></p>

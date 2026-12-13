@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='decayGraphValues' version='1.92' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='lowerBoundValues' optional='f' order='0'></param>
+          <param type='ARRAY' name='graphValues' optional='f' order='1'></param>
+          <param type='NUMBER' name='coef' optional='f' order='2'></param>
+        </array>
+    </syntax>
+</command>

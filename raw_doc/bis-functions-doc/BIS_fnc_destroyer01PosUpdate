@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01PosUpdate</b><br/>
+<code>BIS_fnc_destroyer01PosUpdate [ship: Object] -&gt; Nothing</code><br/>
+Moves all parts of a multi-part ship back onto their places after the ship's base object has been moved. For every part stored in the base's &quot;bis_carrierParts&quot; variable (see BIS_fnc_destroyer01Init), it applies the base's direction, pitch and bank and puts the part on its memory point of the base.<br/>
+The function is called by the Dragged3DEN event handler of the ship's base class, so that the ship follows when it...<br/>
+<p><i>Since: Arma 3 1.84 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01PosUpdate">Wiki page</a></p>

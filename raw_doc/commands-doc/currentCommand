@@ -1,0 +1,5 @@
+<b>currentCommand</b><br/>
+<code>currentCommand vehicleName: Object -&gt; &quot;&quot; | &quot;WAIT&quot; | &quot;ATTACK&quot; | &quot;HIDE&quot; | &quot;MOVE&quot; | &quot;HEAL&quot; | ...</code><br/>
+Return the current command type (empty string when no command) for the commander of given vehicle (or for a given soldier).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentCommand">Wiki page</a></p>

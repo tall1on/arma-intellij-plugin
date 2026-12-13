@@ -1,0 +1,5 @@
+<b>ctrlModelDirAndUp</b><br/>
+<code>ctrlModelDirAndUp control: Control -&gt; Array&lt;Vector3d&gt;</code><br/>
+Returns vectorDir and vectorUp of the model used in 3D-Dialogs. Returns [[],[]] if control is null.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlModelDirAndUp">Wiki page</a></p>

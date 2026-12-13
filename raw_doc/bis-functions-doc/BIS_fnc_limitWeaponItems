@@ -1,0 +1,5 @@
+<b>BIS_fnc_limitWeaponItems</b><br/>
+<code>BIS_fnc_limitWeaponItems [unit: Object, [mode: Number], [chanceOptics: Number | [String, Number]], [chanceAttach: Number | [String, Number]], [chanceMuzzle: Number | [String, Number]], [chanceUnderbarrel: Number | [String, Number]]] -&gt; Boolean</code><br/>
+Keeps or remove unit's weapon attachments based on probability user sets. Apply for primary, secondary or handgun weapon separately.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_limitWeaponItems">Wiki page</a></p>

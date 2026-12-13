@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENTutorial</b><br/>
+<code>BIS_fnc_3DENTutorial [path: [Anything, Anything], [index: Number], [oneStep: Boolean], [display: Display]] -&gt; Nothing</code><br/>
+Show tutorial in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENTutorial">Wiki page</a></p>

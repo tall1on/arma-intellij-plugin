@@ -1,0 +1,7 @@
+<b>switchLight</b><br/>
+<code>lamp: Object switchLight mode: String -&gt; Nothing</code><br/>
+Controls whether a lamp is lit or not.<br/>
+This command was originally designed to only work with CfgNonAIVehicles class &quot;StreetLamp&quot; only.<br/>
+Since<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switchLight">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_moveIn</b><br/>
+<code>BIS_fnc_moveIn [vehicle: Object, unit: Object, role: Array&lt;Anything&gt;] -&gt; Boolean</code><br/>
+Moves a unit into vehicle. Compatible with assignedVehicleRole output.<br/>
+<p><i>Since: Arma 3 0.50 | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moveIn">Wiki page</a></p>

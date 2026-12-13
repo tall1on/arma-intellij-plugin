@@ -1,0 +1,5 @@
+<b>addTeamMember</b><br/>
+<code>team: TeamMember addTeamMember member: TeamMember -&gt; Nothing</code><br/>
+Add given member to given team. Effect is local, unless both member and team are local to PC on which command is executed, then effect is global.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addTeamMember">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_sceneAreaClearance</b><br/>
+<code>BIS_fnc_sceneAreaClearance [trigger: Object, [objects: Array&lt;Object&gt;], [destination: Position]] -&gt; Nothing</code><br/>
+Removes object clutter within a set trigger, for use within cutscenes.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneAreaClearance">Wiki page</a></p>

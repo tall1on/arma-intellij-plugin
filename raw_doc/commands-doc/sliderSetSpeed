@@ -1,0 +1,10 @@
+<b>sliderSetSpeed</b><br/>
+<code>sliderSetSpeed [idc: Number, line: Number, page: Number, [step: Number]] -&gt; Nothing</code><br/>
+<code>control: Control sliderSetSpeed [line: Number, page: Number, [step: Number]] -&gt; Nothing</code><br/>
+Sets slider line step and page step delta amount as well as optional step amount of CT_SLIDER or CT_XSLIDER with given idc of topmost user dialog.<br/>
+<ul>
+<li>Click to arrow - move by line</li>
+<li>Click to scale outside thumb - move by page.</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sliderSetSpeed">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_invRemove</b><br/>
+<code>BIS_fnc_invRemove [object: Object, class: String, [count: Number]] -&gt; Number</code><br/>
+Removes from inventory. Given number of items. Returns actually removed items count.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_invRemove">Wiki page</a></p>

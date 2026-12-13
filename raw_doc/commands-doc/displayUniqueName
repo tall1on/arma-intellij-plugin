@@ -1,0 +1,6 @@
+<b>displayUniqueName</b><br/>
+<code>displayUniqueName display: Display -&gt; String</code><br/>
+Get the provided display's UI On Texture unique name.<br/>
+See findDisplay to get a Display by its unique name.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayUniqueName">Wiki page</a></p>

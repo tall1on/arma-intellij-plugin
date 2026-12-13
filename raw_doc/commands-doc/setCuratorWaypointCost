@@ -1,0 +1,5 @@
+<b>setCuratorWaypointCost</b><br/>
+<code>curatorObj: Object setCuratorWaypointCost cost: Number -&gt; Nothing</code><br/>
+Sets cost of waypoints (used for placing, editing and deleting).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCuratorWaypointCost">Wiki page</a></p>

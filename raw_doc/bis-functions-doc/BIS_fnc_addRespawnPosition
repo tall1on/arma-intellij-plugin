@@ -1,0 +1,5 @@
+<b>BIS_fnc_addRespawnPosition</b><br/>
+<code>BIS_fnc_addRespawnPosition [target: Namespace | Side | Group | Object, position: Position3dATL | Object | String, [name: String]] -&gt; [Anything, Anything]</code><br/>
+Add a respawn position for the Arma 3 Respawn Menu.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addRespawnPosition">Wiki page</a></p>

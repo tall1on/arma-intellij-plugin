@@ -1,0 +1,6 @@
+<b>camSetBank</b><br/>
+<code>camera: Object camSetBank bank: Number -&gt; Nothing</code><br/>
+Sets camera bank angle. Does not commit changes.<br/>
+This command is <b>non-functional</b>!<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Broken Commands, Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetBank">Wiki page</a></p>

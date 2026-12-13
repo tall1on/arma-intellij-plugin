@@ -1,0 +1,5 @@
+<b>allDeadMen</b><br/>
+<code>allDeadMen -&gt; Array&lt;Object&gt;</code><br/>
+Return a list of dead units including agents. Dead unit might be inside vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allDeadMen">Wiki page</a></p>

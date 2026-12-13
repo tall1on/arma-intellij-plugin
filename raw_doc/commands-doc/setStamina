@@ -1,0 +1,5 @@
+<b>setStamina</b><br/>
+<code>unit: Object setStamina stamina: Number -&gt; Nothing</code><br/>
+Set units' stamina (seconds until depletion)<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Stamina System | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setStamina">Wiki page</a></p>

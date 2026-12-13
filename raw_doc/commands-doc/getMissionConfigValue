@@ -1,0 +1,11 @@
+<b>getMissionConfigValue</b><br/>
+<code>getMissionConfigValue attribute: String -&gt; Number | String | Boolean | Array&lt;Anything&gt;</code><br/>
+<code>getMissionConfigValue [attribute: String, defaultValue: Anything] -&gt; Number | String | Boolean | Array&lt;Anything&gt;</code><br/>
+Returns value of the given scenario attribute from the 1st tier. Since only config properties have values, the attribute should be config property.<br/>
+If it is not found or config class is given, the return is nil. If the attribute defined in multiple places, the command checks them in the following order:<br/>
+<ul>
+<li>Description.ext entry</li>
+<li>Eden Editor scenario attribute</li>
+</ul>
+<p><i>Since: Arma 3 1.56 | Groups: Config, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionConfigValue">Wiki page</a></p>

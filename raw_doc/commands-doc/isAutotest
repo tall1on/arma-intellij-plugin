@@ -1,0 +1,5 @@
+<b>isAutotest</b><br/>
+<code>isAutotest -&gt; Boolean</code><br/>
+Returns true if game was started with autotest parameter<br/>
+<p><i>Since: Arma 3 1.24 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAutotest">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_displayMission</b><br/>
+<code>BIS_fnc_displayMission -&gt; Display</code><br/>
+Returns main display of current mission/intro/outro. A cleaner alternative to findDisplay 46.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_displayMission">Wiki page</a></p>

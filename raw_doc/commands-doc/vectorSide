@@ -1,0 +1,6 @@
+<b>vectorSide</b><br/>
+<code>vectorSide object: Object -&gt; Vector3d</code><br/>
+thumb|right|An object with its [[vectorDir, vectorUp and vectorSide (vectors not to scale)]]<br/>
+Returns an object's side vector in world space.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Math - Vectors | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorSide">Wiki page</a></p>

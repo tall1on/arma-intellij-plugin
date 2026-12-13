@@ -1,0 +1,7 @@
+<b>moveInTurret</b><br/>
+<code>unitName: Object moveInTurret [vehicle: Object, turretPath: TurretPath] -&gt; Nothing</code><br/>
+Moves the soldier into the vehicle's turret. (Immediately, without animation).<br/>
+See AI Group Vehicle Management for more information.<br/>
+If the unit is already in a vehicle, nothing will happen. You should use moveOut to move the unit out of his vehicle before trying to move him into a new (or same) vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveInTurret">Wiki page</a></p>

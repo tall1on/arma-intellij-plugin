@@ -1,0 +1,5 @@
+<b>BIS_fnc_textureVehicleIcon</b><br/>
+<code>BIS_fnc_textureVehicleIcon [wantedIcon: String] -&gt; String</code><br/>
+Checks whether icon is defined in CfgVehicleIcons and if so, returns the icon.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_textureVehicleIcon">Wiki page</a></p>

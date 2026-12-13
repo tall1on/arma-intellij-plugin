@@ -1,0 +1,5 @@
+<b>lifeState</b><br/>
+<code>lifeState unit: Object -&gt; &quot;ALIVE&quot; | &quot;DEAD&quot; | &quot;DEAD-RESPAWN&quot; | &quot;DEAD-SWITCHING&quot; | &quot;ASLEEP&quot; | &quot;UNCONSCIOUS&quot; | ...</code><br/>
+Returns the life state of the given unit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lifeState">Wiki page</a></p>

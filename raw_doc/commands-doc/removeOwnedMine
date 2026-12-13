@@ -1,0 +1,5 @@
+<b>removeOwnedMine</b><br/>
+<code>unit: Object removeOwnedMine mine: Object -&gt; Nothing</code><br/>
+Removes ownership over a remotely detonatable mine from the unit.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Mines | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeOwnedMine">Wiki page</a></p>

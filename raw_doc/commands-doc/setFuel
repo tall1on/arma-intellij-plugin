@@ -1,0 +1,5 @@
+<b>setFuel</b><br/>
+<code>vehicle: Object setFuel amount: Number -&gt; Nothing</code><br/>
+Sets fuel level.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFuel">Wiki page</a></p>

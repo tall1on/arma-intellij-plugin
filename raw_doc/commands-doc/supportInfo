@@ -1,0 +1,9 @@
+<b>supportInfo</b><br/>
+<code>supportInfo mask: String -&gt; Array&lt;String&gt;</code><br/>
+Creates a list of supported operators and type. Each field of array has the format: &quot;x:name&quot; Where x can be:<br/>
+*'t' - type<br/>
+*'n' - nullar operator<br/>
+*'u' - unary operator<br/>
+*'b' - binary operator.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/supportInfo">Wiki page</a></p>

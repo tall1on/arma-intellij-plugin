@@ -1,0 +1,5 @@
+<b>hideBehindScripted</b><br/>
+<code>object: Object hideBehindScripted scriptedHideBehind: Boolean -&gt; Nothing</code><br/>
+When set to true it disables the default engine hiding behavior.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: Object Manipulation, Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hideBehindScripted">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>moveToCompleted</b><br/>
+<code>moveToCompleted person: Object -&gt; Boolean</code><br/>
+Check if latest low level moveTo command is finished. Returns true if given AI pilot unit state == COMPLETED<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moveToCompleted">Wiki page</a></p>

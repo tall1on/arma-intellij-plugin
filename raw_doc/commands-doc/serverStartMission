@@ -1,0 +1,5 @@
+<b>serverStartMission</b><br/>
+<code>serverStartMission missionName: String -&gt; Boolean</code><br/>
+Start the provided mission (if it exists) on a dedicated server.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverStartMission">Wiki page</a></p>

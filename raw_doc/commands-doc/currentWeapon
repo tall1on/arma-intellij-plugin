@@ -1,0 +1,5 @@
+<b>currentWeapon</b><br/>
+<code>currentWeapon vehicle: Object -&gt; String</code><br/>
+Return the name of the currently selected weapon (on the primary turret for vehicles).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons, Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentWeapon">Wiki page</a></p>

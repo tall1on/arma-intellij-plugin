@@ -1,0 +1,5 @@
+<b>tvSetPictureColorSelected</b><br/>
+<code>control: Control tvSetPictureColorSelected [path: Array&lt;Number&gt;, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the color of the left picture of a tree item defined by path when item is selected<br/>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetPictureColorSelected">Wiki page</a></p>

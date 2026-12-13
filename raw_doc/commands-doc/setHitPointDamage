@@ -1,0 +1,16 @@
+<b>setHitPointDamage</b><br/>
+<code>vehicle: Object setHitPointDamage [hitPointName: String, damage: Number, [useEffects: Boolean], [killer: Object], [instigator: Object], [breakRotor: Boolean]] -&gt; Nothing</code><br/>
+{ class=&quot;wikitable float-right align-center-col-2&quot;<br/>
+! [Event Handler](Category: Event Handlers)<br/>
+! Triggered<br/>
+Hit<br/>
+unchecked<br/>
+HandleDamage<br/>
+unchecked<br/>
+Killed<br/>
+checked<br/>
+MPKilled<br/>
+checked<br/>
+}<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setHitPointDamage">Wiki page</a></p>

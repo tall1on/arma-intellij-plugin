@@ -1,0 +1,18 @@
+<b>ctrlWebBrowserAction</b><br/>
+<code>control: Control ctrlWebBrowserAction [Action: String] -&gt; Nothing</code><br/>
+Executes an action on a WebBrowser control. The type of parameters depends on the action type. Possible Actions are:<br/>
+{ class=&quot;wikitable&quot;<br/>
+! Action<br/>
+! Parameter<br/>
+! Result<br/>
+! Description<br/>
+OpenDevConsole<br/>
+None<br/>
+Nothing<br/>
+Opens a Chrome Developer console for this browser, in a external window. (Only available if -debug start parameter is set)<br/>
+ExecJS<br/>
+String<br/>
+Nothing<br/>
+Executes Javascript code inside the currently loaded...<br/>
+<p><i>Since: Arma 3 2.20 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlWebBrowserAction">Wiki page</a></p>

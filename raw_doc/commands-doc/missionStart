@@ -1,0 +1,5 @@
+<b>missionStart</b><br/>
+<code>missionStart -&gt; Array&lt;Number&gt;</code><br/>
+Returns date and time when mission started. Because this command returns the time of the actual start of the mission, it might not be available in *pre-init* or *init*, but is guaranteed to be available in *post-init* when time &gt; 0.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionStart">Wiki page</a></p>

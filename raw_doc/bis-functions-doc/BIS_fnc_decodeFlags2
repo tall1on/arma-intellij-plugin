@@ -1,0 +1,6 @@
+<b>BIS_fnc_decodeFlags2</b><br/>
+<code>BIS_fnc_decodeFlags2 [[value: Number], [size: Number]] -&gt; Array&lt;Number&gt;</code><br/>
+Decodes a single scalar into array of unique binary flags (zeroes or ones).<br/>
+The maximal decodable number is <b>16777215</b> (224 - 1).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_decodeFlags2">Wiki page</a></p>

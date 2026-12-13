@@ -1,0 +1,7 @@
+<b>moonPhase</b><br/>
+<code>moonPhase date: ArrayDate -&gt; Number</code><br/>
+Returns the phase of the in-game Moon on the given date.<br/>
+According to this command, the fullest Moon in Arma 3 at midnight is on setDate [4804, 7, 13, 0, 0];.<br/>
+Use the [Moon Phase Utility](Arma 3: Utilities#Moon Phases) to find out a scenario date with desired moon.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/moonPhase">Wiki page</a></p>

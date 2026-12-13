@@ -1,0 +1,5 @@
+<b>getTowParent</b><br/>
+<code>getTowParent towedVehicle: Object -&gt; Object</code><br/>
+Get the vehicle towing the provided one.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: PhysX, Ropes and Sling Loading | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTowParent">Wiki page</a></p>

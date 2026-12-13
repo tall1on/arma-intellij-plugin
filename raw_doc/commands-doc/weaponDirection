@@ -1,0 +1,6 @@
+<b>weaponDirection</b><br/>
+<code>vehicleName: Object weaponDirection weaponName: String -&gt; Vector3d</code><br/>
+Returns the direction that the vehicle weapon is aiming in. For addons the weapon name must be an entry in CfgWeapons.<br/>
+Turret and gun angle in degrees can also be obtained using animationSourcePhase or animationPhase commands.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons, Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponDirection">Wiki page</a></p>

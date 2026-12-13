@@ -1,0 +1,5 @@
+<b>BIS_fnc_getRespawnPositions</b><br/>
+<code>BIS_fnc_getRespawnPositions input: Object | Group | Side | Namespace -&gt; Array&lt;Position | Object | String&gt;</code><br/>
+Return scripted respawn positions available for the given unit.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getRespawnPositions">Wiki page</a></p>

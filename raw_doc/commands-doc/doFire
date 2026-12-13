@@ -1,0 +1,5 @@
+<b>doFire</b><br/>
+<code>unit: Object | Array&lt;Object&gt; doFire target: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to fire on the given target (without radio messages).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doFire">Wiki page</a></p>

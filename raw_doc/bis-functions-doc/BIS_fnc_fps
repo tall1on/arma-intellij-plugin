@@ -1,0 +1,6 @@
+<b>BIS_fnc_fps</b><br/>
+<code>BIS_fnc_fps [duration: Number, [sceneId: String], [startDelay: Number]] -&gt; ScriptHandle</code><br/>
+Function to measure FPS. Spawns code running for given time and displays result on screen via titleText, globalChat <b>and</b> diag_log.<br/>
+Variable <b>BIS_fps_output</b> is filled with diag_log content too.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_fps">Wiki page</a></p>

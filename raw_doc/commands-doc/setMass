@@ -1,0 +1,6 @@
+<b>setMass</b><br/>
+<code>myObject: Object setMass mass: Number -&gt; Nothing</code><br/>
+<code>myObject: Object setMass [mass: Number, time: Number] -&gt; Nothing</code><br/>
+Changes the mass of a PhysX object. When using the alternative syntax the mass change is gradual during the given time. A time of zero means immediate change.remote execute]] setMass globally.<br/>
+<p><i>Since: Arma 3 1.02 | Groups: PhysX | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMass">Wiki page</a></p>

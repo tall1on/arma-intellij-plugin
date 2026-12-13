@@ -1,0 +1,6 @@
+<b>lnbSetPictureColorSelected</b><br/>
+<code>lnbSetPictureColorSelected [idc: Number, [row: Number, column: Number], colour: ArrayColorRgba] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetPictureColorSelected [[row: Number, column: Number], colour: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets the cell picture's colour on cell selection.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetPictureColorSelected">Wiki page</a></p>

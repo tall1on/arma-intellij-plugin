@@ -1,0 +1,5 @@
+<b>overcastForecast</b><br/>
+<code>overcastForecast -&gt; Number</code><br/>
+Return the overcast forecast.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/overcastForecast">Wiki page</a></p>

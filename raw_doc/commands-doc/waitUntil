@@ -1,0 +1,12 @@
+<b>waitUntil</b><br/>
+<code>waitUntil condition: Code -&gt; Anything</code><br/>
+<code>waitUntil [condition: Code, timeout: Number, [interval: Number]] -&gt; Anything</code><br/>
+<code>waitUntil scriptHandle: ScriptHandle -&gt; Anything</code><br/>
+<code>waitUntil [scriptHandle: ScriptHandle, timeout: Number] -&gt; Anything</code><br/>
+Suspends execution of scheduled script until the given condition satisfied.<br/>
+<ul>
+<li>This command will loop and call the code inside {} <b>mostly every frame</b>, depends on complexity of the condition and the overall engine load, until the code returns true</li>
+<li>If the very first execution of the code returns true the command will exit immediately, therefore it will not produce any &quot;Suspending not allowed in this context&quot;...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waitUntil">Wiki page</a></p>

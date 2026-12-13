@@ -1,0 +1,8 @@
+<b>radioChannelCreate</b><br/>
+<code>radioChannelCreate [color: ArrayColorRgba, label: String, callSign: String | Array&lt;String&gt;, units: Array&lt;Object&gt;, [sentenceType: Boolean]] -&gt; Number</code><br/>
+Create a custom radio channel with the given color, label, call sign and registered characters.<br/>
+The <b>custom channel ID</b> returned can be used to manipulate the created channel later.<br/>
+There are <b>50</b> slots (10 slots before (arma3 2.22)) for custom radio channels which would correspond to channels 6..15 and 26..65 (see getPlayerChannel).<br/>
+The command will find an unused index in this range and create it when found.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/radioChannelCreate">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>addVehicle</b><br/>
+<code>groupName: Group addVehicle vehicleName: Object -&gt; Nothing</code><br/>
+Adds a specified vehicle for use by a specified AI led group.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addVehicle">Wiki page</a></p>

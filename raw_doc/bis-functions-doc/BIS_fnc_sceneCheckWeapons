@@ -1,0 +1,10 @@
+<b>BIS_fnc_sceneCheckWeapons</b><br/>
+<code>BIS_fnc_sceneCheckWeapons [[participants: Array&lt;Array&lt;Anything&gt;&gt;]] -&gt; Nothing</code><br/>
+Checks if participants have not missing weapon or have not it selected before scene<br/>
+Function works as a toggle:<br/>
+<ul>
+<li>1st run of script: running in SETUP mode - sets correct weapons for scene</li>
+<li>2nd run of script: running in RESTORE mode - restore origin weapons(delete weapons after scene if character hadn't any)</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sceneCheckWeapons">Wiki page</a></p>

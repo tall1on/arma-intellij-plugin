@@ -1,0 +1,5 @@
+<b>completedFSM</b><br/>
+<code>completedFSM fsmHandle: Number -&gt; Boolean</code><br/>
+Checks whether the given FSM is completed. The FSM handle is the number returned by the execFSM command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/completedFSM">Wiki page</a></p>

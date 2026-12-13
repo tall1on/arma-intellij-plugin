@@ -1,0 +1,6 @@
+<b>lbDelete</b><br/>
+<code>lbDelete [idc: Number, index: Number] -&gt; Nothing</code><br/>
+<code>control: Control lbDelete index: Number -&gt; Nothing</code><br/>
+Removes the item with the given index from the CT_LISTBOX, CT_COMBO or CT_TOOLBOX.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbDelete">Wiki page</a></p>

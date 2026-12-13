@@ -1,0 +1,5 @@
+<b>getTextRaw</b><br/>
+<code>getTextRaw config: Config -&gt; String</code><br/>
+Returns raw text from config entry. If entry is subject to localization, the translation key is returned. To obtain the localized text, see getText.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Config, Localization | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTextRaw">Wiki page</a></p>

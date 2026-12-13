@@ -1,0 +1,5 @@
+<b>addWeaponWithAttachmentsCargoGlobal</b><br/>
+<code>container: Object addWeaponWithAttachmentsCargoGlobal [weaponConfiguration: [String, String, String, String, [String, Number], [String, Number], String], weaponsCount: Number] -&gt; Nothing</code><br/>
+Adds a weapon into the cargo space of a vehicle / box with given attachments / magazines. Ignores available cargo space. If the weapon class has any pre-attached items (LinkedItems), they are removed and new items, supplied via command arguments, are added.<br/>
+<p><i>Since: Arma 3 1.94 | Groups: Vehicle Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWeaponWithAttachmentsCargoGlobal">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_addWeapon</b><br/>
+<code>BIS_fnc_addWeapon [unit: Object, weaponClassName: String, quantity: Number, [type: Number | String]] -&gt; String</code><br/>
+Adds a weapon to the specified unit, with magazine classnames taken from the weapon's config (in CfgWeapons).<br/>
+This function does not remove magazines nor weapons prior to adding the new weapon, so that still has to be done manually.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addWeapon">Wiki page</a></p>

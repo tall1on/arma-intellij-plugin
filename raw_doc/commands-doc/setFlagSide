@@ -1,0 +1,5 @@
+<b>setFlagSide</b><br/>
+<code>flag: Object setFlagSide side: Side -&gt; Nothing</code><br/>
+Sets flag Side. A flag may be taken by any unit that is enemy to the side that owns the flag. Just like with setFlagTexture, if the command executed where unit is local effect of the command will be global and JIP compatible.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Flags | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFlagSide">Wiki page</a></p>

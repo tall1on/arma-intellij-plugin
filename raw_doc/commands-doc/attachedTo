@@ -1,0 +1,5 @@
+<b>attachedTo</b><br/>
+<code>attachedTo obj: Object -&gt; Object</code><br/>
+Returns object the given object is attached to or objNull if the given object is not attached to anything.<br/>
+<p><i>Since: Arma 3 1.14 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachedTo">Wiki page</a></p>

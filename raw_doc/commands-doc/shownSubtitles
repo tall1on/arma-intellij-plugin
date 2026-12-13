@@ -1,0 +1,5 @@
+<b>shownSubtitles</b><br/>
+<code>shownSubtitles -&gt; Boolean</code><br/>
+A getter for showSubtitles.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownSubtitles">Wiki page</a></p>

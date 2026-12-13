@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='getEventHandlerInfo' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='OBJECT' name='oper' optional='f' order='0'><alt-types><t type='GROUP'/><t type='CONTROL'/><t type='DISPLAY'/></alt-types></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='type' optional='f' order='0'></param>
+          <param type='NUMBER' name='id' optional='f' order='1'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='type' optional='f' order='0'></param>
+          <param type='NUMBER' name='id' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

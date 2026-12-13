@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeCuratorIcon</b><br/>
+<code>BIS_fnc_removeCuratorIcon [object: Object, id: Array&lt;Anything&gt;] -&gt; Boolean</code><br/>
+Remove icon displayed in curator interface.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeCuratorIcon">Wiki page</a></p>

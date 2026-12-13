@@ -1,0 +1,6 @@
+<b>tvSetText</b><br/>
+<code>tvSetText [idc: Number, path: Array&lt;Number&gt;, text: String] -&gt; Nothing</code><br/>
+<code>control: Control tvSetText [path: Array&lt;Number&gt;, text: String] -&gt; Nothing</code><br/>
+Sets string text to item on given path. IDC means id of parent Tree View.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetText">Wiki page</a></p>

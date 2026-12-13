@@ -1,0 +1,5 @@
+<b>BIS_fnc_reviveDamageReset</b><br/>
+<code>BIS_fnc_reviveDamageReset [player: Object] -&gt; Nothing</code><br/>
+Resets player's damage data and received damage.<br/>
+<p><i>Since: Arma 3 1.42 | Effect: Local | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_reviveDamageReset">Wiki page</a></p>

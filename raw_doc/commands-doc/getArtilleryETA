@@ -1,0 +1,5 @@
+<b>getArtilleryETA</b><br/>
+<code>unit: Object getArtilleryETA [targetPosition: Position3dAGLS, magazineType: String] -&gt; Number</code><br/>
+Returns ETA to the target in seconds for given artillery unit based on target position and used magazine, -1 if target can't be hit.<br/>
+<p><i>Since: Arma 3 0.56 | Groups: Artillery | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getArtilleryETA">Wiki page</a></p>

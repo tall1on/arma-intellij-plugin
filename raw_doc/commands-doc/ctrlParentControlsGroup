@@ -1,0 +1,5 @@
+<b>ctrlParentControlsGroup</b><br/>
+<code>ctrlParentControlsGroup ctrl: Control -&gt; Control</code><br/>
+Returns the parent control of a given child control. If the control is not part of a CT_CONTROLS_GROUP control then controlNull is returned. To return parent Display of the control use ctrlParent.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlParentControlsGroup">Wiki page</a></p>

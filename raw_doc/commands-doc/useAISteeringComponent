@@ -1,0 +1,7 @@
+<b>useAISteeringComponent</b><br/>
+<code>useAISteeringComponent enabled: Boolean -&gt; Nothing</code><br/>
+<code>vehicle: Object useAISteeringComponent enabled: Boolean -&gt; Nothing</code><br/>
+Enable the new [text= AI driving](link= https://forums.bistudio.com/topic/191515-ai-driving-feedback-topic/), used to test the old and new AI driving.<br/>
+setDriveOnPath does not work if the vehicle doesn't have an AI steering component or if it's disabled.<br/>
+<p><i>Since: Arma 3 1.60 | Groups: AI Behaviour | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/useAISteeringComponent">Wiki page</a></p>

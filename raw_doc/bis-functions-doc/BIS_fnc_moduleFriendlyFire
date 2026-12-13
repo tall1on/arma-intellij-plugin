@@ -1,0 +1,9 @@
+<b>BIS_fnc_moduleFriendlyFire</b><br/>
+<code>BIS_fnc_moduleFriendlyFire [&quot;Init&quot;: String, [[units: Array&lt;Object&gt;], [activated: Boolean]]] -&gt; Boolean</code><br/>
+<code>BIS_fnc_moduleFriendlyFire [&quot;Destroy&quot;: String] -&gt; Boolean</code><br/>
+<code>BIS_fnc_moduleFriendlyFire [&quot;AddUnits&quot;: String, [units: Array&lt;Object&gt;]] -&gt; Boolean</code><br/>
+<code>BIS_fnc_moduleFriendlyFire [&quot;RemoveUnits&quot;: String, [units: Array&lt;Object&gt;]] -&gt; Boolean</code><br/>
+Handles friendly fire. This is the function of the Friendly Fire module (*ModuleFriendlyFire_F*): when the module is placed in the editor, it is called with the module logic and the units synchronised to the module are checked. It can also be called by scripts with one of the modes below.<br/>
+&quot;Init&quot; creates the global logic *BIS_FriendlyFire* and checks once per second whether the player committed friendly fire, which...<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleFriendlyFire">Wiki page</a></p>

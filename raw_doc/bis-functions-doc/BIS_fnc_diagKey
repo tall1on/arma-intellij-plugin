@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagKey</b><br/>
+<code>BIS_fnc_diagKey -&gt; Boolean</code><br/>
+Tracks pressed keys. (getNumber (missionConfigFile &gt;&gt; &quot;diagKey&quot;) &gt; 0) has to be true.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagKey">Wiki page</a></p>

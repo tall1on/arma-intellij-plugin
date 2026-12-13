@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskAlwaysVisible</b><br/>
+<code>BIS_fnc_taskAlwaysVisible taskID: String -&gt; Boolean</code><br/>
+Returns true if task is forced to be always visible (default: false). See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.00 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskAlwaysVisible">Wiki page</a></p>

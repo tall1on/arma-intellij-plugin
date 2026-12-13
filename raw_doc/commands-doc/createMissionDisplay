@@ -1,0 +1,6 @@
+<b>createMissionDisplay</b><br/>
+<code>display: Display createMissionDisplay missionRootDirectoryString: String -&gt; Display</code><br/>
+<code>display: Display createMissionDisplay [missionRootDirectoryString: String, cfgMissionsClass: String] -&gt; Display</code><br/>
+Create single missions display as a child of given display. The mission dialog will be set to the directory given as an argument &quot;root&quot;.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createMissionDisplay">Wiki page</a></p>

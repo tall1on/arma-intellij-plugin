@@ -1,0 +1,5 @@
+<b>flagSide</b><br/>
+<code>flagSide flag: Object -&gt; Side</code><br/>
+Returns Side of the local instance of the flag. A getter for setFlagSide.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Flags | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flagSide">Wiki page</a></p>

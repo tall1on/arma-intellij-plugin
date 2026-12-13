@@ -1,0 +1,5 @@
+<b>setHUDMovementLevels</b><br/>
+<code>setHUDMovementLevels [minSpeed: Number, maxSpeed: Number, minAlt: Number, maxAlt: Number, minDir: Number, maxDir: Number, targetOrPosition: Object | Position] -&gt; Nothing</code><br/>
+Set min/max movement borders displayed in HUD gauges. Use -1 to skip some value.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setHUDMovementLevels">Wiki page</a></p>

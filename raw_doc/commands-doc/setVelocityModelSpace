@@ -1,0 +1,5 @@
+<b>setVelocityModelSpace</b><br/>
+<code>vehicle: Object setVelocityModelSpace velocity: Vector3d -&gt; Nothing</code><br/>
+Sets the velocity (i.e. speed) vector of the given vehicle relative to its model.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVelocityModelSpace">Wiki page</a></p>

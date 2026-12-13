@@ -1,0 +1,5 @@
+<b>lightAttachObject</b><br/>
+<code>light: Object lightAttachObject [object: Object, position: Position] -&gt; Nothing</code><br/>
+Attach light to given object at given position on object.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lightAttachObject">Wiki page</a></p>

@@ -1,0 +1,10 @@
+<b>isAwake</b><br/>
+<code>isAwake object: Object -&gt; Boolean</code><br/>
+Returns resting state of a PhysX (EPE) object. Some EPE objects are deliberately put to sleep by the engine to save resources.<br/>
+This command returns true when object is simulating and false when it is put to sleep. With units of type Man the behaviour is slightly different.<br/>
+As units never get put to sleep, the command outputs ragdoll state of a unit instead. There are 6 states for the output of the command:<br/>
+<ul>
+<li>EPE...</li>
+</ul>
+<p><i>Since: Arma 3 2.08 | Groups: PhysX | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAwake">Wiki page</a></p>

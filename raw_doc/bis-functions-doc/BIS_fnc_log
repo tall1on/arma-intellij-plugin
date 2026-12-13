@@ -1,0 +1,6 @@
+<b>BIS_fnc_log</b><br/>
+<code>BIS_fnc_log param: Anything -&gt; Boolean</code><br/>
+Log debug message.<br/>
+allowFunctionsLog has to be set to <b>1</b> in Description.ext for this function to have any effect.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_log">Wiki page</a></p>

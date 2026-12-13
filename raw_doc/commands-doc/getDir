@@ -1,0 +1,7 @@
+<b>getDir</b><br/>
+<code>getDir object: Object -&gt; Number</code><br/>
+<code>pos1: Object | Position2d | Position3d getDir pos2: Object | Position2d | Position3d -&gt; Number</code><br/>
+Returns the object heading in the range 0..360.<br/>
+The alternative syntax gets heading from one object or position to another object or position, and should be used instead of BIS_fnc_dirTo.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDir">Wiki page</a></p>

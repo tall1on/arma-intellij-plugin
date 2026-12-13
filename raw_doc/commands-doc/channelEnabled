@@ -1,0 +1,6 @@
+<b>channelEnabled</b><br/>
+<code>channelEnabled channelID: Number -&gt; [Boolean, Boolean, Boolean, Boolean]</code><br/>
+Returns Array of Booleans in format [enabledChat, enabledVoN] for the given channel.<br/>
+For more information about enabling/disabling of chat channels see enableChannel.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/channelEnabled">Wiki page</a></p>

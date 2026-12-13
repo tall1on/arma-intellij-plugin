@@ -1,0 +1,5 @@
+<b>addMagazinePool</b><br/>
+<code>addMagazinePool [magazineName: String, count: Number] -&gt; Nothing</code><br/>
+Adds magazines to the magazine pool, of which the player may choose in the following mission. Available in campaigns only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazinePool">Wiki page</a></p>

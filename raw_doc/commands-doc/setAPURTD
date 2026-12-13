@@ -1,0 +1,5 @@
+<b>setAPURTD</b><br/>
+<code>helicopterRTD: Object setAPURTD [value: Number, time: Number] -&gt; Nothing</code><br/>
+Let the Auxiliary Power Unit (APU) reach a desired state over the given period of time.<br/>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAPURTD">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getSlingLoad</b><br/>
+<code>getSlingLoad vehicle: Object -&gt; Object</code><br/>
+Return object which is sling loaded by vehicle<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Ropes and Sling Loading | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSlingLoad">Wiki page</a></p>

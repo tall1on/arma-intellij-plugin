@@ -1,0 +1,6 @@
+<b>tvPictureRight</b><br/>
+<code>tvPictureRight [idc: Number, path: TreeViewPath] -&gt; String</code><br/>
+<code>ctrl: Control tvPictureRight path: TreeViewPath -&gt; String</code><br/>
+Returns the right picture of a CT_TREE on given path.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvPictureRight">Wiki page</a></p>

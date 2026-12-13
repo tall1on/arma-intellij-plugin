@@ -1,0 +1,5 @@
+<b>BIS_fnc_compatibleItems</b><br/>
+<code>BIS_fnc_compatibleItems weapon: String -&gt; Array&lt;String&gt;</code><br/>
+Use compatibleItems instead. Return all compatible weapon attachments.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_compatibleItems">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>inflamed</b><br/>
+<code>inflamed fireplace: Object -&gt; Boolean</code><br/>
+Checks if fireplace is inflamed (burning) or not. To check if a unit is receiving damage from fire, use isBurning command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inflamed">Wiki page</a></p>

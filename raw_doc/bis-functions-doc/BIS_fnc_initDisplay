@@ -1,0 +1,5 @@
+<b>BIS_fnc_initDisplay</b><br/>
+<code>BIS_fnc_initDisplay parameters: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+This function is a central part of how BI handles UIs. For a full explanation see this page.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initDisplay">Wiki page</a></p>

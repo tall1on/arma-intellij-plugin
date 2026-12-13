@@ -1,0 +1,5 @@
+<b>getTerrainGrid</b><br/>
+<code>getTerrainGrid -&gt; Number</code><br/>
+A getter for setTerrainGrid, returns the current terrain grid.<br/>
+<p><i>Since: Arma 3 1.60 | Groups: System, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTerrainGrid">Wiki page</a></p>

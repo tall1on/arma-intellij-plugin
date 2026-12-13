@@ -1,0 +1,5 @@
+<b>lockIdentity</b><br/>
+<code>lockIdentity unit: Object -&gt; Boolean</code><br/>
+Locks the identity of a person. This will disable default identity.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Unit Identity | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockIdentity">Wiki page</a></p>

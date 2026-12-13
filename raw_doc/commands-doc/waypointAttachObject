@@ -1,0 +1,6 @@
+<b>waypointAttachObject</b><br/>
+<code>waypoint: Waypoint waypointAttachObject objectID: Number -&gt; Nothing</code><br/>
+<code>waypoint: Waypoint waypointAttachObject object: Object -&gt; Nothing</code><br/>
+Attaches a static object via its numeric ID to the given waypoint. Not to be confused with synchronizeWaypoint!<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointAttachObject">Wiki page</a></p>

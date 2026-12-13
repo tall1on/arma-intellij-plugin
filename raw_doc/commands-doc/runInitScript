@@ -1,0 +1,5 @@
+<b>runInitScript</b><br/>
+<code>runInitScript -&gt; Nothing</code><br/>
+Fades in mission screen and re-executes init.sqf and init.sqs scripts. In Eden Editor the code inside the &quot;Init&quot; mission attribute is executed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/runInitScript">Wiki page</a></p>

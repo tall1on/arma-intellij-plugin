@@ -1,0 +1,5 @@
+<b>setUnitTrait</b><br/>
+<code>unit: Object setUnitTrait [skillName: String, value: Boolean | Number, [isCustom: Boolean]] -&gt; Nothing</code><br/>
+Enables or disables a trait or alters a trait of the given unit. Unit traits consist of unit abilities, which are Booleans and modifiers, which are Numbers. Custom trait can only be a bool.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitTrait">Wiki page</a></p>

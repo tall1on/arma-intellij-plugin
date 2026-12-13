@@ -1,0 +1,7 @@
+<b>BIS_fnc_scriptedWaypointType</b><br/>
+<code>BIS_fnc_scriptedWaypointType [waypoint: Waypoint, [type: String | Config]] -&gt; String | Config</code><br/>
+Return CfgWaypoints type of scripted waypoint.<br/>
+Returns empty string/config when waypoint is not scripted<br/>
+Returns &quot;Custom&quot;/CfgWaypoints root when waypoint is using custom script.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_scriptedWaypointType">Wiki page</a></p>

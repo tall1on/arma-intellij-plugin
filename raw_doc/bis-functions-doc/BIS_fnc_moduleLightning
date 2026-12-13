@@ -1,0 +1,6 @@
+<b>BIS_fnc_moduleLightning</b><br/>
+<code>BIS_fnc_moduleLightning [target: Object, nil: Nothing, activate: Boolean] -&gt; Nothing</code><br/>
+Zeus lightning strike.<br/>
+Note that the *target* object will be deleted by the function (part of how Zeus modules work) if it can be edited by any curators (which is checked by the objectCurators command).<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleLightning">Wiki page</a></p>

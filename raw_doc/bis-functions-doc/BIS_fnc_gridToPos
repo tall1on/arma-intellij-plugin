@@ -1,0 +1,9 @@
+<b>BIS_fnc_gridToPos</b><br/>
+<code>BIS_fnc_gridToPos [gridPosition: String] -&gt; Array&lt;Number&gt;</code><br/>
+Converts grid coordinates to world position.<br/>
+<ul>
+<li>Correct results outside of the map area are not guaranteed.</li>
+<li>Does not work on machines with no UI like Dedicated Server or Headless Client - see hasInterface.</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_gridToPos">Wiki page</a></p>

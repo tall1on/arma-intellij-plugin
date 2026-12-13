@@ -1,0 +1,5 @@
+<b>cameraEffect</b><br/>
+<code>camera: Object cameraEffect [effectName: String, effectPosition: &quot;TOP&quot; | &quot;LEFT&quot; | &quot;RIGHT&quot; | &quot;FRONT&quot; | &quot;BACK&quot; | &quot;LEFT FRONT&quot; | ..., [r2tName: String]] -&gt; Nothing</code><br/>
+Sets the given effect on the given camera. If you want to switch the screen directly to the first-person, aiming, third-person or group view of an object, use switchCamera instead. The effect type &quot;Terminate&quot; is used to exit the current camera view and switch back to the player's view. Does not need camCommit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cameraEffect">Wiki page</a></p>

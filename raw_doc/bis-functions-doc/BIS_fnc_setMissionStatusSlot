@@ -1,0 +1,5 @@
+<b>BIS_fnc_setMissionStatusSlot</b><br/>
+<code>BIS_fnc_setMissionStatusSlot [id: Number, text: String, texture: String, color: ArrayColorRgba, fade: Number, position: Position, barHeight: Number] -&gt; Number</code><br/>
+Set  a slot for mission status with sectors, respawn tickets, etc.<br/>
+<p><i>Since: Arma 3 1.32 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setMissionStatusSlot">Wiki page</a></p>

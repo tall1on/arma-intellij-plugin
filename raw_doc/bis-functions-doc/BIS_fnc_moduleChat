@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleChat</b><br/>
+<code>BIS_fnc_moduleChat [logic: Object, units: Array&lt;Object&gt;, [isActivated: Boolean]] -&gt; Boolean</code><br/>
+Make a list of units use any *chat command (groupChat, vehicleChat, sideChat, commandChat, globalChat).<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleChat">Wiki page</a></p>

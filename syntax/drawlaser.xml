@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='drawLaser' version='2.08' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='position' optional='f' order='0'></param>
+          <param type='ARRAY' name='direction' optional='f' order='1'></param>
+          <param type='ARRAY' name='beamColor' optional='f' order='2'></param>
+          <param type='ARRAY' name='dotColor' optional='f' order='3'></param>
+          <param type='NUMBER' name='dotSize' optional='f' order='4'></param>
+          <param type='NUMBER' name='beamThickness' optional='f' order='5'></param>
+          <param type='NUMBER' name='beamMaxLength' optional='t' order='6'></param>
+          <param type='BOOLEAN' name='isIR' optional='t' order='7'></param>
+        </array>
+    </syntax>
+</command>

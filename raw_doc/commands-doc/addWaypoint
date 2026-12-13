@@ -1,0 +1,5 @@
+<b>addWaypoint</b><br/>
+<code>groupName: Group addWaypoint [center: Position3dAGL, radius: Number, [index: Number], [name: String]] -&gt; Waypoint</code><br/>
+Adds (or inserts when index is given) a new waypoint to a group.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWaypoint">Wiki page</a></p>

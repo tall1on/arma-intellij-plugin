@@ -1,0 +1,5 @@
+<b>faction</b><br/>
+<code>faction unitName: Object -&gt; String</code><br/>
+Gets unit faction. Factions were introduced in Arma 2 and are defined under *CfgFactionClasses*.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/faction">Wiki page</a></p>

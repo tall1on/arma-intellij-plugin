@@ -1,0 +1,5 @@
+<b>setOxygenRemaining</b><br/>
+<code>unit: Object setOxygenRemaining value: Number -&gt; Nothing</code><br/>
+Sets oxygen remaining. It has no effect when soldier is not diving.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setOxygenRemaining">Wiki page</a></p>

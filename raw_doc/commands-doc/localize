@@ -1,0 +1,5 @@
+<b>localize</b><br/>
+<code>localize stringName: String -&gt; String</code><br/>
+Used to internationalise text messages. The provided translation key is looked up in Stringtable.xml (or Stringtable.csv).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Localization | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/localize">Wiki page</a></p>

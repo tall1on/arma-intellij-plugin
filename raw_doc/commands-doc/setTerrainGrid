@@ -1,0 +1,5 @@
+<b>setTerrainGrid</b><br/>
+<code>setTerrainGrid grid: 50 | 25 -&gt; Nothing</code><br/>
+Sets the desired terrain resolution in meters.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTerrainGrid">Wiki page</a></p>

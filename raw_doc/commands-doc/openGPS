@@ -1,0 +1,5 @@
+<b>openGPS</b><br/>
+<code>openGPS open: Boolean -&gt; Boolean</code><br/>
+Opens or closes minimap if player has &quot;ItemGPS&quot; linked in inventory and &quot;MinimapDisplayComponent&quot; is not disabled with enableInfoPanelComponent. Returns true on success. If more than one minimap is open (see infoPanels, infoPanel) each call to the command will close only 1 minimap. Visibility of minimap can be checked with visibleGPS command.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/openGPS">Wiki page</a></p>

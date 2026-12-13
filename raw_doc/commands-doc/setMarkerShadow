@@ -1,0 +1,5 @@
+<b>setMarkerShadow</b><br/>
+<code>marker: String setMarkerShadow shadowState: Boolean -&gt; Nothing</code><br/>
+Sets the shadow property of given marker.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: Markers | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerShadow">Wiki page</a></p>

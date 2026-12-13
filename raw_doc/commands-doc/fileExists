@@ -1,0 +1,7 @@
+<b>fileExists</b><br/>
+<code>fileExists path: String -&gt; Boolean</code><br/>
+Checks if file on given path exists. Uses same path resolve code as loadFile.<br/>
+Absolute paths are not supported, such as those generated using getMissionPath. Attempting to check an absolute path will result in this error in RPT logs:<br/>
+Invalid path (only relative paths supported): 'C:\...'<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fileExists">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getFriend</b><br/>
+<code>side1: Side getFriend side2: Side -&gt; Number</code><br/>
+Returns if sides are friendly or hostile. For a value smaller than 0.6 it results in being enemy, otherwise it is friendly. See also Side Relations.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getFriend">Wiki page</a></p>

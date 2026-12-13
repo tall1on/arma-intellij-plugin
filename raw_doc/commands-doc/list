@@ -1,0 +1,5 @@
+<b>list</b><br/>
+<code>list trigger: Object -&gt; Nothing | Array&lt;Object&gt;</code><br/>
+List of units that would activate given Trigger.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/list">Wiki page</a></p>

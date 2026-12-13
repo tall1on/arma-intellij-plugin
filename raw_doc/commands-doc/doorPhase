@@ -1,0 +1,5 @@
+<b>doorPhase</b><br/>
+<code>object: Object doorPhase door: String -&gt; Number</code><br/>
+Return animation phase of door on vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/doorPhase">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getLoginStatus</b><br/>
+<code>getLoginStatus -&gt; Number</code><br/>
+Get the client's current Cloud service login status.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLoginStatus">Wiki page</a></p>

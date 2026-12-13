@@ -1,0 +1,5 @@
+<b>BIS_fnc_mirrorCuratorSettings</b><br/>
+<code>BIS_fnc_mirrorCuratorSettings [from: Object | Array&lt;Object&gt;, to: Object | Array&lt;Object&gt;, modes: Array&lt;String&gt;, shareType: Boolean] -&gt; Boolean</code><br/>
+Mirrors settings from one curator to another.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_mirrorCuratorSettings">Wiki page</a></p>

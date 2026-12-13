@@ -1,0 +1,5 @@
+<b>BIS_fnc_camera</b><br/>
+<code>BIS_fnc_camera [[mode: &quot;Init&quot; | &quot;Mouse&quot; | &quot;MouseButtonDown&quot; | &quot;MouseButtonUp&quot; | &quot;MouseZChanged&quot; | &quot;KeyDown&quot; | ...], [parameter: Anything]] -&gt; Nothing</code><br/>
+Splendid™ Camera, *&quot;Ultimate Screenshot Simulator&quot;*<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_camera">Wiki page</a></p>

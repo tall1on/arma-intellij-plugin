@@ -1,0 +1,5 @@
+<b>BIS_fnc_consolidateArray</b><br/>
+<code>BIS_fnc_consolidateArray array: Array&lt;Anything&gt; -&gt; [[Anything, Anything]]</code><br/>
+Finds duplicates in the given array of anything and consolidates them into an array of sub-arrays<br/>
+<p><i>Since: Arma 3 0.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_consolidateArray">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getAmmoCargo</b><br/>
+<code>getAmmoCargo vehicle: Object -&gt; Number</code><br/>
+Returns the amount (1 is full) of ammo resources in the cargo space of a rearm vehicle.<br/>
+<p><i>Since: Arma 3 0.56 | Groups: Vehicle Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAmmoCargo">Wiki page</a></p>

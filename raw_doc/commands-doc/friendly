@@ -1,0 +1,6 @@
+<b>friendly</b><br/>
+<code>friendly -&gt; Side</code><br/>
+Returns *Friendly* side which is friendly to all units.<br/>
+This command is not functional and appears to have be replaced by sideFriendly.<br/>
+<p><i>Since: OFP 1.78 | Groups: Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/friendly">Wiki page</a></p>

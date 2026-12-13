@@ -1,0 +1,7 @@
+<b>allObjects</b><br/>
+<code>objectType: -1 | 1 | 2 | 4 | 8 | 16 allObjects objectCollection: 0 | 1 | 2 | 3 | 4 | 5 -&gt; Array&lt;Object&gt;</code><br/>
+<code>objectType: String allObjects objectCollection: Number -&gt; Array&lt;Object&gt;</code><br/>
+Returns array of requested objects as fast as the engine allows it. The objects can be requested by object type and simulation kind.<br/>
+This command does not return terrain placed objects (except for terrain objects with lights, such as lamp posts, etc. which can be found in the slow entities collection). To get all terrain objects, use nearestTerrainObjects instead.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allObjects">Wiki page</a></p>

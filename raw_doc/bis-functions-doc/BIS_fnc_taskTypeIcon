@@ -1,0 +1,5 @@
+<b>BIS_fnc_taskTypeIcon</b><br/>
+<code>BIS_fnc_taskTypeIcon [type: String, default: Config] -&gt; String</code><br/>
+Returns path to the icon texture associated with given task type. See Arma 3: Task Framework for more information.<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskTypeIcon">Wiki page</a></p>

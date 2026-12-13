@@ -1,0 +1,5 @@
+<b>addToRemainsCollector</b><br/>
+<code>addToRemainsCollector remains: Array&lt;Object&gt; -&gt; Nothing</code><br/>
+Adds an array of vehicles/units to disposal manager for automatic wreck/body removal. The disposal manager follows wreck/body removal values set in description.ext<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addToRemainsCollector">Wiki page</a></p>

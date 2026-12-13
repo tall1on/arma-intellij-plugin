@@ -1,0 +1,6 @@
+<b>BIS_fnc_carrier01PosUpdate</b><br/>
+<code>BIS_fnc_carrier01PosUpdate carrier: Object -&gt; Nothing</code><br/>
+Moves all parts of a dynamic aircraft carrier back into place relative to its base object.<br/>
+For every entry of the base's &quot;bis_carrierParts&quot; variable, the part gets the base's vectorDir and vectorUp and is moved with setPosWorld to the position of its memory point on the base. It does nothing where isServer is false.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_carrier01PosUpdate">Wiki page</a></p>

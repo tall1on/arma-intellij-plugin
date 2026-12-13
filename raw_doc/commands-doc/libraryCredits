@@ -1,0 +1,5 @@
+<b>libraryCredits</b><br/>
+<code>libraryCredits -&gt; [Anything, Anything, Anything, Anything]</code><br/>
+Returns the credits for the libraries used by the game.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/libraryCredits">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>sliderRange</b><br/>
+<code>sliderRange idc: Number -&gt; [Number, Number]</code><br/>
+<code>sliderRange control: Control -&gt; [Number, Number]</code><br/>
+Returns limits of CT_SLIDER or CT_XSLIDER.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sliderRange">Wiki page</a></p>

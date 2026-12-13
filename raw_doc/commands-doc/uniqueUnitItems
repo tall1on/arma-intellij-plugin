@@ -1,0 +1,15 @@
+<b>uniqueUnitItems</b><br/>
+<code>uniqueUnitItems unit: Object -&gt; HashMapUnknown</code><br/>
+<code>uniqueUnitItems [unit: Object, [weaponsItems: Number], [uniformItems: Number], [vestItems: Number], [backpackItems: Number], [assignedItems: Boolean]] -&gt; HashMapUnknown</code><br/>
+Returns hashmap of all items in units inventory as [classname, count] pairs.<br/>
+<ul>
+<li>*weaponItems*, *uniformItems*, *vestItems*, *backpackItems* arguments use the following Number values:</li>
+</ul>
+<b> 0: do not return value<br/>
+</b> 1: returns container only (weapon or container)<br/>
+** 2: returns container and its content<br/>
+<ul>
+<li>weapons/containers that are stored inside containers (e.g weapon in backpack) always return all contents if contents...</li>
+</ul>
+<p><i>Since: Arma 3 2.06 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/uniqueUnitItems">Wiki page</a></p>

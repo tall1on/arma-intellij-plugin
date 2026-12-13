@@ -1,0 +1,5 @@
+<b>getAllHitPointsDamage</b><br/>
+<code>getAllHitPointsDamage entity: Object -&gt; Array&lt;Anything&gt;</code><br/>
+Get provided object's hit points damage.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getAllHitPointsDamage">Wiki page</a></p>

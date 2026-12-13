@@ -1,0 +1,5 @@
+<b>clearWeaponCargoGlobal</b><br/>
+<code>clearWeaponCargoGlobal unit: Object -&gt; Nothing</code><br/>
+Removes all weapons from the vehicle cargo space. MP synchronized.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearWeaponCargoGlobal">Wiki page</a></p>

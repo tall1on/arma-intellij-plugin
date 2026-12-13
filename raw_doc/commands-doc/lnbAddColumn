@@ -1,0 +1,6 @@
+<b>lnbAddColumn</b><br/>
+<code>control: Control lnbAddColumn position: Number -&gt; Number | Nothing</code><br/>
+<code>lnbAddColumn [controlOrIdc: Control | Number, position: Number] -&gt; Number | Nothing</code><br/>
+Adds a column at given position.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbAddColumn">Wiki page</a></p>

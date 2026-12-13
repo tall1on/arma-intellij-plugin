@@ -1,0 +1,5 @@
+<b>listRemoteTargets</b><br/>
+<code>listRemoteTargets side: Side -&gt; Array&lt;[Object, Number]&gt;</code><br/>
+Return list of datalink targets and time for which they will be/were known.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Sensors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/listRemoteTargets">Wiki page</a></p>

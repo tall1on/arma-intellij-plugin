@@ -1,0 +1,6 @@
+<b>getObjectTextures</b><br/>
+<code>getObjectTextures obj: Object -&gt; Array&lt;String&gt;</code><br/>
+<code>obj: Object getObjectTextures sels: Array&lt;Number | String&gt; -&gt; Array&lt;String&gt;</code><br/>
+Gets all custom textures (hiddenSelectionsTextures) associated with the object. Prior to Arma 3 v2.20 it will return an empty Array when executed on simple objects.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectTextures">Wiki page</a></p>

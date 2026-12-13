@@ -1,0 +1,7 @@
+<b>fire</b><br/>
+<code>unit: Object fire muzzle: String -&gt; Nothing</code><br/>
+<code>unit: Object fire [muzzle: String, mode: String, [magazine: String]] -&gt; Nothing</code><br/>
+Forces a unit to fire the given weapon.<br/>
+Just like with forceWeaponFire it is possible to pass remote unit as argument, but this could be unreliable. Considering this command might need to be used in combination with selectWeapon, which takes only local arguments, it would make sense to execute the fire command where the unit is local as well.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, Weapons | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fire">Wiki page</a></p>

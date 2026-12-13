@@ -1,0 +1,5 @@
+<b>markerBrush</b><br/>
+<code>markerBrush name: String -&gt; String</code><br/>
+Gets the marker brush. See setMarkerBrush.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerBrush">Wiki page</a></p>

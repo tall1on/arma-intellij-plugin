@@ -1,0 +1,5 @@
+<b>flatten</b><br/>
+<code>flatten array: Array&lt;Anything&gt; -&gt; Array&lt;Anything&gt;</code><br/>
+Flattens an array.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/flatten">Wiki page</a></p>

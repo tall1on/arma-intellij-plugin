@@ -1,0 +1,5 @@
+<b>ctrlSetTooltipColorBox</b><br/>
+<code>control: Control ctrlSetTooltipColorBox color: ArrayColorRgba -&gt; Nothing</code><br/>
+Sets tooltip border color of given control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTooltipColorBox">Wiki page</a></p>

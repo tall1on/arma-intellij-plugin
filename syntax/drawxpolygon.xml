@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='drawXPolygon' version='2.20' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='CONTROL' name='map' optional='f' order='0'></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='n' optional='f' order='0'></param>
+          <param type='OBJECT' name='centre' optional='f' order='1'><alt-types><t type='ARRAY'/></alt-types></param>
+          <param type='NUMBER' name='a' optional='f' order='2'></param>
+          <param type='NUMBER' name='b' optional='f' order='3'></param>
+          <param type='NUMBER' name='angle' optional='f' order='4'></param>
+          <param type='ARRAY' name='color' optional='f' order='5'></param>
+          <param type='STRING' name='fill' optional='f' order='6'></param>
+          <param type='BOOLEAN' name='alignWithMap' optional='t' order='7'></param>
+        </array>
+    </syntax>
+</command>

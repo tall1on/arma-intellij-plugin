@@ -1,0 +1,5 @@
+<b>getFuelConsumptionCoef</b><br/>
+<code>getFuelConsumptionCoef vehicle: Object -&gt; Number</code><br/>
+Returns the fuel consumption coefficient, which is a multiplier of the fuel consumption rate in config.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getFuelConsumptionCoef">Wiki page</a></p>

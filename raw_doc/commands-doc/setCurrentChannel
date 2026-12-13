@@ -1,0 +1,8 @@
+<b>setCurrentChannel</b><br/>
+<code>setCurrentChannel channelID: Number -&gt; Boolean</code><br/>
+Sets given channel as current chat channel. Scripted way of selecting desired channel on the UI.<br/>
+The given channel may be disabled (see enableChannel), this is why this command returns boolean, true on success or false on failure.<br/>
+{ class=&quot;wikitable align-center&quot;<br/>
+! colspan=&quot;13&quot;  channel ID number correspondence<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Radio and Chat | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCurrentChannel">Wiki page</a></p>

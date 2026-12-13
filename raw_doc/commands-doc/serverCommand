@@ -1,0 +1,6 @@
+<b>serverCommand</b><br/>
+<code>serverCommand command: String -&gt; Boolean</code><br/>
+<code>password: String serverCommand command: String -&gt; Boolean</code><br/>
+Executes the given server command. Requires you to be <b>logged-in</b> admin as client to execute on a client, or provide the <b>serverCommandPassword</b> with the serverCommand execution as client/server to basically also get logged in admin permissions.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverCommand">Wiki page</a></p>

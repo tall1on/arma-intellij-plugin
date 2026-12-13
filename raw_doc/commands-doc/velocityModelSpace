@@ -1,0 +1,5 @@
+<b>velocityModelSpace</b><br/>
+<code>velocityModelSpace vehicle: Object -&gt; Vector3d</code><br/>
+Returns the velocity (speed vector) of the vehicle as an array with format [x, y, z] in metre per second. Vector is in model space.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/velocityModelSpace">Wiki page</a></p>

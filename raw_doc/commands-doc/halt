@@ -1,0 +1,5 @@
+<b>halt</b><br/>
+<code>halt -&gt; Boolean</code><br/>
+This command was meant to break the script into debugger, however currently <b>it does not do anything</b> except displaying and logging the following error: Error Debugger breakpoint hit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow, Broken Commands | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/halt">Wiki page</a></p>

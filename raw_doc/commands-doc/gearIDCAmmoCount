@@ -1,0 +1,5 @@
+<b>gearIDCAmmoCount</b><br/>
+<code>gearIDCAmmoCount idc: Number -&gt; Number</code><br/>
+Returns ammo count of assigned magazine.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gearIDCAmmoCount">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENExportOldSQM</b><br/>
+<code>BIS_fnc_3DENExportOldSQM -&gt; Nothing</code><br/>
+Export current mission (usually in Eden Editor) in 2D Editor format to the clipboard.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENExportOldSQM">Wiki page</a></p>

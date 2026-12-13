@@ -1,0 +1,5 @@
+<b>allowDammage</b><br/>
+<code>object: Object allowDammage allow: Boolean -&gt; Nothing</code><br/>
+Allow or prevent an object being damaged (or injured, or killed). The command does not prevent object from taking scripted damage such as setDamage or setHit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowDammage">Wiki page</a></p>

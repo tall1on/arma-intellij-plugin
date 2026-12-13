@@ -1,0 +1,5 @@
+<b>assignedTarget</b><br/>
+<code>assignedTarget vehicleName: Object -&gt; Object</code><br/>
+Returns the target assigned to an unit or the vehicle's effectiveCommander. The target can be assigned by the group/vehicle/formation leader (as player via quick command menu or &quot;target&quot; complex command menu).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignedTarget">Wiki page</a></p>

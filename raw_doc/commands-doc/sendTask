@@ -1,0 +1,5 @@
+<b>sendTask</b><br/>
+<code>sender: TeamMember sendTask [receiver,taskType,priority,nameN,valueN,...]: [Anything, Anything, Anything, Array&lt;[Anything, Anything]&gt;] -&gt; Task</code><br/>
+Create a new AI task (subtask of parentTask). Type is name of registered task type.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendTask">Wiki page</a></p>

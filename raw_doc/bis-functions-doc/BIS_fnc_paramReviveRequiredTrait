@@ -1,0 +1,5 @@
+<b>BIS_fnc_paramReviveRequiredTrait</b><br/>
+<code>BIS_fnc_paramReviveRequiredTrait [[value: Number]] -&gt; Nothing</code><br/>
+Stores the provided value in the global BIS_reviveParam_requiredTrait mission variable.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_paramReviveRequiredTrait">Wiki page</a></p>

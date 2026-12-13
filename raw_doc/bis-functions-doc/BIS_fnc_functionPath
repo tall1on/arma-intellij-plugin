@@ -1,0 +1,5 @@
+<b>BIS_fnc_functionPath</b><br/>
+<code>BIS_fnc_functionPath functionName: String -&gt; String</code><br/>
+Returns path to function file.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_functionPath">Wiki page</a></p>

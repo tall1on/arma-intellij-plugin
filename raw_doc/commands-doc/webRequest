@@ -1,0 +1,6 @@
+<b>webRequest</b><br/>
+<code>webRequest request: HashMapUnknown -&gt; ScriptHandle</code><br/>
+Create a web request returning an SQF promise, allowing communication with web servers in game.<br/>
+See [WebAPI](Arma 3: WebAPI) for a full tutorial.<br/>
+<p><i>Since: Arma 3 2.24 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/webRequest">Wiki page</a></p>

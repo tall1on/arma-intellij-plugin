@@ -1,0 +1,5 @@
+<b>pickWeaponPool</b><br/>
+<code>pickWeaponPool object: Object -&gt; Nothing</code><br/>
+Transfers weapons and magazines from cargo of object into the weapon pool. This is used in the campaign to transfer weapons into the next mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pickWeaponPool">Wiki page</a></p>

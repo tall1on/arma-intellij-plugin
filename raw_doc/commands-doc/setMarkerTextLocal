@@ -1,0 +1,5 @@
+<b>setMarkerTextLocal</b><br/>
+<code>markerName: String setMarkerTextLocal text: String -&gt; Nothing</code><br/>
+Sets the text label of an existing marker.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerTextLocal">Wiki page</a></p>

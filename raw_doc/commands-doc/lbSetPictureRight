@@ -1,0 +1,7 @@
+<b>lbSetPictureRight</b><br/>
+<code>lbSetPictureRight [idc: Number, index: Number, path: String] -&gt; Nothing</code><br/>
+<code>control: Control lbSetPictureRight [index: Number, path: String] -&gt; Nothing</code><br/>
+Sets the second (right aligned) picture in the item with the given index of the listbox or combobox with id idc of the topmost user dialog. Name is the picture name.<br/>
+The picture is searched for in the mission directory, the dtaExt subdirectory of the campaign directory and the dtaExt directory and the data bank (or directory).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetPictureRight">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>parseText</b><br/>
+<code>parseText text: String -&gt; StructuredText</code><br/>
+Creates a structured text by parsing the given XML description. Do not use parseText when displaying a localized text from Stringtable.xml.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/parseText">Wiki page</a></p>

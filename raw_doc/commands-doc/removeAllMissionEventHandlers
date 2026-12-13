@@ -1,0 +1,5 @@
+<b>removeAllMissionEventHandlers</b><br/>
+<code>removeAllMissionEventHandlers type: String -&gt; Nothing</code><br/>
+Removes all mission event handlers of the given type which were added by addMissionEventHandler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllMissionEventHandlers">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>text</b><br/>
+<code>text string: String -&gt; StructuredText</code><br/>
+<code>text location: Location -&gt; String</code><br/>
+Creates a structured text containing the given plain text if argument is String. Use setAttributes to set additional attributes on the text. If the argument is location, returns location's text value (see Alt Syntax).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations, Strings, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/text">Wiki page</a></p>

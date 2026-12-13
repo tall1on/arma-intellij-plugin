@@ -1,0 +1,8 @@
+<b>drawTriangle</b><br/>
+<code>map: Control drawTriangle [vertices: Array&lt;Position&gt;, color: ArrayColorRgba, [fill: String]] -&gt; Nothing</code><br/>
+right|250px<br/>
+Draws one to multiple triangles on the map.<br/>
+When fill param is absent or is an empty string &quot;&quot;, the triangle is drawn with lines of the color set in color param.<br/>
+In order to draw color-filled triangle of the same color as color param, set fill param to opaque white procedural texture&quot;#(rgb,1,1,1)color(1,1,1,1)&quot;.<br/>
+<p><i>Since: Arma 3 1.76 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawTriangle">Wiki page</a></p>

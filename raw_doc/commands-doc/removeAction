@@ -1,0 +1,5 @@
+<b>removeAction</b><br/>
+<code>unit: Object removeAction actionID: Number -&gt; Nothing</code><br/>
+Removes user added action with given ID. This only removes actions added with the addAction command. You cannot remove default game actions, such as reload.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAction">Wiki page</a></p>

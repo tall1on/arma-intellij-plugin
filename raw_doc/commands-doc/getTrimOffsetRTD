@@ -1,0 +1,5 @@
+<b>getTrimOffsetRTD</b><br/>
+<code>getTrimOffsetRTD RTD_helicopter: Object -&gt; [Anything, Anything, Anything]</code><br/>
+Returns controls trim offset.afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTrimOffsetRTD">Wiki page</a></p>

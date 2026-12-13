@@ -1,0 +1,5 @@
+<b>BIS_fnc_createMenu</b><br/>
+<code>BIS_fnc_createMenu [namePath: String | [Anything, Anything], variable: String, itemDetails: Array&lt;Anything&gt;, subMenu: String, codeStr: String, [parameters: Anything], [showKey: Boolean]] -&gt; Boolean</code><br/>
+Create custom commanding menu (with multiple pages if necessary).<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_createMenu">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>currentMagazine</b><br/>
+<code>currentMagazine vehicle: Object -&gt; String</code><br/>
+Returns class name of currently loaded vehicle's / unit's magazine.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentMagazine">Wiki page</a></p>

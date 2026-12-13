@@ -1,0 +1,5 @@
+<b>BIS_fnc_getUnitByUID</b><br/>
+<code>BIS_fnc_getUnitByUID playerUID: String -&gt; Object</code><br/>
+Returns player-controlled unit (if any) according to the provided player UID.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getUnitByUID">Wiki page</a></p>

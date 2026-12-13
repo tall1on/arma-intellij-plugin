@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_checkpoint</b><br/>
+<code>BIS_fnc_EXP_camp_checkpoint [[target: Namespace | Side | Group | Object], [position: String | Group | Object | Position], [name: String]] -&gt; [Anything, Anything]</code><br/>
+Sets a mission checkpoint for the Apex campaign.<br/>
+In single-player the game is saved with saveGame (*position* and *name* are not used). In multiplayer a respawn position is added with BIS_fnc_addRespawnPosition, which receives all three arguments.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_checkpoint">Wiki page</a></p>

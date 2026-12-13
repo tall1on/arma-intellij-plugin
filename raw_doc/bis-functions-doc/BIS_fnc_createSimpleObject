@@ -1,0 +1,5 @@
+<b>BIS_fnc_createSimpleObject</b><br/>
+<code>BIS_fnc_createSimpleObject [input: String | Array&lt;Anything&gt;, position: Position3dASL, [direction: Number], [followTerrain: Boolean], [forceSuperSimpleObject: Boolean], [local: Boolean]] -&gt; Object</code><br/>
+Creates non-simulated framerate and network performance friendly object - a Simple Object - and applies different adjustments to fake non-existing physX and engine interactions. The adjustments need either to be stored in the object config or provided as the function input, otherwise they need to be done manually.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_createSimpleObject">Wiki page</a></p>

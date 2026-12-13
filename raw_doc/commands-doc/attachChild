@@ -1,0 +1,7 @@
+<b>attachChild</b><br/>
+<code>[parent: Object, child: Object] attachChild [jointType: String, localFrameParent: Array&lt;Anything&gt;, localFrameChild: Array&lt;Anything&gt;, miscFlags: [Anything, Anything], jointDescription: Array&lt;Anything&gt;] -&gt; Nothing</code><br/>
+Attaches a child object to a parent, similar to attachTo but instead of a rigid/forced attachment its using a PhysX joint.<br/>
+For more information see <a href="https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/Joints.html">NVIDIA docs</a>.<br/>
+Note that the joint parameters XYZ orientations, are according to the localFrame of the joint. swingZ/swingY/twist being Yaw/Roll/Pitch, can be changed if the joint...<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachChild">Wiki page</a></p>

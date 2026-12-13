@@ -1,0 +1,7 @@
+<b>getPos</b><br/>
+<code>getPos object: Object -&gt; Position3dAGLS</code><br/>
+<code>getPos location: Location -&gt; Position3dAGL</code><br/>
+<code>origin: Object | Position2d | Position3d getPos [distance: Number, heading: Number] -&gt; Position3dAGLS</code><br/>
+Returns object or location position. If the argument is an object, the return value is in format PositionAGLS.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPos">Wiki page</a></p>

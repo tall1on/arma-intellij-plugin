@@ -1,0 +1,5 @@
+<b>BIS_fnc_keyHold</b><br/>
+<code>BIS_fnc_keyHold [description: String, [duration: Number], [condition: Code | String], [arguments: Array&lt;Anything&gt;], [loaded: Boolean]] -&gt; ScriptHandle | Boolean</code><br/>
+Allows for hold button interactions. Hold action is started by pressing Space.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_keyHold">Wiki page</a></p>

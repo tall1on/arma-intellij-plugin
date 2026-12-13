@@ -1,0 +1,6 @@
+<b>setDammage</b><br/>
+<code>object: Object setDammage damage: Number -&gt; Nothing</code><br/>
+Entirely identical to setDamage that was introduced to fix a typographical error in the command's name.<br/>
+See setDamage for this command's documentation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDammage">Wiki page</a></p>

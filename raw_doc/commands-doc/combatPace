@@ -1,0 +1,5 @@
+<b>combatPace</b><br/>
+<code>soldier: Object combatPace [[enable: Boolean], [duration: Number]] -&gt; String</code><br/>
+Sets or gets the combat pace for the local player. If the right-hand array is empty, the command will simply return the current combat pace mode without making any changes to combat pace.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Object Manipulation | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/combatPace">Wiki page</a></p>

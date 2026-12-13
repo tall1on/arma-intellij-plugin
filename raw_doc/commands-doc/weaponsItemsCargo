@@ -1,0 +1,7 @@
+<b>weaponsItemsCargo</b><br/>
+<code>weaponsItemsCargo vehicle: Object -&gt; Array&lt;[String, String, String, String, [String, Number], [String, Number], String]&gt;</code><br/>
+<code>weaponsItemsCargo [vehicle: Object, extended: Boolean] -&gt; Array&lt;[String, String, String, String, [String, Number, String, Number], [String, Number, String, Number], String]&gt;</code><br/>
+Returns an array with subarrays contains class names and also names of connected items of all the vehicle's cargo weapons in weaponsItems format. If weapon has no magazine, an empty array [] is returned instead of magazine info. If the argument is a vehicle with weapons, vehicles cargo is searched, unlike with weaponsItems command, which will return vehicle's weapons instead.<br/>
+Since<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Containers, Vehicle Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponsItemsCargo">Wiki page</a></p>

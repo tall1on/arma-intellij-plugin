@@ -1,0 +1,5 @@
+<b>isWeaponRested</b><br/>
+<code>isWeaponRested unit: Object -&gt; Boolean</code><br/>
+Returns true if weapon is currently rested.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Weapons | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isWeaponRested">Wiki page</a></p>

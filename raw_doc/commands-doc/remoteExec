@@ -1,0 +1,10 @@
+<b>remoteExec</b><br/>
+<code>params: Anything remoteExec [order: String, [targets: Number | Object | String | Side | Group | Array&lt;Number | Object | String | Side | Group&gt;], [JIP: Boolean | String | Object]] -&gt; Nothing | String</code><br/>
+<code>remoteExec [functionName: String, [targets: Number | Object | String | Side | Group | Array&lt;Anything&gt;], [JIP: Boolean | String | Object | Group]] -&gt; Nothing | String</code><br/>
+Asks the server to execute the given function or script command on the given target machine(s).<br/>
+<ul>
+<li>Functions are executed in the scheduled environment; suspension is allowed.</li>
+<li>Script commands are executed in the unscheduled environment; suspension is not allowed (see #Example 7).</li>
+</ul>
+<p><i>Since: Arma 3 1.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remoteExec">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>allExtensions</b><br/>
+<code>allExtensions -&gt; Array&lt;HashMapUnknown&gt;</code><br/>
+Returns information about all loaded Extensions<br/>
+<p><i>Since: Arma 3 2.18 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allExtensions">Wiki page</a></p>

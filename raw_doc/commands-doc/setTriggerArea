@@ -1,0 +1,6 @@
+<b>setTriggerArea</b><br/>
+<code>trigger: Object setTriggerArea [a: Number, b: Number, angle: Number, isRectangle: Boolean, [c: Number]] -&gt; Nothing</code><br/>
+thumb|300px|Trigger axis a, b and c (*half* of their x, y and z dimensions) Defines the area monitored by the given trigger. The area could be either rectangular or elliptical.<br/>
+Just like with a and b dimensions, c dimension will alter area in opposite directions from the trigger position along z axis. Therefore if the trigger position is on the surface, half of the trigger area will be above the surface and half...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setTriggerArea">Wiki page</a></p>

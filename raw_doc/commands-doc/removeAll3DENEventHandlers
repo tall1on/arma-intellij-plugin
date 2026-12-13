@@ -1,0 +1,5 @@
+<b>removeAll3DENEventHandlers</b><br/>
+<code>removeAll3DENEventHandlers type: String -&gt; Nothing</code><br/>
+Removes all Eden Editor event handlers of given type.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAll3DENEventHandlers">Wiki page</a></p>

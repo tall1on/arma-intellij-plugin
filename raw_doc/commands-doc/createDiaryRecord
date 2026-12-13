@@ -1,0 +1,5 @@
+<b>createDiaryRecord</b><br/>
+<code>player: Object createDiaryRecord [subject: String, textInfo: String | Array&lt;String&gt;, [task: Task], [taskState: &quot;NONE&quot; | &quot;CREATED&quot; | &quot;ASSIGNED&quot; | &quot;SUCCEEDED&quot; | &quot;FAILED&quot; | &quot;CANCELED&quot;], [showTitle: Boolean]] -&gt; DiaryRecord</code><br/>
+Creates a Diary entry. Supported tags and their parameters:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createDiaryRecord">Wiki page</a></p>

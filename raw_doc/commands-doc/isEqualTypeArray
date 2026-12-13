@@ -1,0 +1,5 @@
+<b>isEqualTypeArray</b><br/>
+<code>arr1: Anything isEqualTypeArray arr2: Array&lt;Anything&gt; -&gt; Boolean</code><br/>
+Compares types of all elements of one array to types of all elements of another array. Since Arma 3 v2.09.149634 no additional check is needed to make sure the first argument is an Array.<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Variables, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isEqualTypeArray">Wiki page</a></p>

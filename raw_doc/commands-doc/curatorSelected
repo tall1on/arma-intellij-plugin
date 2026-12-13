@@ -1,0 +1,5 @@
+<b>curatorSelected</b><br/>
+<code>curatorSelected -&gt; [Array&lt;Object&gt;, Array&lt;Group&gt;, Waypoint, Array&lt;String&gt;]</code><br/>
+Returns list of all curator selected items.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorSelected">Wiki page</a></p>

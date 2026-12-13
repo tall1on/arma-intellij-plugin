@@ -1,0 +1,12 @@
+<b>BIS_fnc_addEvidence</b><br/>
+/*******************************************************************************<br/>
+*<br/>
+*	version: 		1.0<br/>
+*	name:			Add evidence<br/>
+*	description:	add an evidence value to global campaign variable<br/>
+*	paramater:		evidence variable name (defined in init.sqf of campaign<br/>
+mission C1) or simply number (scalar)<br/>
+*	return value:	none<br/>
+*<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_addEvidence">Wiki page</a></p>

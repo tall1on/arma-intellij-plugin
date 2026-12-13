@@ -1,0 +1,5 @@
+<b>set3DENLinesVisible</b><br/>
+<code>set3DENLinesVisible [showMap: Boolean, showScene: Boolean] -&gt; Nothing</code><br/>
+Toggle visibility of Eden Editor lines.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set3DENLinesVisible">Wiki page</a></p>

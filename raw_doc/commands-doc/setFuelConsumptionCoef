@@ -1,0 +1,5 @@
+<b>setFuelConsumptionCoef</b><br/>
+<code>vehicle: Object setFuelConsumptionCoef coef: Number -&gt; Nothing</code><br/>
+Sets the fuel consumption coefficient, which is a multiplier of the fuel consumption rate in config. It doesn't affect fuel leakage or refueling.<br/>
+<p><i>Since: Arma 3 2.16 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFuelConsumptionCoef">Wiki page</a></p>

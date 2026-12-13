@@ -1,0 +1,5 @@
+<b>currentMagazineDetailTurret</b><br/>
+<code>vehicle: Object currentMagazineDetailTurret turretPath: TurretPath -&gt; String</code><br/>
+Returns the class name of currently used magazine on specified turret. Use turret path [-1] for driver's turret. Note that a turret is not loaded until unit enters it, so this command will return &quot;&quot;.<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentMagazineDetailTurret">Wiki page</a></p>

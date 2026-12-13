@@ -1,0 +1,6 @@
+<b>lnbText</b><br/>
+<code>control: Control lnbText [row: Number, column: Number] -&gt; String</code><br/>
+<code>lnbText [idc: Number, [row: Number, column: Number]] -&gt; String</code><br/>
+Returns the shown text in the item with the given position of the given 2D listbox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbText">Wiki page</a></p>

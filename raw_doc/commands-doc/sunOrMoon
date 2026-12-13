@@ -1,0 +1,31 @@
+<b>sunOrMoon</b><br/>
+<code>sunOrMoon -&gt; Number</code><br/>
+{ class=&quot;wikitable float-right align-center-col-1&quot; style=&quot;font-size: 0.85em; min-width: 15em&quot;<br/>
+! Time<br/>
+! sunOrMoon<br/>
+12:00<br/>
+1<br/>
+(...)<br/>
+1<br/>
+18:39<br/>
+0.911201<br/>
+18:42<br/>
+0.576303<br/>
+18:45<br/>
+0.240862<br/>
+18:48<br/>
+0<br/>
+(...)<br/>
+0<br/>
+06:00<br/>
+0.695308<br/>
+06:03<br/>
+0.739519<br/>
+06:09<br/>
+1<br/>
+(...)<br/>
+1<br/>
+}<br/>
+Returns the moon to sun transition state in range 0..1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sunOrMoon">Wiki page</a></p>

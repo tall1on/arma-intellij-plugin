@@ -1,0 +1,5 @@
+<b>setPosASLW</b><br/>
+<code>obj: Object setPosASLW pos: Position3dASLW -&gt; Nothing</code><br/>
+Sets the object position above sea surface. The pos array uses the PositionASLW format.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPosASLW">Wiki page</a></p>

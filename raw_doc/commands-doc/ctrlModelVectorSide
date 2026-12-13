@@ -1,0 +1,5 @@
+<b>ctrlModelVectorSide</b><br/>
+<code>ctrlModelVectorSide control: Control -&gt; Vector3d</code><br/>
+Get the provided control model's vectorSide in 3D-Dialogs.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: GUI Control - Object | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlModelVectorSide">Wiki page</a></p>

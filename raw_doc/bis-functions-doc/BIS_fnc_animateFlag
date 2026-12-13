@@ -1,0 +1,5 @@
+<b>BIS_fnc_animateFlag</b><br/>
+<code>BIS_fnc_animateFlag [flag: Object, phase: Number, instant: Boolean | Number] -&gt; Nothing</code><br/>
+Smoothly animates given flag from current position on the flag pole to the given position. When flag animation is done, the [scripted event handler](Arma 3: Scripted Event Handlers) [&quot;FlagAnimationDone&quot;](Arma 3: Scripted Event Handlers#BIS_fnc_animateFlag) is called.<br/>
+<p><i>Since: Arma 3 1.68 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_animateFlag">Wiki page</a></p>

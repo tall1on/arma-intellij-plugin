@@ -1,0 +1,7 @@
+<b>setLightIntensity</b><br/>
+<code>light: Object setLightIntensity value: Number -&gt; Nothing</code><br/>
+Sets intensity of light directly. setLightBrightness uses setLightIntensity internally, therefore avoid using setLightBrightness alltogether to avoid confusion<br/>
+Intensity formula is as follows (IF SET VIA setLightBrightness): Intensity = Brightness ^ 2 * 2500;<br/>
+&lt;spoiler text=&quot;Test code&quot;&gt;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightIntensity">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>joinAsSilent</b><br/>
+<code>unit: Object joinAsSilent [group: Group, id: Number] -&gt; Nothing</code><br/>
+Joins the unit to the given group, if position id is available, this one is used. Avoid any radio communication related to joining.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/joinAsSilent">Wiki page</a></p>

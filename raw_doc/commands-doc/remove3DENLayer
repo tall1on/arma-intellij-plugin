@@ -1,0 +1,6 @@
+<b>remove3DENLayer</b><br/>
+<code>remove3DENLayer layerID: Number -&gt; Boolean</code><br/>
+Remove Eden Editor editing layer.<br/>
+delete3DENEntities seems to be more reliable.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/remove3DENLayer">Wiki page</a></p>

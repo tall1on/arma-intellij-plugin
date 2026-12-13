@@ -1,0 +1,7 @@
+<b>BIS_fnc_tridentSetRelationship</b><br/>
+<code>BIS_fnc_tridentSetRelationship [side1: Side, side2: Side, value: Number, absolute: Boolean] -&gt; Number</code><br/>
+Set relationship of competing Trident sides.<br/>
+When the value reaches threshold, side relationship will change.<br/>
+The value slowly decreases towards 0.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_tridentSetRelationship">Wiki page</a></p>

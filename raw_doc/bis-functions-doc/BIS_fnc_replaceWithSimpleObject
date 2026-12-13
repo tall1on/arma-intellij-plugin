@@ -1,0 +1,10 @@
+<b>BIS_fnc_replaceWithSimpleObject</b><br/>
+<code>BIS_fnc_replaceWithSimpleObject [object: Object] -&gt; Object</code><br/>
+Replaces a normal object with a Simple Object.<br/>
+Object must not contain any crew and must be placed on the ground.<br/>
+<ul>
+<li>Useful if you do not have access to simple object adjustment data - e.g. in case of unsupported/discontinued asset.</li>
+<li>All official assets have the adjustment data defined in config.</li>
+</ul>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_replaceWithSimpleObject">Wiki page</a></p>

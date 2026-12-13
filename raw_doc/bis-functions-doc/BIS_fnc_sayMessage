@@ -1,0 +1,5 @@
+<b>BIS_fnc_sayMessage</b><br/>
+<code>BIS_fnc_sayMessage [speaker: Object | Side, message: String, [channel: String | Number]] -&gt; Boolean</code><br/>
+Make a speaker say a message.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sayMessage">Wiki page</a></p>

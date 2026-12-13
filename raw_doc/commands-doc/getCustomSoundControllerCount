@@ -1,0 +1,5 @@
+<b>getCustomSoundControllerCount</b><br/>
+<code>getCustomSoundControllerCount vehicle: Object -&gt; Number</code><br/>
+Returns current number of custom sound controllers supported by the engine for the given vehicle (currently 32)<br/>
+<p><i>Since: Arma 3 1.86 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getCustomSoundControllerCount">Wiki page</a></p>

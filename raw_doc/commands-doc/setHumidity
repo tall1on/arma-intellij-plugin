@@ -1,0 +1,5 @@
+<b>setHumidity</b><br/>
+<code>setHumidity humidity: Number -&gt; Nothing</code><br/>
+Sets surface humidity. Affects how footsteps sound (dry / wet). humidity is increasing when raining and decreasing when not raining. Exception is if the rain is set with 'snow' flag, then humidity is not updated.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setHumidity">Wiki page</a></p>

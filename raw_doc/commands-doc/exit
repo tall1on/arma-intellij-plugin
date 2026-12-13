@@ -1,0 +1,5 @@
+<b>exit</b><br/>
+<code>exit -&gt; Nothing</code><br/>
+Stops the execution of a SQS script.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/exit">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>createTrigger</b><br/>
+<code>createTrigger [type: String, position: Position2d | Position3d | Object, [makeGlobal: Boolean]] -&gt; Object</code><br/>
+Creates a trigger of the given type and at the given position. The type must be a class name in *CfgNonAIVehicles* or *CfgVehicles* with &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;simulation = detector&lt;/syntaxhighlight&gt;. An array containing all units that have activated the trigger is available via list triggerobj. Since triggers are <b>Objects</b>, commands such as getPosASL, setPosASL, deleteVehicle etc. work on...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createTrigger">Wiki page</a></p>

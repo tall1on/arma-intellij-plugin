@@ -1,0 +1,5 @@
+<b>setThrottleRTD</b><br/>
+<code>helicopterRTD: Object setThrottleRTD [value: Number, engineIndex: Number] -&gt; Nothing</code><br/>
+Set the throttle for the given engine(s) of a helicopter.<br/>
+<p><i>Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setThrottleRTD">Wiki page</a></p>

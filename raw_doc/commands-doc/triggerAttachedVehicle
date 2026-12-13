@@ -1,0 +1,5 @@
+<b>triggerAttachedVehicle</b><br/>
+<code>triggerAttachedVehicle trigger: Object -&gt; Object</code><br/>
+Returns vehicle attached to the trigger (for example using triggerAttachVehicle).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerAttachedVehicle">Wiki page</a></p>

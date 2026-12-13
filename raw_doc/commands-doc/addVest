@@ -1,0 +1,5 @@
+<b>addVest</b><br/>
+<code>unit: Object addVest type: String -&gt; Nothing</code><br/>
+Create a new vest and try to link it into vest slot.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addVest">Wiki page</a></p>

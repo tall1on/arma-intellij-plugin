@@ -1,0 +1,7 @@
+<b>setPlayerRespawnTime</b><br/>
+<code>setPlayerRespawnTime interval: Number -&gt; Nothing</code><br/>
+Sets the time interval (in seconds) that the player must wait before respawn, for the next respawn only.<br/>
+It resets to mission default on mission start.<br/>
+In Single Player or when respawn type is GROUP or SIDE in Multiplayer, setting player respawn time has no effect, and playerRespawnTime will always return -1.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPlayerRespawnTime">Wiki page</a></p>

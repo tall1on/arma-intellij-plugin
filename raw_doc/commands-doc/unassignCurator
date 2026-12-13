@@ -1,0 +1,5 @@
+<b>unassignCurator</b><br/>
+<code>unassignCurator curatorObj: Object -&gt; Nothing</code><br/>
+Unassign curator (will destroy both sides of connection).<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/unassignCurator">Wiki page</a></p>

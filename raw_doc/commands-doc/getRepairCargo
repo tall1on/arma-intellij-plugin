@@ -1,0 +1,5 @@
+<b>getRepairCargo</b><br/>
+<code>getRepairCargo vehicle: Object -&gt; Number</code><br/>
+Returns the amount (1 is full) of repair resources in the cargo space of a repair vehicle. Since Arma 3 v1.96 the return value for vehicles that are not configured to have ability to repair other vehicles is -1. (Prior to that the value was negative infinity)<br/>
+<p><i>Since: Arma 3 0.56 | Groups: Vehicle Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRepairCargo">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>createVehicleCrew</b><br/>
+<code>createVehicleCrew vehicle: Object -&gt; Group</code><br/>
+<code>group: Group createVehicleCrew vehicle: Object -&gt; Group</code><br/>
+<code>side: Side createVehicleCrew vehicle: Object -&gt; Group</code><br/>
+Creates vehicle crew corresponding to the provided vehicle's faction. If the vehicle is already occupied, the command will only create missing crew in the existing vehicle's group.<br/>
+<p><i>Since: Arma 3 0.76 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createVehicleCrew">Wiki page</a></p>

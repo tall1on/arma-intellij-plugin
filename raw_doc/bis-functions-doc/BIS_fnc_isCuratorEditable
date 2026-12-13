@@ -1,0 +1,5 @@
+<b>BIS_fnc_isCuratorEditable</b><br/>
+<code>BIS_fnc_isCuratorEditable [object: Object] -&gt; Boolean</code><br/>
+Return true if given object is editable by player (when he's curator).<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isCuratorEditable">Wiki page</a></p>

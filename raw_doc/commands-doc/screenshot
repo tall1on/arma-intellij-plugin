@@ -1,0 +1,31 @@
+<b>screenshot</b><br/>
+<code>screenshot filename: String -&gt; Boolean</code><br/>
+{ class=&quot;wikitable align-center-col-2 float-right&quot;<br/>
+! Post-Process Effect<br/>
+! Active in<br/>
+screenshot<br/>
+ColorInversion<br/>
+unchecked<br/>
+FilmGrain<br/>
+unchecked<br/>
+ColorCorrections<br/>
+unchecked<br/>
+DynamicBlur<br/>
+checked<br/>
+WetDistortion<br/>
+checked<br/>
+ChromaticAberration<br/>
+checked<br/>
+RadialBlur<br/>
+checked<br/>
+SSAO<br/>
+unknown<br/>
+Resolution<br/>
+checked<br/>
+}<br/>
+Takes a screenshot of the 3D scene and saves it to the provided filename.<br/>
+<ul>
+<li>Only the 3D scene is captured, no...</li>
+</ul>
+<p><i>Since: Arma 3 1.60 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/screenshot">Wiki page</a></p>

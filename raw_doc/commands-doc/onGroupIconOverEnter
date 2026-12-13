@@ -1,0 +1,6 @@
+<b>onGroupIconOverEnter</b><br/>
+<code>onGroupIconOverEnter command: String | Code -&gt; Nothing</code><br/>
+Defines an action performed when player moves pointer over group marker (3D or in a map). The code will execute continuously while pointer is over icon.<br/>
+Since Mission Event Handler]] exists and should be used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onGroupIconOverEnter">Wiki page</a></p>

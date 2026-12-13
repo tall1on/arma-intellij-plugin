@@ -1,0 +1,7 @@
+<b>addItemCargo</b><br/>
+<code>box: Object addItemCargo [item: String, count: Number] -&gt; Nothing</code><br/>
+Creates new items and stores them in given container.<br/>
+Works with items, weapons, magazines, equipment and glasses but not backpacks.<br/>
+In the latter case use addBackpackCargo instead. For the global variant, see addItemCargoGlobal.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Vehicle Inventory | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addItemCargo">Wiki page</a></p>

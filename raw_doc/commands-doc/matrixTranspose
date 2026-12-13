@@ -1,0 +1,8 @@
+<b>matrixTranspose</b><br/>
+<code>matrixTranspose matrix: Array&lt;Array&lt;Number&gt;&gt; -&gt; Array&lt;Array&lt;Number&gt;&gt;</code><br/>
+thumb|Matrix transposition<br/>
+Returns <a href="https://en.wikipedia.org/wiki/Transpose">transposed</a> version of the given matrix.<br/>
+The matrix is an Array of rows.<br/>
+Each row is an Array of corresponding column values for the row. The minimum number of rows is 1.<br/>
+<p><i>Since: Arma 3 1.92 | Groups: Math, Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/matrixTranspose">Wiki page</a></p>

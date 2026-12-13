@@ -1,0 +1,5 @@
+<b>speed</b><br/>
+<code>speed object: Object -&gt; Number</code><br/>
+Object speed (in km/h). Returns relative speed of given object along Y axis. An equivalent to: 3.6 * (velocityModelSpace _obj select 1)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/speed">Wiki page</a></p>

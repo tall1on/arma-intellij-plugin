@@ -1,0 +1,5 @@
+<b>BIS_fnc_unitPlaySimple</b><br/>
+<code>BIS_fnc_unitPlaySimple [unit: Object, data: Array&lt;Anything&gt;, [varDone: [Object | Group | Namespace, String]], [stateIgnore: Boolean], [debug: Boolean], [sleep: Number], [skipTime: Number]] -&gt; ScriptHandle</code><br/>
+Plays back input movement data on input unit. Simplified.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitPlaySimple">Wiki page</a></p>

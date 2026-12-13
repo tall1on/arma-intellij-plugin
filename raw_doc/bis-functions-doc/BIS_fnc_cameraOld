@@ -1,0 +1,5 @@
+<b>BIS_fnc_cameraOld</b><br/>
+<code>BIS_fnc_cameraOld [[target: Object]] -&gt; ScriptHandle</code><br/>
+Classic camera script, replaced by the Splendid™ BIS_fnc_camera.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_cameraOld">Wiki page</a></p>

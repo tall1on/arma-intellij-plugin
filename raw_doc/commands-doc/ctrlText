@@ -1,0 +1,9 @@
+<b>ctrlText</b><br/>
+<code>ctrlText idc: Number -&gt; String</code><br/>
+<code>ctrlText controlName: Control -&gt; String</code><br/>
+Returns the text of a control of the currently active user dialog. This command can be used on static texts, buttons, edit lines and active texts as well as for images, where it returns the image path. Does not work on HTML control and returns empty string &quot;&quot;. Since (arma3 2.05) supported control types are:<br/>
+<ul>
+<li>CT_STATIC</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlText">Wiki page</a></p>

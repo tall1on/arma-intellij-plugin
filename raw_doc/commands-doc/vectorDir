@@ -1,0 +1,6 @@
+<b>vectorDir</b><br/>
+<code>vectorDir object: Object -&gt; Vector3d</code><br/>
+thumb|right|An object with its [[vectorDir, vectorUp and vectorSide (vectors not to scale)]]<br/>
+Returns an object's direction vector in world space.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Vectors | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorDir">Wiki page</a></p>

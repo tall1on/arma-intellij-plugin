@@ -1,0 +1,5 @@
+<b>displayRemoveEventHandler</b><br/>
+<code>display: Display displayRemoveEventHandler [handlerType: String, id: Number] -&gt; Nothing</code><br/>
+Remove a given event handler from the given display.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayRemoveEventHandler">Wiki page</a></p>

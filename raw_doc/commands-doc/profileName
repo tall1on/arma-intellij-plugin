@@ -1,0 +1,5 @@
+<b>profileName</b><br/>
+<code>profileName -&gt; String</code><br/>
+Returns currently chosen user profile name. For Steam profile name see profileNameSteam.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/profileName">Wiki page</a></p>

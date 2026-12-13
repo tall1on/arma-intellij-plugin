@@ -1,0 +1,24 @@
+<b>inputController</b><br/>
+<code>inputController input: Number -&gt; Number</code><br/>
+Returns the state of controller inputs. The controller is a standard XBOX controller which is selected with Windows XBOX controller scheme. The input can be:<br/>
+<ul>
+<li>XBOX_A 0</li>
+<li>XBOX_B 1</li>
+<li>XBOX_X 2</li>
+<li>XBOX_Y 3</li>
+<li>XBOX_Up 4</li>
+<li>XBOX_Down 5</li>
+<li>XBOX_Left 6</li>
+<li>XBOX_Right 7</li>
+<li>XBOX_Start 8</li>
+<li>XBOX_Back 9</li>
+<li>XBOX_LeftBumper 10</li>
+<li>XBOX_RightBumper 11</li>
+<li>XBOX_LeftTrigger 12</li>
+<li>XBOX_RightTrigger 13</li>
+<li>XBOX_LeftThumb 14</li>
+<li>XBOX_RightThumb 15</li>
+</ul>
+*...<br/>
+<p><i>Since: Arma 3 2.08 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/inputController">Wiki page</a></p>

@@ -1,0 +1,20 @@
+<b>forceUnicode</b><br/>
+<code>forceUnicode mode: -1 -&gt; Anything</code><br/>
+List of the commands that work with forceUnicode<br/>
+<ul>
+<li>copyFromClipboard</li>
+<li>copyToClipboard</li>
+<li>count</li>
+<li>find</li>
+<li>in</li>
+<li>insert</li>
+<li>reverse</li>
+<li>select</li>
+<li>splitString</li>
+<li>trim</li>
+<li>regexFind</li>
+<li>regexMatch</li>
+<li>regexReplace</li>
+</ul>
+<p><i>Since: Arma 3 2.02 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forceUnicode">Wiki page</a></p>

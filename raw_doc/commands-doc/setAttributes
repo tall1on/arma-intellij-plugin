@@ -1,0 +1,7 @@
+<b>setAttributes</b><br/>
+<code>text: String | StructuredText setAttributes [nameN: String, valueN: String, ...] -&gt; StructuredText</code><br/>
+Returns a Structured Text created from the given structured text and sets attributes to the given values.<br/>
+Even though command accepts plain String too, the argument should be Structured Text in order for the set attributes to have an effect.<br/>
+Additionally the result of the command should be fed to composeText (See #Example 1) or formatText.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAttributes">Wiki page</a></p>

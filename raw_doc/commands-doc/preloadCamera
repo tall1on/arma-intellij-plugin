@@ -1,0 +1,5 @@
+<b>preloadCamera</b><br/>
+<code>preloadCamera position: Position -&gt; Boolean</code><br/>
+Preload all textures and models around given Position to avoid visual artifacts after camera is moved.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preloadCamera">Wiki page</a></p>

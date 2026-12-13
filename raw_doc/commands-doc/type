@@ -1,0 +1,6 @@
+<b>type</b><br/>
+<code>type location: Location -&gt; String</code><br/>
+<code>type task: Task -&gt; String</code><br/>
+Returns a string of a Location's class name or Task's name (same as taskName).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations, Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/type">Wiki page</a></p>

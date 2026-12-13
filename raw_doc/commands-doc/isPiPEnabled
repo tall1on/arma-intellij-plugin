@@ -1,0 +1,5 @@
+<b>isPiPEnabled</b><br/>
+<code>isPiPEnabled -&gt; Boolean</code><br/>
+Returns whether Picture-In-Picture video option (Render to Texture) is enabled or not.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isPiPEnabled">Wiki page</a></p>

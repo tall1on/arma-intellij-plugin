@@ -1,0 +1,5 @@
+<b>BIS_fnc_endMission</b><br/>
+<code>BIS_fnc_endMission [endName: String | [Anything, Anything], [isVictory: Boolean], [fadeType: Boolean | Number], [playMusic: Boolean], [cancelTasks: Boolean]] -&gt; Boolean</code><br/>
+Ends mission with a signature shot or a fade effect, marks it finished for Steam and activates a key in format activateKey format [&quot;BIS_%1.%2_done&quot;, missionName, worldName];.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_endMission">Wiki page</a></p>

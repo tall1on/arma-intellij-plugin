@@ -1,0 +1,5 @@
+<b>hcSetGroup</b><br/>
+<code>unit: Object hcSetGroup [group: Group, [groupName: String], [team: &quot;teamMain&quot; | &quot;teamRed&quot; | &quot;teamGreen&quot; | &quot;teamBlue&quot; | &quot;teamYellow&quot;]] -&gt; Nothing</code><br/>
+Add group to unit's high command bar.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hcSetGroup">Wiki page</a></p>

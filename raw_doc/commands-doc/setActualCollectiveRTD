@@ -1,0 +1,11 @@
+<b>setActualCollectiveRTD</b><br/>
+<code>helicopterRTD: Object setActualCollectiveRTD value: Number -&gt; Nothing</code><br/>
+Sets the collective pitch control to a specific position, regardless of input devices (until those are changed).<br/>
+<ul>
+<li>0: collective fully down</li>
+<li>~0.7: approximate stable hover position</li>
+<li>1: collective fully up</li>
+</ul>
+afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setActualCollectiveRTD">Wiki page</a></p>

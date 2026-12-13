@@ -1,0 +1,5 @@
+<b>BIS_fnc_bloodEffect</b><br/>
+<code>BIS_fnc_bloodEffect [10: Number] -&gt; Nothing</code><br/>
+Adds the bleeding effect post-processing effect to the players screen.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_bloodEffect">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_removeDestroyedCuratorEditableObjects</b><br/>
+<code>BIS_fnc_removeDestroyedCuratorEditableObjects [object: Object, parentClasses: Array&lt;String&gt;] -&gt; Boolean</code><br/>
+Make destroyed curator objects non-editable.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_removeDestroyedCuratorEditableObjects">Wiki page</a></p>

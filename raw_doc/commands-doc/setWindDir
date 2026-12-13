@@ -1,0 +1,6 @@
+<b>setWindDir</b><br/>
+<code>time: Number setWindDir value: Number -&gt; Nothing</code><br/>
+<code>setWindDir direction: Position2d -&gt; Nothing</code><br/>
+Changes the wind direction smoothly.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWindDir">Wiki page</a></p>

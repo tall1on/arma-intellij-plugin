@@ -1,0 +1,5 @@
+<b>formatText</b><br/>
+<code>formatText [format: String, argumentN: Anything, ...] -&gt; StructuredText</code><br/>
+Creates a Structured Text similar to format command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Structured Text | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/formatText">Wiki page</a></p>

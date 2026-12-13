@@ -1,0 +1,5 @@
+<b>enableMimics</b><br/>
+<code>unit: Object enableMimics enabled: Boolean -&gt; Nothing</code><br/>
+Enables/disables mimics on a given unit.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableMimics">Wiki page</a></p>

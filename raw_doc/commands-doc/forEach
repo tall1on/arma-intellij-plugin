@@ -1,0 +1,7 @@
+<b>forEach</b><br/>
+<code>code: Code forEach array: Array&lt;Anything&gt; -&gt; Anything</code><br/>
+<code>code: Code forEach hashMap: HashMapUnknown -&gt; Anything</code><br/>
+Executes the given command(s) on every item of an Array or a HashMap.<br/>
+Since _x]] is always private to the forEach block so it is safe to nest them (see #Example 8).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow, Arrays, HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/forEach">Wiki page</a></p>

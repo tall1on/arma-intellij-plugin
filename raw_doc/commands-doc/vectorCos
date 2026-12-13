@@ -1,0 +1,5 @@
+<b>vectorCos</b><br/>
+<code>vector1: Vector3d | Vector2d vectorCos vector2: Vector3d | Vector2d -&gt; Number</code><br/>
+Cosine of angle between two 3D or 2D vectors.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorCos">Wiki page</a></p>

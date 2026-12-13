@@ -1,0 +1,5 @@
+<b>BIS_fnc_shakeMap</b><br/>
+<code>BIS_fnc_shakeMap [duration: Number, magnitude: Number, center: Position] -&gt; Nothing</code><br/>
+&quot;Camera shake&quot; function for the map. Shakes the map for a given amount of time with a given amount of force around the given camera center. Exits if map is not open.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_shakeMap">Wiki page</a></p>

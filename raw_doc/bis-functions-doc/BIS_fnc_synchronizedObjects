@@ -1,0 +1,5 @@
+<b>BIS_fnc_synchronizedObjects</b><br/>
+<code>BIS_fnc_synchronizedObjects [object: Object, filter: String | Array&lt;String&gt;, [preciseMatch: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Get all objects of given type directly synchronised to the given object. Works in Eden Editor too.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_synchronizedObjects">Wiki page</a></p>

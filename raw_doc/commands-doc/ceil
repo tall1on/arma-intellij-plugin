@@ -1,0 +1,5 @@
+<b>ceil</b><br/>
+<code>ceil x: Number -&gt; Number</code><br/>
+The ceil value of x.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ceil">Wiki page</a></p>

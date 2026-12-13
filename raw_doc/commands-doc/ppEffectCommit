@@ -1,0 +1,7 @@
+<b>ppEffectCommit</b><br/>
+<code>effect: String ppEffectCommit commit: Number -&gt; Nothing</code><br/>
+<code>handle: Number ppEffectCommit commit: Number -&gt; Nothing</code><br/>
+<code>handles: Array&lt;Number&gt; ppEffectCommit commit: Number -&gt; Nothing</code><br/>
+Commit post process effect in given time.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectCommit">Wiki page</a></p>

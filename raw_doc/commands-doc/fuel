@@ -1,0 +1,5 @@
+<b>fuel</b><br/>
+<code>fuel vehicle: Object -&gt; Number</code><br/>
+Checks how much fuel is left in the gas tank of a vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/fuel">Wiki page</a></p>

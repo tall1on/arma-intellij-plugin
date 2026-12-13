@@ -1,0 +1,5 @@
+<b>BIS_fnc_toUpperDisplayTexts</b><br/>
+<code>BIS_fnc_toUpperDisplayTexts [displayClass: String, controlClasses: Array&lt;String&gt;, [blacklist: Array&lt;String&gt;]] -&gt; Nothing</code><br/>
+Converts text of selected classes in one display to upper-case except classes with name <b>PlayersName</b>. Also searches inside CT_CONTROLS_GROUPs.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_toUpperDisplayTexts">Wiki page</a></p>

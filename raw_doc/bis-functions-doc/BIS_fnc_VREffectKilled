@@ -1,0 +1,5 @@
+<b>BIS_fnc_VREffectKilled</b><br/>
+<code>BIS_fnc_VREffectKilled [object: Object, [instant: Boolean], [delay: Number]] -&gt; Boolean</code><br/>
+Delete body of a virtual soldier after he's killed.<br/>
+<p><i>Since: Arma 3 1.24 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_VREffectKilled">Wiki page</a></p>

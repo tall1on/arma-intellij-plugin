@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_getInterpMode</b><br/>
+<code>BIS_fnc_timeline_getInterpMode [timeline: Object] -&gt; 0 | 1 | 2 | 3 | 4 | 5</code><br/>
+Returns the timeline interp mode index.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_getInterpMode">Wiki page</a></p>

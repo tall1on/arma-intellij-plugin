@@ -1,0 +1,6 @@
+<b>BIS_fnc_diagVehicleIcons</b><br/>
+<code>BIS_fnc_diagVehicleIcons [[parentClass: String], [position: Position], [map: Control]] -&gt; Nothing</code><br/>
+Previews all vehicle icons on map.<br/>
+This function is broken as it uses bad arguments for BIS_fnc_returnParents (<b>line 35</b>, &quot;&quot; instead of true)<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagVehicleIcons">Wiki page</a></p>

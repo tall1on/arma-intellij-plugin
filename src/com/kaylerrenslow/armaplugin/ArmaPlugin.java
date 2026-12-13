@@ -1,6 +1,7 @@
 package com.kaylerrenslow.armaplugin;
 
 import com.intellij.openapi.module.Module;
+import com.intellij.openapi.roots.ModuleRootManager;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.kaylerrenslow.armaplugin.lang.sqf.SQFStatic;
 import org.jetbrains.annotations.NotNull;
@@ -35,17 +36,16 @@ public class ArmaPlugin {
 		final String tempFolder = "/armaplugin-temp";
 
 		//find a place to save parse data
-		VirtualFile imlVirtFile = module.getModuleFile();
-		if (imlVirtFile == null) {
+		// Module.getModuleFile() is internal API; use the first content root
+		// (the module directory) instead.
+		VirtualFile[] contentRoots = ModuleRootManager.getInstance(module).getContentRoots();
+		VirtualFile imlDir = contentRoots.length > 0 ? contentRoots[0] : null;
+		if (imlDir == null) {
 			String projectBasePath = module.getProject().getBasePath();
 			if (projectBasePath == null) {
 				return null;
 			}
 			return projectBasePath + tempFolder;
-		}
-		VirtualFile imlDir = imlVirtFile.getParent();
-		if (imlDir == null) {
-			return null;
 		}
 		return imlDir.getPath() + tempFolder;
 	}

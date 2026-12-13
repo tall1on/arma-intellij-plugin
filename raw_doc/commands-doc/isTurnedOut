@@ -1,0 +1,5 @@
+<b>isTurnedOut</b><br/>
+<code>isTurnedOut unit: Object -&gt; Boolean</code><br/>
+Returns true if given unit is turned out, otherwise false. The output changes to true after unit finished turning out, however will change to false almost immediately after unit is ordered to turn in.<br/>
+<p><i>Since: Arma 3 1.42 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isTurnedOut">Wiki page</a></p>

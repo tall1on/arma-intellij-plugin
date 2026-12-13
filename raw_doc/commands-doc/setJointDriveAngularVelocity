@@ -1,0 +1,7 @@
+<b>setJointDriveAngularVelocity</b><br/>
+<code>joint: Object | NetObject setJointDriveAngularVelocity velocity: Vector3d -&gt; Nothing</code><br/>
+WIP Requires that a swing+twist or SLERP &quot;drive&quot; has been configured in attachChild.<br/>
+Sets the joints target angular velocity (orientation relative to the joint's own orientation).<br/>
+The drive will then behave like a spring (springParameters are configured in the drive), trying to accelerate the child object to the desired velocity.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setJointDriveAngularVelocity">Wiki page</a></p>

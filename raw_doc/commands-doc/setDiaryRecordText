@@ -1,0 +1,5 @@
+<b>setDiaryRecordText</b><br/>
+<code>unit: Object setDiaryRecordText [[subject: String, diaryRecord: DiaryRecord], [title: String, text: String, [icon: String]]] -&gt; Nothing</code><br/>
+Set text of a log record.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDiaryRecordText">Wiki page</a></p>

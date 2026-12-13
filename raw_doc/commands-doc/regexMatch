@@ -1,0 +1,5 @@
+<b>regexMatch</b><br/>
+<code>haystack: String regexMatch pattern: String -&gt; Boolean</code><br/>
+Returns whether the *haystack* matches the *pattern*.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Strings - Regular Expression | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/regexMatch">Wiki page</a></p>

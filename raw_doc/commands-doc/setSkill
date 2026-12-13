@@ -1,0 +1,6 @@
+<b>setSkill</b><br/>
+<code>unit: Object setSkill skill: Number -&gt; Nothing</code><br/>
+<code>unit: Object setSkill [skillName: &quot;general&quot; | &quot;courage&quot; | &quot;aimingAccuracy&quot; | &quot;aimingShake&quot; | &quot;aimingSpeed&quot; | &quot;commanding&quot; | ..., value: Number] -&gt; Nothing</code><br/>
+Sets the skill level of given unit. The value of a sub-skill is interpolated into a range defined in CfgAISkill.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: AI Behaviour | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setSkill">Wiki page</a></p>

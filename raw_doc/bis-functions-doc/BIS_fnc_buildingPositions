@@ -1,0 +1,5 @@
+<b>BIS_fnc_buildingPositions</b><br/>
+<code>BIS_fnc_buildingPositions [building: Object, [maxPositions: Number]] -&gt; Array&lt;Anything&gt;</code><br/>
+Get all available positions within a building or structure.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_buildingPositions">Wiki page</a></p>

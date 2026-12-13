@@ -1,0 +1,20 @@
+<b>assignTeam</b><br/>
+<code>unit: Object assignTeam team: &quot;MAIN&quot; | &quot;RED&quot; | &quot;GREEN&quot; | &quot;BLUE&quot; | &quot;YELLOW&quot; -&gt; Nothing</code><br/>
+{ class=&quot;wikitable float-right align-center&quot;<br/>
+! Team<br/>
+! Value<br/>
+White<br/>
+&quot;MAIN&quot;<br/>
+Red<br/>
+&quot;RED&quot;<br/>
+Green<br/>
+&quot;GREEN&quot;<br/>
+Blue<br/>
+&quot;BLUE&quot;<br/>
+Yellow<br/>
+&quot;YELLOW&quot;<br/>
+}<br/>
+Assigns the unit (in case of a vehicle, its commander) to the given team. Team is an option in group control (unit management) menu that allows to split player group in teams and then give bulk order to separate teams.<br/>
+In order to operate properly, the command requires specific...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignTeam">Wiki page</a></p>

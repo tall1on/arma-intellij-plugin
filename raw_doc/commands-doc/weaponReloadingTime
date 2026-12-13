@@ -1,0 +1,5 @@
+<b>weaponReloadingTime</b><br/>
+<code>vehicle: Object weaponReloadingTime [gunner: Object, muzzleName: String] -&gt; Number</code><br/>
+Returns current ammo round reloading phase. For a magazine reloading phase see weaponState command.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/weaponReloadingTime">Wiki page</a></p>

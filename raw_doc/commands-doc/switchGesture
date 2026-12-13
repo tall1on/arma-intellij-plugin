@@ -1,0 +1,7 @@
+<b>switchGesture</b><br/>
+<code>soldier: Object switchGesture moveName: String -&gt; Nothing</code><br/>
+<code>soldier: Object switchGesture [moveName: String, [time: Number], [blendFactor: Number], [resetAim: Boolean]] -&gt; Nothing</code><br/>
+When used on a person,the given move is started immediately (without transition).<br/>
+Since (arma3 2.18)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/switchGesture">Wiki page</a></p>

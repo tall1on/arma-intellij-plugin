@@ -1,0 +1,5 @@
+<b>saveIdentity</b><br/>
+<code>unit: Object saveIdentity name: String -&gt; Boolean</code><br/>
+Saves units's identity to Objects.sav file in campaign directory as entry name.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/saveIdentity">Wiki page</a></p>

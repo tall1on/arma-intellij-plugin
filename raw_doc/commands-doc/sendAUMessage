@@ -1,0 +1,5 @@
+<b>sendAUMessage</b><br/>
+<code>sendAUMessage [clientList: Array&lt;Anything&gt;, command: String] -&gt; Nothing</code><br/>
+Send the command to the list of clients.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sendAUMessage">Wiki page</a></p>

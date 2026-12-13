@@ -1,0 +1,6 @@
+<b>infoPanelComponents</b><br/>
+<code>unit: Object infoPanelComponents panelID: String -&gt; [String, String, Boolean]</code><br/>
+<code>[unit: Object, turretPath: TurretPath] infoPanelComponents panelID: String -&gt; [String, String, Boolean]</code><br/>
+Returns array of all components available to given object info panel.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Custom Panels | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/infoPanelComponents">Wiki page</a></p>

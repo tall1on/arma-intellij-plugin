@@ -1,0 +1,5 @@
+<b>BIS_fnc_crewCount</b><br/>
+<code>BIS_fnc_crewCount [vehicle: String, includeCargo: Boolean] -&gt; Number</code><br/>
+Function that counts amount of seats, both for crew and cargo seats.<br/>
+<p><i>Since: Arma 3 1.08 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_crewCount">Wiki page</a></p>

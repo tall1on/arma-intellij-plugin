@@ -1,0 +1,5 @@
+<b>BIS_fnc_customGPS</b><br/>
+<code>BIS_fnc_customGPS [path: String, [deltaX: Number], [deltaY: Number]] -&gt; Boolean</code><br/>
+Replaces GPS frame.<br/>
+<p><i>Since: Arma 3 0.50 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_customGPS">Wiki page</a></p>

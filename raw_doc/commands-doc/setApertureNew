@@ -1,0 +1,10 @@
+<b>setApertureNew</b><br/>
+<code>setApertureNew [minimum: Number, standard: Number, maximum: Number, luminance: Number] -&gt; Nothing</code><br/>
+<code>setApertureNew [reset: Number] -&gt; Nothing</code><br/>
+Sets custom camera aperture when HDR is enabled. Provided values should be set such as *minimum* &amp;lte; *standard* &amp;lte; *maximum*.<br/>
+<ul>
+<li>This command has to be executed after mission start: be sure to use e.g sleep 0.1; for it to take effect.</li>
+<li>If HDR is enabled (it is by default), when setAperture value is used it also forces setApertureNew to the following values: [value, value, value, 1]. Execute...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control, Lights | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setApertureNew">Wiki page</a></p>

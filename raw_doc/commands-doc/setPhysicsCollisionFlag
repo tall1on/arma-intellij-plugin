@@ -1,0 +1,5 @@
+<b>setPhysicsCollisionFlag</b><br/>
+<code>object: Object setPhysicsCollisionFlag value: Boolean -&gt; Nothing</code><br/>
+Sets physics collision flags for PhysX and geometry LODs. Roadway LOD interactions remain.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: PhysX | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPhysicsCollisionFlag">Wiki page</a></p>

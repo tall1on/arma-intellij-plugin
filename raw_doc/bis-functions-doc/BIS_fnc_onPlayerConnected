@@ -1,0 +1,5 @@
+<b>BIS_fnc_onPlayerConnected</b><br/>
+<code>BIS_fnc_onPlayerConnected [code: Code | String, params: Anything] -&gt; Boolean</code><br/>
+Executes code on server every time a player joins the scenario (after unit selection).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_onPlayerConnected">Wiki page</a></p>

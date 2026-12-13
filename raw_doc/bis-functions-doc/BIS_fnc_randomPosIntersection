@@ -1,0 +1,5 @@
+<b>BIS_fnc_randomPosIntersection</b><br/>
+<code>BIS_fnc_randomPosIntersection [firstCircle: Object | String | [Position2d, Number], secondCircle: Object | String | [Position2d, Number], [positioning1: Number], [positioning2: Number]] -&gt; Position2d</code><br/>
+Returns random 2D position inside the intersection of two circles. [-1,-1] is returned if the circles do not intersect.<br/>
+<p><i>Since: Arma 3 1.82 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_randomPosIntersection">Wiki page</a></p>

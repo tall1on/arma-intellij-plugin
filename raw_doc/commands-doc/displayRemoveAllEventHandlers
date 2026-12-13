@@ -1,0 +1,5 @@
+<b>displayRemoveAllEventHandlers</b><br/>
+<code>display: Display displayRemoveAllEventHandlers eventName: String -&gt; Nothing</code><br/>
+Remove all event handlers from the given display.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Event Handlers, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayRemoveAllEventHandlers">Wiki page</a></p>

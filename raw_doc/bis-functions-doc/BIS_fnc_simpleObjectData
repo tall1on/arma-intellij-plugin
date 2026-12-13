@@ -1,0 +1,5 @@
+<b>BIS_fnc_simpleObjectData</b><br/>
+<code>BIS_fnc_simpleObjectData [classname: Object | String] -&gt; [Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything]</code><br/>
+Get complete data needed for simple object creation.<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_simpleObjectData">Wiki page</a></p>

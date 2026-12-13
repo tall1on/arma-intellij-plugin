@@ -1,0 +1,6 @@
+<b>BIS_fnc_allTurrets</b><br/>
+<code>BIS_fnc_allTurrets vehicleClass: String -&gt; Array&lt;TurretPath&gt;</code><br/>
+<code>BIS_fnc_allTurrets [vehicleClass: String, personTurrets: Boolean] -&gt; Array&lt;TurretPath&gt;</code><br/>
+Returns all vehicle turrets from config with options. Does what allTurrets command does, except the param is vehicle's config classname.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_allTurrets">Wiki page</a></p>

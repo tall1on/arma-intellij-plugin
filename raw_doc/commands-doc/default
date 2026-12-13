@@ -1,0 +1,5 @@
+<b>default</b><br/>
+<code>default a: Code -&gt; Nothing</code><br/>
+Defines a Switch Type default case - does <b>not</b> need a colon to define its block. See switch for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/default">Wiki page</a></p>

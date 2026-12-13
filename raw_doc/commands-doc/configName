@@ -1,0 +1,5 @@
+<b>configName</b><br/>
+<code>configName config: Config -&gt; String</code><br/>
+Returns name of config entry.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configName">Wiki page</a></p>

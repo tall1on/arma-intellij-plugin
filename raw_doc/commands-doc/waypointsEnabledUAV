@@ -1,0 +1,5 @@
+<b>waypointsEnabledUAV</b><br/>
+<code>waypointsEnabledUAV uav: Object -&gt; Boolean</code><br/>
+Checks if the UAV has waypoints enabled.<br/>
+<p><i>Since: Arma 3 1.40 | Groups: Waypoints, Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointsEnabledUAV">Wiki page</a></p>

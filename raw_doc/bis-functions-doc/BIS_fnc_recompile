@@ -1,0 +1,10 @@
+<b>BIS_fnc_recompile</b><br/>
+<code>BIS_fnc_recompile [mode: String | Number] -&gt; Boolean</code><br/>
+Can be used to recompile functions.<br/>
+As a security measure, functions are by default protected against rewriting during the mission. This restriction does <b>not</b> apply to:<br/>
+<ul>
+<li>missions previewed from the editor</li>
+<li>missions with the following attribute in Description.ext: &lt;syntaxhighlight lang=&quot;cpp&quot;&gt;allowFunctionsRecompile = 1;&lt;/syntaxhighlight&gt;</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_recompile">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_configPath</b><br/>
+<code>BIS_fnc_configPath [config: Array&lt;Anything&gt; | String | Config, [format: Array&lt;Anything&gt; | String | Config], [strict: Boolean]] -&gt; Array&lt;Anything&gt; | String | Config</code><br/>
+Returns config path to given entry in given format.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_configPath">Wiki page</a></p>

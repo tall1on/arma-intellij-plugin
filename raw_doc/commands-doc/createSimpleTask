@@ -1,0 +1,7 @@
+<b>createSimpleTask</b><br/>
+<code>unit: Object createSimpleTask [name: String, [parentTask: Task]] -&gt; Task</code><br/>
+Creates a new Task and adds it to the Diary.<br/>
+Using the <b>Arma 3: Task Framework</b> instead is recommended<br/>
+When task is added as a child, it appears as subcategory to the parent task in the Tasks menu and can be parent to another child task. However this is cosmetic appearance as each task has own id and can be referenced directly via diary link.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createSimpleTask">Wiki page</a></p>

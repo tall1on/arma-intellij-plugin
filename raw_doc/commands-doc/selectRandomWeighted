@@ -1,0 +1,13 @@
+<b>selectRandomWeighted</b><br/>
+<code>selectRandomWeighted valuesAndWeights: [Anything, Number] -&gt; Anything</code><br/>
+<code>values: Array&lt;Anything&gt; selectRandomWeighted weights: Array&lt;Number&gt; -&gt; Anything</code><br/>
+Returns a random element from the given array according to assigned weights. Engine solution to BIS_fnc_selectRandomWeighted. A few notes:<br/>
+<ul>
+<li>Negative weights are not supported</li>
+<li>If an item's weight is 0, the item is ignored</li>
+<li>The weights don't have to total to 1</li>
+<li>If numbers of items and weights do not match, the shortest array is used</li>
+<li>A single array Syntax is slightly faster than Alt Syntax</li>
+</ul>
+<p><i>Since: Arma 3 1.76 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectRandomWeighted">Wiki page</a></p>

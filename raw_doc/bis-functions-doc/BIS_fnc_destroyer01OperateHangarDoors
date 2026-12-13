@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01OperateHangarDoors</b><br/>
+<code>BIS_fnc_destroyer01OperateHangarDoors [shipPart: Object, doorState: Number] -&gt; Nothing</code><br/>
+This function is designed to handle animations of ship hangar doors from vehicle user action (see #Examples).<br/>
+It calls BIS_fnc_destroyer01AnimateHangarDoors.<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01OperateHangarDoors">Wiki page</a></p>

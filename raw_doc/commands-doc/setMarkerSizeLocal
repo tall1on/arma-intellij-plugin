@@ -1,0 +1,5 @@
+<b>setMarkerSizeLocal</b><br/>
+<code>markerName: String setMarkerSizeLocal [axisA: Number, axisB: Number] -&gt; Nothing</code><br/>
+Set marker size.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerSizeLocal">Wiki page</a></p>

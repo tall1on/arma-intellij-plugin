@@ -1,0 +1,5 @@
+<b>BIS_fnc_exportInventory</b><br/>
+<code>BIS_fnc_exportInventory [[unit: Object], [type: &quot;script&quot; | &quot;init&quot; | &quot;config&quot;], [includeIdentity: Boolean]] -&gt; String</code><br/>
+Exports unit's loadout as a String, also copies it to clipboard.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_exportInventory">Wiki page</a></p>

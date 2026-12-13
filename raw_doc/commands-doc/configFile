@@ -1,0 +1,5 @@
+<b>configFile</b><br/>
+<code>configFile -&gt; Config</code><br/>
+Return root of config entries hierarchy.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configFile">Wiki page</a></p>

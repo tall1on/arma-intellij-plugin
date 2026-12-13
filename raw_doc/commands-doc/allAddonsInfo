@@ -1,0 +1,5 @@
+<b>allAddonsInfo</b><br/>
+<code>allAddonsInfo -&gt; Array&lt;[String, String, Boolean, Number, String]&gt;</code><br/>
+Returns the list of all loaded addons.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allAddonsInfo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>getObjectScale</b><br/>
+<code>getObjectScale object: Object -&gt; Number</code><br/>
+Returns the render scale of an object relative to the original model.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectScale">Wiki page</a></p>

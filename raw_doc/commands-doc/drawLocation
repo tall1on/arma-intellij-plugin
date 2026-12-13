@@ -1,0 +1,5 @@
+<b>drawLocation</b><br/>
+<code>control: Control drawLocation location: Location -&gt; Nothing</code><br/>
+Used to draw locations in 2D Editor.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map, Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawLocation">Wiki page</a></p>

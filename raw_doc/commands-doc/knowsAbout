@@ -1,0 +1,14 @@
+<b>knowsAbout</b><br/>
+<code>who: Object | Group | Side knowsAbout target: Object -&gt; Number</code><br/>
+Checks if a group or a side knows about target.<br/>
+<ul>
+<li>Enemy knowledge is instantly shared among the group units</li>
+<li>Units in the same group always perfectly know about each others</li>
+<li>AI knowledge cannot check beyond current viewDistance and it resets to zero as soon as the target's distance is over it</li>
+</ul>
+Note: neither fog nor daylight affect this behaviour<br/>
+<ul>
+<li>Losing sight of a target for more than 120 seconds resets its...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Sides | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/knowsAbout">Wiki page</a></p>

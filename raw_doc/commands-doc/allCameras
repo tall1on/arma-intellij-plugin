@@ -1,0 +1,5 @@
+<b>allCameras</b><br/>
+<code>allCameras -&gt; Array&lt;[Object, Array&lt;[Anything, Anything, Anything, Anything]&gt;, Boolean, String, Number, Number]&gt;</code><br/>
+Return a list of all existing cameras.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allCameras">Wiki page</a></p>

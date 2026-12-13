@@ -1,0 +1,6 @@
+<b>lbSetPicture</b><br/>
+<code>lbSetPicture [idc: Number, index: Number, path: String] -&gt; Nothing</code><br/>
+<code>control: Control lbSetPicture [index: Number, path: String] -&gt; Nothing</code><br/>
+Sets the left picture in the row with given index of CT_LISTBOX or CT_COMBO. The picture is searched for in the mission directory, the dtaExt subdirectory of the campaign directory and the dtaExt directory and the data bank (or directory).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lbSetPicture">Wiki page</a></p>

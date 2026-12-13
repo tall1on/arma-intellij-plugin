@@ -1,0 +1,7 @@
+<b>setVehicleTIPars</b><br/>
+<code>vehicle: Object setVehicleTIPars [engine: Number, wheels: Number, weapon: Number] -&gt; Nothing</code><br/>
+Sets the &quot;heat&quot; state of different vehicle parts for Thermal Imaging detection.<br/>
+This allows simulation of heated up parts of a vehicle without it actually having to utilize them - on a 0..1 range - 0 being cold, 1 being hot.<br/>
+This command does not work on infantry weapons.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVehicleTIPars">Wiki page</a></p>

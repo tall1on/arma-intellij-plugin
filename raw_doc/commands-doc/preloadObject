@@ -1,0 +1,5 @@
+<b>preloadObject</b><br/>
+<code>distance: Number preloadObject object: Object | String -&gt; Boolean</code><br/>
+Preloads all textures, materials and proxies needed to render given object. Works with objects and classnames - note that classnames require an object instance in the mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/preloadObject">Wiki page</a></p>

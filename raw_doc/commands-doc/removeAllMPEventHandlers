@@ -1,0 +1,5 @@
+<b>removeAllMPEventHandlers</b><br/>
+<code>objectName: Object removeAllMPEventHandlers event: String -&gt; Nothing</code><br/>
+Removes all MP event handlers of the given type which were added by addMPEventHandler. Command needs to be executed only on one PC for MP event handler to be removed globally.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllMPEventHandlers">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>commandFollow</b><br/>
+<code>unit: Object | Array&lt;Object&gt; commandFollow unitLead: Object -&gt; Nothing</code><br/>
+Order the given unit(s) to follow another from his own group (via radio).<br/>
+It can also be used to resume unit formation after e.g doStop.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/commandFollow">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_relScaledDist</b><br/>
+<code>BIS_fnc_relScaledDist [referenceObject: Object, relativeObject: Object] -&gt; Number</code><br/>
+Exponentially inflated rational number between 0 and 1, with 1 being center and 0 being edge of the trigger. This function can be used to check where in a trigger area an object is. Is it near the border of the trigger area the number will go against 0.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_relScaledDist">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctrlBackgroundColor</b><br/>
+<code>ctrlBackgroundColor control: Control -&gt; ArrayColorRgba</code><br/>
+Returns control's background color.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlBackgroundColor">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENFlashlight</b><br/>
+<code>BIS_fnc_3DENFlashlight mode: Number -&gt; Number</code><br/>
+Toggle or set Eden Editor flashlight (light source snapped to the camera).<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENFlashlight">Wiki page</a></p>

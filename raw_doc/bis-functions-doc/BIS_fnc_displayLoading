@@ -1,0 +1,5 @@
+<b>BIS_fnc_displayLoading</b><br/>
+<code>BIS_fnc_displayLoading [onLoad: Array&lt;Anything&gt;, id: Number] -&gt; Nothing</code><br/>
+Loading Screens init.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_displayLoading">Wiki page</a></p>

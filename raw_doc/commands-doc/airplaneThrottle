@@ -1,0 +1,5 @@
+<b>airplaneThrottle</b><br/>
+<code>airplaneThrottle airplane: Object -&gt; Number</code><br/>
+Returns throttle position. Works only on player's vehicle.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/airplaneThrottle">Wiki page</a></p>

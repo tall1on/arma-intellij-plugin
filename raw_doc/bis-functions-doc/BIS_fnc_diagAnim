@@ -1,0 +1,10 @@
+<b>BIS_fnc_diagAnim</b><br/>
+<code>BIS_fnc_diagAnim [[target: Object]] -&gt; Nothing</code><br/>
+Displays or logs animation states:<br/>
+<ul>
+<li><b>animChanged</b> - when action is performed (only to debug.log)</li>
+<li><b>animDone</b> - when animation chain that was started by action is finished (only to debug.log)</li>
+<li><b>animStateChanged</b> - each animation state changes(debug.log + globalchat).</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagAnim">Wiki page</a></p>

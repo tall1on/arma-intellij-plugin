@@ -1,0 +1,5 @@
+<b>setMarkerTypeLocal</b><br/>
+<code>markerName: String setMarkerTypeLocal type: String -&gt; Nothing</code><br/>
+Sets marker type locally. Marker type is a class name in CfgMarkers.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMarkerTypeLocal">Wiki page</a></p>

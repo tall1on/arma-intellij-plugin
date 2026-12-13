@@ -1,0 +1,6 @@
+<b>taskHint</b><br/>
+<code>taskHint [text: String, color: ArrayColorRgba, icon: &quot;taskNew&quot; | &quot;taskCurrent&quot; | &quot;taskDone&quot; | &quot;taskFailed&quot;] -&gt; Nothing</code><br/>
+Shows info about new, changed or failed task. The text can contain several lines. \n is used to set a line return.<br/>
+It is recommended to use BIS_fnc_showNotification in order to maintain<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskHint">Wiki page</a></p>

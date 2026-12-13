@@ -1,0 +1,6 @@
+<b>BIS_fnc_boatRack01ActionAdd</b><br/>
+<code>BIS_fnc_boatRack01ActionAdd [trigger: Object, [boat: Array&lt;Object&gt;]] -&gt; Nothing</code><br/>
+Part of the boat recovery system: adds the &quot;Recover Boat&quot; hold action (see BIS_fnc_holdActionAdd) to the boat that the player is driving near a boat rack.<br/>
+The function is the on-activation statement of the trigger that BIS_fnc_boatRack01Init creates around the boat rack; it is meant for internal use.<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_boatRack01ActionAdd">Wiki page</a></p>

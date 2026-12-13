@@ -1,0 +1,6 @@
+<b>savingEnabled</b><br/>
+<code>savingEnabled -&gt; Boolean</code><br/>
+Check if saving the game is enabled.<br/>
+If saving is disabled by Eden Editor mission attribute, this command will still return true.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/savingEnabled">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_turretConfig</b><br/>
+<code>BIS_fnc_turretConfig [vehicle: Object | String, turret: TurretPath] -&gt; Config</code><br/>
+Returns vehicle turret config for the turret given by the turret path.<br/>
+<p><i>Since: Arma 3 1.94 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_turretConfig">Wiki page</a></p>

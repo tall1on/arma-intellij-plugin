@@ -1,0 +1,5 @@
+<b>removeBackpackGlobal</b><br/>
+<code>removeBackpackGlobal unit: Object -&gt; Nothing</code><br/>
+Removes backpack from a unit. (even non-local)<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Unit Inventory | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeBackpackGlobal">Wiki page</a></p>

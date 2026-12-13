@@ -1,0 +1,7 @@
+<b>getUnitMovesInfo</b><br/>
+<code>getUnitMovesInfo unit: Object -&gt; [Number, Number, Number, Number, Vector3d, Number, Number, Number, Number]</code><br/>
+<code>unit: Object getUnitMovesInfo index: Number -&gt; Anything</code><br/>
+Returns various information about the unit moves (primary animation) and gestures (masked animation)<br/>
+Up until (arma3 2.20 this command only worked for a man unit, and other units such as animals couldn't use this command. As of (arma3 2.22) animals are supported as well.)<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Animations | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnitMovesInfo">Wiki page</a></p>

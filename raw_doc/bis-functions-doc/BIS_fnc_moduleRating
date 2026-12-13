@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleRating</b><br/>
+<code>BIS_fnc_moduleRating [logic: Object, units: Array&lt;Object&gt;, [activated: Boolean]] -&gt; Boolean</code><br/>
+Function used by the Rating module.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleRating">Wiki page</a></p>

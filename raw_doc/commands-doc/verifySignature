@@ -1,0 +1,5 @@
+<b>verifySignature</b><br/>
+<code>verifySignature filename: String -&gt; Boolean</code><br/>
+Check if file is signed by any key present in game keys folders. On clients, it does not check against the keys accepted by server.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mods and Addons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/verifySignature">Wiki page</a></p>

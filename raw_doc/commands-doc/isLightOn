@@ -1,0 +1,6 @@
+<b>isLightOn</b><br/>
+<code>isLightOn vehicle: Object -&gt; Boolean</code><br/>
+<code>isLightOn [vehicle: Object, turret: TurretPath] -&gt; Boolean</code><br/>
+Returns true if vehicle headlights are on otherwise false.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Lights | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isLightOn">Wiki page</a></p>

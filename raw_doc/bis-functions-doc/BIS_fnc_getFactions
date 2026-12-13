@@ -1,0 +1,5 @@
+<b>BIS_fnc_getFactions</b><br/>
+<code>BIS_fnc_getFactions [parameter: Nothing | Object | Array&lt;Anything&gt;] -&gt; Array&lt;String&gt; | Array&lt;Side&gt; | Number</code><br/>
+Gets list and sides of current factions.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getFactions">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_aircraftTailhook</b><br/>
+<code>BIS_fnc_aircraftTailhook [aircraft: Object] -&gt; Nothing</code><br/>
+Aircraft carrier arrest/recovery function for USS Freedom aircraft carrier. If the aircraft exceeds the speed defined in config a wire snap will be simulated.<br/>
+<p><i>Since: Arma 3 1.68 | Arguments: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_aircraftTailhook">Wiki page</a></p>

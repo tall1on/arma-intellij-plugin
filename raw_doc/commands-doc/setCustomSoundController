@@ -1,0 +1,8 @@
+<b>setCustomSoundController</b><br/>
+<code>setCustomSoundController [vehicle: Object, controller: String, value: Number] -&gt; Boolean</code><br/>
+Sets value of the specified custom sound controller to be used in simple expressions in config. Returns true if value was set to the controller, false if command fails, for example if vehicle is not a transport or controller name is not recognised.<br/>
+Custom sound controller name is case sensitive and of the following format:<br/>
+format [&quot;CustomSoundController%1&quot;, _number];<br/>
+Where _number is a number from 1 to...<br/>
+<p><i>Since: Arma 3 1.86 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCustomSoundController">Wiki page</a></p>

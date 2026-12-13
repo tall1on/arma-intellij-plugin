@@ -1,0 +1,5 @@
+<b>combatBehaviour</b><br/>
+<code>combatBehaviour unitOrGroup: Object | Group -&gt; &quot;CARELESS&quot; | &quot;SAFE&quot; | &quot;AWARE&quot; | &quot;COMBAT&quot; | &quot;STEALTH&quot; | &quot;ERROR&quot;</code><br/>
+Returns combat behaviour of unit or group. To set unit or group behaviour see setCombatBehaviour. The behaviour is one of:<br/>
+<p><i>Since: Arma 3 2.04 | Groups: AI Behaviour, Groups | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/combatBehaviour">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>groups</b><br/>
+<code>groups side: Side -&gt; Array&lt;Group&gt;</code><br/>
+Returns an array with all groups of given side.<br/>
+<p><i>Since: Arma 3 2.12 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/groups">Wiki page</a></p>

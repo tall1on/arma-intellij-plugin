@@ -1,0 +1,5 @@
+<b>attackEnabled</b><br/>
+<code>attackEnabled name: Object | Group -&gt; Boolean</code><br/>
+Return whether a group's leader can issue attack commands to soldiers under his command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, Unit Control | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attackEnabled">Wiki page</a></p>

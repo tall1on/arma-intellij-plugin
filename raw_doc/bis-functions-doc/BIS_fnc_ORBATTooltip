@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATTooltip</b><br/>
+<code>BIS_fnc_ORBATTooltip [target: Config | Array&lt;Anything&gt;, control: Control, position: [Anything, Anything]] -&gt; Boolean</code><br/>
+Animates an ORBAT viewer.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATTooltip">Wiki page</a></p>

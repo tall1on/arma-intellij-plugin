@@ -1,0 +1,5 @@
+<b>grpNull</b><br/>
+<code>grpNull -&gt; Group</code><br/>
+A non-existing Group. To compare non-existent groups use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/grpNull">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>get</b><br/>
+<code>hashMap: HashMapUnknown get key: HashMapKey -&gt; Anything | Nothing</code><br/>
+Retrieves a value out of a HashMap after looking it up by its key.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get">Wiki page</a></p>

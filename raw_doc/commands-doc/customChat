@@ -1,0 +1,5 @@
+<b>customChat</b><br/>
+<code>unit: Object customChat [customChannelID: Number, message: String] -&gt; Nothing</code><br/>
+Sends the chat message to the custom radio channel. The radio channel needs to be created on the server before hand, with radioChannelCreate command. Use clearRadio to clear chat history<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Custom Radio and Chat | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/customChat">Wiki page</a></p>

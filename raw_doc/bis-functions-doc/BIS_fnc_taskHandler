@@ -1,0 +1,9 @@
+<b>BIS_fnc_taskHandler</b><br/>
+<code>BIS_fnc_taskHandler [unit: Object, taskPriorities: Array&lt;[Anything, Anything]&gt;] -&gt; Nothing</code><br/>
+Task handler: automatically sets a unit's current task. Whenever the unit receives a new task or a task is completed, the uncompleted task with the highest priority (lowest number) becomes current; among tasks of equal priority, the one with the nearest destination is chosen.<br/>
+The function is meant to be called by mission scripts; no Arma 3 script calls it. It must be called where the unit is local:<br/>
+<ul>
+<li>the handler...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskHandler">Wiki page</a></p>

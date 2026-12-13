@@ -1,0 +1,6 @@
+<b>findDisplay</b><br/>
+<code>findDisplay idd: Number -&gt; Display</code><br/>
+<code>findDisplay displayName: String -&gt; Display</code><br/>
+Finds a display by its IDD which can either be defined in missionConfigFile (description.ext) or configFile (config.cpp) or by its UI On Texture's unique name (see displayUniqueName).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/findDisplay">Wiki page</a></p>

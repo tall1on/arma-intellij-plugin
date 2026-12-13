@@ -1,0 +1,6 @@
+<b>set</b><br/>
+<code>array: Array&lt;Anything&gt; set [index: Number, value: Anything] -&gt; Nothing</code><br/>
+<code>hashMap: HashMapUnknown set [key: HashMapKey, value: Anything, [insertOnly: Boolean]] -&gt; Boolean</code><br/>
+Changes the element at the given zero-based index of the array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Arrays, HashMap | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/set">Wiki page</a></p>

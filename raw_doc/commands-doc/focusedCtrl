@@ -1,0 +1,5 @@
+<b>focusedCtrl</b><br/>
+<code>focusedCtrl display: Display -&gt; Control</code><br/>
+Returns display's focused control.<br/>
+<p><i>Since: Arma 3 2.04 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/focusedCtrl">Wiki page</a></p>

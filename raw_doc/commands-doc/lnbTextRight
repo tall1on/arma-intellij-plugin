@@ -1,0 +1,6 @@
+<b>lnbTextRight</b><br/>
+<code>lnbTextRight [idc: Number, [row: Number, column: Number]] -&gt; String</code><br/>
+<code>ctrl: Control lnbTextRight [row: Number, column: Number] -&gt; String</code><br/>
+Returns CT_LISTNBOX's right aligned cell text.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbTextRight">Wiki page</a></p>

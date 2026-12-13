@@ -1,0 +1,5 @@
+<b>removeHandgunItem</b><br/>
+<code>unit: Object removeHandgunItem item: String -&gt; Nothing</code><br/>
+Removes given weapon item, including magazine, from the handgunWeapon<br/>
+<p><i>Since: Arma 3 0.70 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeHandgunItem">Wiki page</a></p>

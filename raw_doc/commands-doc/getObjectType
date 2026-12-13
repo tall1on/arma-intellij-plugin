@@ -1,0 +1,13 @@
+<b>getObjectType</b><br/>
+<code>getObjectType object: Object -&gt; Number</code><br/>
+Returns object type as a number:<br/>
+<ul>
+<li>1 - Primary - Normal object placed in Visitor, part of landscape</li>
+<li>2 - Network - Road placed in Visitor, part of landscape</li>
+<li>4 - Temporary - Temporary object (like tracks)</li>
+<li>8 - TypeVehicle - Some entity added by game</li>
+<li>16 - TypeTempVehicle - Temporary entity</li>
+<li>32 - LandDecal - Land decal</li>
+</ul>
+<p><i>Since: Arma 3 1.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getObjectType">Wiki page</a></p>

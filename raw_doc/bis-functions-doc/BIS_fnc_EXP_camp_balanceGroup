@@ -1,0 +1,6 @@
+<b>BIS_fnc_EXP_camp_balanceGroup</b><br/>
+<code>BIS_fnc_EXP_camp_balanceGroup [group: Group, [minCount: Number], [excludeVehicleRoles: Boolean]] -&gt; Nothing</code><br/>
+Reduces the size of a group depending on the number of connected players, assuming the Apex campaign's maximum of 4 players.<br/>
+The wanted unit count is ceil (unitCount * playerCount / 4) (players counted with BIS_fnc_listPlayers). The last minCount max (unitCount - wantedCount) units of the group are selected for deletion, skipping the group leader and, if *excludeVehicleRoles* is true, units that are the driver,...<br/>
+<p><i>Since: Arma 3 1.62 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_EXP_camp_balanceGroup">Wiki page</a></p>

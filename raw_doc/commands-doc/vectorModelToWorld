@@ -1,0 +1,6 @@
+<b>vectorModelToWorld</b><br/>
+<code>object: Object vectorModelToWorld modelDir: Vector3d -&gt; Vector3d</code><br/>
+Converts vector direction from model to world space.<br/>
+For scaled objects, the resulting vector's magnitude will also be multiplied by the object scale.<br/>
+<p><i>Since: Arma 3 1.72 | Groups: Math - Vectors | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/vectorModelToWorld">Wiki page</a></p>

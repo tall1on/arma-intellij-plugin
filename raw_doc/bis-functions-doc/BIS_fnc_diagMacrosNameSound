@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagMacrosNameSound</b><br/>
+<code>BIS_fnc_diagMacrosNameSound -&gt; String</code><br/>
+Detects vehicle types and prints their radio protocol definitions to clipboard.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagMacrosNameSound">Wiki page</a></p>

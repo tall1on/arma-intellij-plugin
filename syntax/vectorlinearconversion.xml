@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='vectorLinearConversion' version='1.92' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='rangeFrom' optional='f' order='0'></param>
+          <param type='NUMBER' name='rangeTo' optional='f' order='1'></param>
+          <param type='NUMBER' name='rangeValue' optional='f' order='2'></param>
+          <param type='ARRAY' name='vectorFrom' optional='f' order='3'></param>
+          <param type='ARRAY' name='vectorTo' optional='f' order='4'></param>
+          <param type='BOOLEAN' name='clip' optional='t' order='5'></param>
+        </array>
+    </syntax>
+</command>

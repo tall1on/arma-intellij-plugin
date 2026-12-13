@@ -1,0 +1,5 @@
+<b>setOwner</b><br/>
+<code>object: Object setOwner clientID: Number -&gt; Boolean</code><br/>
+From server machine, change the ownership of an object to a given client. Using command in an unintended way will log a message to .rpt file. To transfer ownership of all AI units in a group properly, use setGroupOwner instead.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setOwner">Wiki page</a></p>

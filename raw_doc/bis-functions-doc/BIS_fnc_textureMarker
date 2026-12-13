@@ -1,0 +1,5 @@
+<b>BIS_fnc_textureMarker</b><br/>
+<code>BIS_fnc_textureMarker [wantedMarker: String] -&gt; String</code><br/>
+Checks whether texture is defined in CfgMarkers and if so, returns the marker texture.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_textureMarker">Wiki page</a></p>

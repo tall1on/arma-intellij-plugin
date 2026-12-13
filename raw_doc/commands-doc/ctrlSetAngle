@@ -1,0 +1,10 @@
+<b>ctrlSetAngle</b><br/>
+<code>control: Control ctrlSetAngle [angle: Number, centerX: Number, centerY: Number, [now: Boolean]] -&gt; Nothing</code><br/>
+Sets the rotation of a control set as ST_PICTURE. Rotation will be done within the control boundaries, so if the X and Y are given off center, the picture may get clipped by the control boundaries.<br/>
+Only requires ctrlCommit when fourth parameter is set to false. Procedural textures filled controls do not rotate. Supported control types:<br/>
+<ul>
+<li>CT_STATIC</li>
+<li>(arma3 2.10) CT_ACTIVETEXT</li>
+</ul>
+<p><i>Since: Arma 3 1.62 | Groups: GUI Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetAngle">Wiki page</a></p>

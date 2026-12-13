@@ -1,0 +1,8 @@
+<b>distanceSqr</b><br/>
+<code>var1: Object | Position distanceSqr var2: Object | Position -&gt; Number</code><br/>
+<code>location1: Location | Position distanceSqr location2: Location | Position -&gt; Number</code><br/>
+<code>a: Number distanceSqr b: Number -&gt; Number</code><br/>
+Computes the <a href="https://en.wikipedia.org/wiki/Euclidean_distance#Squared_Euclidean_distance">squared distance</a> between two objects or positions.<br/>
+This command is faster than distance by saving a <a href="sqrt">square root</a> operation, useful for mass-checking distance without the need of the distance value itself.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/distanceSqr">Wiki page</a></p>

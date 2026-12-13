@@ -1,0 +1,5 @@
+<b>BIS_fnc_isInsideArea</b><br/>
+<code>BIS_fnc_isInsideArea [center: Position, size: [Number, Number], position: Position] -&gt; Boolean</code><br/>
+Detects whether a position is within a square area of given size about center.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_isInsideArea">Wiki page</a></p>

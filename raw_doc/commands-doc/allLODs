@@ -1,0 +1,5 @@
+<b>allLODs</b><br/>
+<code>allLODs objectOrModel: Object | String -&gt; [Number, String, Number, Number]</code><br/>
+Returns the list of object or model LODs.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allLODs">Wiki page</a></p>

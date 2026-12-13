@@ -1,0 +1,5 @@
+<b>removeCuratorEditingArea</b><br/>
+<code>curatorObj: Object removeCuratorEditingArea editAreaID: Number -&gt; Nothing</code><br/>
+Removes editing area for given curator.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeCuratorEditingArea">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>deleteRange</b><br/>
+<code>array: Array&lt;Anything&gt; deleteRange [from: Number, count: Number] -&gt; Nothing</code><br/>
+Removes a range of array elements from the given array. Modifies the original array, just like resize or set.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteRange">Wiki page</a></p>

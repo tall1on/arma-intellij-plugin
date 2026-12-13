@@ -1,0 +1,5 @@
+<b>getMissionLayers</b><br/>
+<code>getMissionLayers -&gt; Array&lt;String&gt;</code><br/>
+Returns a list of all layers created in Eden Editor. Designed to be used during a scenario. Default layers (BLUFOR, OPFOR...) are not returned.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionLayers">Wiki page</a></p>

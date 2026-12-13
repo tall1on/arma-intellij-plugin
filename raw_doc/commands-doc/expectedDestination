@@ -1,0 +1,5 @@
+<b>expectedDestination</b><br/>
+<code>expectedDestination person: Object -&gt; [Position3dAGL, &quot;DoNotPlan&quot; | &quot;DoNotPlanFormation&quot; | &quot;LEADER PLANNED&quot; | &quot;LEADER DIRECT&quot; | &quot;FORMATION PLANNED&quot; | &quot;VEHICLE PLANNED&quot;, Boolean]</code><br/>
+Return expected destination of unit as an array.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control, AI Behaviour | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/expectedDestination">Wiki page</a></p>

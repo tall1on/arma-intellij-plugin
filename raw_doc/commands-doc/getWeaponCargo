@@ -1,0 +1,5 @@
+<b>getWeaponCargo</b><br/>
+<code>getWeaponCargo object: Object -&gt; [Array&lt;String&gt;, Array&lt;Number&gt;]</code><br/>
+Returns all weapons types and count from the cargo space<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Vehicle Inventory, Containers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getWeaponCargo">Wiki page</a></p>

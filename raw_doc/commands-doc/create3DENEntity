@@ -1,0 +1,6 @@
+<b>create3DENEntity</b><br/>
+<code>create3DENEntity [mode: String, class: String, position: Position, [isEmpty: Boolean]] -&gt; EdenEntity</code><br/>
+<code>group: Group create3DENEntity [mode: String, class: String, position: Position] -&gt; EdenEntity</code><br/>
+Create new Eden Entity. Used for creating individual entities; to create a composition (e.g., infantry squad), use create3DENComposition and to create a layer use add3DENLayer.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/create3DENEntity">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>onTeamSwitch</b><br/>
+<code>onTeamSwitch commandset: String | Code -&gt; Nothing</code><br/>
+Defines an action performed when the team switch is finished.<br/>
+Commandset receives the following special variables: *_from* object previous unit, *_to* object current unit.<br/>
+Consecutive use of onTeamSwitch command will overwrite previously set commandset.<br/>
+This command is deprecated. Since <b>Arma 3</b> *v1.57* a stackable version of this EH is available: TeamSwitch<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Team Switch, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onTeamSwitch">Wiki page</a></p>

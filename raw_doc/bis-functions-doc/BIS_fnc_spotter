@@ -1,0 +1,5 @@
+<b>BIS_fnc_spotter</b><br/>
+<code>BIS_fnc_spotter [sniper: Object, spotter: Object] -&gt; Nothing</code><br/>
+Make spotter report target distance to sniper. Will only stop if one of the two units dies.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spotter">Wiki page</a></p>

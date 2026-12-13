@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagWiki</b><br/>
+<code>BIS_fnc_diagWiki [mode: &quot;Anims_aimPrecision&quot; | &quot;CfgDiary_Icons&quot; | &quot;CfgActions&quot; | &quot;CfgActions_CfgVehicles&quot; | &quot;CfgLocationTypes&quot; | &quot;CfgMarkers&quot; | ...] -&gt; String</code><br/>
+Scans specific config folder and outputs the values in wiki format.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagWiki">Wiki page</a></p>

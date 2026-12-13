@@ -1,0 +1,6 @@
+<b>isDamageAllowed</b><br/>
+<code>isDamageAllowed object: Object -&gt; Boolean</code><br/>
+A getter for allowDamage command. The command indicates if damage is allowed at current locality, hence local effect of the command.<br/>
+For complete solution for being able to tell whether or not an object can be damaged at current locality see #Example 1.<br/>
+<p><i>Since: Arma 3 1.70 | Groups: Object Manipulation | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isDamageAllowed">Wiki page</a></p>

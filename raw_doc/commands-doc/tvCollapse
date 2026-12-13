@@ -1,0 +1,6 @@
+<b>tvCollapse</b><br/>
+<code>tvCollapse [idc: Number, path: TreeViewPath] -&gt; Nothing</code><br/>
+<code>control: Control tvCollapse path: TreeViewPath -&gt; Nothing</code><br/>
+Collapses tree item pointed to by the path. IDC means id of parent Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvCollapse">Wiki page</a></p>

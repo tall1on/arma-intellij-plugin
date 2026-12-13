@@ -1,0 +1,13 @@
+<b>BIS_fnc_respawnManager</b><br/>
+<code>BIS_fnc_respawnManager [&quot;Init&quot;: String, [respawners: Array&lt;Object&gt;, safePositions: Array&lt;Position&gt;], [markerVisibility: String]] -&gt; Boolean</code><br/>
+<code>BIS_fnc_respawnManager [&quot;Destroy&quot;: String] -&gt; Boolean</code><br/>
+<code>BIS_fnc_respawnManager [&quot;AddCheckpoint&quot;: String, position: Position, [markerName: String]] -&gt; Boolean</code><br/>
+<code>BIS_fnc_respawnManager [&quot;RemoveCheckpoint&quot;: String, markerName: String] -&gt; Boolean</code><br/>
+Respawn manager with checkpoints. Checkpoints are markers named &quot;BIS_checkpointnr1&quot;, &quot;BIS_checkpointnr2&quot;, ... (numbered without gaps); at least one must exist when the manager is initialised.<br/>
+&quot;Init&quot; creates the global logic *BIS_RespawnManager* that holds the manager's data and adds &quot;Killed&quot; and &quot;Respawn&quot; event handlers to the given units:<br/>
+<ul>
+<li>when a unit dies, the checkpoint nearest to it is stored for it;</li>
+<li>when it...</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnManager">Wiki page</a></p>

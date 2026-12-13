@@ -1,0 +1,6 @@
+<b>respawnVehicle</b><br/>
+<code>vehicle: Object respawnVehicle [[respawnDelay: Number], [respawnCount: Number], [deleteOldWreck: Boolean], [respawnOnServer: Boolean], [respawnFlying: Boolean], [respawnUnit: Object], [respawnMode: Number | String], [respawnSide: Side], [useRespawnMarkerDir: Boolean]] -&gt; Nothing</code><br/>
+Sets vehicle as respawnable in MP game (see Vehicle Respawn). The vehicle will be spawned at the locality and coordinates it was prior to destruction.<br/>
+If respawn type is set to base respawn (type 3) and vehicle respawn marker is provided (respawn_vehicle_SIDEXXX), vehicle will spawn on the marker. The command must be executed where vehicle is local. If the vehicle is in respawn queue, as long as the vehicle is local...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/respawnVehicle">Wiki page</a></p>

@@ -1,0 +1,10 @@
+<b>ctrlSetShadow</b><br/>
+<code>control: Control ctrlSetShadow shadow: Number -&gt; Nothing</code><br/>
+Sets 'shadow' property of the control:<br/>
+<ul>
+<li>0 - no shadow</li>
+<li>1 - shadow</li>
+<li>2 - outline</li>
+</ul>
+<p><i>Since: Arma 3 2.10 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetShadow">Wiki page</a></p>

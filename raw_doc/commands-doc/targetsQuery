@@ -1,0 +1,5 @@
+<b>targetsQuery</b><br/>
+<code>enquirer: Object targetsQuery [targetIgnore: Object, targetSide: Side, targetType: String, targetPosition: Position2d | Position3d, targetMaxAge: Number] -&gt; Array&lt;[Number, Object, Side, String, [Anything, Anything], Number]&gt;</code><br/>
+Returns sorted array of targets, <b>known</b> to the enquirer (including own troops), where the accuracy coefficient reflects how close the result matches the query. This command could be CPU intensive.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/targetsQuery">Wiki page</a></p>

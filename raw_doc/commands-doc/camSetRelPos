@@ -1,0 +1,5 @@
+<b>camSetRelPos</b><br/>
+<code>camera: Object camSetRelPos position: Position3dRelative -&gt; Nothing</code><br/>
+Sets the position of the given camera relative to its target, set with camSetTarget. Needs a call to camCommit to be conducted.Since it sets relative position to the target, the camSetTarget command should be executed already, before camSetRelPos.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camSetRelPos">Wiki page</a></p>

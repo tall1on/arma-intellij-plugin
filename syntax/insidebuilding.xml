@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='insideBuilding' version='2.12' game='arma3' format='1'>    <syntax>
+      <return><value type='NUMBER' order='0'></value></return>
+        <param type='OBJECT' name='man' optional='f' order='1'></param>
+    </syntax>
+</command>

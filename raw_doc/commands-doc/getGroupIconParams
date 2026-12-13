@@ -1,0 +1,5 @@
+<b>getGroupIconParams</b><br/>
+<code>getGroupIconParams group: Group -&gt; [ArrayColorRgb, String, Number, Boolean, Boolean, ArrayColorRgb]</code><br/>
+Returns group icons params used for command bar drawing such as color, text, scale, visibility, waypoint visibility, waypoint color.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getGroupIconParams">Wiki page</a></p>

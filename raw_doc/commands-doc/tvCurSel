@@ -1,0 +1,6 @@
+<b>tvCurSel</b><br/>
+<code>tvCurSel idc: Number -&gt; TreeViewPath</code><br/>
+<code>tvCurSel control: Control -&gt; TreeViewPath</code><br/>
+Returns path to currently selected item. IDC means id of parent Tree View.<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvCurSel">Wiki page</a></p>

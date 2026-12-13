@@ -1,0 +1,5 @@
+<b>markerChannel</b><br/>
+<code>markerChannel marker: String -&gt; Number</code><br/>
+Returns the channel to which a marker belongs.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerChannel">Wiki page</a></p>

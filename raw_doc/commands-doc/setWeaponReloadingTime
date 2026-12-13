@@ -1,0 +1,6 @@
+<b>setWeaponReloadingTime</b><br/>
+<code>vehicle: Object setWeaponReloadingTime [gunner: Object, muzzleName: String, reloadTime: Number] -&gt; Boolean</code><br/>
+Sets reloading <b>phase</b> on the given weapon's current ammo round.<br/>
+This command does <b>not</b> change a weapon's (e.g soldier's rifle) *magazine* reloading time but changes <b>the ammo reloading state</b> before the next round is shot.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWeaponReloadingTime">Wiki page</a></p>

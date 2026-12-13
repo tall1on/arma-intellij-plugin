@@ -1,0 +1,5 @@
+<b>removeAllBinocularItems</b><br/>
+<code>removeAllBinocularItems unit: Object -&gt; Nothing</code><br/>
+Removes all items from binocular weapon, except magazine.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllBinocularItems">Wiki page</a></p>

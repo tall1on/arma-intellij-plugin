@@ -1,0 +1,6 @@
+<b>camCommitPrepared</b><br/>
+<code>camera: Object camCommitPrepared time: Number -&gt; Nothing</code><br/>
+Smoothly conducts the changes that were assigned to a camera within the given time. If the time is set to zero, the changes are done immediately.<br/>
+This command is for use with camPrepareXXX commands. For the normal cam command use camCommit.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camCommitPrepared">Wiki page</a></p>

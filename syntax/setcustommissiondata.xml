@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='setCustomMissionData' version='1.00' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='ARRAY' name='data' optional='f' order='1'></param>
+    </syntax>
+</command>

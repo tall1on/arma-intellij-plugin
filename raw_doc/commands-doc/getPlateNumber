@@ -1,0 +1,5 @@
+<b>getPlateNumber</b><br/>
+<code>getPlateNumber vehicle: Object -&gt; String</code><br/>
+Get the license plates from any vehicle which has plates configured.<br/>
+<p><i>Since: Arma 3 1.82 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPlateNumber">Wiki page</a></p>

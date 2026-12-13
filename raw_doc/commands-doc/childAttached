@@ -1,0 +1,5 @@
+<b>childAttached</b><br/>
+<code>childAttached parent: Object -&gt; Object</code><br/>
+Get the child that has been attached via attachChild<br/>
+<p><i>Since: Arma 3 2.22 | Groups: PhysX | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/childAttached">Wiki page</a></p>

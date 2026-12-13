@@ -1,0 +1,5 @@
+<b>targetsAggregate</b><br/>
+<code>[speaker: Object, side: Side, classname: String, position: Position, timeMax: Number] targetsAggregate candidates: Array&lt;[Number, Object, Side, String, Position2d, Number]&gt; -&gt; [Array&lt;Anything&gt;, Array&lt;Anything&gt;, Array&lt;Anything&gt;, Array&lt;Anything&gt;, Array&lt;Anything&gt;, Array&lt;Anything&gt;, Array&lt;Anything&gt;]</code><br/>
+Aggregate candidates.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/targetsAggregate">Wiki page</a></p>

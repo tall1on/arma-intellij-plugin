@@ -1,0 +1,5 @@
+<b>someAmmo</b><br/>
+<code>someAmmo unitName: Object -&gt; Boolean</code><br/>
+Check if unit has some ammo.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/someAmmo">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>jsonToGameValue</b><br/>
+<code>jsonToGameValue json: String -&gt; Anything</code><br/>
+Try to convert the provided JSON to game value.<br/>
+<p><i>Groups: Argo | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/jsonToGameValue">Wiki page</a></p>

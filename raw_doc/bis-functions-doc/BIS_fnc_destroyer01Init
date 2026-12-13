@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01Init</b><br/>
+<code>BIS_fnc_destroyer01Init [ship: Object] -&gt; Nothing</code><br/>
+Main function that assembles a multi-part ship such as the destroyer. The ship's base object is a blank model with memory points; every other part is a separate object that is created and placed on one of these memory points.<br/>
+The function is called by the init event handler of the ship's base class and does nothing outside the server. It is not meant to be called from scripts: calling it again creates a second set...<br/>
+<p><i>Since: Arma 3 1.84 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01Init">Wiki page</a></p>

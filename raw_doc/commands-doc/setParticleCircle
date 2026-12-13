@@ -1,0 +1,5 @@
+<b>setParticleCircle</b><br/>
+<code>particleSource: Object setParticleCircle [circleRadius: Number, circleVelocity: Vector3d, [ignoreSurfaces: Boolean]] -&gt; Nothing</code><br/>
+Updates particle source, creates particles in circle with given radius. Velocity is transformed and added to total velocity. The random particle positioning is calculated in relation to the nearest surface. Since Arma 3 2.22, this could be overridden (will also override onSurface = true).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setParticleCircle">Wiki page</a></p>

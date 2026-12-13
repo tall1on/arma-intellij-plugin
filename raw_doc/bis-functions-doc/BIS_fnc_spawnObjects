@@ -1,0 +1,5 @@
+<b>BIS_fnc_spawnObjects</b><br/>
+<code>BIS_fnc_spawnObjects [position: Position3dASL | [Object, &quot;BOTTOM&quot; | &quot;TOP&quot; | &quot;GROUND&quot; | &quot;ROADWAY&quot;], className: String, [count: Number], [offsetMatrix: Vector3d], [offsetDir: Number], [dirNoise: Code], [enableSimulation: Boolean]] -&gt; Array&lt;Anything&gt;</code><br/>
+Create a stack of objects at given position or on top of given object (eg. table).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_spawnObjects">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>tvSetColor</b><br/>
+<code>control: Control tvSetColor [path: TreeViewPath, color: ArrayColorRgba] -&gt; Nothing</code><br/>
+Sets text color on given Tree View Item<br/>
+<p><i>Since: Arma 3 0.74 | Groups: GUI Control - Tree View | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/tvSetColor">Wiki page</a></p>

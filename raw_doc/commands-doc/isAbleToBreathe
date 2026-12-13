@@ -1,0 +1,6 @@
+<b>isAbleToBreathe</b><br/>
+<code>isAbleToBreathe unit: Object -&gt; Boolean</code><br/>
+If unit is diving and doesn't have a rebreather, it returns false.<br/>
+Diving means the unit's head is underwater. If unit is underwater and has a rebreather, the command returns true.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isAbleToBreathe">Wiki page</a></p>

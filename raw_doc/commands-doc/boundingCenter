@@ -1,0 +1,5 @@
+<b>boundingCenter</b><br/>
+<code>boundingCenter object: Object -&gt; Position3dRelative</code><br/>
+Returns the position of the original (loaded) center of an object in model coordinates. Despite its name, it has nothing to do with boundingBox or boundingBoxReal, it returns offset where [0, 0, 0] was Object Builder / Oxygen 2 when model was created.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/boundingCenter">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>showGPS</b><br/>
+<code>showGPS show: Boolean -&gt; Nothing</code><br/>
+Shows or hides the GPS receiver on the map screen, if enabled for the mission and you possess the item. (default false). This command does nothing in Arma 3. Use the command openGPS that is available since v2.04.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/showGPS">Wiki page</a></p>

@@ -1,0 +1,7 @@
+<b>airportSide</b><br/>
+<code>airportSide id: Number -&gt; Side</code><br/>
+<code>airportSide target: Object -&gt; Side</code><br/>
+Gets the side of an airport, set by setAirportSide. Default side is sideUnknown.<br/>
+See Arma: Airport IDs for a list of airport ids.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Sides, Roads and Airports | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/airportSide">Wiki page</a></p>

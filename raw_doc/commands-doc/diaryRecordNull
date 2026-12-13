@@ -1,0 +1,5 @@
+<b>diaryRecordNull</b><br/>
+<code>diaryRecordNull -&gt; DiaryRecord</code><br/>
+A non-existent Diary Record. To compare non-existent objects use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Briefing, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/diaryRecordNull">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>ctrlMapAnimClear</b><br/>
+<code>ctrlMapAnimClear controlName: Control -&gt; Nothing</code><br/>
+Clears the map animation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapAnimClear">Wiki page</a></p>

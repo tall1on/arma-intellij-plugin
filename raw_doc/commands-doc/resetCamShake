@@ -1,0 +1,5 @@
+<b>resetCamShake</b><br/>
+<code>resetCamShake -&gt; Nothing</code><br/>
+Stops any ongoing camera shake effects. Does not prevent new effects from being created. To disallow new effects altogether, enableCamShake should be used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/resetCamShake">Wiki page</a></p>

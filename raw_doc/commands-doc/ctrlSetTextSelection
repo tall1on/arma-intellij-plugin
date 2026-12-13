@@ -1,0 +1,6 @@
+<b>ctrlSetTextSelection</b><br/>
+<code>control: Control ctrlSetTextSelection [start: Number, length: Number] -&gt; Nothing</code><br/>
+Selects length characters of edit control from the start position and places cursor at the end of selection.<br/>
+To only move the cursor, set *length* to 0. To select text from right to left, use negative *length* (See ctrlTextSelection for more info)<br/>
+<p><i>Since: Arma 3 2.00 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetTextSelection">Wiki page</a></p>

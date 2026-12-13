@@ -1,0 +1,7 @@
+<b>localNamespace</b><br/>
+<code>localNamespace -&gt; Namespace</code><br/>
+Returns local Namespace attached to the mission.<br/>
+Has the same lifetime as missionNamespace but variables <b>cannot be broadcasted</b> out of or into this namespace in multiplayer and will not be serialized when game is saved. UI variables can be safely stored in this namespace.<br/>
+Use allVariables command to save the variables elsewhere if required.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Namespaces, Variables, Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/localNamespace">Wiki page</a></p>

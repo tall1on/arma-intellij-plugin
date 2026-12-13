@@ -1,0 +1,6 @@
+<b>getEntityInfo</b><br/>
+<code>getEntityInfo entity: Object -&gt; [Boolean, Boolean, Boolean, Number, Object, Number, Boolean, Number, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean]</code><br/>
+<code>entity: Object getEntityInfo index: Number -&gt; Anything</code><br/>
+Returns various properties for the given entity. Most properties should be checked where entity is local<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getEntityInfo">Wiki page</a></p>

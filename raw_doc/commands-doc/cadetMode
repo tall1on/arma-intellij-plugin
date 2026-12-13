@@ -1,0 +1,5 @@
+<b>cadetMode</b><br/>
+<code>cadetMode -&gt; Boolean</code><br/>
+<b>Prior to Arma 3</b> it returns if the player is currently playing in cadet or veteran mode.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Difficulty | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cadetMode">Wiki page</a></p>

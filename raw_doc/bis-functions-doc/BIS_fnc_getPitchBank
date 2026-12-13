@@ -1,0 +1,5 @@
+<b>BIS_fnc_getPitchBank</b><br/>
+<code>BIS_fnc_getPitchBank object: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns the pitch and bank of an object, in degrees. <b>Yaw</b> can be found using the getDir command.<br/>
+<p><i>Since: Arma 3 0.50 | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getPitchBank">Wiki page</a></p>

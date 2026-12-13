@@ -1,0 +1,5 @@
+<b>attachedObject</b><br/>
+<code>attachedObject location: Location -&gt; Object</code><br/>
+Returns the object a location is attached to. If the location is unattached, then objNull is returned.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/attachedObject">Wiki page</a></p>

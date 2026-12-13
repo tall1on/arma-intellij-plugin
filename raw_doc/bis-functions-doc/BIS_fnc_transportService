@@ -1,0 +1,6 @@
+<b>BIS_fnc_transportService</b><br/>
+<code>BIS_fnc_transportService [caller: Anything, vehicle: Anything, position: Anything, mainScope: Anything, secopScope: Anything] -&gt; Nothing</code><br/>
+/*<br/>
+File: transportService.sqf<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_transportService">Wiki page</a></p>

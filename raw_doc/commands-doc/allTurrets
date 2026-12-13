@@ -1,0 +1,6 @@
+<b>allTurrets</b><br/>
+<code>allTurrets vehicle: Object -&gt; Array&lt;TurretPath&gt;</code><br/>
+<code>allTurrets [vehicle: Object, includeFFV: Boolean] -&gt; Array&lt;TurretPath&gt;</code><br/>
+Returns array of available turret paths from vehicle object.<br/>
+<p><i>Since: Arma 3 1.34 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allTurrets">Wiki page</a></p>

@@ -1,0 +1,9 @@
+<b>distributionRegion</b><br/>
+<code>distributionRegion -&gt; Number</code><br/>
+Returns the numerical index for the distribution region of this copy of ArmA: Armed Assault|.<br/>
+<ul>
+<li>USA</li>
+<li>Rest of the world</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: System | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/distributionRegion">Wiki page</a></p>

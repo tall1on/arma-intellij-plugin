@@ -1,0 +1,18 @@
+<b>setDamage</b><br/>
+<code>object: Object setDamage damage: Number -&gt; Nothing</code><br/>
+<code>object: Object setDamage [damage: Number, [useEffects: Boolean], [killer: Object], [instigator: Object], [allowResurrection: Boolean]] -&gt; Nothing</code><br/>
+{ class=&quot;wikitable float-right align-center-col-2&quot;<br/>
++<br/>
+! [Event Handler](Category: Event Handlers)<br/>
+! Triggered<br/>
+Hit<br/>
+unchecked<br/>
+HandleDamage<br/>
+unchecked<br/>
+Killed<br/>
+checked<br/>
+MPKilled<br/>
+checked<br/>
+}<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setDamage">Wiki page</a></p>

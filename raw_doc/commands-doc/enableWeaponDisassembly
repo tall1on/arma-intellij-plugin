@@ -1,0 +1,6 @@
+<b>enableWeaponDisassembly</b><br/>
+<code>enableWeaponDisassembly enable: Boolean -&gt; Nothing</code><br/>
+<code>entity: Object enableWeaponDisassembly enable: Boolean -&gt; Nothing</code><br/>
+Enables or disables disassembly of static weapons. Could be applied to local player, to another unit or to static weapon directly.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Weapons | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableWeaponDisassembly">Wiki page</a></p>

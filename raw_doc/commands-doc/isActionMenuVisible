@@ -1,0 +1,5 @@
+<b>isActionMenuVisible</b><br/>
+<code>isActionMenuVisible -&gt; Boolean</code><br/>
+Returns true if scroll menu is visible.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isActionMenuVisible">Wiki page</a></p>

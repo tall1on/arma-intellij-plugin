@@ -1,0 +1,5 @@
+<b>setLightAmbient</b><br/>
+<code>light: Object setLightAmbient color: ArrayColorRgb -&gt; Nothing</code><br/>
+Set ambient color of light. This includes surfaces that <b>face away</b> from the light, unlike setLightColor.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightAmbient">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>breakWith</b><br/>
+<code>breakWith return: Anything -&gt; Anything</code><br/>
+Skips all loop iterations and immediately returns the given value.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/breakWith">Wiki page</a></p>

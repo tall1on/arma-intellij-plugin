@@ -1,0 +1,5 @@
+<b>sideAmbientLife</b><br/>
+<code>sideAmbientLife -&gt; Side</code><br/>
+Returns side of ambient life, for example ambient life placed in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sideAmbientLife">Wiki page</a></p>

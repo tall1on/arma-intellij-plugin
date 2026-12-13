@@ -1,0 +1,6 @@
+<b>setName</b><br/>
+<code>thing: Location | Object setName name: String -&gt; Nothing</code><br/>
+<code>unit: Object setName [name: String, firstName: String, lastName: String] -&gt; Nothing</code><br/>
+Sets the name of a location or a person (person only in single player).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Identity, Locations | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setName">Wiki page</a></p>

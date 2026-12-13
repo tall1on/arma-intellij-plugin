@@ -1,0 +1,6 @@
+<b>lnbSetPicture</b><br/>
+<code>lnbSetPicture [idc: Number, [row: Number, column: Number], picturePathOrName: String] -&gt; Nothing</code><br/>
+<code>ctrl: Control lnbSetPicture [[row: Number, column: Number], picturePathOrName: String] -&gt; Nothing</code><br/>
+Sets the picture in the item with the given position of the 2D listbox.The picture is searched in the mission, directory, the dtaExt subdirectory of the campaign directory, and the dtaExt directory and the data bank (or directory).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbSetPicture">Wiki page</a></p>

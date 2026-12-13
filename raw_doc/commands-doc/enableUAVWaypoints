@@ -1,0 +1,5 @@
+<b>enableUAVWaypoints</b><br/>
+<code>uav: Object enableUAVWaypoints enable: Boolean -&gt; Nothing</code><br/>
+Enables/disables the option for player to set waypoints for UAV in AV terminal.<br/>
+<p><i>Since: Arma 3 1.40 | Groups: Waypoints, Remote Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableUAVWaypoints">Wiki page</a></p>

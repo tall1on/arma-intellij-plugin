@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATSetGroupParams</b><br/>
+<code>BIS_fnc_ORBATSetGroupParams [target: Config, idType: Number | String, size: String, type: String, side: String, name: String, shortName: String, texture: String, textSizeCoef: Number, insignia: String, textColour: ArrayColorRgba, commName: String, commRank: String, description: String, assets: Array&lt;[Anything, Anything]&gt;] -&gt; Boolean</code><br/>
+Overrides group params from CfgORBAT. See ORBAT Viewer for a detailed explanation.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATSetGroupParams">Wiki page</a></p>

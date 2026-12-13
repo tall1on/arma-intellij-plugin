@@ -1,0 +1,5 @@
+<b>getTerrainInfo</b><br/>
+<code>getTerrainInfo -&gt; [Number, Number, Number, Number, Number]</code><br/>
+Returns the terrain heightmap information, as well as sea level offset (due to tides, if available).<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTerrainInfo">Wiki page</a></p>

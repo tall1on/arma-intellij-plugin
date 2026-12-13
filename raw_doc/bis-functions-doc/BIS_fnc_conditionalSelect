@@ -1,0 +1,6 @@
+<b>BIS_fnc_conditionalSelect</b><br/>
+<code>BIS_fnc_conditionalSelect [items: Array&lt;Anything&gt;, condition: Code] -&gt; Array&lt;Anything&gt;</code><br/>
+This returns a sub-array of elements that satisfy a specific condition <b>in the order they have been passed</b>.<br/>
+Since<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_conditionalSelect">Wiki page</a></p>

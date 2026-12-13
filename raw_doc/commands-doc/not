@@ -1,0 +1,5 @@
+<b>not</b><br/>
+<code>not a: Boolean -&gt; Boolean</code><br/>
+not a is exactly the same as ! a.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math, Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/not">Wiki page</a></p>

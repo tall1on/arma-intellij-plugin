@@ -1,0 +1,5 @@
+<b>BIS_fnc_unitCaptureFiring</b><br/>
+<code>BIS_fnc_unitCaptureFiring [unit: Object, duration: Number, [startTime: Number]] -&gt; ScriptHandle</code><br/>
+Records weapon fire data of input unit over a specified period of time. Pressing the ESC key, the duration ending, or the unit dying ends the recording.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unitCaptureFiring">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_dynamicGroups</b><br/>
+<code>BIS_fnc_dynamicGroups [mode: &quot;Initialize&quot; | &quot;Terminate&quot; | &quot;InitializePlayer&quot; | &quot;TerminatePlayer&quot; | &quot;IsInitialized&quot; | &quot;RegisterGroup&quot; | ..., params: Array&lt;Anything&gt;] -&gt; Nothing</code><br/>
+Function that adds dynamic groups to the mission as seen in End Game. Function needs to be initialized on server and client. Clients can then use action TeamSwitch (&quot;U&quot; by default) to access the Dynamic Groups interface.<br/>
+<p><i>Since: Arma 3 1.42 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dynamicGroups">Wiki page</a></p>

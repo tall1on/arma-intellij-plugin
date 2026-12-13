@@ -1,0 +1,5 @@
+<b>clear3DENAttribute</b><br/>
+<code>entity: EdenEntity | EdenID clear3DENAttribute attribute: String -&gt; Boolean</code><br/>
+Clears the value of the given entity's attribute in Eden Editor. An attribute is identified by its property (data when it is engine-drive attribute) value in config. For the list of all attributes with their properties, see Setting Attributes.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clear3DENAttribute">Wiki page</a></p>

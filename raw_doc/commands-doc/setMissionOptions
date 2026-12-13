@@ -1,0 +1,5 @@
+<b>setMissionOptions</b><br/>
+<code>setMissionOptions options: HashMapUnknown -&gt; Nothing</code><br/>
+Sets various mission options. The options are automatically reset between missions and are saved/restored with the save system.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: System | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMissionOptions">Wiki page</a></p>

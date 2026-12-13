@@ -1,0 +1,5 @@
+<b>ppEffectAdjust</b><br/>
+<code>effect: String | Number ppEffectAdjust settings: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+Set post process effect parameters.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectAdjust">Wiki page</a></p>

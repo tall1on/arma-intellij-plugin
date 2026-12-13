@@ -1,0 +1,5 @@
+<b>setPilotCameraRotation</b><br/>
+<code>object: Object setPilotCameraRotation rotation: [Anything, Anything] -&gt; Nothing</code><br/>
+Sets rotation (relative to the centered camera position) of the object airplane or helicopter pilotCamera .<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Pilot Camera | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPilotCameraRotation">Wiki page</a></p>

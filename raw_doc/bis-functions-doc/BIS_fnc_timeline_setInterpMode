@@ -1,0 +1,5 @@
+<b>BIS_fnc_timeline_setInterpMode</b><br/>
+<code>BIS_fnc_timeline_setInterpMode [timeline: Object, [mode: Number]] -&gt; Nothing</code><br/>
+Set's the interpolation mode of the timeline.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_setInterpMode">Wiki page</a></p>

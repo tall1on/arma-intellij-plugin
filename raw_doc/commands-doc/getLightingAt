@@ -1,0 +1,6 @@
+<b>getLightingAt</b><br/>
+<code>getLightingAt obj: Object -&gt; [ArrayColorRgb, Number, ArrayColorRgb, Number]</code><br/>
+Gets provided object's lighting information.<br/>
+The command will use local player's night vision state to determine whether to include IR lights in the result or not.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Lights | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getLightingAt">Wiki page</a></p>

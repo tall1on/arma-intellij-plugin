@@ -1,0 +1,5 @@
+<b>clearWeaponPool</b><br/>
+<code>clearWeaponPool -&gt; Nothing</code><br/>
+Remove all weapons from the weapon pool, of which the player may choose in the following missions. Available in campaigns only.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearWeaponPool">Wiki page</a></p>

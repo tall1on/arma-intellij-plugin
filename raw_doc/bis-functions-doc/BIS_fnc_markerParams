@@ -1,0 +1,5 @@
+<b>BIS_fnc_markerParams</b><br/>
+<code>BIS_fnc_markerParams varName: String -&gt; [Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything, Anything]</code><br/>
+Returns marker params in format compatible with BIS_fnc_markerCreate.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_markerParams">Wiki page</a></p>

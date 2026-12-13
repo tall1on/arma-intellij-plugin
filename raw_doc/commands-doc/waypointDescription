@@ -1,0 +1,5 @@
+<b>waypointDescription</b><br/>
+<code>waypointDescription waypoint: Waypoint -&gt; String</code><br/>
+Gets the waypoint description.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointDescription">Wiki page</a></p>

@@ -9,6 +9,7 @@ import org.jetbrains.annotations.Nullable;
 
 import javax.swing.*;
 import javax.swing.tree.DefaultMutableTreeNode;
+import java.awt.BorderLayout;
 import java.util.ResourceBundle;
 
 /**
@@ -22,9 +23,12 @@ public class ArmaAddonsSettingsForm {
 	private ResourceBundle bundle;
 	private DefaultMutableTreeNode treeAddonsRoots_rootNode;
 
-	private void createUIComponents() {
+	public ArmaAddonsSettingsForm() {
+		// Plain Swing construction (previously an IntelliJ GUI Designer .form;
+		// forms instrumentation is no longer supported by the Gradle build).
 		bundle = ResourceBundle.getBundle("com.kaylerrenslow.armaplugin.ProjectSettingsBundle");
 
+		panelRoot = new JPanel(new BorderLayout());
 		tfWithBrowseReferenceDirectory = new TextFieldWithBrowseButton(new JTextField(40));
 
 		treeAddonsRoots_rootNode = new RootTreeNode();
@@ -34,6 +38,12 @@ public class ArmaAddonsSettingsForm {
 		treeAddonsRoots.addTreeSelectionListener(e -> {
 			System.out.println("ArmaAddonsSettingsForm.createUIComponents e=" + e);
 		});
+
+		JPanel topRow = new JPanel();
+		topRow.add(new JLabel(bundle.getString("reference-directory")));
+		topRow.add(tfWithBrowseReferenceDirectory);
+		panelRoot.add(topRow, BorderLayout.NORTH);
+		panelRoot.add(new JScrollPane(treeAddonsRoots), BorderLayout.CENTER);
 	}
 
 	@NotNull

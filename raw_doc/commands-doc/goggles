@@ -1,0 +1,5 @@
+<b>goggles</b><br/>
+<code>goggles unit: Object -&gt; String</code><br/>
+Returns name of currently used goggles (for NVGoggles use hmd).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/goggles">Wiki page</a></p>

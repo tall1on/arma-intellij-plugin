@@ -1,0 +1,6 @@
+<b>BIS_fnc_timeline_deleted</b><br/>
+<code>BIS_fnc_timeline_deleted [timeline: Object] -&gt; Nothing</code><br/>
+Deletes given timeline and updates.<br/>
+missionNamespace getVariable &quot;Timelines&quot;;<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_deleted">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_unflipVehicle</b><br/>
+<code>BIS_fnc_unflipVehicle [veh: Object] -&gt; Nothing</code><br/>
+Can be used to unflip a vehicle or a turret, without transition.<br/>
+<p><i>Since: Arma 3 2.02 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_unflipVehicle">Wiki page</a></p>

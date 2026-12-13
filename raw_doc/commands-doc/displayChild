@@ -1,0 +1,5 @@
+<b>displayChild</b><br/>
+<code>displayChild display: Display -&gt; Display</code><br/>
+Returns child display of the given display.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/displayChild">Wiki page</a></p>

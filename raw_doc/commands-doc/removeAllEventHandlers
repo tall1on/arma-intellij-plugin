@@ -1,0 +1,5 @@
+<b>removeAllEventHandlers</b><br/>
+<code>target: Object | Group removeAllEventHandlers handlerType: String -&gt; Nothing</code><br/>
+Removes all event handlers of given type that were added by addEventHandler <b>and</b> resets event handler's creation index to 0.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Event Handlers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/removeAllEventHandlers">Wiki page</a></p>

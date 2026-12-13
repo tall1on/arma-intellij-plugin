@@ -1,0 +1,5 @@
+<b>BIS_fnc_decodeFlags8</b><br/>
+<code>BIS_fnc_decodeFlags8 [encodedFlags: Number, [size: Number]] -&gt; Number</code><br/>
+Decodes a single scalar into array of unique 8-state flags (values 0,1,2,3,4,5,6,7).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_decodeFlags8">Wiki page</a></p>

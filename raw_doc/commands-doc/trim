@@ -1,0 +1,6 @@
+<b>trim</b><br/>
+<code>trim stringValue: String -&gt; String</code><br/>
+<code>string: String trim [chars: String, where: Number] -&gt; String</code><br/>
+Trims a string.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/trim">Wiki page</a></p>

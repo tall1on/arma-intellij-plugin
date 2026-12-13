@@ -1,0 +1,6 @@
+<b>BIS_fnc_showSubtitle</b><br/>
+<code>BIS_fnc_showSubtitle [name: String, subtitle: String] -&gt; ScriptHandle</code><br/>
+Displays a subtitle at the bottom of the screen.<br/>
+If you want to play more subtitles, or want them to be played at a certain time, it might be easier to use BIS_fnc_EXP_camp_playSubtitles.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showSubtitle">Wiki page</a></p>

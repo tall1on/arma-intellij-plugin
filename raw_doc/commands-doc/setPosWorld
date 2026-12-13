@@ -1,0 +1,5 @@
+<b>setPosWorld</b><br/>
+<code>object: Object setPosWorld position: Position3dASL -&gt; Nothing</code><br/>
+Sets position of an object based on the model's centre position (see getPosWorld).<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Positions | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setPosWorld">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_saveGame</b><br/>
+<code>BIS_fnc_saveGame [objects: Array&lt;Object&gt;] -&gt; Boolean</code><br/>
+Evaluates the current battlefield situation and saves the game when appropriate.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_saveGame">Wiki page</a></p>

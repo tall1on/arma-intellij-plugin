@@ -1,0 +1,7 @@
+<b>sideRadio</b><br/>
+<code>unit: Object sideRadio radioName: String -&gt; Nothing</code><br/>
+<code>[side: Side, identity: String] sideRadio radioName: String -&gt; Nothing</code><br/>
+Sends the audio message to the side radio channel. The message is defined in CfgRadio in the description.ext file or config radio protocol. The transmission will play only on the PC where command was executed. If you need the transmission to play on all computers, you have to execute it globally (see remoteExec).<br/>
+The unit must have an assigned radio item (such as *<b>&quot;ItemRadio&quot;</b>*) to see or transmit the messages. A...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Sounds | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sideRadio">Wiki page</a></p>

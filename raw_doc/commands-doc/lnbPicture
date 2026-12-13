@@ -1,0 +1,6 @@
+<b>lnbPicture</b><br/>
+<code>lnbPicture [idc: Number, [row: Number, column: Number]] -&gt; String</code><br/>
+<code>control: Control lnbPicture [row: Number, column: Number] -&gt; String</code><br/>
+Returns the picture name or path of the item with the given position of the 2D listbox.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - ListNBox | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lnbPicture">Wiki page</a></p>

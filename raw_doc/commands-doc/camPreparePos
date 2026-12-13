@@ -1,0 +1,5 @@
+<b>camPreparePos</b><br/>
+<code>camera: Object camPreparePos position: Position -&gt; Nothing</code><br/>
+Prepares the camera position. Needs the call of camCommitPrepared to be conducted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camPreparePos">Wiki page</a></p>

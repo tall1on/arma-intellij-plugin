@@ -1,0 +1,5 @@
+<b>BIS_fnc_param</b><br/>
+<code>BIS_fnc_param [input: Array&lt;Anything&gt;, index: Number, [defaultValue: Anything], [dataTypes: Array&lt;Anything&gt;], [requiredCount: Number | Array&lt;Anything&gt;]] -&gt; Anything</code><br/>
+Load a script parameter. See Arma 3: Functions Library for detailed description.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_param">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>enableSentences</b><br/>
+<code>enableSentences enable: Boolean -&gt; Nothing</code><br/>
+Enables radio transmissions to be heard and seen on screen. It does not affect KBTell conversations.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Radio and Chat, Sounds | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/enableSentences">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>scriptName</b><br/>
+<code>scriptName name: String -&gt; Nothing</code><br/>
+Assign a user friendly name to the VM script this command is executed from.<br/>
+Once a name is assigned, it cannot be changed.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/scriptName">Wiki page</a></p>

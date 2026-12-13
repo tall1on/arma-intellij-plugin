@@ -1,0 +1,5 @@
+<b>current3DENOperation</b><br/>
+<code>current3DENOperation -&gt; &quot;&quot; | &quot;CreateObject&quot; | &quot;CreateMarker&quot; | &quot;CreateTrigger&quot; | &quot;MoveItems&quot; | &quot;RotateItems&quot; | ...</code><br/>
+Returns the currently performed editing operation in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/current3DENOperation">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setVectorUp</b><br/>
+<code>object: Object setVectorUp vectorUp: Vector3d -&gt; Nothing</code><br/>
+Set object's up vector. Direction of the object remain unchanged. Default object's vectorUp is [0,0,1].<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Vectors | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setVectorUp">Wiki page</a></p>

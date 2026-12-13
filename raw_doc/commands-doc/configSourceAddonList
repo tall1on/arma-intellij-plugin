@@ -1,0 +1,5 @@
+<b>configSourceAddonList</b><br/>
+<code>configSourceAddonList config: Config -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of addons (CfgPatches) in which the given config class is defined.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Mods and Addons, Config | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/configSourceAddonList">Wiki page</a></p>

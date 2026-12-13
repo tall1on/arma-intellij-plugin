@@ -1,0 +1,7 @@
+<b>onGroupIconClick</b><br/>
+<code>onGroupIconClick command: String | Code -&gt; Nothing</code><br/>
+Defines an action performed when player clicked on group marker (3D or in a map). The code executed once.<br/>
+This EH, unlike onGroupIconOverEnter and onGroupIconOverLeave, has one more param which returns 1 if RMB was pressed, 0 otherwise.<br/>
+Since Mission Event Handler]] exists and should be used.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/onGroupIconClick">Wiki page</a></p>

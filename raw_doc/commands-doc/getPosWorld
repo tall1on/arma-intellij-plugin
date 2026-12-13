@@ -1,0 +1,5 @@
+<b>getPosWorld</b><br/>
+<code>getPosWorld object: Object -&gt; Position3dASL</code><br/>
+Returns the provided object's model centre position ([0,0,0]) in PositionASL, rather than the transformed boundingCenter or LandContact vertices.<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosWorld">Wiki page</a></p>

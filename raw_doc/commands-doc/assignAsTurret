@@ -1,0 +1,6 @@
+<b>assignAsTurret</b><br/>
+<code>unit: Object assignAsTurret [vehicle: Object, turretPath: TurretPath] -&gt; Nothing</code><br/>
+Assigns the soldier to turret.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Turrets | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignAsTurret">Wiki page</a></p>

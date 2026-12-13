@@ -1,0 +1,6 @@
+<b>setMimic</b><br/>
+<code>person: Object setMimic mimic: &quot;Default&quot; | &quot;Normal&quot; | &quot;Smile&quot; | &quot;Hurt&quot; | &quot;Ironic&quot; | &quot;Sad&quot; | ... -&gt; Nothing</code><br/>
+Sets person's facial expression. To set it back to default, use &quot;&quot;.<br/>
+Prior to<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation, Unit Identity | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setMimic">Wiki page</a></p>

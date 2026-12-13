@@ -1,0 +1,8 @@
+<b>getMissionLayerEntities</b><br/>
+<code>getMissionLayerEntities layerName: String | Number -&gt; [Array&lt;Object&gt;, Array&lt;String&gt;, Array&lt;Group&gt;]</code><br/>
+Returns all entities within the specific Eden Editor layer and its sub-layers.<br/>
+To be used when the scenario is running, not in the editor workspace.<br/>
+Useful to disable/enable whole parts of the scenario if layers are used during mission design.<br/>
+Default layers are not returned.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionLayerEntities">Wiki page</a></p>

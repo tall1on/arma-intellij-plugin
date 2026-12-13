@@ -1,0 +1,5 @@
+<b>backpacks</b><br/>
+<code>backpacks unit: Object -&gt; Array&lt;String&gt;</code><br/>
+Returns an array of all backpack names a unit has in its inventory, excluding the one it carries on the back.<br/>
+<p><i>Since: Arma 3 2.14 | Groups: Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/backpacks">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENVisionMode</b><br/>
+<code>BIS_fnc_3DENVisionMode mode: Number -&gt; Number</code><br/>
+Toggle or set Eden Editor vision mode. Has to be executed while Eden interface is opened.<br/>
+<p><i>Since: Arma 3 1.56 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENVisionMode">Wiki page</a></p>

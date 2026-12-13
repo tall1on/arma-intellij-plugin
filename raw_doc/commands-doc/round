@@ -1,0 +1,5 @@
+<b>round</b><br/>
+<code>round value: Number -&gt; Number</code><br/>
+Rounds the provided value to the closest integer.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/round">Wiki page</a></p>

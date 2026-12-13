@@ -1,0 +1,11 @@
+<b>BIS_fnc_HUDLimits</b><br/>
+<code>BIS_fnc_HUDLimits [speedLimit: [Number, Number, Number], altLimit: [Number, Number, Number], dirLimit: [Number, Number, Number, Position | Object]] -&gt; Array&lt;Anything&gt;</code><br/>
+Set helicopter advanced flight model HUD limits and prevents overwriting existing values. See also setHUDMovementLevels.<br/>
+<ul>
+<li>default value is 0, which means no limits were assigned</li>
+<li>using 0 in min or max value will hide the corresponding limit</li>
+<li>same or higher priority will replace currently set priority</li>
+<li>using a negative priority will reset the values if absolute value is same or higher than current level</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_HUDLimits">Wiki page</a></p>

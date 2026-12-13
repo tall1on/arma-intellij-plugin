@@ -1,0 +1,5 @@
+<b>setCameraEffect</b><br/>
+<code>triggerOrWaypoint: Object | Waypoint setCameraEffect [type: String, position: String] -&gt; Nothing</code><br/>
+Applies an effect to the current camera of the player.<br/>
+<p><i>Since: ARMA2OA 1.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setCameraEffect">Wiki page</a></p>

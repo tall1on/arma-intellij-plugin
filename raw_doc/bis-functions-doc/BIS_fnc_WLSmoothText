@@ -1,0 +1,5 @@
+<b>BIS_fnc_WLSmoothText</b><br/>
+<code>BIS_fnc_WLSmoothText [text: String, [nbOfLines: Number], [duration: Number], [color: ArrayColorRgba], [outline: Boolean]] -&gt; Nothing</code><br/>
+Display given text smoothly.<br/>
+<p><i>Since: Arma 3 1.86 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_WLSmoothText">Wiki page</a></p>

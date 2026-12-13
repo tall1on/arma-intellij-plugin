@@ -1,0 +1,5 @@
+<b>BIS_fnc_AAN</b><br/>
+<code>BIS_fnc_AAN [headline: StructuredText, rollingText: StructuredText] -&gt; Nothing</code><br/>
+Add an AAN overlay to the screen, with one headline and a rolling text on the bottom.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_AAN">Wiki page</a></p>

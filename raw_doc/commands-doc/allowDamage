@@ -1,0 +1,8 @@
+<b>allowDamage</b><br/>
+<code>entity: Object allowDamage allow: Boolean -&gt; Nothing</code><br/>
+Enables / disables an entity's ability to receive damage.<br/>
+This command does not prevent the entity from taking scripted damage from commands such as setDamage, setHit, setHitIndex or setHitPointDamage.<br/>
+This command only supports entities (Entity is a child class of Object, i.e. all entities are objects, but not all objects are entities).<br/>
+Consequently, there are objects that are not affected by this command, for...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/allowDamage">Wiki page</a></p>

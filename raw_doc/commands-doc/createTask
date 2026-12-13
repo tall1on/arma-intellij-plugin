@@ -1,0 +1,5 @@
+<b>createTask</b><br/>
+<code>teamMember: TeamMember createTask [[type: String, [parentTask: Task]], priority: Number, nameN: String, valueN: String, ...] -&gt; Task</code><br/>
+Create a new AI task (subtask of parentTask). Type is name of registered task type.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createTask">Wiki page</a></p>

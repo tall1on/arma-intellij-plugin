@@ -1,0 +1,5 @@
+<b>BIS_fnc_initInspectable</b><br/>
+<code>BIS_fnc_initInspectable [inspectable: Object, textureInfos: String | [String, Number, Number] | Boolean, fullScreenText: String, soundName: String] -&gt; Nothing</code><br/>
+Initialize inspectable object: add &quot;Inspect&quot; action to the object. When a player activates it, full-screen detail of the objects is shown.<br/>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_initInspectable">Wiki page</a></p>

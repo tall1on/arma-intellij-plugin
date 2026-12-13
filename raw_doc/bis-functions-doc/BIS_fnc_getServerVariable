@@ -1,0 +1,7 @@
+<b>BIS_fnc_getServerVariable</b><br/>
+<code>BIS_fnc_getServerVariable [target: Namespace | Object | Group, varName: String, default: Anything] -&gt; Anything</code><br/>
+Fetch a variable saved on server.<br/>
+Used when you want to share variables only to specific clients to prevent large traffic.<br/>
+Must be run in scheduled environment because communication with server takes some time.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getServerVariable">Wiki page</a></p>

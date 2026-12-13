@@ -1,0 +1,5 @@
+<b>actionNow</b><br/>
+<code>unit: Object actionNow actionArray: Array&lt;Anything&gt; -&gt; Nothing</code><br/>
+Make a unit perform an action immediately (without any animation/pre-processing). See the action command for more information.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Interaction | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionNow">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01GetShipPart</b><br/>
+<code>BIS_fnc_destroyer01GetShipPart [ship: Object, partClass: String] -&gt; Object</code><br/>
+Helper function that returns one part of a multi-part ship by its class name. It searches the ship's &quot;bis_carrierParts&quot; variable, which BIS_fnc_destroyer01Init creates on the server.<br/>
+It is used by the destroyer's Eden Editor attribute expressions (e.g. to pass the hull part to BIS_fnc_destroyer01InitHullNumbers) and can also be used in scripts.<br/>
+<p><i>Since: Arma 3 1.84 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01GetShipPart">Wiki page</a></p>

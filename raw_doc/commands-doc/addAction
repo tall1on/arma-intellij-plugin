@@ -1,0 +1,5 @@
+<b>addAction</b><br/>
+<code>object: Object addAction [title: String, script: String | Code, [arguments: Anything], [priority: Number], [showWindow: Boolean], [hideOnUse: Boolean], [shortcut: String], [condition: String], [radius: Number], [unconscious: Boolean], [selection: String], [memoryPoint: String]] -&gt; Number</code><br/>
+Adds an entry to the action menu of an object. The action can only be activated when in proximity to the object <b>and</b> looking at it. Adding an action to the player makes that action available to the player at all times. For event handling of user interaction see inGameUISetEventHandler.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addAction">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>taskCompleted</b><br/>
+<code>taskCompleted task: Task -&gt; Boolean</code><br/>
+Return if task is completed. (state Succeeded, Failed or Canceled)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/taskCompleted">Wiki page</a></p>

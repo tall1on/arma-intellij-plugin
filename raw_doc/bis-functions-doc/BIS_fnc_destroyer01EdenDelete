@@ -1,0 +1,6 @@
+<b>BIS_fnc_destroyer01EdenDelete</b><br/>
+<code>BIS_fnc_destroyer01EdenDelete [ship: Object] -&gt; Nothing</code><br/>
+Deletes all parts of a multi-part ship, i.e. every object stored in the base object's &quot;bis_carrierParts&quot; variable (see BIS_fnc_destroyer01Init).<br/>
+The function is called by the UnregisteredFromWorld3DEN event handler of the ship's base class, so that the parts disappear when the ship is deleted in the Eden Editor. It does nothing outside the server.<br/>
+<p><i>Since: Arma 3 1.84 | Effect: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_destroyer01EdenDelete">Wiki page</a></p>

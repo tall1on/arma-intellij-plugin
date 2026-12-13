@@ -1,0 +1,5 @@
+<b>setWaypointHousePosition</b><br/>
+<code>waypoint: Waypoint setWaypointHousePosition pos: Number -&gt; Nothing</code><br/>
+For waypoints attached to a house, this defines the target buildingPos index.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointHousePosition">Wiki page</a></p>

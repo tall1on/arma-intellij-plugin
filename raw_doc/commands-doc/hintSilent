@@ -1,0 +1,5 @@
+<b>hintSilent</b><br/>
+<code>hintSilent text: String | StructuredText -&gt; Nothing</code><br/>
+Same as hint, but without a sound.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction, Structured Text, Strings | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hintSilent">Wiki page</a></p>

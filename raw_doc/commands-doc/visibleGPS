@@ -1,0 +1,5 @@
+<b>visibleGPS</b><br/>
+<code>visibleGPS -&gt; Boolean</code><br/>
+Checks if the player has GPS receiver (minimap) opened and visible.<br/>
+<p><i>Since: Arma 3 1.22 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visibleGPS">Wiki page</a></p>

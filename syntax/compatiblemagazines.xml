@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='compatibleMagazines' version='2.10' game='arma3' format='1'>    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <param type='STRING' name='weaponOrAmmo' optional='f' order='1'></param>
+    </syntax>
+    <syntax>
+      <return><value type='ARRAY' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='STRING' name='weapon' optional='f' order='0'></param>
+          <param type='STRING' name='muzzle' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

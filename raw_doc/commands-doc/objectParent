@@ -1,0 +1,6 @@
+<b>objectParent</b><br/>
+<code>objectParent object: Object -&gt; Object</code><br/>
+right|500px<br/>
+Returns the parent of an object if said object is a proxy.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/objectParent">Wiki page</a></p>

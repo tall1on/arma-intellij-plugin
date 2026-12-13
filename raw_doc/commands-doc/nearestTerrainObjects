@@ -1,0 +1,6 @@
+<b>nearestTerrainObjects</b><br/>
+<code>nearestTerrainObjects [position: Object | Position3dAGL | Position2d, types: Array&lt;String&gt;, radius: Number, [sort: Boolean], [2Dmode: Boolean]] -&gt; Array&lt;Object&gt;</code><br/>
+Returns a list of nearest terrain objects of the given types to the given position or object, within the specified distance. If more than one object is found they will be ordered according to 3D distance to the object (i.e. the closest one will be first in the array).<br/>
+In contrast to nearestObjects this command returns terrain placed objects like trees, rocks and buildings which don't necessarily need an associated...<br/>
+<p><i>Since: Arma 3 1.54 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestTerrainObjects">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>atg</b><br/>
+<code>atg x: Number -&gt; Number</code><br/>
+Returns the <b>arcus tangens</b>.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/atg">Wiki page</a></p>

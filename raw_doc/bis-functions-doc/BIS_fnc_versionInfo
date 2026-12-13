@@ -1,0 +1,5 @@
+<b>BIS_fnc_versionInfo</b><br/>
+<code>BIS_fnc_versionInfo [gameTypeVersionControl: Control, modControl: Control] -&gt; Nothing</code><br/>
+Fills the first passed control with game type and version number, and positions both controls according to the game type.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_versionInfo">Wiki page</a></p>

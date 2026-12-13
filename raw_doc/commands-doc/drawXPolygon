@@ -1,0 +1,5 @@
+<b>drawXPolygon</b><br/>
+<code>map: Control drawXPolygon [n: Number, centre: Object | Position2d | Position3d, a: Number, b: Number, angle: Number, color: ArrayColorRgba, fill: String, [alignWithMap: Boolean]] -&gt; Nothing</code><br/>
+Draws an N sided polygon on the map.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawXPolygon">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>addMagazinesTurret</b><br/>
+<code>vehicle: Object addMagazinesTurret [magazineName: String, turretPath: TurretPath, quantity: Number] -&gt; Nothing</code><br/>
+Adds given number of a magazine to the given turret. Use turret path [-1] for driver's turret.<br/>
+<p><i>Since: Arma 3 2.20 | Groups: Turrets | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addMagazinesTurret">Wiki page</a></p>

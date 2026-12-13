@@ -1,0 +1,5 @@
+<b>viewDistance</b><br/>
+<code>viewDistance -&gt; Number</code><br/>
+Returns the rendering distance.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/viewDistance">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setLightConePars</b><br/>
+<code>lightReflector: Object setLightConePars [outerAngle: Number, innerAngle: Number, fadeCoef: Number] -&gt; Nothing</code><br/>
+Sets the #lightreflector's cone params.<br/>
+<p><i>Since: Arma 3 2.06 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightConePars">Wiki page</a></p>

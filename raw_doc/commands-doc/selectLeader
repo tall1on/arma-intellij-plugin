@@ -1,0 +1,5 @@
+<b>selectLeader</b><br/>
+<code>group: Group selectLeader unitName: Object -&gt; Nothing</code><br/>
+Select the group's leader. Group locality can be checked with local command and group ownership with groupOwner command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/selectLeader">Wiki page</a></p>

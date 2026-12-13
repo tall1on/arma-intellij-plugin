@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='createHashMapFromArray' version='2.02' game='arma3' format='1'>    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ANYTHING' name='keyN' optional='t' order='0'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='HASHMAP' order='0'></value></return>
+        <param type='ARRAY' name='keys' optional='f' order='0'></param>
+        <param type='ARRAY' name='values' optional='f' order='1'></param>
+    </syntax>
+</command>

@@ -1,0 +1,9 @@
+<b>distance</b><br/>
+<code>param1: Object | Position3dAGL | Position2d distance param2: Object | Position3dAGL | Position2d -&gt; Number</code><br/>
+<code>location1: Location | Position | Position2d distance location2: Location | Position | Position2d -&gt; Number</code><br/>
+<code>a: Number distance b: Number -&gt; Number</code><br/>
+400px|right<br/>
+Returns a distance in meters between Objects, Positions or Locations.<br/>
+Position3D]] coordinates, use vectorDistance.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/distance">Wiki page</a></p>

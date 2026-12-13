@@ -1,0 +1,5 @@
+<b>units</b><br/>
+<code>units type: Group | Object | Side -&gt; Array&lt;Object&gt;</code><br/>
+Returns an array with all the units in the group or unit's group, or all units belonging to a certain side.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups, Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/units">Wiki page</a></p>

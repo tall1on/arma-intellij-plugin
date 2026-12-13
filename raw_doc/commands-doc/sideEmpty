@@ -1,0 +1,5 @@
+<b>sideEmpty</b><br/>
+<code>sideEmpty -&gt; Side</code><br/>
+Returns empty side, for example static buildings in Eden Editor.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/sideEmpty">Wiki page</a></p>

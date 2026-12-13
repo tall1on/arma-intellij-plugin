@@ -1,0 +1,6 @@
+<b>setFaceAnimation</b><br/>
+<code>unit: Object setFaceAnimation blink: Number -&gt; Nothing</code><br/>
+Sets facial animation phase (eye blinking).<br/>
+This command is not functional in<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Animations, Broken Commands | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setFaceAnimation">Wiki page</a></p>

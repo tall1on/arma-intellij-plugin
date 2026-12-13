@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='setJointDriveOrientation' version='2.22' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='joint' optional='f' order='0'><alt-types><t type='NET_OBJECT'/></alt-types></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='NUMBER' name='angle' optional='f' order='0'></param>
+          <param type='ARRAY' name='axis' optional='f' order='1'></param>
+        </array>
+    </syntax>
+    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='OBJECT' name='joint' optional='f' order='0'><alt-types><t type='NET_OBJECT'/></alt-types></param>
+        <array unbounded='f' optional='f' order='1'>
+          <param type='ARRAY' name='vectorDir' optional='f' order='0'></param>
+          <param type='ARRAY' name='vectorUp' optional='f' order='1'></param>
+        </array>
+    </syntax>
+</command>

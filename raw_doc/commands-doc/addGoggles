@@ -1,0 +1,6 @@
+<b>addGoggles</b><br/>
+<code>unit: Object addGoggles type: String -&gt; Nothing</code><br/>
+Create a new item and try to link it into goggles (glasses) slot.<br/>
+This command does <b>not</b> add NVGs, which are hmd slot items (see linkItem instead). The glasses could be one of the following modes:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addGoggles">Wiki page</a></p>

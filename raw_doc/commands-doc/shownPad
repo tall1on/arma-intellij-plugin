@@ -1,0 +1,5 @@
+<b>shownPad</b><br/>
+<code>shownPad -&gt; Boolean</code><br/>
+Checks if client has Notepad enabled.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownPad">Wiki page</a></p>

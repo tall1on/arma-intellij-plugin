@@ -1,0 +1,6 @@
+<b>addBackpack</b><br/>
+<code>unit: Object addBackpack backpackClassName: String -&gt; Nothing</code><br/>
+Adds a backpack for a unit. If a unit already has a backpack, the old backpack will be placed on the ground under the unit. Items defined in the backpack's config will be added as well.<br/>
+Arma 3 backpacks]] - objects starting with &quot;B_&quot;, starts with &quot;*B_AssaultPack_khk*&quot;<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addBackpack">Wiki page</a></p>

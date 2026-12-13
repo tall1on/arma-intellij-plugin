@@ -1,0 +1,6 @@
+<b>BIS_fnc_preload</b><br/>
+<code>BIS_fnc_preload -&gt; Boolean</code><br/>
+Start automatic loading screen upon mission start.<br/>
+On client, it will finish only when server is finished.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_preload">Wiki page</a></p>

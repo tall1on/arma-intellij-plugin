@@ -1,0 +1,5 @@
+<b>pylonAction</b><br/>
+<code>pylonAction [vehicle: Object, pylon: Number | String, actionPath: String, [arguments: Anything]] -&gt; Anything</code><br/>
+Executes an action on a specific pylon. MP effect and locality depend on the specific action.<br/>
+<p><i>Since: Arma 3 2.22 | Groups: Vehicle Loadouts | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/pylonAction">Wiki page</a></p>

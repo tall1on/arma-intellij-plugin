@@ -1,0 +1,5 @@
+<b>BIS_fnc_deleteVehicleCrew</b><br/>
+<code>BIS_fnc_deleteVehicleCrew [vehicle: Object, crewMember: Object] -&gt; Nothing</code><br/>
+Deletes specific crew member directly from the vehicle.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_deleteVehicleCrew">Wiki page</a></p>

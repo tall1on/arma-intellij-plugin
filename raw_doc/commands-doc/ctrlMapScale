@@ -1,0 +1,5 @@
+<b>ctrlMapScale</b><br/>
+<code>ctrlMapScale ctrl: Control -&gt; Number</code><br/>
+Returns the current scale of given map control.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapScale">Wiki page</a></p>

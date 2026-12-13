@@ -1,0 +1,6 @@
+<b>getMissionDLCs</b><br/>
+<code>getMissionDLCs -&gt; Array&lt;String&gt;</code><br/>
+Returns list of DLCs that are used in the mission.<br/>
+The list is created from units listed in mission.sqm and does <b>not</b> detect units later created by scripts.<br/>
+<p><i>Since: Arma 3 1.62 | Groups: Mission Information, DLC | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionDLCs">Wiki page</a></p>

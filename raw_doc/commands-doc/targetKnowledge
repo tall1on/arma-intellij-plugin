@@ -1,0 +1,5 @@
+<b>targetKnowledge</b><br/>
+<code>unit: Object targetKnowledge target: Object -&gt; [Boolean, Boolean, Number, Number, Side, Number, Position, Boolean]</code><br/>
+Returns unit's knowledge about target.<br/>
+<p><i>Since: Arma 3 1.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/targetKnowledge">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>canTriggerDynamicSimulation</b><br/>
+<code>canTriggerDynamicSimulation unit: Object -&gt; Boolean</code><br/>
+A getter for triggerDynamicSimulation. This command returns always true for vehicles.<br/>
+<p><i>Since: Arma 3 1.68 | Groups: Dynamic Simulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/canTriggerDynamicSimulation">Wiki page</a></p>

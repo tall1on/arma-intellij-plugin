@@ -1,0 +1,14 @@
+<b>currentVisionMode</b><br/>
+<code>currentVisionMode entity: Object -&gt; Number</code><br/>
+<code>currentVisionMode [entity: Object] -&gt; [Number, Number]</code><br/>
+<code>vehicle: Object currentVisionMode turretPath: TurretPath -&gt; [Number, Number]</code><br/>
+<code>unit: Object currentVisionMode weapon: String -&gt; [Number, Number]</code><br/>
+Returns current vision mode of unit's weapon. Vision mode could be one of:<br/>
+<ul>
+<li>0 - normal vision</li>
+<li>1 - night vision</li>
+<li>2 - thermal vision</li>
+</ul>
+Alternative syntaxes additionally return FLIR index (see setCamUseTI) of the thermal vision mode (See also &quot;VisionModeChanged&quot; entity event handler)<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentVisionMode">Wiki page</a></p>

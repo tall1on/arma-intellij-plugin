@@ -1,0 +1,5 @@
+<b>scriptNull</b><br/>
+<code>scriptNull -&gt; ScriptHandle</code><br/>
+A non-existing or completed Script Handle. To compare non-existent scripts use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 1.32 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/scriptNull">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<command name='calculatePlayerVisibilityByFriendly' version='1.84' game='arma3' format='1'>    <syntax>
+      <return><value type='NOTHING' order='0'></value></return>
+        <param type='BOOLEAN' name='calculate' optional='f' order='1'></param>
+    </syntax>
+</command>

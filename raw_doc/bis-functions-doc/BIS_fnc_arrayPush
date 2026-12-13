@@ -1,0 +1,5 @@
+<b>BIS_fnc_arrayPush</b><br/>
+<code>BIS_fnc_arrayPush [array: Array&lt;Anything&gt;, element: Anything] -&gt; Array&lt;Anything&gt;</code><br/>
+This function adds an element to the end of an array and returns the array.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_arrayPush">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_respawnBackpack</b><br/>
+<code>BIS_fnc_respawnBackpack [] -&gt; Nothing</code><br/>
+Handles respawn camps functionality. Whoever &quot;assembles&quot; a camp from backpack it will receive a new respawn position. When backpack object has 'respawnNearbyPlayers' attribute set to 1, nearby players will receive the respawn position as well.<br/>
+Only for use with respawn camp event handlers!<br/>
+<p><i>Since: Arma 3 1.96 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_respawnBackpack">Wiki page</a></p>

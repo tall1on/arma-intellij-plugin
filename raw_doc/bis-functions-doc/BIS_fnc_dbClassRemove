@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbClassRemove</b><br/>
+<code>BIS_fnc_dbClassRemove [database: Array&lt;Anything&gt;, path: Array&lt;Anything&gt;] -&gt; Boolean</code><br/>
+Remove class from Scripted Database. The function does not return the modified database but modifies the passed array directly.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbClassRemove">Wiki page</a></p>

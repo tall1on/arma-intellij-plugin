@@ -1,0 +1,16 @@
+<b>random</b><br/>
+<code>random x: Number -&gt; Number</code><br/>
+<code>random [min: Number, mid: Number, max: Number] -&gt; Number</code><br/>
+<code>seed: Number random x: Number -&gt; Number</code><br/>
+<code>seed: Number random [x: Number, y: Number] -&gt; Number</code><br/>
+{ class=&quot;float-right valign-top&quot;<br/>
+thumb|120px|Syntax&amp;nbsp;2's distribution<br/>
+thumb|120px|Syntax&amp;nbsp;2's distribution if *mid* is off-centre<br/>
+}<br/>
+{ class=&quot;valign-top&quot;<br/>
+! style=&quot;padding-right: 1em; white-space: nowrap&quot;  #Syntax 1<br/>
+generates a random floating point value<br/>
+! style=&quot;padding-right: 1em; white-space: nowrap&quot;  #Syntax 2<br/>
+generates a [Gaussian...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Math | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/random">Wiki page</a></p>

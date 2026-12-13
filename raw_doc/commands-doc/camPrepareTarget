@@ -1,0 +1,6 @@
+<b>camPrepareTarget</b><br/>
+<code>camera: Object camPrepareTarget position: Position -&gt; Nothing</code><br/>
+<code>camera: Object camPrepareTarget target: Object -&gt; Nothing</code><br/>
+Prepares the camera target to a position or to a target. Needs the call of camCommitPrepared to be conducted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/camPrepareTarget">Wiki page</a></p>

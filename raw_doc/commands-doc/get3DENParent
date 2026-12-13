@@ -1,0 +1,5 @@
+<b>get3DENParent</b><br/>
+<code>get3DENParent entity: Object | Group | Array&lt;Anything&gt; | Number | String -&gt; Object | Array&lt;Anything&gt; | Number</code><br/>
+Obtains the provided entity's parent.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENParent">Wiki page</a></p>

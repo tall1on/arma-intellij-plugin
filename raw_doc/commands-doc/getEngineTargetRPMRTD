@@ -1,0 +1,5 @@
+<b>getEngineTargetRPMRTD</b><br/>
+<code>getEngineTargetRPMRTD helicopter: Object -&gt; Array&lt;Number&gt;</code><br/>
+Returns RPM of all engines. afm<br/>
+<p><i>Since: Arma 3 1.34 | Groups: RTD | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getEngineTargetRPMRTD">Wiki page</a></p>

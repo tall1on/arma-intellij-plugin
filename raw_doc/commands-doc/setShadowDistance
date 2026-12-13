@@ -1,0 +1,5 @@
+<b>setShadowDistance</b><br/>
+<code>setShadowDistance value: Number -&gt; Nothing</code><br/>
+Sets the shadows rendering distance.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: System, Environment | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setShadowDistance">Wiki page</a></p>

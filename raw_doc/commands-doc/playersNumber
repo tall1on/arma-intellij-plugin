@@ -1,0 +1,5 @@
+<b>playersNumber</b><br/>
+<code>playersNumber side: Side -&gt; Number</code><br/>
+Returns count of occupied role selection slots for given side. Players who claimed a slot in the lobby but did not start the mission are counted as well. If &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;disabledAI = 0;&lt;/syntaxhighlight&gt; in description.ext or *Enable AI* option is checked in Eden Editor, AI bots will be treated as valid players and will be counted too.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/playersNumber">Wiki page</a></p>

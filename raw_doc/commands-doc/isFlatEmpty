@@ -1,0 +1,12 @@
+<b>isFlatEmpty</b><br/>
+<code>position: Position3dAGL isFlatEmpty [[minDistance: Number], [mode: Number], [maxGradient: Number], [maxGradientRadius: Number], [overLandOrWater: Number], [shoreLine: Boolean], [ignoreObject: Object]] -&gt; Position3dASL | ArrayEmpty</code><br/>
+Checks given position against given filter params. Filter includes checks for:<br/>
+<ul>
+<li>If there are any objects closer than given distance from given position (in 2D)</li>
+<li>If the area around position is flat enough to match given gradient</li>
+<li>If the given position is over water or land</li>
+<li>If the given position is over shore line</li>
+</ul>
+The gradient seems to correlate with general hill steepness: 0.1 (10%) ~6°, 0.5 (50%) ~27°, 1.0...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isFlatEmpty">Wiki page</a></p>

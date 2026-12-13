@@ -1,0 +1,5 @@
+<b>ctrlMapPosition</b><br/>
+<code>ctrlMapPosition map: Control -&gt; [Number, Number, Number, Number]</code><br/>
+A getter for ctrlMapSetPosition. Returns map position in format [x, y, w, h]. If map is inside a Controls Group, the x and y position is relative to the Controls Group top left corner.<br/>
+<p><i>Since: Arma 3 2.08 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlMapPosition">Wiki page</a></p>

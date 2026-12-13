@@ -1,0 +1,8 @@
+<b>getDiverState</b><br/>
+<code>getDiverState unit: Object -&gt; Boolean</code><br/>
+Returns true when object is in diver state - e.g when the unit would put diving goggles on.<br/>
+Diving goggles remove blurriness underwater, however when assigned, they do not appear on the face of the unit until the unit steps into the water.<br/>
+This command allows to detect the moment when the goggles are visible.<br/>
+If the unit doesn't have diving goggles assigned, this command would still return true at appropriate time...<br/>
+<p><i>Since: Arma 3 1.96 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getDiverState">Wiki page</a></p>

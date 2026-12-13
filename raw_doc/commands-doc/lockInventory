@@ -1,0 +1,7 @@
+<b>lockInventory</b><br/>
+<code>vehicle: Object lockInventory lock: Boolean -&gt; Nothing</code><br/>
+Lock or unlock a vehicle's inventory access.<br/>
+This command can also lock backpack a unit is wearing to prevent access by a third party.<br/>
+If set to true (locked), the inventory cannot be accessed via hotkey or action menu.<br/>
+<p><i>Since: Arma 3 2.00 | Groups: Unit Inventory | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockInventory">Wiki page</a></p>

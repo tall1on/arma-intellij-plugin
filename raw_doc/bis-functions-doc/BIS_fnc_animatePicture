@@ -1,0 +1,5 @@
+<b>BIS_fnc_animatePicture</b><br/>
+<code>BIS_fnc_animatePicture [control: Control, [durationOrSpeed: Number], [[translationPosition: Position2d], [isRelativeTranslation: Boolean], [useDuration: Boolean]], [[scalePosition: Number | Array&lt;Number&gt;], [isRelativeScale: Boolean], [scalePivot: &quot;topLeft&quot; | &quot;topCenter&quot; | &quot;topRight&quot; | &quot;centerLeft&quot; | &quot;center&quot; | &quot;centerRight&quot; | ...]], [alpha: Number]] -&gt; Number</code><br/>
+Translates (relative or absolute), scales (relative or absolute), and sets the alpha over time on the provided control.<br/>
+<p><i>Since: Arma 3 1.78 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_animatePicture">Wiki page</a></p>

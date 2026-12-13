@@ -1,0 +1,5 @@
+<b>simulCloudDensity</b><br/>
+<code>simulCloudDensity pos: Position -&gt; Number | Nothing | Boolean</code><br/>
+Returns density of clouds at given position.<br/>
+<p><i>Since: Arma 3 1.00 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/simulCloudDensity">Wiki page</a></p>

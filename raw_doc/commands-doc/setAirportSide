@@ -1,0 +1,6 @@
+<b>setAirportSide</b><br/>
+<code>id: Number setAirportSide side: Side -&gt; Nothing</code><br/>
+<code>target: Object setAirportSide side: Side -&gt; Nothing</code><br/>
+Set owning side of the airport. ID is the number to identify which airport on the island you want to check.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Roads and Airports, Sides | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setAirportSide">Wiki page</a></p>

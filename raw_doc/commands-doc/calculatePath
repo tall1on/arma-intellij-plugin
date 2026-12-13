@@ -1,0 +1,15 @@
+<b>calculatePath</b><br/>
+<code>calculatePath [type: String, behaviour: String, from: [Anything, Anything, Anything], to: [Anything, Anything, Anything]] -&gt; Object</code><br/>
+Spawns an agent that will execute an AI path calculation and fire the &quot;PathCalculated&quot; event handler.<br/>
+The vehicle type to simulate could be one of the following presets:<br/>
+<ul>
+<li>&quot;man&quot;: C_man_1</li>
+<li>&quot;car&quot;: C_Offroad_01_F</li>
+<li>&quot;tank&quot;: B_MBT_01_cannon_F</li>
+<li>&quot;wheeled_APC&quot;: B_APC_Tracked_01_rcws_F</li>
+<li>&quot;boat&quot;: C_Rubberboat</li>
+<li>&quot;plane&quot;: B_Plane_CAS_01_dynamicLoadout_F</li>
+<li>&quot;helicopter&quot;: B_Heli_Light_01_F</li>
+</ul>
+<p><i>Since: Arma 3 1.94 | Groups: Object Manipulation | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/calculatePath">Wiki page</a></p>

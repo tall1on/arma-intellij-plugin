@@ -1,0 +1,7 @@
+<b>BIS_fnc_execVM</b><br/>
+<code>BIS_fnc_execVM filename: String -&gt; ScriptHandle</code><br/>
+<code>BIS_fnc_execVM [arguments: Anything, filename: String] -&gt; ScriptHandle</code><br/>
+use remoteExec/remoteExecCall instead.|arma3|1.50<br/>
+execVM desired script with desired argument(s). This function is only really useful when combined with BIS_fnc_MP to execute a script remotely.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_execVM">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>humidity</b><br/>
+<code>humidity -&gt; Number</code><br/>
+Returns the current humidity value. 0 is no humidity and 1 is 100% humidity. Humidity value quickly changes from 0 to 1 when rain starts, then slowly changes from 1 to 0 when rain stops.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Environment | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/humidity">Wiki page</a></p>

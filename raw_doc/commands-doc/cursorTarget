@@ -1,0 +1,5 @@
+<b>cursorTarget</b><br/>
+<code>cursorTarget -&gt; Object</code><br/>
+Returns the target pointed at by the player (usually with cross-hairs). The target has to be known to the player to some degree (knowsAbout &gt; 0). If target is completely unknown, command returns objNull.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Detection | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/cursorTarget">Wiki page</a></p>

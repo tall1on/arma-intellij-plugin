@@ -1,0 +1,5 @@
+<b>triggerActivation</b><br/>
+<code>triggerActivation trigger: Object -&gt; [String, String, Boolean, Boolean]</code><br/>
+Returns trigger activation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Triggers | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/triggerActivation">Wiki page</a></p>

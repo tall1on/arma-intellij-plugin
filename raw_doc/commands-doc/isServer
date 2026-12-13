@@ -1,0 +1,5 @@
+<b>isServer</b><br/>
+<code>isServer -&gt; Boolean</code><br/>
+Returns true if the machine executing the command is the server in a multiplayer game or is running single player. It will return true for both dedicated and player-hosted server. See also Multiplayer Scripting/machines.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/isServer">Wiki page</a></p>

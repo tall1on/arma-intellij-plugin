@@ -1,0 +1,5 @@
+<b>curatorCameraArea</b><br/>
+<code>curatorCameraArea curatorObj: Object -&gt; [Number, Position, Number]</code><br/>
+Returns all curator camera areas.<br/>
+<p><i>Since: Arma 3 1.16 | Groups: Curator | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/curatorCameraArea">Wiki page</a></p>

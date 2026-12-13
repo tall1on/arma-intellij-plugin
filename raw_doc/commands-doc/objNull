@@ -1,0 +1,5 @@
+<b>objNull</b><br/>
+<code>objNull -&gt; Object</code><br/>
+A non-existent Object. To compare non-existent objects use isNull or isEqualTo:<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Variables | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/objNull">Wiki page</a></p>

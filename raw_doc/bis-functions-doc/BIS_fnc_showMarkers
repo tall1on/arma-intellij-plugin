@@ -1,0 +1,5 @@
+<b>BIS_fnc_showMarkers</b><br/>
+<code>BIS_fnc_showMarkers [action: String, markers: Array&lt;String&gt;] -&gt; Nothing</code><br/>
+Show or hide given markers using fade effect.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_showMarkers">Wiki page</a></p>

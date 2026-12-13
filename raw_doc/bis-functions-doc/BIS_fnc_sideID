@@ -1,0 +1,17 @@
+<b>BIS_fnc_sideID</b><br/>
+<code>BIS_fnc_sideID testedSide: Side -&gt; Number</code><br/>
+Return config side number.<br/>
+<ul>
+<li>0 = opfor (east)</li>
+<li>1 = blufor (west)</li>
+<li>2 = independent (resistance)</li>
+<li>3 = civilian</li>
+<li>4 = sideUnknown</li>
+<li>5 = sideEnemy</li>
+<li>6 = sideFriendly</li>
+<li>7 = sideLogic</li>
+<li>8 = sideEmpty</li>
+<li>9 = sideAmbientLife</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_sideID">Wiki page</a></p>

@@ -1,0 +1,8 @@
+<b>insert</b><br/>
+<code>array: Array&lt;Anything&gt; insert [index: Number, valuesToInsert: Array&lt;Anything&gt;, [onlyIfUnique: Boolean]] -&gt; Nothing</code><br/>
+<code>string: String insert [index: Number, substring: String] -&gt; String</code><br/>
+<code>hashMap: HashMapUnknown insert [keyN: HashMapKey, valueN: Anything, ...] -&gt; Nothing</code><br/>
+<code>hashMap: HashMapUnknown insert [splitArray: Boolean, [keysAndValues: Array&lt;Anything&gt;]] -&gt; Nothing</code><br/>
+Inserts multiple values into Array/String/HashMap.<br/>
+<p><i>Since: Arma 3 2.02 | Groups: HashMap, Arrays, Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/insert">Wiki page</a></p>

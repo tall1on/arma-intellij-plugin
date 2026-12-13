@@ -1,0 +1,5 @@
+<b>progressSetPosition</b><br/>
+<code>control: Control progressSetPosition progress: Number -&gt; Nothing</code><br/>
+Sets progress position of a progress bar.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/progressSetPosition">Wiki page</a></p>

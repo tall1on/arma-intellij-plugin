@@ -1,0 +1,6 @@
+<b>assignAsGunner</b><br/>
+<code>unitName: Object assignAsGunner vehicleName: Object -&gt; Nothing</code><br/>
+Assign a unit as gunner of a vehicle. Used together with orderGetIn to order subordinate units to get in as gunner of a specific vehicle. Before usage of this command a subordinate unit has not got the option to get into the gunner place of the vehicle.<br/>
+See AI Group Vehicle Management for more information.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Control | Effect: Global | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/assignAsGunner">Wiki page</a></p>

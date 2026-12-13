@@ -1,0 +1,5 @@
+<b>BIS_fnc_3DENEntityMenu</b><br/>
+<code>BIS_fnc_3DENEntityMenu [mode: &quot;onEntityMenu&quot; | &quot;reset&quot; | &quot;moveCamera&quot; | &quot;playFromHere&quot; | &quot;playAsEntity&quot; | &quot;grid&quot; | ...] -&gt; Nothing</code><br/>
+Excutes actions available in the entity menu (context menu).<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_3DENEntityMenu">Wiki page</a></p>

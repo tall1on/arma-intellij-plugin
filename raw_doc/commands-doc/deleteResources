@@ -1,0 +1,5 @@
+<b>deleteResources</b><br/>
+<code>teamMember: TeamMember deleteResources resources: Array&lt;String&gt; -&gt; Nothing</code><br/>
+Delete (unregister) resources of the team member. Resources are deleted in the order they were added. Case insensitive.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/deleteResources">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>BIS_fnc_diagPreviewVehicleCrew</b><br/>
+<code>BIS_fnc_diagPreviewVehicleCrew [class: String, dimensions: Array&lt;Number&gt;, distance: Number] -&gt; Nothing</code><br/>
+Creates vehicles with their crew.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_diagPreviewVehicleCrew">Wiki page</a></p>

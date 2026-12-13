@@ -1,0 +1,5 @@
+<b>BIS_fnc_netId</b><br/>
+<code>BIS_fnc_netId objOrGrp: Object | Group -&gt; String</code><br/>
+Extends MP-only netId functionality to SP<br/>
+<p><i>Since: Arma 3 1.58 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_netId">Wiki page</a></p>

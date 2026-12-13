@@ -1,0 +1,5 @@
+<b>waypointTimeoutCurrent</b><br/>
+<code>waypointTimeoutCurrent group: Group -&gt; Number</code><br/>
+Gets the current timeout for currentWaypoint of a group or -1 if countdown is not in progress.<br/>
+<p><i>Since: Arma 3 1.08 | Groups: Waypoints | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/waypointTimeoutCurrent">Wiki page</a></p>

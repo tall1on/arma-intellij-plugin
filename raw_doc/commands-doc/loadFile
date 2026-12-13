@@ -1,0 +1,6 @@
+<b>loadFile</b><br/>
+<code>loadFile fileName: String -&gt; String</code><br/>
+Returns the content of given files. If you plan to compile said string, be aware that the file should not contain comments or compile will throw an error. If there are comments, use preprocessFile/preprocessFileLineNumbers instead.<br/>
+If the file is not prepared using UTF-8 encoding and contains some characters with codes &gt; 127, they might convert incorrectly.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Program Flow | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/loadFile">Wiki page</a></p>

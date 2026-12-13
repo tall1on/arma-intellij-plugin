@@ -1,0 +1,5 @@
+<b>createMarkerLocal</b><br/>
+<code>createMarkerLocal [name: String, position: Position2d | Position3dAGL | Object, [channel: Number], [creator: Object]] -&gt; String</code><br/>
+Creates a local marker at the given position - the marker only exists on the machine that created it. The marker name has to be unique, if a marker with the given name exists, the command will be ignored. Use deleteMarkerLocal to delete a local marker.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createMarkerLocal">Wiki page</a></p>

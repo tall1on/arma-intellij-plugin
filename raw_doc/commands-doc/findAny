@@ -1,0 +1,5 @@
+<b>findAny</b><br/>
+<code>searchIn: Array&lt;Anything&gt; findAny toFind: Array&lt;Anything&gt; -&gt; Number</code><br/>
+Returns the zero-based index of the first element in array A that also exists in array B. If no common elements exist it returns -1.<br/>
+<p><i>Since: Arma 3 2.10 | Groups: Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/findAny">Wiki page</a></p>

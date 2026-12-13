@@ -1,0 +1,8 @@
+<b>getUnitLoadout</b><br/>
+<code>getUnitLoadout unit: Object -&gt; UnitLoadoutArray</code><br/>
+<code>getUnitLoadout [unit: Object, fullMagazines: Boolean] -&gt; UnitLoadoutArray</code><br/>
+<code>getUnitLoadout name: String -&gt; UnitLoadoutArray</code><br/>
+<code>getUnitLoadout config: Config -&gt; UnitLoadoutArray</code><br/>
+Returns a <b>Unit Loadout Array</b> with all assigned items, weapons, containers and their stored items.<br/>
+<p><i>Since: Arma 3 1.58 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getUnitLoadout">Wiki page</a></p>

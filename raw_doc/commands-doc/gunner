@@ -1,0 +1,5 @@
+<b>gunner</b><br/>
+<code>gunner vehicle: Object -&gt; Object</code><br/>
+Returns the gunner of a vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gunner">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>queryItemsPool</b><br/>
+<code>queryItemsPool name: String -&gt; Number</code><br/>
+Returns the number of items of type in the weapon pool (used in campaigns to transfer weapons to the next mission).<br/>
+<p><i>Since: Arma 3 1.12 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/queryItemsPool">Wiki page</a></p>

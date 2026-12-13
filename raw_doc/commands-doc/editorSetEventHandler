@@ -1,0 +1,6 @@
+<b>editorSetEventHandler</b><br/>
+<code>map: Control editorSetEventHandler [handler name: String, function: String] -&gt; Nothing</code><br/>
+Sets given event handler of given editor.<br/>
+Some Old Editor Command<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Game 2 Editor, Event Handlers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/editorSetEventHandler">Wiki page</a></p>

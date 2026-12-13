@@ -1,0 +1,6 @@
+<b>load</b><br/>
+<code>load unit: Object -&gt; Number</code><br/>
+Returns the percentage of fullness of a unit's cargo. Output is usually in range 0..1, but can be higher after using certain scripting commands (like addWeaponWithAttachmentsCargoGlobal) which ignore load values when adding items.<br/>
+See #Example 2 for load calculation.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/load">Wiki page</a></p>

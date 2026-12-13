@@ -1,0 +1,9 @@
+<b>BIS_fnc_setIdentity</b><br/>
+<code>BIS_fnc_setIdentity [object: Object, [face: String], [speaker: String], [pitch: String], [callsign: String], [name: String], [glasses: String]] -&gt; Boolean</code><br/>
+Sets the unit's identity.<br/>
+<ul>
+<li>When executed on server, the identity will be JIP compatible.</li>
+<li>Before (arma3 1.92, this function was 32.)</li>
+</ul>
+<p><i>Since: Arma 3 1.00 | Effect: Global | Arguments: Global | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_setIdentity">Wiki page</a></p>

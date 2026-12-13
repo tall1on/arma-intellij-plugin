@@ -1,0 +1,6 @@
+<b>getMissionPath</b><br/>
+<code>getMissionPath filename: String -&gt; String</code><br/>
+Returns mission root plus the filename in a form of filepath to be used with commands requiring absolute path such as playSound3D, drawIcon3D, createSimpleObject, etc.<br/>
+Any leading &quot;\&quot; in the filename will be stripped as the mission root includes one already.<br/>
+<p><i>Since: Arma 3 1.96 | Groups: System, Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getMissionPath">Wiki page</a></p>

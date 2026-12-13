@@ -1,0 +1,5 @@
+<b>missionName</b><br/>
+<code>missionName -&gt; String</code><br/>
+Return currently loaded mission file (path to mission.pbo, relative to game exe).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Mission Information | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/missionName">Wiki page</a></p>

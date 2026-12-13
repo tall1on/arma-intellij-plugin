@@ -1,0 +1,6 @@
+<b>setLightBrightness</b><br/>
+<code>light: Object setLightBrightness brightness: Number -&gt; Nothing</code><br/>
+Set brightness of light. Does nothing for light reflector, for light point the formula is setLightIntensity ((brightness * 50) ^ 2)<br/>
+This command is outdated. Use setLightIntensity instead.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightBrightness">Wiki page</a></p>

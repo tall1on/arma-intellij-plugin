@@ -1,0 +1,5 @@
+<b>visiblePositionASL</b><br/>
+<code>visiblePositionASL object: Object -&gt; Position3dASL</code><br/>
+Returns an object's rendered ASL position (z value above sea level) in render time scope.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions, Render Time Scope | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/visiblePositionASL">Wiki page</a></p>

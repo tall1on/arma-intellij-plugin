@@ -1,0 +1,5 @@
+<b>BIS_fnc_ORBATSetGroupFade</b><br/>
+<code>BIS_fnc_ORBATSetGroupFade [path: Config, alpha: Number, time: Number] -&gt; Boolean</code><br/>
+Set fade value of CfgORBAT group and all groups below it.<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_ORBATSetGroupFade">Wiki page</a></p>

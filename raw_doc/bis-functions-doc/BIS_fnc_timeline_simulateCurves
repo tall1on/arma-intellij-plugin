@@ -1,0 +1,9 @@
+<b>BIS_fnc_timeline_simulateCurves</b><br/>
+<code>BIS_fnc_timeline_simulateCurves [timeline: Object, [alpha: Number], [deltaTime: Number]] -&gt; Nothing</code><br/>
+Moves the objects animated by a timeline to the given point of the timeline. For every curve of the timeline (see BIS_fnc_timeline_getSimulatedCurves) the function:<br/>
+<ul>
+<li>modifies *alpha* according to the timeline's interpolation mode (see BIS_fnc_timeline_setInterpMode): linear, cubic, ease in/out, hermite, berp, bounce or quintic</li>
+<li>evaluates the curve at the resulting alpha and moves all its simulated objects...</li>
+</ul>
+<p><i>Since: Arma 3 1.76 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_timeline_simulateCurves">Wiki page</a></p>

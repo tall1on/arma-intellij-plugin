@@ -1,0 +1,5 @@
+<b>safeZoneWAbs</b><br/>
+<code>safeZoneWAbs -&gt; Number</code><br/>
+Returns absolute safeZoneW including all monitors.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Positioning | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/safeZoneWAbs">Wiki page</a></p>

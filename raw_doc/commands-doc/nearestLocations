@@ -1,0 +1,6 @@
+<b>nearestLocations</b><br/>
+<code>nearestLocations [centre: Position2d | Position3d | Object, locationTypes: Array&lt;String&gt;, radius: Number, [sortPosition: Position2d | Position3d | Object]] -&gt; Array&lt;Location&gt;</code><br/>
+Returns an array of locations of chosen type(s) within the given radius of the given position, sorted from nearest to farthest.<br/>
+Although locations can be placed in 3D with setPosition, nearestLocations' search result is sorted in 2D.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Locations | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/nearestLocations">Wiki page</a></p>

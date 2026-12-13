@@ -1,0 +1,5 @@
+<b>BIS_fnc_moduleEffectsPlankton</b><br/>
+<code>BIS_fnc_moduleEffectsPlankton [module: Object] -&gt; Nothing</code><br/>
+Creates underwater plankton effect around player (called usually by BIS_fnc_moduleEffectsEmitterCreator).Mainly meant to be used by modules available in Eden Editor<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_moduleEffectsPlankton">Wiki page</a></p>

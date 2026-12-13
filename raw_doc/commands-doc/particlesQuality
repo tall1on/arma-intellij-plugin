@@ -1,0 +1,5 @@
+<b>particlesQuality</b><br/>
+<code>particlesQuality -&gt; Number</code><br/>
+Returns current user settings for particles quality (configure-&gt;video-&gt;general-&gt;particles). 0-low, 1-normal, 2-high<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Particles | Effect: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/particlesQuality">Wiki page</a></p>

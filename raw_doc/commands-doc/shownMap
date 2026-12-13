@@ -1,0 +1,5 @@
+<b>shownMap</b><br/>
+<code>shownMap -&gt; Boolean</code><br/>
+Checks if client has Map enabled in description.ext (*showMap* param) or force enabled with showMap command.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownMap">Wiki page</a></p>

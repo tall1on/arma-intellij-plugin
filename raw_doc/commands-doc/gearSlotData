@@ -1,0 +1,5 @@
+<b>gearSlotData</b><br/>
+<code>gearSlotData control: Control -&gt; String</code><br/>
+Returns gear slot item name.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Unit Inventory, GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/gearSlotData">Wiki page</a></p>

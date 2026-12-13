@@ -1,0 +1,5 @@
+<b>get3DENLayer</b><br/>
+<code>get3DENLayer edenEntity: EdenEntity -&gt; Number</code><br/>
+Returns the provided entity's layer ID.<br/>
+<p><i>Since: Arma 3 2.18 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENLayer">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>registeredTasks</b><br/>
+<code>registeredTasks teamMember: TeamMember -&gt; Array&lt;String&gt;</code><br/>
+Returns array with all registered task types for the given agent.<br/>
+The values are the names set in CfgTasks classes name property and are the same names used for unregisterTask.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing, Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/registeredTasks">Wiki page</a></p>

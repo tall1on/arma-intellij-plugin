@@ -1,0 +1,5 @@
+<b>BIS_fnc_romanNumeral</b><br/>
+<code>BIS_fnc_romanNumeral integer: Number | String | Code | Config -&gt; String</code><br/>
+Convert integer to roman numerals (e.g. 42 becomes &quot;XLII&quot;).<br/>
+<p><i>Since: Arma 3 1.00 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_romanNumeral">Wiki page</a></p>

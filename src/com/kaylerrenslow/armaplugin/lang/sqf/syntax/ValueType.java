@@ -333,6 +333,7 @@ public abstract class ValueType {
 		public static final BaseType EDEN_ENTITY = new BaseType("EDEN_ENTITY", "EdenEntity");
 		public static final BaseType EXCEPTION_TYPE = new BaseType("EXCEPTION_TYPE", "ExceptionType");
 		public static final BaseType GROUP = new BaseType("GROUP", "Group");
+		public static final BaseType HASHMAP = new BaseType("HASHMAP", "HashMap");
 		public static final BaseType LOCATION = new BaseType("LOCATION", "Location");
 		public static final BaseType NAMESPACE = new BaseType("NAMESPACE", "Namespace");
 		public static final BaseType NET_OBJECT = new BaseType("NET_OBJECT", "NetObject");
@@ -441,6 +442,7 @@ public abstract class ValueType {
 		public static final BaseType IF = new BaseType("IF", "IfType");
 		public static final BaseType FOR = new BaseType("FOR", "ForType");
 		public static final BaseType SWITCH = new BaseType("SWITCH", "SwitchType");
+		public static final BaseType TRY = new BaseType("TRY", "TryType");
 		public static final BaseType WHILE = new BaseType("WHILE", "WhileType");
 		public static final BaseType WITH = new BaseType("WITH", "WithType");
 

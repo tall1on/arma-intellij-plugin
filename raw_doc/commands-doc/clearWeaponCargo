@@ -1,0 +1,5 @@
+<b>clearWeaponCargo</b><br/>
+<code>clearWeaponCargo vehicleName: Object -&gt; Nothing</code><br/>
+Remove all weapons from the given vehicle's weapon cargo space.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Containers | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/clearWeaponCargo">Wiki page</a></p>

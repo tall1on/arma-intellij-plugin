@@ -1,0 +1,5 @@
+<b>markerColor</b><br/>
+<code>markerColor markerName: String -&gt; String</code><br/>
+Returns colour of the given marker. See also setMarkerColor/Local.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Markers | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/markerColor">Wiki page</a></p>

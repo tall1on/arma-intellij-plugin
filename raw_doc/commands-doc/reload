@@ -1,0 +1,6 @@
+<b>reload</b><br/>
+<code>reload unitName: Object -&gt; Nothing</code><br/>
+<code>unit: Object reload [[muzzle: String], [magazine: String]] -&gt; Boolean</code><br/>
+Main syntax: Reload first found muzzle that needs reloading (with some inconsistencies).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/reload">Wiki page</a></p>

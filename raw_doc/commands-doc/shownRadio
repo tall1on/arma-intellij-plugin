@@ -1,0 +1,6 @@
+<b>shownRadio</b><br/>
+<code>shownRadio -&gt; Boolean</code><br/>
+Check if player has Radio enabled.<br/>
+This command exists in Arma 3 but doesn't do much<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction, Radio and Chat | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/shownRadio">Wiki page</a></p>

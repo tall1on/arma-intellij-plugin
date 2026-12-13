@@ -1,0 +1,5 @@
+<b>createDiaryLink</b><br/>
+<code>createDiaryLink [subject: String, record: Object | Task | DiaryRecord, text: String] -&gt; String</code><br/>
+Creates a link to the given diary entry.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Briefing | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createDiaryLink">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>addWeaponItem</b><br/>
+<code>unit: Object addWeaponItem [weaponName: String, itemName: String, [instant: Boolean]] -&gt; Nothing</code><br/>
+<code>unit: Object addWeaponItem [weaponName: String, [itemName: String, [ammoCount: Number], [muzzleName: String]], [instant: Boolean]] -&gt; Nothing</code><br/>
+Adds a weapon item to the specified weapon. The item can be weapon magazine, in which case the amount of ammo and target muzzle could also be specified. Since Arma 3 2.22 it is possible to add a magazine directly into a 'Throw' muzzle provided it is configured with &lt;syntaxhighlight lang=&quot;cpp&quot; inline&gt;keepInInventory = 0;&lt;/syntaxhighlight&gt;. To remove such magazine see removeWeaponItem.<br/>
+<p><i>Since: Arma 3 1.38 | Groups: Unit Inventory | Effect: Global | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/addWeaponItem">Wiki page</a></p>

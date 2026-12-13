@@ -1,0 +1,19 @@
+<b>createGroup</b><br/>
+<code>createGroup side: Side -&gt; Group</code><br/>
+<code>createGroup [side: Side, deleteWhenEmpty: Boolean] -&gt; Group</code><br/>
+Creates a new Group for the given Side. Using this command if the group limit is reached will return grpNull. The new Group exists globally, but it's locality is where this command was executed.<br/>
+{ class=&quot;wikitable&quot; style=&quot;text-align: center&quot;<br/>
+! Game<br/>
+(ofp 1.00)<br/>
+(ofpe 1.00)<br/>
+(arma1 1.00)<br/>
+(arma2 1.00)<br/>
+(arma2oa 1.50)<br/>
+(tkoh 1.00)<br/>
+(arma3 1.00)<br/>
+(arma3 1.68)<br/>
+! Group auto-deletion<br/>
+colspan=&quot;6&quot;  unchecked<br/>
+colspan=&quot;2&quot;...<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Groups | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/createGroup">Wiki page</a></p>

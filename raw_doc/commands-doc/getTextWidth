@@ -1,0 +1,6 @@
+<b>getTextWidth</b><br/>
+<code>text: String getTextWidth [[font: String], [size: Number]] -&gt; Number</code><br/>
+Returns estimated width of the text based on font type and size. Similar to ctrlTextWidth but does not require a control and can be used to estimate text width for any control including buttons. Result does not include left and right margins (hardcoded at 0.008 each).<br/>
+This command always uses unicode (see also forceUnicode).<br/>
+<p><i>Since: Arma 3 1.98 | Groups: GUI Control, Strings | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getTextWidth">Wiki page</a></p>

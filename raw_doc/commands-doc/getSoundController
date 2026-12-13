@@ -1,0 +1,5 @@
+<b>getSoundController</b><br/>
+<code>vehicle: Object getSoundController controller: String -&gt; Number</code><br/>
+Returns value of the given sound controller.<br/>
+<p><i>Since: Arma 3 1.64 | Groups: Sounds | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getSoundController">Wiki page</a></p>

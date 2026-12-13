@@ -1,0 +1,5 @@
+<b>serverCommandAvailable</b><br/>
+<code>serverCommandAvailable command: String -&gt; Boolean</code><br/>
+Returns true if given serverCommand is available on current machine, false if not.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Multiplayer | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/serverCommandAvailable">Wiki page</a></p>

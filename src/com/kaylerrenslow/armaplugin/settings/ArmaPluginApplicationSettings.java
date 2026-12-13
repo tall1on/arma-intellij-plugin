@@ -1,7 +1,7 @@
 package com.kaylerrenslow.armaplugin.settings;
 
 import com.intellij.openapi.components.PersistentStateComponent;
-import com.intellij.openapi.components.ServiceManager;
+import com.intellij.openapi.application.ApplicationManager;
 import com.intellij.openapi.components.State;
 import com.intellij.openapi.components.Storage;
 import org.jetbrains.annotations.NotNull;
@@ -29,7 +29,7 @@ public class ArmaPluginApplicationSettings implements PersistentStateComponent<A
 
 	@NotNull
 	public static ArmaPluginApplicationSettings getInstance() {
-		return ServiceManager.getService(ArmaPluginApplicationSettings.class);
+		return ApplicationManager.getApplication().getService(ArmaPluginApplicationSettings.class);
 	}
 
 	//NOTE: DO NOT CHANGE ANY FIELD NAMES OR CLASS NAMES. State saving and loading is done with serialization with reflection.

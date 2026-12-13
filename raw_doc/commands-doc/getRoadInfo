@@ -1,0 +1,8 @@
+<b>getRoadInfo</b><br/>
+<code>getRoadInfo road: Object -&gt; [String, Number, Boolean, String, String, String, Position3dASL, Position3dASL, Boolean, Number]</code><br/>
+Returns road piece information.<br/>
+<ul>
+<li>Bridges are special case. Only large bridges are part of Road Net. Small pedestrian bridges are not recognized as roads. Bridge &quot;mapType&quot; is &quot;ROAD&quot; so the best way to detect bridges is to check &quot;isBridge&quot; value. Bridges are not part of new roads and don't have the same info as other new roads, so only &quot;mapType&quot;, &quot;texture&quot; (maybe &quot;textureEnd&quot;), &quot;begPos&quot;, &quot;endPos&quot; and &quot;isBridge&quot; are...</li>
+</ul>
+<p><i>Since: Arma 3 2.00 | Groups: Roads and Airports | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getRoadInfo">Wiki page</a></p>

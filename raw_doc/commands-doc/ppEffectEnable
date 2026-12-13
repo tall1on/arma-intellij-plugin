@@ -1,0 +1,8 @@
+<b>ppEffectEnable</b><br/>
+<code>effect: String ppEffectEnable enable: Boolean -&gt; Nothing</code><br/>
+<code>effect: Number ppEffectEnable enable: Boolean -&gt; Nothing</code><br/>
+<code>effectArray: Array&lt;Number&gt; ppEffectEnable enable: Boolean -&gt; Nothing</code><br/>
+Enable / disable Post Process Effects<br/>
+If effect fails to get enabled (can check it with ppEffectEnabled) try adding a little sleep in front of it.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Camera Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ppEffectEnable">Wiki page</a></p>

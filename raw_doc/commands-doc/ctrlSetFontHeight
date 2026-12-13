@@ -1,0 +1,11 @@
+<b>ctrlSetFontHeight</b><br/>
+<code>control: Control ctrlSetFontHeight size: Number -&gt; Nothing</code><br/>
+Sets the sizeEx property for most controls as follows:<br/>
+<ul>
+<li>CT_MAP - &quot;sizeExNames&quot;</li>
+<li>CT_HTML - &quot;P&quot; &gt;&gt; &quot;sizeEx&quot;</li>
+<li>Other - &quot;sizeEx&quot;</li>
+<li>(arma3 2.02) CT_STRUCTURED_TEXT - &quot;size&quot;</li>
+</ul>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - HTML, GUI Control | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/ctrlSetFontHeight">Wiki page</a></p>

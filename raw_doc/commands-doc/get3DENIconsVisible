@@ -1,0 +1,5 @@
+<b>get3DENIconsVisible</b><br/>
+<code>get3DENIconsVisible -&gt; Array&lt;Boolean&gt;</code><br/>
+Gets visibility state of Eden Editor icons.<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/get3DENIconsVisible">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>BIS_fnc_taskPatrol</b><br/>
+<code>BIS_fnc_taskPatrol [group: Group, position: Position, distance: Number, [blacklist: Array&lt;Anything&gt;]] -&gt; Boolean</code><br/>
+Create a random patrol of several waypoints around a given position.<br/>
+In Functions Module]] is required.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_taskPatrol">Wiki page</a></p>

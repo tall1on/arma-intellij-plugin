@@ -1,0 +1,5 @@
+<b>BIS_fnc_getIDD</b><br/>
+<code>BIS_fnc_getIDD [config: Config] -&gt; Number</code><br/>
+Returns IDD of given display.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_getIDD">Wiki page</a></p>

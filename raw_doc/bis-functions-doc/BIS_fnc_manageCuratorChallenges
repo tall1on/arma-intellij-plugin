@@ -1,0 +1,6 @@
+<b>BIS_fnc_manageCuratorChallenges</b><br/>
+<code>BIS_fnc_manageCuratorChallenges [curator: Object, [challenges: Array&lt;Anything&gt;], [numChallenges: Number], [rewards: Array&lt;Array&lt;Anything&gt;&gt;], [defaultRewards: Array&lt;Array&lt;Anything&gt;&gt;]] -&gt; Boolean</code><br/>
+Handle repeated curator challenges.<br/>
+When rewards defined in the argument are exceeded, refilling points bar fill be offered instead.<br/>
+<p><i>Since: Arma 3 1.16 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_manageCuratorChallenges">Wiki page</a></p>

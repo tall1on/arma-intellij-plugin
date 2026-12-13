@@ -1,0 +1,5 @@
+<b>getPosASLW</b><br/>
+<code>getPosASLW obj: Object -&gt; Position3dASLW</code><br/>
+Returns the object position height above water surface (waves and pond objects included).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/getPosASLW">Wiki page</a></p>

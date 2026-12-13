@@ -1,0 +1,7 @@
+<b>drawArrow</b><br/>
+<code>map: Control drawArrow [from: Object | Position2d | Position3d, to: Object | Position2d | Position3d, color: [Anything, Anything, Anything, Anything]] -&gt; Nothing</code><br/>
+Draws a single line arrow on the map.<br/>
+As this command needs to be called every frame, it is preferable using the onDraw UI Event Handler.<br/>
+To draw a color filled arrow of custom shape see BIS_fnc_drawArrow.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: GUI Control - Map | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/drawArrow">Wiki page</a></p>

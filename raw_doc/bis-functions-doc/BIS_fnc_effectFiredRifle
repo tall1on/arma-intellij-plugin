@@ -1,0 +1,5 @@
+<b>BIS_fnc_effectFiredRifle</b><br/>
+<code>BIS_fnc_effectFiredRifle [unit: Object, nil: Nothing, nil: Nothing, nil: Nothing, ammoType: String] -&gt; Nothing</code><br/>
+Used to add an effect to fired bullets. Should be executed from Fired Event Handler.<br/>
+<p><i>Since: Arma 3 1.00 | Effect: Local | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_effectFiredRifle">Wiki page</a></p>

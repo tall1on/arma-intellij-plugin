@@ -1,0 +1,5 @@
+<b>putWeaponPool</b><br/>
+<code>putWeaponPool object: Object -&gt; Nothing</code><br/>
+Transfers weapons and magazines from weapon pool into cargo of given object. Used in campaign to transfer weapons into next mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapon Pool | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/putWeaponPool">Wiki page</a></p>

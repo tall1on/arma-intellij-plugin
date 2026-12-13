@@ -1,0 +1,6 @@
+<b>BIS_fnc_posToGrid</b><br/>
+<code>BIS_fnc_posToGrid element: Object | Position | String -&gt; Array&lt;String&gt;</code><br/>
+Converts array position to map grid position.<br/>
+This function is replaced by mapGridPosition.|arma2|1.04<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_posToGrid">Wiki page</a></p>

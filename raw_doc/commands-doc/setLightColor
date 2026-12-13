@@ -1,0 +1,5 @@
+<b>setLightColor</b><br/>
+<code>light: Object setLightColor [r: Number, g: Number, b: Number] -&gt; Nothing</code><br/>
+Set diffuse color of light. Illuminates surfaces that are facing the light.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Lights | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setLightColor">Wiki page</a></p>

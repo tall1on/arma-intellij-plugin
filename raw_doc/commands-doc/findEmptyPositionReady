@@ -1,0 +1,7 @@
+<b>findEmptyPositionReady</b><br/>
+<code>center: Position2d | Position3d findEmptyPositionReady [radius: Number, maxDistance: Number] -&gt; Boolean</code><br/>
+Preloads area to be used with findEmptyPosition command and returns true when area is ready.<br/>
+The size of the area preloaded is from center - radius - maxDistance to center + radius + maxDistance<br/>
+Preloading large areas may take a long time, we are talking minutes. However once preloaded, it stays preloaded even after mission restart.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Positions | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/findEmptyPositionReady">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>hasWeapon</b><br/>
+<code>unitName: Object hasWeapon weaponName: String -&gt; Boolean</code><br/>
+Checks if a unit has the given weapon in hands or on back/in holster. Weapons inside unit containers such as vest and backpack are not counted.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons, Unit Inventory | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/hasWeapon">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setGroupIconParams</b><br/>
+<code>group: Group setGroupIconParams properties: [ArrayColorRgba, String, Number, Boolean, Boolean, ArrayColorRgba] -&gt; Nothing</code><br/>
+Set group icons parameters.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: High Command | Effect: Local | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setGroupIconParams">Wiki page</a></p>

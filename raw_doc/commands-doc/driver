@@ -1,0 +1,5 @@
+<b>driver</b><br/>
+<code>driver vehicle: Object -&gt; Object</code><br/>
+Returns the driver of a vehicle.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Object Manipulation | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/driver">Wiki page</a></p>

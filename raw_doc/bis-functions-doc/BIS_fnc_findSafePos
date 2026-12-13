@@ -1,0 +1,7 @@
+<b>BIS_fnc_findSafePos</b><br/>
+<code>BIS_fnc_findSafePos [center: Position2d | Position3d | Object | Nothing, [minDist: Number], [maxDist: Number], [objDist: Number], waterMode: 0 | 1 | 2, [maxGrad: Number], shoreMode: 0 | 1, [blacklistPos: Array&lt;Array&lt;Anything&gt; | Object | String | Location&gt;], [defaultPos: [Position2d | Position3d, Position2d | Position3d]]] -&gt; Position2d | Position3d</code><br/>
+This function generates position on a map according to several given parameters (see diagram).<br/>
+600px|thumb|Diagram<br/>
+The position <b>pos</b> will be generated inside an area which resides between <b>minDist</b> and <b>maxDist</b> from the given <b>center</b>. If <b>objDist</b> is also specified, the position will be selected <b>objDist</b> away from nearest terrain object. If <b>maxGrad</b> &gt; 0 then the position will be also checked for...<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_findSafePos">Wiki page</a></p>

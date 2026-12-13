@@ -1,0 +1,7 @@
+<b>do3DENAction</b><br/>
+<code>do3DENAction action: String -&gt; Nothing</code><br/>
+<code>do3DENAction [action: String, argument: Anything] -&gt; Nothing</code><br/>
+Performs given Eden Editor action.<br/>
+Prior to (arma3 2.12)<br/>
+<p><i>Since: Arma 3 1.56 | Groups: Eden Editor | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/do3DENAction">Wiki page</a></p>

@@ -1,0 +1,5 @@
+<b>setWaypointVisible</b><br/>
+<code>waypoint: Waypoint setWaypointVisible visible: Boolean -&gt; Nothing</code><br/>
+Sets the visibility of the given waypoint in 3D HUD view (for map visibility see showWaypoint).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setWaypointVisible">Wiki page</a></p>

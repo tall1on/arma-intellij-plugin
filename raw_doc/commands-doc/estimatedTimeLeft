@@ -1,0 +1,6 @@
+<b>estimatedTimeLeft</b><br/>
+<code>estimatedTimeLeft seconds: Number -&gt; Nothing</code><br/>
+Sets the estimated time left in the game that is shown in the &quot;Game in progress&quot; screen or in the master browser.<br/>
+This command will force the server to broadcast serverTime to all clients without waiting for the next broadcast window (usually every 5 minutes).<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Time, Mission Information, Multiplayer | Effect: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/estimatedTimeLeft">Wiki page</a></p>

@@ -1,0 +1,6 @@
+<b>lineIntersectsObjs</b><br/>
+<code>lineIntersectsObjs [begPos: Position3dASL, endPos: Position3dASL, [ignoreObj1: Object], [ignoreObj2: Object], [sortByDistance: Boolean], flags: 1 | 2 | 4 | 8 | 16 | 32] -&gt; Array&lt;Object&gt;</code><br/>
+<code>lineIntersectsObjs [[elementN: [Position3dASL, Position3dASL, Object, Object, Boolean, 1 | 2 | 4 | 8 | 16 | 32], ...]] -&gt; Array&lt;Array&lt;Object&gt;&gt;</code><br/>
+Returns a list of objects intersected by the line from *begPos* to *endPos*. Since (arma3 2.20), there is an alternative syntax that does multiple checks in parallel, faster than multiple calls.<br/>
+<p><i>Since: Arma 3 1.10 | Groups: Math - Geometry | Arguments: Global | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lineIntersectsObjs">Wiki page</a></p>

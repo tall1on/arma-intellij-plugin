@@ -1,0 +1,5 @@
+<b>lockWP</b><br/>
+<code>groupName: Object | Group lockWP lock: Boolean -&gt; Nothing</code><br/>
+Disable switching to next waypoint (current waypoint will never complete while lockwp is used). Sometimes used during cut-scenes.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Waypoints | Effect: Local | Arguments: Local | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/lockWP">Wiki page</a></p>

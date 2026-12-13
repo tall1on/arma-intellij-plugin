@@ -1,0 +1,5 @@
+<b>BIS_fnc_dbConfigPath</b><br/>
+<code>BIS_fnc_dbConfigPath [path: Array&lt;Anything&gt;, config: Config] -&gt; Config</code><br/>
+If there is a database present in the config (config.cpp or descritpion.ext) then this function can be used to get the config path of the passed array. So it basically converts the array into a config entry.<br/>
+<p><i>Since: Arma 3 0.50 | BIS function</i></p>
+<p><a href="https://wiki.hemtt.dev/#/functions/arma3/BIS_fnc_dbConfigPath">Wiki page</a></p>

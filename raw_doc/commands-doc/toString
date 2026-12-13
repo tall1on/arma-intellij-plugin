@@ -1,0 +1,6 @@
+<b>toString</b><br/>
+<code>toString array: Array&lt;Number&gt; -&gt; String</code><br/>
+<code>toString code: Code -&gt; String</code><br/>
+Converts the supplied Array of Numbers into a String through https://en.wikipedia.org/wiki/Unicode characters representation conversion, or provided Code to compilable String.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Strings, Arrays | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/toString">Wiki page</a></p>

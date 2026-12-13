@@ -1,0 +1,5 @@
+<b>teams</b><br/>
+<code>teams -&gt; Array&lt;TeamMember&gt;</code><br/>
+Return a list of teams in the current mission.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Teams | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/teams">Wiki page</a></p>

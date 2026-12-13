@@ -1,0 +1,5 @@
+<b>setUnitAbility</b><br/>
+<code>unit: Object setUnitAbility value: Number -&gt; Nothing</code><br/>
+Sets skill of given unit. Unlike setSkill, setUnitAbility can set values &gt; 1. Even though the skill command will correctly return set value, the actual unit ability will be capped to max available.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: AI Behaviour | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/setUnitAbility">Wiki page</a></p>

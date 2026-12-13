@@ -1,0 +1,8 @@
+<b>actionKeysImages</b><br/>
+<code>actionKeysImages userAction: String -&gt; StructuredText</code><br/>
+<code>actionKeysImages [userAction: String, maxKeys: Number] -&gt; StructuredText</code><br/>
+Returns a list of button images or names assigned to the given user action.<br/>
+A maximum of *maxKeys* keys is listed.<br/>
+You can find the action names in the ControllerSchemes config class or user action names.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Interaction | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/actionKeysImages">Wiki page</a></p>

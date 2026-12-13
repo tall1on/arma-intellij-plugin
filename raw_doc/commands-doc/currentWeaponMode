@@ -1,0 +1,5 @@
+<b>currentWeaponMode</b><br/>
+<code>currentWeaponMode gunner: Object -&gt; String</code><br/>
+Returns current weapon mode of unit's weapon.<br/>
+<p><i>Since: Arma 3 0.50 | Groups: Weapons | SQF command</i></p>
+<p><a href="https://wiki.hemtt.dev/#/commands/currentWeaponMode">Wiki page</a></p>
