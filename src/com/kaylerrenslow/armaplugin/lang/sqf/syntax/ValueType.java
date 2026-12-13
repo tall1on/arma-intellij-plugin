@@ -82,13 +82,20 @@ public abstract class ValueType {
 		}
 
 		if (type1Expanded.isEmptyArray() || type2Expanded.isEmptyArray()) {
+			// An unbounded array type represents 0..n elements (see
+			// ExpandedValueType.isUnbounded), so it must match an empty array
+			// even when its element types are individually required. Without
+			// this, valid code like: player setVehiclePosition [pos, [], 0, "CAN_COLLIDE"]
+			// is rejected because the unbounded markers array is [].
 			return (
 					type1Expanded.isEmptyArray()
 							|| type1IsUnboundedEmpty
+							|| type1Expanded.isUnbounded()
 							|| (type1Expanded.getNumOptionalValues() >= type1Expanded.getValueTypes().size() && type1Expanded.isArray())
 			) && (
 					type2Expanded.isEmptyArray()
 							|| type2IsUnboundedEmpty
+							|| type2Expanded.isUnbounded()
 			);
 		}
 

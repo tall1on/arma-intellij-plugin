@@ -10,7 +10,7 @@ This plugin targets **IntelliJ Platform 2026.3 (build 263)** and requires
 with the Gradle wrapper:
 
 ```
-./gradlew buildPlugin   # produces build/distributions/arma-intellij-plugin-3.0.0.zip
+./gradlew buildPlugin   # produces build/distributions/arma-intellij-plugin-3.0.1.zip
 ./gradlew test          # unit + platform tests
 ./gradlew verifyPlugin  # compatibility check against IntelliJ IDEA 2026.3
 ./gradlew runIde        # launch a sandbox IDE with the plugin loaded

@@ -98,6 +98,18 @@ public class ValueTypeEquivalenceTest {
 	}
 
 	@Test
+	public void typeEqual_unboundedArray_emptyArrayLiteral() throws Exception {
+		// An empty array literal [] must match an unbounded array type even
+		// when the repeated element type is required, e.g. the markers
+		// parameter of setVehiclePosition: [position, [], 0, "CAN_COLLIDE"]
+		assertEquals(true, typeEquivalent(new ExpandedValueType(true, BaseType.STRING), new ExpandedValueType(false)));
+		assertEquals(true, typeEquivalent(new ExpandedValueType(false), new ExpandedValueType(true, BaseType.STRING)));
+		// ...but a scalar still does not match an empty array
+		assertEquals(false, typeEquivalent(BaseType.STRING, new ExpandedValueType(false)));
+		assertEquals(false, typeEquivalent(new ExpandedValueType(false), BaseType.STRING));
+	}
+
+	@Test
 	public void typeEquivalence_emptyBoundedExpandedType() throws Exception {
 		assertEquals(false, typeEquivalent(new ExpandedValueType(false), BaseType.NUMBER));
 		assertEquals(false, typeEquivalent(new ExpandedValueType(false), BaseType.OBJECT));

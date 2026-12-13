@@ -88,7 +88,10 @@ public class SQFVariableName {
 
 	@Override
 	public int hashCode() {
-		return original.hashCode();
+		// must be consistent with equals(), which compares the lowercased
+		// text (see text()); hashing the original casing broke hash-based
+		// lookups for names that differ only in case
+		return text().hashCode();
 	}
 
 	/**

@@ -226,8 +226,47 @@ public abstract class SQFStatement extends ASTWrapperPsiElement implements SQFSy
 	 */
 	@Nullable
 	public SQFForLoopHelperStatement getForLoopStatement() {
-		//todo
-		return null;
+		SQFExpression expr;
+		if (this instanceof SQFExpressionStatement) {
+			expr = ((SQFExpressionStatement) this).getExpr().withoutParenthesis();
+		} else {
+			return null;
+		}
+		if (!(expr instanceof SQFCommandExpression)) {
+			return null;
+		}
+		SQFCommandExpression cmdExpr = (SQFCommandExpression) expr;
+		if (!cmdExpr.commandNameEquals("for")) {
+			return null;
+		}
+		List<SQFCommandArgument> args = cmdExpr.captureArguments("for $ do $");
+		if (args == null || args.size() != 2) {
+			return null;
+		}
+		// the init/condition/step argument must be an array literal of 3 code expressions:
+		// for [{init}, {condition}, {step}] do {body}
+		SQFExpression arrayExpr = args.get(0).getExpr();
+		if (arrayExpr != null) {
+			arrayExpr = arrayExpr.withoutParenthesis();
+		}
+		if (!(arrayExpr instanceof SQFLiteralExpression)) {
+			return null;
+		}
+		SQFArray array = ((SQFLiteralExpression) arrayExpr).getArr();
+		if (array == null) {
+			return null;
+		}
+		List<SQFExpression> elements = array.getExpressions();
+		if (elements.size() != 3) {
+			return null;
+		}
+		return new SQFForLoopHelperStatement(
+				this,
+				new SQFBlockOrExpression.Impl(elements.get(0)),
+				new SQFBlockOrExpression.Impl(elements.get(1)),
+				new SQFBlockOrExpression.Impl(elements.get(2)),
+				args.get(1)
+		);
 	}
 
 	/**

@@ -65,6 +65,13 @@ public class SQFStatic {
 	@NotNull
 	public static final TreeSet<String> COMMANDS_SET = TextFileList.getTreeSetFromStream(SQFStatic.class.getResourceAsStream(COMMANDS_DOC_FILE_LOOKUP));
 	/**
+	 * Case-insensitive view of {@link #COMMANDS_SET}. SQF command names are not
+	 * case sensitive, so the lexer must recognize commands written in any case
+	 * (e.g. {@code HINT} or {@code Else}) as commands, not variables.
+	 */
+	@NotNull
+	public static final TreeSet<String> COMMANDS_SET_CI = new TreeSet<>(String.CASE_INSENSITIVE_ORDER);
+	/**
 	 * Has all BIS functions stored as presented in Wiki
 	 */
 	@NotNull
@@ -75,6 +82,14 @@ public class SQFStatic {
 
 	static {
 		Collections.sort(LIST_BIS_FUNCTIONS);
+		COMMANDS_SET_CI.addAll(COMMANDS_SET);
+	}
+
+	/**
+	 * @return true if the given name is a known SQF command, in any casing
+	 */
+	public static boolean isCommandName(@NotNull String name) {
+		return COMMANDS_SET_CI.contains(name);
 	}
 
 

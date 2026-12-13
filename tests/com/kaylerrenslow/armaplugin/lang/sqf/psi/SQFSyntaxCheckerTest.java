@@ -607,6 +607,7 @@ public class SQFSyntaxCheckerTest extends SQFSyntaxCheckerTestHelper {
 		assertNoProblems("toLower(player getVariable ['LIB_Static_Weapon_Magazine', ''])"); //60
 		assertNoProblems("diag_log format['***Magazine found in player's backpack']");//61
 		assertNoProblems("player setPos [0,0]"); //62
+		assertNoProblems("player setVehiclePosition [dg_civ_position, [], 0, \"CAN_COLLIDE\"];"); //63 empty unbounded markers array
 	}
 
 	public void testCommandExpression_randomExpressions_bad() {
@@ -629,6 +630,63 @@ public class SQFSyntaxCheckerTest extends SQFSyntaxCheckerTestHelper {
 		assertHasProblems("if true then [1,1];");
 		assertHasProblems("if then {};");
 		assertHasProblems("if true then;");
+	}
+
+	public void testCommandExpression_ifThenElse_variableChain() {
+		// regression: 'else' flagged with "No syntax for 'VARIABLE else ...'"
+		// when the chain type before else is VARIABLE (variable condition)
+		assertNoProblems("_x = true; if (_x) then {} else {};");
+		assertNoProblems("if (_x) then {} else {};");
+		assertNoProblems("_y = if (_x) then {1} else {2};");
+		assertNoProblems("if (_x) then {\n} else {\n};");
+		assertNoProblems("if (alive player) then {} else {};");
+		assertNoProblems("if (count _a > 0) then {} else {};");
+		assertNoProblems("if (_x) then {_y = 1;} else {_y = 2;};");
+		assertNoProblems("if (_x) then {}else{};");
+		assertNoProblems("if (_x) then _code1 else _code2;");
+		assertNoProblems("if (_x) then {} else _code;");
+		assertNoProblems("if (_x) then { if (_y) then {} else {} } else {};");
+		assertNoProblems("if (_x) then {} else { if (_y) then {} else {} };");
+		assertNoProblems("_z = if (_x) then {_a} else {_b};");
+		assertNoProblems("_v = (if (_x) then {1} else {2});");
+		assertNoProblems("[if (_x) then {1} else {2}];");
+		assertNoProblems("[] spawn { if (_x) then {} else {} };");
+		assertNoProblems("if (_x) then {} else { if (_y) then {} else {} };");
+	}
+
+	public void testMissingSemicolonAfterBlock_issue37() {
+		assertHasProblems("if true then {} hint \"x\";");
+		assertHasProblems("while {true} do {} hint \"x\";");
+	}
+
+	public void testMultipleBadStatements_eachReported_issue39() throws Exception {
+		// an error in one statement must not suppress errors in later statements
+		com.kaylerrenslow.armaplugin.lang.sqf.psi.SQFFile file =
+				(com.kaylerrenslow.armaplugin.lang.sqf.psi.SQFFile) myFixture.configureByText(
+						com.kaylerrenslow.armaplugin.lang.sqf.SQFFileType.INSTANCE,
+						"if 1 then {};\nhint 1 2;");
+		com.intellij.codeInspection.ProblemsHolder problems = getProblemsHolder(file);
+		com.kaylerrenslow.armaplugin.lang.sqf.psi.SQFSyntaxHelper.getInstance().checkSyntax(file, problems);
+		assertEquals("expected one problem per bad statement, got " + problems.getResults(),
+				2, problems.getResultCount());
+
+		// an unknown command must not abort checking of the rest of the file
+		assertHasProblems("foobarBazQux 1;\nif 1 then {};");
+	}
+
+	public void testUnknownAndMiscasedCommands() {
+		// SQF command names are case insensitive: the lexer must recognize
+		// commands in any casing, otherwise they parse as variables and
+		// parser recovery swallows the rest of the statement/file
+		assertNoProblems("HINT \"x\";");
+		assertNoProblems("IF (_x) THEN {} ELSE {};");
+		assertNoProblems("if (_x) then {} Else {};");
+		// unknown (e.g. mod-defined) commands parse as commands and do not
+		// abort checking of subsequent statements
+		assertNoProblems("myModCmd _arg;");
+		assertNoProblems("myModCmd _arg;\nhint \"after\";");
+		// a user global variable used as a command prefix stays a variable
+		assertNoProblems("myVehicle setVehiclePosition [[0,0], [], 0, \"NONE\"]");
 	}
 
 	public void testCommandExpression_needSemicolon() {

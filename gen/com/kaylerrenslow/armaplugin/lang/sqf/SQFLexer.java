@@ -650,10 +650,12 @@ public class SQFLexer implements FlexLexer {
             // fall through
           case 40: break;
           case 3: 
-            { if(SQFStatic.COMMANDS_SET.contains(yytext().toString())){
+            { if(SQFStatic.isCommandName(yytext().toString())){
         return SQFTypes.COMMAND_TOKEN;
     }
-
+    if(looksLikeCommandCall()){
+        return SQFTypes.COMMAND_TOKEN;
+    }
     return SQFTypes.GLOBAL_VAR;
             } 
             // fall through
@@ -827,7 +829,7 @@ public class SQFLexer implements FlexLexer {
             { String yytext = yytext().toString();
     int parenIndex = yytext.indexOf('(');
     String identifier = yytext.substring(0, parenIndex);
-    if(SQFStatic.COMMANDS_SET.contains(identifier)) {
+    if(SQFStatic.isCommandName(identifier)) {
         yypushback(yytext.length() - identifier.length()); //push the (...) back into stream to re-lex
         return SQFTypes.COMMAND_TOKEN;
     } else {
@@ -848,5 +850,89 @@ public class SQFLexer implements FlexLexer {
     }
   }
 
+  /**
+   * SQF resolves command vs variable by name, so an identifier that is not a known
+   * command but is followed by an operand (e.g. a mod command: "myModCmd _arg;")
+   * must still lex as COMMAND_TOKEN. Otherwise the parser treats it as a variable
+   * and error recovery swallows the rest of the file. Conversely, a variable used
+   * as the prefix argument of a following command must stay a variable.
+   *
+   * @return true if the just-matched identifier should be treated as a command call
+   */
+  private boolean looksLikeCommandCall() {
+    int i = skipSpaceAndComments(zzMarkedPos);
+    if (i < 0) {
+      return false;
+    }
+    char c = zzBuffer.charAt(i);
+    if (isOperandStart(c)) {
+      return true;
+    }
+    if (isIdentStart(c)) {
+      String next = readIdentAt(i);
+      if (SQFStatic.isCommandName(next)) {
+        return false; // variable used as prefix argument of a known command
+      }
+      int j = skipSpaceAndComments(i + next.length());
+      if (j < 0) {
+        return true; // "unknownCmd someVar" at end of buffer
+      }
+      char c2 = zzBuffer.charAt(j);
+      // "myVar unknownCmd operand" -> variable before a command;
+      // "unknownCmd someVar;" -> command with a variable argument
+      return !(isOperandStart(c2) || isIdentStart(c2));
+    }
+    return false;
+  }
+
+  private boolean isOperandStart(char c) {
+    return Character.isDigit(c) || c == '"' || c == '\'' || c == '[' || c == '{' || c == '(' || c == '#' || c == '!';
+  }
+
+  private boolean isIdentStart(char c) {
+    return Character.isLetter(c) || c == '_';
+  }
+
+  private String readIdentAt(int start) {
+    int i = start;
+    while (i < zzBuffer.length()) {
+      char c = zzBuffer.charAt(i);
+      if (!Character.isLetterOrDigit(c) && c != '_') {
+        break;
+      }
+      i++;
+    }
+    return zzBuffer.subSequence(start, i).toString();
+  }
+
+  private int skipSpaceAndComments(int i) {
+    int length = zzBuffer.length();
+    while (i < length) {
+      char c = zzBuffer.charAt(i);
+      if (Character.isWhitespace(c)) {
+        i++;
+      } else if (c == '/' && i + 1 < length && zzBuffer.charAt(i + 1) == '/') {
+        i += 2;
+        while (i < length && zzBuffer.charAt(i) != '\n') {
+          i++;
+        }
+      } else if (c == '/' && i + 1 < length && zzBuffer.charAt(i + 1) == '*') {
+        int end = -1;
+        for (int j = i + 2; j + 1 < length; j++) {
+          if (zzBuffer.charAt(j) == '*' && zzBuffer.charAt(j + 1) == '/') {
+            end = j + 2;
+            break;
+          }
+        }
+        if (end < 0) {
+          return -1;
+        }
+        i = end;
+      } else {
+        return i;
+      }
+    }
+    return -1;
+  }
 
 }

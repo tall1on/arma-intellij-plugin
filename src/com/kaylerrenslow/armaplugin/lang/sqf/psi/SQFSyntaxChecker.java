@@ -44,10 +44,25 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 	public ValueType begin() {
 		ValueType ret = BaseType.NOTHING;
 		for (SQFStatement statement : statements) {
-			ret = (ValueType) statement.accept(this, cluster);
+			ret = checkStatement(statement);
 		}
 		//System.out.println(problems.getResults());
 		return ret;
+	}
+
+	/**
+	 * Checks a single statement, isolating failures: a problem (or an internal
+	 * checker failure) in one statement must not abort checking/highlighting
+	 * of the rest of the file (issue #39).
+	 */
+	@NotNull
+	private ValueType checkStatement(@NotNull SQFStatement statement) {
+		try {
+			ValueType ret = (ValueType) statement.accept(this, cluster);
+			return ret != null ? ret : BaseType._VARIABLE;
+		} catch (RuntimeException e) {
+			return BaseType._VARIABLE;
+		}
 	}
 
 	@NotNull
@@ -56,7 +71,7 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 		List<SQFStatement> statements = scope.getChildStatements();
 		ValueType ret = ValueType.BaseType.NOTHING;
 		for (SQFStatement statement : statements) {
-			ret = (ValueType) statement.accept(this, cluster);
+			ret = checkStatement(statement);
 		}
 		return ret;
 	}
@@ -337,6 +352,12 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 
 		SQFExpressionOperator exprOperator = commandPart.getOperator();
 		CommandDescriptor descriptor = getDescriptorForOperator(exprOperator, cluster);
+		if (descriptor == null) {
+			// Unknown command: treat its result as indeterminate (_VARIABLE,
+			// which matches any expected type) rather than aborting syntax
+			// checking for the rest of the file (issue #39).
+			return BaseType._VARIABLE;
+		}
 		String commandName = descriptor.getCommandName();
 
 		if (prefixPart != null) {
@@ -457,17 +478,23 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 			if (peekFirst.isOperatorPart()) {
 				SQFExpressionOperator peekExprOperator = peekFirst.getOperator();
 				CommandDescriptor d = getDescriptorForOperator(peekExprOperator, cluster);
-				for (CommandSyntax syntax1 : d.getSyntaxList()) {
-					if (syntax1.getPrefixParam() != null) {
-						if (syntax1.getPrefixParam().containsType(retType)) {
-							expectedSemicolon = false;
-							consumeMoreCommands = true;
-							break;
+				if (d == null) {
+					// unknown (e.g. mod-defined) command: cannot chain onto the
+					// previous command's return type, so a semicolon is expected
+					expectedSemicolon = true;
+				} else {
+					for (CommandSyntax syntax1 : d.getSyntaxList()) {
+						if (syntax1.getPrefixParam() != null) {
+							if (syntax1.getPrefixParam().containsType(retType)) {
+								expectedSemicolon = false;
+								consumeMoreCommands = true;
+								break;
+							} else {
+								expectedSemicolon = true;
+							}
 						} else {
 							expectedSemicolon = true;
 						}
-					} else {
-						expectedSemicolon = true;
 					}
 				}
 			} else {
@@ -623,7 +650,7 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 		return ValueType.BaseType.NOTHING;
 	}
 
-	@NotNull
+	@Nullable
 	public CommandDescriptor getDescriptorForOperator(@NotNull SQFExpressionOperator operator, @NotNull CommandDescriptorCluster cluster) {
 		CommandDescriptor descriptor;
 		SQFCommand command = operator.getCmd();
@@ -631,17 +658,20 @@ public class SQFSyntaxChecker implements SQFSyntaxVisitor<ValueType> {
 			String commandName = command.getCommandName();
 			descriptor = cluster.get(commandName);
 			if (descriptor == null) {
-				throw new IllegalStateException("descriptor doesn't exist for command " + commandName);
+				// Unknown command (e.g. a mod-defined command not bundled with
+				// the plugin). Its arity is unknowable, so callers must treat
+				// it as indeterminate instead of aborting the whole check.
+				return null;
 			}
 		} else {
 			IElementType operatorType = operator.getOperatorType();
 			descriptor = ArithOperatorCommandDescriptors.get(operatorType);
 			if (descriptor == null) {
-				throw new IllegalStateException("operator " + operatorType + " doesn't have a command descriptor");
+				return null;
 			}
 		}
 		if (descriptor.getSyntaxList().size() == 0) {
-			throw new IllegalStateException("CommandDescriptor '" + descriptor.getCommandName() + "' has no syntaxes");
+			return null;
 		}
 
 		return descriptor;

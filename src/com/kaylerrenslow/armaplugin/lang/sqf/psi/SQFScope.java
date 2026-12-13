@@ -4,12 +4,14 @@ import com.intellij.extapi.psi.ASTWrapperPsiElement;
 import com.intellij.lang.ASTNode;
 import com.intellij.psi.PsiElement;
 import com.intellij.psi.PsiFile;
+import com.intellij.psi.util.PsiTreeUtil;
 import com.kaylerrenslow.armaplugin.lang.PsiUtil;
 import com.kaylerrenslow.armaplugin.lang.sqf.SQFVariableName;
 import com.kaylerrenslow.armaplugin.lang.sqf.psi.reference.SQFVariableInStringReference;
 import com.kaylerrenslow.armaplugin.lang.sqf.psi.reference.SQFVariableReference;
 import com.kaylerrenslow.armaplugin.lang.sqf.syntax.CommandDescriptorCluster;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -73,32 +75,49 @@ public abstract class SQFScope extends ASTWrapperPsiElement implements SQFSyntax
 		}
 		SQFScope fileScope = getContainingScope(file);
 
-		List<SQFVariable> varTargets = new ArrayList<>();
+		// SQF variable names are not case sensitive, so matching is done with
+		// SQFVariableName.nameEquals (equalsIgnoreCase) throughout.
+		List<SQFVariable> candidates = new ArrayList<>();
 		List<SQFString> stringTargets = new ArrayList<>();
-
 		PsiUtil.traverseBreadthFirstSearch(fileScope.getNode(), astNode -> {
 			PsiElement nodeAsPsi = astNode.getPsi();
-			if (!(nodeAsPsi instanceof SQFVariable || nodeAsPsi instanceof SQFString)) {
-				return false;
-			}
 			if (nodeAsPsi instanceof SQFVariable) {
 				SQFVariable sqfVariable = (SQFVariable) nodeAsPsi;
 				if (SQFVariableName.nameEquals(sqfVariable.getVarName(), variable.getVarName())) {
-					varTargets.add(sqfVariable);
-				} else {
-					return false;
+					candidates.add(sqfVariable);
 				}
-			} else {
+			} else if (nodeAsPsi instanceof SQFString) {
 				SQFString string = (SQFString) nodeAsPsi;
 				if (SQFVariableName.nameEquals(string.getNonQuoteText(), variable.getVarName())) {
 					stringTargets.add(string);
-				} else {
-					return false;
 				}
 			}
-
 			return false;
 		});
+
+		List<SQFVariable> varTargets = new ArrayList<>();
+		if (variable.isLocal()) {
+			// Local variables are scope aware: only occurrences that resolve to
+			// the same declaration belong together. This keeps a variable
+			// shadowed by `private` in a nested block (e.g. a for-loop init or
+			// a spawn block) from being renamed/resolved together with the
+			// outer variable of the same name. Occurrences with no visible
+			// declaration (e.g. magic variables like _x) fall back to being
+			// grouped together by name, as before.
+			Object resolution = resolveDeclarationScope(variable);
+			for (SQFVariable candidate : candidates) {
+				if (resolveDeclarationScope(candidate) == resolution) {
+					varTargets.add(candidate);
+				}
+			}
+		} else {
+			// Global variables live in the file/module namespace, not in a block scope
+			for (SQFVariable candidate : candidates) {
+				if (!candidate.isLocal()) {
+					varTargets.add(candidate);
+				}
+			}
+		}
 
 		if (!varTargets.isEmpty()) {
 			vars.add(new SQFVariableReference.IdentifierReference(variable, varTargets));
@@ -107,6 +126,138 @@ public abstract class SQFScope extends ASTWrapperPsiElement implements SQFSyntax
 			vars.add(new SQFVariableReference.StringReference(variable, stringTargets));
 		}
 		return vars;
+	}
+
+	/**
+	 * Finds the scope that the given local variable occurrence resolves to: the
+	 * innermost enclosing scope containing a preceding assignment of the same
+	 * name, or the enclosing {@code for} loop statement when the name is
+	 * declared in the loop's init code (visible to condition/step/body).
+	 *
+	 * @return the resolving {@link SQFScope} or for-loop {@link SQFStatement},
+	 * or null when no declaration is visible (grouped by name as a fallback)
+	 */
+	@Nullable
+	private static Object resolveDeclarationScope(@NotNull SQFVariable occurrence) {
+		SQFStatement forStatement = null;
+		SQFForLoopHelperStatement forHelper = null;
+		for (PsiElement p = occurrence.getParent(); p != null; p = p.getParent()) {
+			if (p instanceof SQFStatement) {
+				SQFForLoopHelperStatement helper = ((SQFStatement) p).getForLoopStatement();
+				if (helper != null) {
+					forStatement = (SQFStatement) p;
+					forHelper = helper;
+					break;
+				}
+			}
+		}
+
+		boolean inForInit = forHelper != null &&
+				PsiTreeUtil.isAncestor(forHelper.getInitCode().getNode().getPsi(), occurrence, false);
+		if (inForInit && isAssignmentDefinition(occurrence)) {
+			return forStatement;
+		}
+		// A non-private assignment in the condition/step/body to a variable
+		// declared in the init code assigns the loop variable itself
+		SQFAssignmentStatement assignment = assignmentOf(occurrence);
+		if (forHelper != null && !inForInit && assignment != null && !assignment.isPrivate()
+				&& definesInForInit(forHelper, occurrence)) {
+			return forStatement;
+		}
+
+		for (SQFScope scope : scopeChain(occurrence)) {
+			if (definesNameBefore(scope, occurrence, true)) {
+				return scope;
+			}
+			if (forHelper != null && !inForInit && definesInForInit(forHelper, occurrence)) {
+				return forStatement;
+			}
+			if (definesNameBefore(scope, occurrence, false)) {
+				return scope;
+			}
+		}
+		return null;
+	}
+
+	@NotNull
+	private static List<SQFScope> scopeChain(@NotNull PsiElement element) {
+		List<SQFScope> chain = new ArrayList<>();
+		for (PsiElement p = element.getParent(); p != null; p = p.getParent()) {
+			if (p instanceof SQFScope) {
+				chain.add((SQFScope) p);
+			}
+		}
+		return chain;
+	}
+
+	@Nullable
+	private static SQFScope innermostScopeOf(@NotNull PsiElement element) {
+		for (PsiElement p = element.getParent(); p != null; p = p.getParent()) {
+			if (p instanceof SQFScope) {
+				return (SQFScope) p;
+			}
+		}
+		return null;
+	}
+
+	/**
+	 * @param privateOnly when true, only assignments declared with {@code private} count
+	 * @return true if the given scope contains an assignment of the same name
+	 * (case insensitive) at or before the given occurrence, where the
+	 * assignment belongs directly to this scope (not a nested scope)
+	 */
+	private static boolean definesNameBefore(@NotNull SQFScope scope, @NotNull SQFVariable occurrence, boolean privateOnly) {
+		for (SQFStatement statement : scope.getChildStatements()) {
+			if (!(statement instanceof SQFAssignmentStatement)) {
+				continue;
+			}
+			SQFAssignmentStatement assignment = (SQFAssignmentStatement) statement;
+			SQFVariable lhs = assignmentLhs(assignment);
+			if (lhs != null
+					&& (!privateOnly || assignment.isPrivate())
+					&& SQFVariableName.nameEquals(lhs.getVarName(), occurrence.getVarName())
+					&& lhs.getTextOffset() <= occurrence.getTextOffset()
+					&& innermostScopeOf(lhs) == scope) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	private static boolean definesInForInit(@NotNull SQFForLoopHelperStatement forHelper, @NotNull SQFVariable occurrence) {
+		SQFCodeBlock initBlock = forHelper.getInitCode().getBlock();
+		if (initBlock == null) {
+			initBlock = PsiTreeUtil.findChildOfType(forHelper.getInitCode().getNode().getPsi(), SQFCodeBlock.class);
+		}
+		if (initBlock == null) {
+			return false;
+		}
+		SQFLocalScope initScope = initBlock.getScope();
+		return initScope != null && definesNameBefore(initScope, occurrence, false);
+	}
+
+	private static boolean isAssignmentDefinition(@NotNull SQFVariable variable) {
+		SQFAssignmentStatement assignment = assignmentOf(variable);
+		return assignment != null && assignmentLhs(assignment) == variable;
+	}
+
+	@Nullable
+	private static SQFAssignmentStatement assignmentOf(@NotNull SQFVariable variable) {
+		for (PsiElement p = variable.getParent(); p != null; p = p.getParent()) {
+			if (p instanceof SQFAssignmentStatement) {
+				return (SQFAssignmentStatement) p;
+			}
+		}
+		return null;
+	}
+
+	@Nullable
+	private static SQFVariable assignmentLhs(@NotNull SQFAssignmentStatement assignment) {
+		try {
+			return assignment.getVar();
+		} catch (RuntimeException e) {
+			return null;
+		}
 	}
 
 	@NotNull

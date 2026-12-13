@@ -44,28 +44,21 @@ public class SQFVariable extends ASTWrapperPsiElement implements PsiNameIdentifi
 	@NotNull
 	@Override
 	public PsiReference[] getReferences() {
-		SQFFile sqfFile = (SQFFile) getContainingFile();
-		if (sqfFile == null) {
+		if (getContainingFile() == null) {
 			return PsiReference.EMPTY_ARRAY;
 		}
-		List<SQFVariable> vars = new ArrayList<>();
-		PsiUtil.traverseBreadthFirstSearch(sqfFile.getNode(), astNode -> {
-			PsiElement nodeAsElement = astNode.getPsi();
-			if (nodeAsElement instanceof SQFVariable) {
-				SQFVariable var = (SQFVariable) nodeAsElement;
-				if (var.isLocal()) {
-					return false;
-				}
-				if (SQFVariableName.nameEquals(var.getVarName(), getVarName())) {
-					vars.add(var);
-				}
+		// Includes local variables (case-insensitively, scope aware) so that
+		// rename/find usages work for locals; previously only non-local
+		// variables got references and locals fell back to case-sensitive
+		// text search.
+		List<SQFVariableReference> refs = SQFScope.getVariableReferencesFor(this);
+		List<PsiReference> result = new ArrayList<>();
+		for (SQFVariableReference ref : refs) {
+			if (ref instanceof SQFVariableReference.IdentifierReference) {
+				result.add(ref);
 			}
-			return false;
-		});
-		if (vars.isEmpty()) {
-			return PsiReference.EMPTY_ARRAY;
 		}
-		return new PsiReference[]{new SQFVariableReference.IdentifierReference(this, vars)};
+		return result.toArray(new PsiReference[0]);
 	}
 
 	@Override
