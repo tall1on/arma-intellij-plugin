@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <command name='get' version='2.02' game='arma3' format='1'>    <syntax>
-      <return><value type='ANYTHING' order='0'></value><alt-types><t type='NOTHING'/></alt-types></return>
+      <return><value type='ANYTHING' order='0'><alt-types><t type='NOTHING'/></alt-types></value></return>
         <param type='HASHMAP' name='hashMap' optional='f' order='0'></param>
         <param type='ANYTHING' name='key' optional='f' order='1'></param>
     </syntax>

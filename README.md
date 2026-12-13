@@ -10,11 +10,13 @@ This plugin targets **IntelliJ Platform 2026.3 (build 263)** and requires
 with the Gradle wrapper:
 
 ```
-gradlew buildPlugin   # produces build/distributions/arma-intellij-plugin-3.0.0.zip
-gradlew test          # unit + platform tests
-gradlew verifyPlugin  # compatibility check against IntelliJ IDEA 2026.3
-gradlew runIde        # launch a sandbox IDE with the plugin loaded
+./gradlew buildPlugin   # produces build/distributions/arma-intellij-plugin-3.0.0.zip
+./gradlew test          # unit + platform tests
+./gradlew verifyPlugin  # compatibility check against IntelliJ IDEA 2026.3
+./gradlew runIde        # launch a sandbox IDE with the plugin loaded
 ```
+
+On Windows, use `.\gradlew.bat` instead of `./gradlew`.
 
 Open the project root in IntelliJ IDEA / PhpStorm 2026.3 and import it as a
 Gradle project (the old DevKit `.iml` configuration is legacy).

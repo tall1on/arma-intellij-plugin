@@ -2,6 +2,7 @@ package com.kaylerrenslow.armaplugin.settings;
 
 import com.intellij.openapi.ui.TextFieldWithBrowseButton;
 import com.intellij.ui.ColoredTreeCellRenderer;
+import com.intellij.ui.TitledSeparator;
 import com.intellij.ui.treeStructure.Tree;
 import com.kaylerrenslow.armaplugin.ArmaAddonsProjectConfig;
 import org.jetbrains.annotations.NotNull;
@@ -39,11 +40,22 @@ public class ArmaAddonsSettingsForm {
 			System.out.println("ArmaAddonsSettingsForm.createUIComponents e=" + e);
 		});
 
+		tfWithBrowseReferenceDirectory.setToolTipText(bundle.getString("reference-directory-tooltip"));
+
 		JPanel topRow = new JPanel();
 		topRow.add(new JLabel(bundle.getString("reference-directory")));
 		topRow.add(tfWithBrowseReferenceDirectory);
-		panelRoot.add(topRow, BorderLayout.NORTH);
-		panelRoot.add(new JScrollPane(treeAddonsRoots), BorderLayout.CENTER);
+
+		JPanel north = new JPanel();
+		north.setLayout(new BoxLayout(north, BoxLayout.Y_AXIS));
+		north.add(new TitledSeparator(bundle.getString("project-settings-form-title")));
+		north.add(topRow);
+		panelRoot.add(north, BorderLayout.NORTH);
+
+		JPanel center = new JPanel(new BorderLayout());
+		center.add(new TitledSeparator(bundle.getString("addons-roots-config")), BorderLayout.NORTH);
+		center.add(new JScrollPane(treeAddonsRoots), BorderLayout.CENTER);
+		panelRoot.add(center, BorderLayout.CENTER);
 	}
 
 	@NotNull

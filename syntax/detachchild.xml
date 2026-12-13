@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <command name='detachChild' version='2.22' game='arma3' format='1'>    <syntax>
-      <return><value type='NOTHING' order='0'></value><alt-types><t type='OBJECT'/></alt-types></return>
+      <return><value type='NOTHING' order='0'><alt-types><t type='OBJECT'/></alt-types></value></return>
         <param type='OBJECT' name='parent' optional='f' order='1'></param>
     </syntax>
 </command>

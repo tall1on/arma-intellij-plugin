@@ -78,7 +78,7 @@ dependencies {
     }
 
     // Bundled Arma Dialog Creator (Java 8). Only its header-parser/XML utility
-    // classes are used by this plugin; verified to load on JDK 21.
+    // classes are used by this plugin; verified to load on JDK 25.
     implementation(files("lib/adc.jar"))
 
     testImplementation("junit:junit:4.13.2")
@@ -94,7 +94,7 @@ intellijPlatform {
         }
         changeNotes = """
             <ul>
-              <li>Ported to IntelliJ Platform 2026.3 (build 263) and Java 21; migrated from the DevKit project format to Gradle.</li>
+              <li>Ported to IntelliJ Platform 2026.3 (build 263) and Java 25; migrated from the DevKit project format to Gradle.</li>
               <li>Updated SQF command syntax definitions and bundled documentation from the current Arma 3 wiki (2683 commands).</li>
             </ul>
         """.trimIndent()

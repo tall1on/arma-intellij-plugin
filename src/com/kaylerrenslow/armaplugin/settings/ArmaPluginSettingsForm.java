@@ -2,6 +2,7 @@ package com.kaylerrenslow.armaplugin.settings;
 
 import com.intellij.openapi.ui.DialogWrapper;
 import com.intellij.openapi.ui.TextFieldWithBrowseButton;
+import com.intellij.ui.TitledSeparator;
 import com.kaylerrenslow.armaplugin.ArmaPluginIcons;
 import com.kaylerrenslow.armaplugin.ArmaTools;
 import org.jetbrains.annotations.NotNull;
@@ -30,7 +31,7 @@ public class ArmaPluginSettingsForm {
 		panelForTfArmaToolsDir = new TextFieldWithBrowseButton(tfArmaToolsDir, e -> {
 			JFileChooser fc = new JFileChooser();
 			fc.setFileSelectionMode(JFileChooser.DIRECTORIES_ONLY);
-			fc.showDialog(panelRoot, getBundle().getString("ApplicationSettings.ArmaToolsConfig.select"));
+			fc.showDialog(panelRoot, getBundle().getString("ArmaToolsConfig.select"));
 			File file = fc.getSelectedFile();
 
 			if (file == null) {
@@ -38,8 +39,8 @@ public class ArmaPluginSettingsForm {
 			}
 			tfArmaToolsDir.setText(file.getAbsolutePath());
 		});
-		btnTestDir = new JButton(getBundle().getString("ApplicationSettings.ArmaToolsConfig.test"));
-		btnTestDir.setToolTipText(getBundle().getString("ApplicationSettings.ArmaToolsConfig.test-tooltip"));
+		btnTestDir = new JButton(getBundle().getString("ArmaToolsConfig.test"));
+		btnTestDir.setToolTipText(getBundle().getString("ArmaToolsConfig.test-tooltip"));
 
 		btnTestDir.addActionListener(e -> {
 			boolean validAToolsDirectory = false;
@@ -51,10 +52,15 @@ public class ArmaPluginSettingsForm {
 		});
 
 		JPanel row = new JPanel();
-		row.add(new JLabel(getBundle().getString("ApplicationSettings.ArmaToolsConfig.current-directory")));
+		row.add(new JLabel(getBundle().getString("ArmaToolsConfig.current-directory")));
 		row.add(panelForTfArmaToolsDir);
 		row.add(btnTestDir);
-		panelRoot.add(row, BorderLayout.NORTH);
+
+		JPanel north = new JPanel();
+		north.setLayout(new BoxLayout(north, BoxLayout.Y_AXIS));
+		north.add(new TitledSeparator(getBundle().getString("ArmaToolsConfig.title")));
+		north.add(row);
+		panelRoot.add(north, BorderLayout.NORTH);
 	}
 
 	@NotNull
@@ -85,7 +91,7 @@ public class ArmaPluginSettingsForm {
 			this.validArmaToolsDirectory = validArmaToolsDirectory;
 
 			init();
-			setTitle(b.getString("Misc.aip-notification"));
+			setTitle(ResourceBundle.getBundle("com.kaylerrenslow.armaplugin.PluginBundle").getString("Misc.aip-notification"));
 		}
 
 		@Nullable
@@ -100,8 +106,8 @@ public class ArmaPluginSettingsForm {
 			);
 			root.add(
 					new JLabel(
-							validArmaToolsDirectory ? b.getString("ApplicationSettings.ArmaToolsConfig.directory-is-valid")
-									: b.getString("ApplicationSettings.ArmaToolsConfig.directory-is-not-valid")
+							validArmaToolsDirectory ? b.getString("ArmaToolsConfig.directory-is-valid")
+									: b.getString("ArmaToolsConfig.directory-is-not-valid")
 					)
 
 			);

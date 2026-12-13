@@ -21,8 +21,10 @@ Run from the repository root:
 """
 
 import argparse
+import atexit
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -92,13 +94,18 @@ def xml_escape(text):
     )
 
 
+def xml_escape_attr(text):
+    """Escape for a single-quoted XML attribute value."""
+    return xml_escape(text).replace("'", "&apos;")
+
+
 def param_element(types, name, optional, order, indent="        "):
     """Build a <param> element (with alt-types for polymorphic types)."""
     if not types:
         types = ["Anything"]
     opt = "t" if optional else "f"
     head = (
-        f"{indent}<param type='{plugin_type(types[0])}' name='{xml_escape(name)}' "
+        f"{indent}<param type='{plugin_type(types[0])}' name='{xml_escape_attr(name)}' "
         f"optional='{opt}' order='{order}'>"
     )
     if len(types) == 1:
@@ -166,13 +173,16 @@ def generate_syntax_xml(command):
         sig_names = NAME_IN_SIG_RE.findall(text_sig)
 
         block = ["    <syntax>\n"]
-        # Return value
+        # Return value. SQFCommandSyntaxXMLLoader reads <alt-types> as a child of
+        # <value> (not of <return>), so nest polymorphic types inside <value>.
         ret_types = sig.get("ret") or ["Nothing"]
         block.append("      <return>")
-        block.append(f"<value type='{plugin_type(ret_types[0])}' order='0'></value>")
+        value_open = f"<value type='{plugin_type(ret_types[0])}' order='0'>"
         if len(ret_types) > 1:
             alts = "".join(f"<t type='{plugin_type(t)}'/>" for t in ret_types[1:])
-            block.append(f"<alt-types>{alts}</alt-types>")
+            block.append(f"{value_open}<alt-types>{alts}</alt-types></value>")
+        else:
+            block.append(f"{value_open}</value>")
         block.append("</return>\n")
 
         if arity == "binary":
@@ -215,7 +225,7 @@ def generate_syntax_xml(command):
         return None
     return (
         "<?xml version='1.0' encoding='UTF-8'?>\n"
-        f"<command name='{xml_escape(name)}' version='{version}' game='arma3' format='1'>"
+        f"<command name='{xml_escape_attr(name)}' version='{version}' game='arma3' format='1'>"
         + "".join(syntax_blocks)
         + "</command>\n"
     )
@@ -281,7 +291,7 @@ def load_wiki_index(path):
     with tempfile.TemporaryDirectory() as td:
         cache = Path(td) / "wiki_index.json"
         print(f"Downloading {WIKI_INDEX_URL} ...")
-        with urllib.request.urlopen(WIKI_INDEX_URL) as resp:  # noqa: S310 (trusted URL)
+        with urllib.request.urlopen(WIKI_INDEX_URL, timeout=60) as resp:  # noqa: S310 (trusted URL)
             cache.write_bytes(resp.read())
         return json.loads(cache.read_text(encoding="utf-8"))
 
@@ -290,14 +300,31 @@ def upstream_dir(path):
     if path:
         return Path(path)
     td = Path(tempfile.mkdtemp(prefix="arma-commands-syntax-"))
+    atexit.register(shutil.rmtree, td, ignore_errors=True)
     print(f"Cloning {UPSTREAM_REPO} into {td} ...")
     subprocess.run(
         ["git", "clone", "--depth", "1", UPSTREAM_REPO, str(td / "repo")],
         check=True,
         stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
     )
     return td / "repo" / "command_xml"
+
+
+def prune_stale_files(directory, keep_names, suffix=None):
+    """Delete files in directory whose names are not in keep_names.
+
+    Regeneration overwrites current entries but previously left orphan files
+    behind when a command/function was removed or renamed upstream.
+    """
+    removed = 0
+    for f in directory.iterdir():
+        if not f.is_file() or f.name in keep_names:
+            continue
+        if suffix is not None and f.suffix != suffix:
+            continue
+        f.unlink()
+        removed += 1
+    return removed
 
 
 def main():
@@ -339,6 +366,7 @@ def main():
 
     # 2. Generate syntax for wiki commands missing upstream.
     generated = []
+    generated_lowers = []
     no_sig = []
     for lower, entry in sorted(mallen_by_lower.items()):
         if lower in upstream_files:
@@ -349,11 +377,19 @@ def main():
         if xml_text is None:
             no_sig.append(entry["name"])
             continue
-        (SYNTAX_DIR / f"{lower}.xml").write_text(xml_text, encoding="utf-8")
+        (SYNTAX_DIR / f"{lower}.xml").write_text(xml_text, encoding="utf-8", newline="\n")
         generated.append(entry["name"])
+        generated_lowers.append(lower)
     print(f"Generated new syntax ({len(generated)}): {generated}")
     if no_sig:
         print(f"WARNING no typed signatures, skipped ({len(no_sig)}): {no_sig[:20]}")
+
+    # Prune top-level syntax files left over from previous runs (the
+    # operators/ subdirectory is not managed here and is left untouched).
+    valid_syntax_files = {f"{lower}.xml" for lower in set(upstream_files) | set(generated_lowers)}
+    removed = prune_stale_files(SYNTAX_DIR, valid_syntax_files, suffix=".xml")
+    if removed:
+        print(f"Pruned stale syntax files: {removed}")
 
     # 3. Command documentation + lookup list (union of wiki + upstream).
     commands_doc_dir = RAW_DOC_DIR / "commands-doc"
@@ -370,7 +406,7 @@ def main():
         entry = mallen_by_lower.get(lower)
         dest = commands_doc_dir / canonical
         if entry is not None:
-            dest.write_text(doc_html(entry, "SQF command"), encoding="utf-8")
+            dest.write_text(doc_html(entry, "SQF command"), encoding="utf-8", newline="\n")
         else:
             dest.write_text(
                 f"<b>{xml_escape(canonical)}</b>\n"
@@ -378,11 +414,17 @@ def main():
                 f'<a href="https://community.bohemia.net/wiki/{xml_escape(canonical)}">'
                 f"Arma 3 wiki page</a>.</p>\n",
                 encoding="utf-8",
+                newline="\n",
             )
     lookup = sorted(doc_names.values(), key=str.lower)
     (commands_doc_dir / "lookup.list").write_text(
-        "\n".join(lookup) + "\n", encoding="utf-8"
+        "\n".join(lookup) + "\n", encoding="utf-8", newline="\n"
     )
+    removed = prune_stale_files(
+        commands_doc_dir, set(doc_names.values()) | {"lookup.list"}
+    )
+    if removed:
+        print(f"Pruned stale command doc files: {removed}")
     upstream_only = sorted(
         c for low, c in doc_names.items() if low not in mallen_by_lower
     )
@@ -400,11 +442,14 @@ def main():
     for entry in bis_entries:
         bis_names.append(entry["name"])
         dest = bis_doc_dir / entry["name"]
-        dest.write_text(doc_html(entry, "BIS function"), encoding="utf-8")
-    bis_names.sort(key=str.lower)
+        dest.write_text(doc_html(entry, "BIS function"), encoding="utf-8", newline="\n")
+    bis_names = sorted(set(bis_names), key=str.lower)
     (bis_doc_dir / "lookup.list").write_text(
-        "\n".join(bis_names) + "\n", encoding="utf-8"
+        "\n".join(bis_names) + "\n", encoding="utf-8", newline="\n"
     )
+    removed = prune_stale_files(bis_doc_dir, set(bis_names) | {"lookup.list"})
+    if removed:
+        print(f"Pruned stale BIS function doc files: {removed}")
     print(f"BIS function docs: {len(bis_names)}")
 
     print("Done.")
