@@ -833,6 +833,17 @@ public class SQFLexer implements FlexLexer {
         yypushback(yytext.length() - identifier.length()); //push the (...) back into stream to re-lex
         return SQFTypes.COMMAND_TOKEN;
     } else {
+        // The MACRO_FUNC pattern allows ')' inside macro arguments, so a
+        // macro call followed later on the same line by another ')' (e.g.
+        // inside a parenthesised condition) can over-consume tokens up to
+        // that later ')', swallowing operators/braces in between and
+        // breaking the enclosing parse (reported as e.g.
+        // "No syntax for 'VARIABLE else'"). Truncate the token at the ')'
+        // matching the call's '(' and push the rest back to be re-lexed.
+        int callLength = macroCallLength(yytext, parenIndex);
+        if (callLength < yytext.length()) {
+            yypushback(yytext.length() - callLength);
+        }
         return SQFTypes.MACRO_FUNC;
     }
             } 
@@ -859,6 +870,41 @@ public class SQFLexer implements FlexLexer {
    *
    * @return true if the just-matched identifier should be treated as a command call
    */
+  /**
+   * @return the length of the macro call starting at {@code parenIndex} (the
+   * call's '(') up to and including its matching ')', honouring nested
+   * parentheses and SQF string literals ("..." and '...' with doubled-quote
+   * escapes); {@code text.length()} if there is no matching ')'
+   */
+  private int macroCallLength(String text, int parenIndex) {
+    int depth = 0;
+    char quote = 0;
+    for (int i = parenIndex; i < text.length(); i++) {
+      char c = text.charAt(i);
+      if (quote != 0) {
+        if (c == quote) {
+          if (i + 1 < text.length() && text.charAt(i + 1) == quote) {
+            i++; // doubled quote is an escaped quote inside the string
+          } else {
+            quote = 0;
+          }
+        }
+        continue;
+      }
+      if (c == '"' || c == '\'') {
+        quote = c;
+      } else if (c == '(') {
+        depth++;
+      } else if (c == ')') {
+        depth--;
+        if (depth == 0) {
+          return i + 1;
+        }
+      }
+    }
+    return text.length();
+  }
+
   private boolean looksLikeCommandCall() {
     int i = skipSpaceAndComments(zzMarkedPos);
     if (i < 0) {

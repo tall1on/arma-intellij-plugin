@@ -1,5 +1,8 @@
 package com.kaylerrenslow.armaplugin.lang.sqf.psi;
 
+import com.intellij.psi.PsiErrorElement;
+import com.intellij.psi.util.PsiTreeUtil;
+import com.kaylerrenslow.armaplugin.lang.sqf.SQFFileType;
 import com.kaylerrenslow.armaplugin.lang.sqf.syntax.*;
 
 import java.util.Arrays;
@@ -652,6 +655,72 @@ public class SQFSyntaxCheckerTest extends SQFSyntaxCheckerTestHelper {
 		assertNoProblems("[if (_x) then {1} else {2}];");
 		assertNoProblems("[] spawn { if (_x) then {} else {} };");
 		assertNoProblems("if (_x) then {} else { if (_y) then {} else {} };");
+	}
+
+	public void testMacroCallInNestedCondition_elseRegression() {
+		// regression: a macro call (IDENT(...)) inside a code-block operand of
+		// a nested if condition over-consumed tokens up to a later ')' on the
+		// same line (the macro token swallowed "isEqualTo 1})"), truncating
+		// the enclosing else block in the parse tree. The outer else then had
+		// no operand parts and was flagged "No syntax for 'VARIABLE else'".
+		assertNoProblems("if (_x) then {} else { if (!y && {Life_Settings(getNumber,\"z\") isEqualTo 1}) then {}; };");
+		assertNoProblems("if (_x) then {} else { if (!y && {MyMacro(\")\") isEqualTo 1}) then {}; };");
+		assertNoProblems("if (dg_is_alive && !dg_is_arrested && {!_joinSpawn}) then {\n" +
+				"    player setVehiclePosition [dg_civ_position, [], 0, \"CAN_COLLIDE\"];\n" +
+				"    [] spawn CLIENT_fnc_logPosition;\n" +
+				"} else {\n" +
+				"    if (!dg_is_arrested) then {\n" +
+				"        if (!dg_is_alive && {Life_Settings(getNumber,\"save_civilian_positionStrict\") isEqualTo 1}) then {\n" +
+				"            _handle = [] spawn dg_fnc_civLoadout;\n" +
+				"            waitUntil {scriptDone _handle}; gjEFHS8VAzMm35aDrz8LHe = 0;\n" +
+				"        };\n" +
+				"        [] call dg_fnc_spawnMenu;\n" +
+				"        waitUntil{!isNull (findDisplay 38500)};\n" +
+				"        waitUntil{isNull (findDisplay 38500)};\n" +
+				"    } else {\n" +
+				"        if (dg_is_arrested) then {\n" +
+				"            dg_is_arrested = false;\n" +
+				"            [player,true] spawn dg_fnc_jail;\n" +
+				"        };\n" +
+				"    };\n" +
+				"};\n");
+		// macro call inside a parenthesised expression, operator following it
+		assertNoProblems("_val = _price + (ITEM_BUYPRICE(_x) * _val);");
+		// macro call with a nested parenthesised argument keeps its full length
+		assertNoProblems("_y = SomeMacro(getText(configFile >> \"x\"), 2);");
+	}
+
+	public void testMacroCallInNestedCondition_noParseErrors() {
+		// regression: same macro over-consumption also surfaced as a *parser*
+		// error on the semicolon terminating the outer if/else statement:
+		// "')' or <expression operator> expected, got ';'" -- the macro token
+		// swallowed the nested condition's closing "})", leaving its '('
+		// unclosed until parser recovery at the final ';'.
+		String text =
+				"if (dg_is_alive && !dg_is_arrested && {!_joinSpawn}) then {\n" +
+				"    player setVehiclePosition [dg_civ_position, [], 0, \"CAN_COLLIDE\"];\n" +
+				"    [] spawn CLIENT_fnc_logPosition;\n" +
+				"} else {\n" +
+				"    if (!dg_is_arrested) then {\n" +
+				"        if (!dg_is_alive && {Life_Settings(getNumber,\"save_civilian_positionStrict\") isEqualTo 1}) then {\n" +
+				"            _handle = [] spawn dg_fnc_civLoadout;\n" +
+				"            waitUntil {scriptDone _handle}; gjEFHS8VAzMm35aDrz8LHe = 0;\n" +
+				"        };\n" +
+				"        [] call dg_fnc_spawnMenu;\n" +
+				"        waitUntil{!isNull (findDisplay 38500)};\n" +
+				"        waitUntil{isNull (findDisplay 38500)};\n" +
+				"    } else {\n" +
+				"        if (dg_is_arrested) then {\n" +
+				"            dg_is_arrested = false;\n" +
+				"            [player,true] spawn dg_fnc_jail;\n" +
+				"        };\n" +
+				"    };\n" +
+				"};\n" +
+				"_gang = (group player) getVariable ['gang_id', 0];\n";
+		SQFFile file = (SQFFile) myFixture.configureByText(SQFFileType.INSTANCE, text);
+		java.util.Collection<PsiErrorElement> errors =
+				PsiTreeUtil.findChildrenOfType(file, PsiErrorElement.class);
+		assertTrue("Expected no parse errors, got " + errors, errors.isEmpty());
 	}
 
 	public void testMissingSemicolonAfterBlock_issue37() {

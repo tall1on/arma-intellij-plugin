@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "com.kaylerrenslow"
-version = "3.0.1"
+version = "3.0.3"
 
 repositories {
     mavenCentral()
@@ -94,6 +94,7 @@ intellijPlatform {
         }
         changeNotes = """
             <ul>
+              <li>Fixed false "No syntax for 'VARIABLE else'" errors and parser errors ("')' or &lt;expression operator&gt; expected, got ';'") on the semicolon after else blocks when a macro call inside a nested condition (e.g. Life_Settings(getNumber, "...")) truncated the enclosing else block during lexing.</li>
               <li>Fixed false syntax errors for empty arrays in unbounded parameters (e.g. setVehiclePosition with [] markers).</li>
               <li>Fixed commands written in non-canonical casing (e.g. HINT, Else) being parsed as variables; unknown/mod commands no longer abort error detection for the rest of the file.</li>
               <li>Variable rename/find usages are now case-insensitive for local variables and scope-aware for for-loop and spawn shadowing.</li>
